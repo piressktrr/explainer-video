@@ -39,6 +39,7 @@ export class ExplainerStage {
       narration: options.narration,
       lang: options.lang,
       voice: options.voice,
+      tts: options.tts,
       bg: options.bg || "#0B0F17",
     };
 

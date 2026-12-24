@@ -26,6 +26,8 @@ export async function buildCompleteFilm({
   outWebp = null,
   outPoster = null,
   withVoice = true,
+  tts = null,
+  voiceId = null,
   bgmOverride = null,
   skipQa = false,
 } = {}) {
@@ -71,6 +73,10 @@ export async function buildCompleteFilm({
         voiceWav = path.join(tmpWork, "voice.wav");
         const outSrt = outMp4 ? outMp4.replace(/\.mp4$/i, ".srt") : path.join(tmpWork, "captions.srt");
         const pyBin = resolvePythonBin();
+        const sceneEngine = meta.tts || "edge";
+        const engine = tts || sceneEngine;
+        // A scene's voice belongs to its own engine, so it is ignored when --tts switches engines.
+        const voice = voiceId || (engine === sceneEngine ? meta.voice : null);
         const ttsOut = execFileSync(
           pyBin,
           [
@@ -79,7 +85,9 @@ export async function buildCompleteFilm({
             meta.narration,
             "--lang",
             meta.lang || "en",
-            ...(meta.voice ? ["--voice", meta.voice] : []),
+            "--engine",
+            engine,
+            ...(voice ? ["--voice", voice] : []),
             "--out-wav",
             voiceWav,
             "--out-srt",
@@ -139,7 +147,7 @@ export async function buildCompleteFilm({
 if (isDirectCliRun(import.meta.url)) {
   const args = process.argv.slice(2);
   if (!args.length || args.includes("--help")) {
-    console.log(`Usage: node core/build-film.mjs <style-or-html> --out <film.mp4> [--aspect 16:9|9:16] [--fps 30] [--no-voice] [--webp <preview.webp>] [--poster <poster.webp>]`);
+    console.log(`Usage: node core/build-film.mjs <style-or-html> --out <film.mp4> [--aspect 16:9|9:16] [--fps 30] [--no-voice] [--tts edge|elevenlabs] [--voice-id <id>] [--webp <preview.webp>] [--poster <poster.webp>]`);
     process.exit(0);
   }
   const getOpt = (f, d = null) => {
@@ -154,6 +162,8 @@ if (isDirectCliRun(import.meta.url)) {
     outWebp: getOpt("--webp"),
     outPoster: getOpt("--poster"),
     withVoice: !args.includes("--no-voice"),
+    tts: getOpt("--tts"),
+    voiceId: getOpt("--voice-id"),
     bgmOverride: getOpt("--bgm"),
     skipQa: args.includes("--skip-qa"),
   })
