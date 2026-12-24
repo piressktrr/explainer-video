@@ -1,7 +1,7 @@
 {
   "engine": "edge-tts",
   "voice": "pt-BR-AntonioNeural",
-  "duration": 72.576,
+  "duration": 79.824,
   "cues": [
     {
       "start": 0.092,
@@ -845,7 +845,7 @@
     },
     {
       "start": 57.765,
-      "end": 60.699,
+      "end": 60.71,
       "text": "Natal é até hoje em 6 de janeiro Então",
       "words": [
         {
@@ -881,14 +881,14 @@
         {
           "text": "Então",
           "start": 60.244,
-          "end": 60.699
+          "end": 60.71
         }
       ]
     },
     {
       "start": 60.9,
-      "end": 63.273,
-      "text": "quando der meia-noite lembra ninguém sabe ao",
+      "end": 62.966,
+      "text": "quando der meia-noite lembra mais do que",
       "words": [
         {
           "text": "quando",
@@ -903,185 +903,301 @@
         {
           "text": "meia-noite",
           "start": 61.324,
-          "end": 61.811
+          "end": 61.833
         },
         {
           "text": "lembra",
-          "start": 62.055,
-          "end": 62.373
-        },
-        {
-          "text": "ninguém",
-          "start": 62.606,
-          "end": 62.924
-        },
-        {
-          "text": "sabe",
-          "start": 62.934,
-          "end": 63.189
-        },
-        {
-          "text": "ao",
-          "start": 63.199,
-          "end": 63.273
-        }
-      ]
-    },
-    {
-      "start": 63.284,
-      "end": 65.614,
-      "text": "certo de onde veio essa data Mas",
-      "words": [
-        {
-          "text": "certo",
-          "start": 63.284,
-          "end": 63.644
-        },
-        {
-          "text": "de",
-          "start": 63.655,
-          "end": 63.739
-        },
-        {
-          "text": "onde",
-          "start": 63.75,
-          "end": 63.93
-        },
-        {
-          "text": "veio",
-          "start": 63.941,
-          "end": 64.153
-        },
-        {
-          "text": "essa",
-          "start": 64.163,
-          "end": 64.375
-        },
-        {
-          "text": "data",
-          "start": 64.386,
-          "end": 64.703
-        },
-        {
-          "text": "Mas",
-          "start": 65.434,
-          "end": 65.614
-        }
-      ]
-    },
-    {
-      "start": 65.625,
-      "end": 67.881,
-      "text": "e o pinheiro dentro de casa Essa",
-      "words": [
-        {
-          "text": "e",
-          "start": 65.625,
-          "end": 65.731
-        },
-        {
-          "text": "o",
-          "start": 65.742,
-          "end": 65.794
-        },
-        {
-          "text": "pinheiro",
-          "start": 65.805,
-          "end": 66.176
-        },
-        {
-          "text": "dentro",
-          "start": 66.186,
-          "end": 66.441
-        },
-        {
-          "text": "de",
-          "start": 66.451,
-          "end": 66.547
-        },
-        {
-          "text": "casa",
-          "start": 66.557,
-          "end": 66.917
-        },
-        {
-          "text": "Essa",
-          "start": 67.648,
-          "end": 67.881
-        }
-      ]
-    },
-    {
-      "start": 67.892,
-      "end": 70.699,
-      "text": "história é ainda mais estranha Segue que",
-      "words": [
-        {
-          "text": "história",
-          "start": 67.892,
-          "end": 68.231
-        },
-        {
-          "text": "é",
-          "start": 68.242,
-          "end": 68.273
-        },
-        {
-          "text": "ainda",
-          "start": 68.284,
-          "end": 68.538
+          "start": 62.066,
+          "end": 62.362
         },
         {
           "text": "mais",
-          "start": 68.549,
-          "end": 68.761
+          "start": 62.574,
+          "end": 62.754
         },
         {
-          "text": "estranha",
-          "start": 68.771,
-          "end": 69.269
-        },
-        {
-          "text": "Segue",
-          "start": 70.0,
-          "end": 70.456
+          "text": "do",
+          "start": 62.765,
+          "end": 62.86
         },
         {
           "text": "que",
-          "start": 70.625,
-          "end": 70.699
+          "start": 62.871,
+          "end": 62.966
         }
       ]
     },
     {
-      "start": 70.71,
-      "end": 71.854,
-      "text": "ela vem na parte dois",
+      "start": 62.977,
+      "end": 65.36,
+      "text": "uma data o Natal é união É",
       "words": [
         {
+          "text": "uma",
+          "start": 62.977,
+          "end": 63.136
+        },
+        {
+          "text": "data",
+          "start": 63.146,
+          "end": 63.453
+        },
+        {
+          "text": "o",
+          "start": 63.623,
+          "end": 63.676
+        },
+        {
+          "text": "Natal",
+          "start": 63.686,
+          "end": 64.078
+        },
+        {
+          "text": "é",
+          "start": 64.089,
+          "end": 64.174
+        },
+        {
+          "text": "união",
+          "start": 64.184,
+          "end": 64.544
+        },
+        {
+          "text": "É",
+          "start": 65.275,
+          "end": 65.36
+        }
+      ]
+    },
+    {
+      "start": 65.371,
+      "end": 66.896,
+      "text": "estar perto de quem a gente ama",
+      "words": [
+        {
+          "text": "estar",
+          "start": 65.371,
+          "end": 65.646
+        },
+        {
+          "text": "perto",
+          "start": 65.657,
+          "end": 65.975
+        },
+        {
+          "text": "de",
+          "start": 65.985,
+          "end": 66.08
+        },
+        {
+          "text": "quem",
+          "start": 66.091,
+          "end": 66.271
+        },
+        {
+          "text": "a",
+          "start": 66.282,
+          "end": 66.335
+        },
+        {
+          "text": "gente",
+          "start": 66.345,
+          "end": 66.631
+        },
+        {
+          "text": "ama",
+          "start": 66.642,
+          "end": 66.896
+        }
+      ]
+    },
+    {
+      "start": 67.627,
+      "end": 69.809,
+      "text": "Agora por que justo o dia 25",
+      "words": [
+        {
+          "text": "Agora",
+          "start": 67.627,
+          "end": 68.04
+        },
+        {
+          "text": "por",
+          "start": 68.242,
+          "end": 68.4
+        },
+        {
+          "text": "que",
+          "start": 68.411,
+          "end": 68.581
+        },
+        {
+          "text": "justo",
+          "start": 68.591,
+          "end": 68.941
+        },
+        {
+          "text": "o",
+          "start": 68.951,
+          "end": 68.983
+        },
+        {
+          "text": "dia",
+          "start": 68.994,
+          "end": 69.195
+        },
+        {
+          "text": "25",
+          "start": 69.206,
+          "end": 69.809
+        }
+      ]
+    },
+    {
+      "start": 70.54,
+      "end": 73.008,
+      "text": "Isso ninguém sabe ao certo E o",
+      "words": [
+        {
+          "text": "Isso",
+          "start": 70.54,
+          "end": 70.847
+        },
+        {
+          "text": "ninguém",
+          "start": 71.038,
+          "end": 71.335
+        },
+        {
+          "text": "sabe",
+          "start": 71.345,
+          "end": 71.621
+        },
+        {
+          "text": "ao",
+          "start": 71.631,
+          "end": 71.705
+        },
+        {
+          "text": "certo",
+          "start": 71.716,
+          "end": 72.097
+        },
+        {
+          "text": "E",
+          "start": 72.828,
+          "end": 72.945
+        },
+        {
+          "text": "o",
+          "start": 72.956,
+          "end": 73.008
+        }
+      ]
+    },
+    {
+      "start": 73.019,
+      "end": 75.508,
+      "text": "pinheiro dentro de casa Essa história é",
+      "words": [
+        {
+          "text": "pinheiro",
+          "start": 73.019,
+          "end": 73.4
+        },
+        {
+          "text": "dentro",
+          "start": 73.411,
+          "end": 73.676
+        },
+        {
+          "text": "de",
+          "start": 73.686,
+          "end": 73.782
+        },
+        {
+          "text": "casa",
+          "start": 73.792,
+          "end": 74.153
+        },
+        {
+          "text": "Essa",
+          "start": 74.883,
+          "end": 75.116
+        },
+        {
+          "text": "história",
+          "start": 75.127,
+          "end": 75.466
+        },
+        {
+          "text": "é",
+          "start": 75.477,
+          "end": 75.508
+        }
+      ]
+    },
+    {
+      "start": 75.519,
+      "end": 78.284,
+      "text": "ainda mais estranha Segue que ela vem",
+      "words": [
+        {
+          "text": "ainda",
+          "start": 75.519,
+          "end": 75.773
+        },
+        {
+          "text": "mais",
+          "start": 75.784,
+          "end": 75.996
+        },
+        {
+          "text": "estranha",
+          "start": 76.006,
+          "end": 76.504
+        },
+        {
+          "text": "Segue",
+          "start": 77.235,
+          "end": 77.691
+        },
+        {
+          "text": "que",
+          "start": 77.86,
+          "end": 77.934
+        },
+        {
           "text": "ela",
-          "start": 70.71,
-          "end": 70.879
+          "start": 77.945,
+          "end": 78.114
         },
         {
           "text": "vem",
-          "start": 70.89,
-          "end": 71.049
-        },
+          "start": 78.125,
+          "end": 78.284
+        }
+      ]
+    },
+    {
+      "start": 78.294,
+      "end": 79.089,
+      "text": "na parte dois",
+      "words": [
         {
           "text": "na",
-          "start": 71.059,
-          "end": 71.186
+          "start": 78.294,
+          "end": 78.422
         },
         {
           "text": "parte",
-          "start": 71.197,
-          "end": 71.494
+          "start": 78.432,
+          "end": 78.729
         },
         {
           "text": "dois",
-          "start": 71.504,
-          "end": 71.854
+          "start": 78.739,
+          "end": 79.089
         }
       ]
     }
@@ -1820,7 +1936,7 @@
     {
       "text": "Então",
       "start": 60.244,
-      "end": 60.699
+      "end": 60.71
     },
     {
       "text": "quando",
@@ -1835,157 +1951,252 @@
     {
       "text": "meia-noite",
       "start": 61.324,
-      "end": 61.811
+      "end": 61.833
     },
     {
       "text": "lembra",
-      "start": 62.055,
-      "end": 62.373
-    },
-    {
-      "text": "ninguém",
-      "start": 62.606,
-      "end": 62.924
-    },
-    {
-      "text": "sabe",
-      "start": 62.934,
-      "end": 63.189
-    },
-    {
-      "text": "ao",
-      "start": 63.199,
-      "end": 63.273
-    },
-    {
-      "text": "certo",
-      "start": 63.284,
-      "end": 63.644
-    },
-    {
-      "text": "de",
-      "start": 63.655,
-      "end": 63.739
-    },
-    {
-      "text": "onde",
-      "start": 63.75,
-      "end": 63.93
-    },
-    {
-      "text": "veio",
-      "start": 63.941,
-      "end": 64.153
-    },
-    {
-      "text": "essa",
-      "start": 64.163,
-      "end": 64.375
-    },
-    {
-      "text": "data",
-      "start": 64.386,
-      "end": 64.703
-    },
-    {
-      "text": "Mas",
-      "start": 65.434,
-      "end": 65.614
-    },
-    {
-      "text": "e",
-      "start": 65.625,
-      "end": 65.731
-    },
-    {
-      "text": "o",
-      "start": 65.742,
-      "end": 65.794
-    },
-    {
-      "text": "pinheiro",
-      "start": 65.805,
-      "end": 66.176
-    },
-    {
-      "text": "dentro",
-      "start": 66.186,
-      "end": 66.441
-    },
-    {
-      "text": "de",
-      "start": 66.451,
-      "end": 66.547
-    },
-    {
-      "text": "casa",
-      "start": 66.557,
-      "end": 66.917
-    },
-    {
-      "text": "Essa",
-      "start": 67.648,
-      "end": 67.881
-    },
-    {
-      "text": "história",
-      "start": 67.892,
-      "end": 68.231
-    },
-    {
-      "text": "é",
-      "start": 68.242,
-      "end": 68.273
-    },
-    {
-      "text": "ainda",
-      "start": 68.284,
-      "end": 68.538
+      "start": 62.066,
+      "end": 62.362
     },
     {
       "text": "mais",
-      "start": 68.549,
-      "end": 68.761
+      "start": 62.574,
+      "end": 62.754
     },
     {
-      "text": "estranha",
-      "start": 68.771,
-      "end": 69.269
-    },
-    {
-      "text": "Segue",
-      "start": 70.0,
-      "end": 70.456
+      "text": "do",
+      "start": 62.765,
+      "end": 62.86
     },
     {
       "text": "que",
-      "start": 70.625,
-      "end": 70.699
+      "start": 62.871,
+      "end": 62.966
+    },
+    {
+      "text": "uma",
+      "start": 62.977,
+      "end": 63.136
+    },
+    {
+      "text": "data",
+      "start": 63.146,
+      "end": 63.453
+    },
+    {
+      "text": "o",
+      "start": 63.623,
+      "end": 63.676
+    },
+    {
+      "text": "Natal",
+      "start": 63.686,
+      "end": 64.078
+    },
+    {
+      "text": "é",
+      "start": 64.089,
+      "end": 64.174
+    },
+    {
+      "text": "união",
+      "start": 64.184,
+      "end": 64.544
+    },
+    {
+      "text": "É",
+      "start": 65.275,
+      "end": 65.36
+    },
+    {
+      "text": "estar",
+      "start": 65.371,
+      "end": 65.646
+    },
+    {
+      "text": "perto",
+      "start": 65.657,
+      "end": 65.975
+    },
+    {
+      "text": "de",
+      "start": 65.985,
+      "end": 66.08
+    },
+    {
+      "text": "quem",
+      "start": 66.091,
+      "end": 66.271
+    },
+    {
+      "text": "a",
+      "start": 66.282,
+      "end": 66.335
+    },
+    {
+      "text": "gente",
+      "start": 66.345,
+      "end": 66.631
+    },
+    {
+      "text": "ama",
+      "start": 66.642,
+      "end": 66.896
+    },
+    {
+      "text": "Agora",
+      "start": 67.627,
+      "end": 68.04
+    },
+    {
+      "text": "por",
+      "start": 68.242,
+      "end": 68.4
+    },
+    {
+      "text": "que",
+      "start": 68.411,
+      "end": 68.581
+    },
+    {
+      "text": "justo",
+      "start": 68.591,
+      "end": 68.941
+    },
+    {
+      "text": "o",
+      "start": 68.951,
+      "end": 68.983
+    },
+    {
+      "text": "dia",
+      "start": 68.994,
+      "end": 69.195
+    },
+    {
+      "text": "25",
+      "start": 69.206,
+      "end": 69.809
+    },
+    {
+      "text": "Isso",
+      "start": 70.54,
+      "end": 70.847
+    },
+    {
+      "text": "ninguém",
+      "start": 71.038,
+      "end": 71.335
+    },
+    {
+      "text": "sabe",
+      "start": 71.345,
+      "end": 71.621
+    },
+    {
+      "text": "ao",
+      "start": 71.631,
+      "end": 71.705
+    },
+    {
+      "text": "certo",
+      "start": 71.716,
+      "end": 72.097
+    },
+    {
+      "text": "E",
+      "start": 72.828,
+      "end": 72.945
+    },
+    {
+      "text": "o",
+      "start": 72.956,
+      "end": 73.008
+    },
+    {
+      "text": "pinheiro",
+      "start": 73.019,
+      "end": 73.4
+    },
+    {
+      "text": "dentro",
+      "start": 73.411,
+      "end": 73.676
+    },
+    {
+      "text": "de",
+      "start": 73.686,
+      "end": 73.782
+    },
+    {
+      "text": "casa",
+      "start": 73.792,
+      "end": 74.153
+    },
+    {
+      "text": "Essa",
+      "start": 74.883,
+      "end": 75.116
+    },
+    {
+      "text": "história",
+      "start": 75.127,
+      "end": 75.466
+    },
+    {
+      "text": "é",
+      "start": 75.477,
+      "end": 75.508
+    },
+    {
+      "text": "ainda",
+      "start": 75.519,
+      "end": 75.773
+    },
+    {
+      "text": "mais",
+      "start": 75.784,
+      "end": 75.996
+    },
+    {
+      "text": "estranha",
+      "start": 76.006,
+      "end": 76.504
+    },
+    {
+      "text": "Segue",
+      "start": 77.235,
+      "end": 77.691
+    },
+    {
+      "text": "que",
+      "start": 77.86,
+      "end": 77.934
     },
     {
       "text": "ela",
-      "start": 70.71,
-      "end": 70.879
+      "start": 77.945,
+      "end": 78.114
     },
     {
       "text": "vem",
-      "start": 70.89,
-      "end": 71.049
+      "start": 78.125,
+      "end": 78.284
     },
     {
       "text": "na",
-      "start": 71.059,
-      "end": 71.186
+      "start": 78.294,
+      "end": 78.422
     },
     {
       "text": "parte",
-      "start": 71.197,
-      "end": 71.494
+      "start": 78.432,
+      "end": 78.729
     },
     {
       "text": "dois",
-      "start": 71.504,
-      "end": 71.854
+      "start": 78.739,
+      "end": 79.089
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Quem inventou o 25 de dezembro?
 
-Vídeo vertical de 73s. As cenas seguem os tempos de `narracao.json`, então voz e JSON devem ser gerados juntos:
+Vídeo vertical de 80s. As cenas seguem os tempos de `narracao.json`, então voz e JSON devem ser gerados juntos:
 
 ```bash
 python3 core/audio/tts_align.py --lang pt --rate +18% --script-file videos/natal-25-dezembro/roteiro.txt \
