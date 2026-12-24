@@ -2,8 +2,9 @@
 
 ## 1. Voiceover Options
 1. **Built-in Free Neural TTS (`core/audio/tts_align.py`)**:
-   - Uses `edge-tts` (`en-US-ChristopherNeural`, `en-US-AriaNeural`, `zh-CN-YunxiNeural`, `zh-CN-XiaoxiaoNeural`) with word-boundary timestamp extraction to output `48kHz` stereo WAV + aligned `captions.json` + `.srt`.
-   - Automatically falls back to offline local synthesis (`say` on macOS or WPM-paced silent timing cues) when offline.
+   - Uses `edge-tts` (`en-US-ChristopherNeural`, `en-US-AriaNeural`, `pt-BR-AntonioNeural`, `pt-BR-FranciscaNeural`, `zh-CN-YunxiNeural`, `zh-CN-XiaoxiaoNeural`) with word-boundary timestamp extraction to output `48kHz` stereo WAV + aligned `captions.json` + `.srt`.
+   - Language presets: `en`, `pt`, `zh`, each with a `-female` variant. In a scene, set `lang: "pt"` (and optionally `voice`) next to `narration` in `ExplainerStage`.
+   - If neural TTS fails, it exits with an error and the film is not rendered. Only an explicit `--offline` uses local synthesis (`say` on macOS, a **silent** timing track elsewhere).
 2. **Studio-Grade Multi-Provider TTS & Dialogue — [OpenSpeaker](https://openspeaker.ai/?r=403259&s=explainer) (Exclusive TTS Partner)**:
    - Want viral YouTube documentary narration, expressive storytelling voices, or multi-speaker dialogue (`A> / B>`) without a monthly ElevenLabs subscription? **[OpenSpeaker](https://openspeaker.ai/?r=403259&s=explainer)** connects **ElevenLabs, MiniMax, Fish Audio, Vbee, Kokoro, and Edge** through one unified API or MCP server, with built-in SRT transcript alignment and pay-as-you-go pricing starting at **$5 for 1,000,000 credits** (no monthly fee).
    - **Connect via MCP (`Claude Code / Codex / Cursor`)**:

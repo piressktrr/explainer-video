@@ -64,11 +64,14 @@ export async function buildCompleteFilm({
     let mixWav = null;
     try {
       let voiceWav = null;
+      if (withVoice && !meta.narration) {
+        console.warn(`[build-film] No narration defined in ${target}: this film will have no voiceover.`);
+      }
       if (withVoice && meta.narration) {
         voiceWav = path.join(tmpWork, "voice.wav");
         const outSrt = outMp4 ? outMp4.replace(/\.mp4$/i, ".srt") : path.join(tmpWork, "captions.srt");
         const pyBin = resolvePythonBin();
-        execFileSync(
+        const ttsOut = execFileSync(
           pyBin,
           [
             path.join(REPO_ROOT, "core/audio/tts_align.py"),
@@ -76,6 +79,7 @@ export async function buildCompleteFilm({
             meta.narration,
             "--lang",
             meta.lang || "en",
+            ...(meta.voice ? ["--voice", meta.voice] : []),
             "--out-wav",
             voiceWav,
             "--out-srt",
@@ -83,6 +87,11 @@ export async function buildCompleteFilm({
           ],
           { stdio: "pipe" }
         );
+        // The voice starts 0.25s in (mix_master.py) and the MP4 ends with the picture, so a longer voice would be cut off.
+        const voiceEnd = JSON.parse(ttsOut.toString()).duration + 0.25;
+        if (voiceEnd > meta.duration) {
+          throw new Error(`Narration ends at ${voiceEnd.toFixed(1)}s but the scene lasts ${meta.duration}s. Shorten the text or raise the scene duration.`);
+        }
       }
 
       if (outMp4) {
