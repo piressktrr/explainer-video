@@ -28,6 +28,7 @@ export async function buildCompleteFilm({
   withVoice = true,
   tts = null,
   voiceId = null,
+  voiceFile = null,
   bgmOverride = null,
   skipQa = false,
 } = {}) {
@@ -66,10 +67,22 @@ export async function buildCompleteFilm({
     let mixWav = null;
     try {
       let voiceWav = null;
-      if (withVoice && !meta.narration) {
+      if (withVoice && !meta.narration && !voiceFile) {
         console.warn(`[build-film] No narration defined in ${target}: this film will have no voiceover.`);
       }
-      if (withVoice && meta.narration) {
+      const checkFits = (voiceSec) => {
+        // The voice starts 0.25s in (mix_master.py) and the MP4 ends with the picture, so a longer voice would be cut off.
+        const voiceEnd = voiceSec + 0.25;
+        if (voiceEnd > meta.duration) {
+          throw new Error(`Narration ends at ${voiceEnd.toFixed(1)}s but the scene lasts ${meta.duration}s. Shorten the text or raise the scene duration.`);
+        }
+      };
+      if (withVoice && voiceFile) {
+        // Finished audio, for scenes timed to its word timestamps.
+        voiceWav = path.resolve(voiceFile);
+        if (!fs.existsSync(voiceWav)) throw new Error(`Voice file not found: ${voiceWav}`);
+        checkFits(Number(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", voiceWav], { encoding: "utf-8" })));
+      } else if (withVoice && meta.narration) {
         voiceWav = path.join(tmpWork, "voice.wav");
         const outSrt = outMp4 ? outMp4.replace(/\.mp4$/i, ".srt") : path.join(tmpWork, "captions.srt");
         const pyBin = resolvePythonBin();
@@ -95,11 +108,7 @@ export async function buildCompleteFilm({
           ],
           { stdio: "pipe" }
         );
-        // The voice starts 0.25s in (mix_master.py) and the MP4 ends with the picture, so a longer voice would be cut off.
-        const voiceEnd = JSON.parse(ttsOut.toString()).duration + 0.25;
-        if (voiceEnd > meta.duration) {
-          throw new Error(`Narration ends at ${voiceEnd.toFixed(1)}s but the scene lasts ${meta.duration}s. Shorten the text or raise the scene duration.`);
-        }
+        checkFits(JSON.parse(ttsOut.toString()).duration);
       }
 
       if (outMp4) {
@@ -147,7 +156,7 @@ export async function buildCompleteFilm({
 if (isDirectCliRun(import.meta.url)) {
   const args = process.argv.slice(2);
   if (!args.length || args.includes("--help")) {
-    console.log(`Usage: node core/build-film.mjs <style-or-html> --out <film.mp4> [--aspect 16:9|9:16] [--fps 30] [--no-voice] [--tts edge|elevenlabs] [--voice-id <id>] [--webp <preview.webp>] [--poster <poster.webp>]`);
+    console.log(`Usage: node core/build-film.mjs <style-or-html> --out <film.mp4> [--aspect 16:9|9:16] [--fps 30] [--no-voice] [--tts edge|elevenlabs] [--voice-id <id>] [--voice-file <voice.wav>] [--webp <preview.webp>] [--poster <poster.webp>]`);
     process.exit(0);
   }
   const getOpt = (f, d = null) => {
@@ -164,6 +173,7 @@ if (isDirectCliRun(import.meta.url)) {
     withVoice: !args.includes("--no-voice"),
     tts: getOpt("--tts"),
     voiceId: getOpt("--voice-id"),
+    voiceFile: getOpt("--voice-file"),
     bgmOverride: getOpt("--bgm"),
     skipQa: args.includes("--skip-qa"),
   })

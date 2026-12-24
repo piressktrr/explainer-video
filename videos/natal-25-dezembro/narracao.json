@@ -1,0 +1,1991 @@
+{
+  "engine": "edge-tts",
+  "voice": "pt-BR-AntonioNeural",
+  "duration": 72.576,
+  "cues": [
+    {
+      "start": 0.092,
+      "end": 1.851,
+      "text": "A Bíblia nunca disse que Jesus nasceu",
+      "words": [
+        {
+          "text": "A",
+          "start": 0.092,
+          "end": 0.188
+        },
+        {
+          "text": "Bíblia",
+          "start": 0.198,
+          "end": 0.527
+        },
+        {
+          "text": "nunca",
+          "start": 0.537,
+          "end": 0.823
+        },
+        {
+          "text": "disse",
+          "start": 0.834,
+          "end": 1.12
+        },
+        {
+          "text": "que",
+          "start": 1.131,
+          "end": 1.205
+        },
+        {
+          "text": "Jesus",
+          "start": 1.215,
+          "end": 1.533
+        },
+        {
+          "text": "nasceu",
+          "start": 1.544,
+          "end": 1.851
+        }
+      ]
+    },
+    {
+      "start": 1.861,
+      "end": 4.809,
+      "text": "em 25 de dezembro Nem o dia nem o",
+      "words": [
+        {
+          "text": "em",
+          "start": 1.861,
+          "end": 1.936
+        },
+        {
+          "text": "25 de dezembro",
+          "start": 1.946,
+          "end": 3.048
+        },
+        {
+          "text": "Nem",
+          "start": 3.771,
+          "end": 4.015
+        },
+        {
+          "text": "o",
+          "start": 4.025,
+          "end": 4.089
+        },
+        {
+          "text": "dia",
+          "start": 4.1,
+          "end": 4.364
+        },
+        {
+          "text": "nem",
+          "start": 4.555,
+          "end": 4.746
+        },
+        {
+          "text": "o",
+          "start": 4.756,
+          "end": 4.809
+        }
+      ]
+    },
+    {
+      "start": 4.82,
+      "end": 8.612,
+      "text": "mês Então quem escolheu essa data Por",
+      "words": [
+        {
+          "text": "mês",
+          "start": 4.82,
+          "end": 5.18
+        },
+        {
+          "text": "Então",
+          "start": 5.911,
+          "end": 6.377
+        },
+        {
+          "text": "quem",
+          "start": 6.568,
+          "end": 6.748
+        },
+        {
+          "text": "escolheu",
+          "start": 6.758,
+          "end": 7.182
+        },
+        {
+          "text": "essa",
+          "start": 7.193,
+          "end": 7.405
+        },
+        {
+          "text": "data",
+          "start": 7.415,
+          "end": 7.733
+        },
+        {
+          "text": "Por",
+          "start": 8.464,
+          "end": 8.612
+        }
+      ]
+    },
+    {
+      "start": 8.623,
+      "end": 10.593,
+      "text": "volta do ano 200 os cristãos já",
+      "words": [
+        {
+          "text": "volta",
+          "start": 8.623,
+          "end": 8.951
+        },
+        {
+          "text": "do",
+          "start": 8.962,
+          "end": 9.068
+        },
+        {
+          "text": "ano",
+          "start": 9.078,
+          "end": 9.227
+        },
+        {
+          "text": "200",
+          "start": 9.237,
+          "end": 9.735
+        },
+        {
+          "text": "os",
+          "start": 9.989,
+          "end": 10.085
+        },
+        {
+          "text": "cristãos",
+          "start": 10.095,
+          "end": 10.498
+        },
+        {
+          "text": "já",
+          "start": 10.508,
+          "end": 10.593
+        }
+      ]
+    },
+    {
+      "start": 10.604,
+      "end": 13.877,
+      "text": "tentavam adivinhar Um apostava em abril outro",
+      "words": [
+        {
+          "text": "tentavam",
+          "start": 10.604,
+          "end": 11.112
+        },
+        {
+          "text": "adivinhar",
+          "start": 11.123,
+          "end": 11.6
+        },
+        {
+          "text": "Um",
+          "start": 12.331,
+          "end": 12.479
+        },
+        {
+          "text": "apostava",
+          "start": 12.489,
+          "end": 12.977
+        },
+        {
+          "text": "em",
+          "start": 12.987,
+          "end": 13.051
+        },
+        {
+          "text": "abril",
+          "start": 13.061,
+          "end": 13.379
+        },
+        {
+          "text": "outro",
+          "start": 13.591,
+          "end": 13.877
+        }
+      ]
+    },
+    {
+      "start": 13.888,
+      "end": 17.807,
+      "text": "em maio E o 25 de dezembro Nem aparecia",
+      "words": [
+        {
+          "text": "em",
+          "start": 13.888,
+          "end": 13.962
+        },
+        {
+          "text": "maio",
+          "start": 13.972,
+          "end": 14.301
+        },
+        {
+          "text": "E",
+          "start": 15.032,
+          "end": 15.138
+        },
+        {
+          "text": "o",
+          "start": 15.148,
+          "end": 15.201
+        },
+        {
+          "text": "25 de dezembro",
+          "start": 15.212,
+          "end": 16.345
+        },
+        {
+          "text": "Nem",
+          "start": 17.076,
+          "end": 17.309
+        },
+        {
+          "text": "aparecia",
+          "start": 17.32,
+          "end": 17.807
+        }
+      ]
+    },
+    {
+      "start": 17.818,
+      "end": 20.106,
+      "text": "na lista A primeira pista surge em",
+      "words": [
+        {
+          "text": "na",
+          "start": 17.818,
+          "end": 17.903
+        },
+        {
+          "text": "lista",
+          "start": 17.913,
+          "end": 18.326
+        },
+        {
+          "text": "A",
+          "start": 19.057,
+          "end": 19.153
+        },
+        {
+          "text": "primeira",
+          "start": 19.163,
+          "end": 19.439
+        },
+        {
+          "text": "pista",
+          "start": 19.449,
+          "end": 19.735
+        },
+        {
+          "text": "surge",
+          "start": 19.746,
+          "end": 20.053
+        },
+        {
+          "text": "em",
+          "start": 20.064,
+          "end": 20.106
+        }
+      ]
+    },
+    {
+      "start": 20.117,
+      "end": 23.919,
+      "text": "Roma num calendário do ano 354 Está",
+      "words": [
+        {
+          "text": "Roma",
+          "start": 20.117,
+          "end": 20.392
+        },
+        {
+          "text": "num",
+          "start": 20.657,
+          "end": 20.773
+        },
+        {
+          "text": "calendário",
+          "start": 20.784,
+          "end": 21.25
+        },
+        {
+          "text": "do",
+          "start": 21.261,
+          "end": 21.377
+        },
+        {
+          "text": "ano",
+          "start": 21.388,
+          "end": 21.578
+        },
+        {
+          "text": "354",
+          "start": 21.589,
+          "end": 22.924
+        },
+        {
+          "text": "Está",
+          "start": 23.655,
+          "end": 23.919
+        }
+      ]
+    },
+    {
+      "start": 23.93,
+      "end": 26.96,
+      "text": "lá 25 de dezembro nasce Cristo em Belém da",
+      "words": [
+        {
+          "text": "lá",
+          "start": 23.93,
+          "end": 24.153
+        },
+        {
+          "text": "25 de dezembro",
+          "start": 24.386,
+          "end": 25.445
+        },
+        {
+          "text": "nasce",
+          "start": 25.625,
+          "end": 25.9
+        },
+        {
+          "text": "Cristo",
+          "start": 25.911,
+          "end": 26.314
+        },
+        {
+          "text": "em",
+          "start": 26.525,
+          "end": 26.6
+        },
+        {
+          "text": "Belém",
+          "start": 26.61,
+          "end": 26.864
+        },
+        {
+          "text": "da",
+          "start": 26.875,
+          "end": 26.96
+        }
+      ]
+    },
+    {
+      "start": 26.97,
+      "end": 29.523,
+      "text": "Judeia Só que o mesmo calendário marca",
+      "words": [
+        {
+          "text": "Judeia",
+          "start": 26.97,
+          "end": 27.373
+        },
+        {
+          "text": "Só",
+          "start": 28.104,
+          "end": 28.358
+        },
+        {
+          "text": "que",
+          "start": 28.369,
+          "end": 28.432
+        },
+        {
+          "text": "o",
+          "start": 28.443,
+          "end": 28.475
+        },
+        {
+          "text": "mesmo",
+          "start": 28.485,
+          "end": 28.761
+        },
+        {
+          "text": "calendário",
+          "start": 28.771,
+          "end": 29.216
+        },
+        {
+          "text": "marca",
+          "start": 29.227,
+          "end": 29.523
+        }
+      ]
+    },
+    {
+      "start": 29.534,
+      "end": 31.949,
+      "text": "outra festa no mesmo dia o nascimento",
+      "words": [
+        {
+          "text": "outra",
+          "start": 29.534,
+          "end": 29.778
+        },
+        {
+          "text": "festa",
+          "start": 29.788,
+          "end": 30.148
+        },
+        {
+          "text": "no",
+          "start": 30.424,
+          "end": 30.519
+        },
+        {
+          "text": "mesmo",
+          "start": 30.53,
+          "end": 30.869
+        },
+        {
+          "text": "dia",
+          "start": 30.879,
+          "end": 31.133
+        },
+        {
+          "text": "o",
+          "start": 31.356,
+          "end": 31.409
+        },
+        {
+          "text": "nascimento",
+          "start": 31.419,
+          "end": 31.949
+        }
+      ]
+    },
+    {
+      "start": 31.96,
+      "end": 36.356,
+      "text": "do Sol Invencível Coincidência Os historiadores discutem",
+      "words": [
+        {
+          "text": "do",
+          "start": 31.96,
+          "end": 32.044
+        },
+        {
+          "text": "Sol",
+          "start": 32.055,
+          "end": 32.278
+        },
+        {
+          "text": "Invencível",
+          "start": 32.288,
+          "end": 32.903
+        },
+        {
+          "text": "Coincidência",
+          "start": 33.633,
+          "end": 34.364
+        },
+        {
+          "text": "Os",
+          "start": 35.095,
+          "end": 35.191
+        },
+        {
+          "text": "historiadores",
+          "start": 35.201,
+          "end": 35.879
+        },
+        {
+          "text": "discutem",
+          "start": 35.89,
+          "end": 36.356
+        }
+      ]
+    },
+    {
+      "start": 36.367,
+      "end": 39.174,
+      "text": "até hoje Teoria um a Igreja ocupou",
+      "words": [
+        {
+          "text": "até",
+          "start": 36.367,
+          "end": 36.589
+        },
+        {
+          "text": "hoje",
+          "start": 36.6,
+          "end": 36.939
+        },
+        {
+          "text": "Teoria",
+          "start": 37.669,
+          "end": 38.03
+        },
+        {
+          "text": "um",
+          "start": 38.04,
+          "end": 38.199
+        },
+        {
+          "text": "a",
+          "start": 38.432,
+          "end": 38.506
+        },
+        {
+          "text": "Igreja",
+          "start": 38.517,
+          "end": 38.845
+        },
+        {
+          "text": "ocupou",
+          "start": 38.856,
+          "end": 39.174
+        }
+      ]
+    },
+    {
+      "start": 39.184,
+      "end": 40.699,
+      "text": "a festa do Sol na época em",
+      "words": [
+        {
+          "text": "a",
+          "start": 39.184,
+          "end": 39.248
+        },
+        {
+          "text": "festa",
+          "start": 39.258,
+          "end": 39.576
+        },
+        {
+          "text": "do",
+          "start": 39.587,
+          "end": 39.672
+        },
+        {
+          "text": "Sol",
+          "start": 39.682,
+          "end": 39.947
+        },
+        {
+          "text": "na",
+          "start": 40.212,
+          "end": 40.328
+        },
+        {
+          "text": "época",
+          "start": 40.339,
+          "end": 40.657
+        },
+        {
+          "text": "em",
+          "start": 40.667,
+          "end": 40.699
+        }
+      ]
+    },
+    {
+      "start": 40.71,
+      "end": 42.002,
+      "text": "que os dias voltam a crescer no",
+      "words": [
+        {
+          "text": "que",
+          "start": 40.71,
+          "end": 40.773
+        },
+        {
+          "text": "os",
+          "start": 40.784,
+          "end": 40.869
+        },
+        {
+          "text": "dias",
+          "start": 40.879,
+          "end": 41.165
+        },
+        {
+          "text": "voltam",
+          "start": 41.176,
+          "end": 41.483
+        },
+        {
+          "text": "a",
+          "start": 41.494,
+          "end": 41.525
+        },
+        {
+          "text": "crescer",
+          "start": 41.536,
+          "end": 41.917
+        },
+        {
+          "text": "no",
+          "start": 41.928,
+          "end": 42.002
+        }
+      ]
+    },
+    {
+      "start": 42.013,
+      "end": 46.261,
+      "text": "hemisfério norte Teoria dois foi matemática Muitos",
+      "words": [
+        {
+          "text": "hemisfério",
+          "start": 42.013,
+          "end": 42.447
+        },
+        {
+          "text": "norte",
+          "start": 42.458,
+          "end": 42.839
+        },
+        {
+          "text": "Teoria",
+          "start": 43.57,
+          "end": 43.919
+        },
+        {
+          "text": "dois",
+          "start": 43.93,
+          "end": 44.258
+        },
+        {
+          "text": "foi",
+          "start": 44.481,
+          "end": 44.608
+        },
+        {
+          "text": "matemática",
+          "start": 44.619,
+          "end": 45.244
+        },
+        {
+          "text": "Muitos",
+          "start": 45.975,
+          "end": 46.261
+        }
+      ]
+    },
+    {
+      "start": 46.271,
+      "end": 48.39,
+      "text": "acreditavam que Jesus foi concebido no mesmo",
+      "words": [
+        {
+          "text": "acreditavam",
+          "start": 46.271,
+          "end": 46.854
+        },
+        {
+          "text": "que",
+          "start": 46.864,
+          "end": 46.939
+        },
+        {
+          "text": "Jesus",
+          "start": 46.949,
+          "end": 47.32
+        },
+        {
+          "text": "foi",
+          "start": 47.331,
+          "end": 47.458
+        },
+        {
+          "text": "concebido",
+          "start": 47.468,
+          "end": 47.966
+        },
+        {
+          "text": "no",
+          "start": 47.977,
+          "end": 48.051
+        },
+        {
+          "text": "mesmo",
+          "start": 48.061,
+          "end": 48.39
+        }
+      ]
+    },
+    {
+      "start": 48.4,
+      "end": 51.695,
+      "text": "dia em que morreu 25 de março Some nove",
+      "words": [
+        {
+          "text": "dia",
+          "start": 48.4,
+          "end": 48.58
+        },
+        {
+          "text": "em",
+          "start": 48.591,
+          "end": 48.655
+        },
+        {
+          "text": "que",
+          "start": 48.665,
+          "end": 48.75
+        },
+        {
+          "text": "morreu",
+          "start": 48.761,
+          "end": 49.089
+        },
+        {
+          "text": "25 de março",
+          "start": 49.407,
+          "end": 50.403
+        },
+        {
+          "text": "Some",
+          "start": 51.133,
+          "end": 51.462
+        },
+        {
+          "text": "nove",
+          "start": 51.472,
+          "end": 51.695
+        }
+      ]
+    },
+    {
+      "start": 51.706,
+      "end": 54.82,
+      "text": "meses e você cai em 25 de dezembro E",
+      "words": [
+        {
+          "text": "meses",
+          "start": 51.706,
+          "end": 52.087
+        },
+        {
+          "text": "e",
+          "start": 52.309,
+          "end": 52.362
+        },
+        {
+          "text": "você",
+          "start": 52.373,
+          "end": 52.617
+        },
+        {
+          "text": "cai",
+          "start": 52.627,
+          "end": 52.797
+        },
+        {
+          "text": "em",
+          "start": 52.807,
+          "end": 52.881
+        },
+        {
+          "text": "25 de dezembro",
+          "start": 52.892,
+          "end": 53.994
+        },
+        {
+          "text": "E",
+          "start": 54.725,
+          "end": 54.82
+        }
+      ]
+    },
+    {
+      "start": 54.831,
+      "end": 57.754,
+      "text": "nem todo mundo aceitou Na Armênia o",
+      "words": [
+        {
+          "text": "nem",
+          "start": 54.831,
+          "end": 55.085
+        },
+        {
+          "text": "todo",
+          "start": 55.095,
+          "end": 55.392
+        },
+        {
+          "text": "mundo",
+          "start": 55.403,
+          "end": 55.667
+        },
+        {
+          "text": "aceitou",
+          "start": 55.678,
+          "end": 56.133
+        },
+        {
+          "text": "Na",
+          "start": 56.864,
+          "end": 56.992
+        },
+        {
+          "text": "Armênia",
+          "start": 57.002,
+          "end": 57.426
+        },
+        {
+          "text": "o",
+          "start": 57.701,
+          "end": 57.754
+        }
+      ]
+    },
+    {
+      "start": 57.765,
+      "end": 60.699,
+      "text": "Natal é até hoje em 6 de janeiro Então",
+      "words": [
+        {
+          "text": "Natal",
+          "start": 57.765,
+          "end": 58.146
+        },
+        {
+          "text": "é",
+          "start": 58.157,
+          "end": 58.231
+        },
+        {
+          "text": "até",
+          "start": 58.242,
+          "end": 58.411
+        },
+        {
+          "text": "hoje",
+          "start": 58.422,
+          "end": 58.665
+        },
+        {
+          "text": "em",
+          "start": 58.676,
+          "end": 58.761
+        },
+        {
+          "text": "6 de janeiro",
+          "start": 58.771,
+          "end": 59.513
+        },
+        {
+          "text": "Então",
+          "start": 60.244,
+          "end": 60.699
+        }
+      ]
+    },
+    {
+      "start": 60.9,
+      "end": 63.273,
+      "text": "quando der meia-noite lembra ninguém sabe ao",
+      "words": [
+        {
+          "text": "quando",
+          "start": 60.9,
+          "end": 61.112
+        },
+        {
+          "text": "der",
+          "start": 61.123,
+          "end": 61.314
+        },
+        {
+          "text": "meia-noite",
+          "start": 61.324,
+          "end": 61.811
+        },
+        {
+          "text": "lembra",
+          "start": 62.055,
+          "end": 62.373
+        },
+        {
+          "text": "ninguém",
+          "start": 62.606,
+          "end": 62.924
+        },
+        {
+          "text": "sabe",
+          "start": 62.934,
+          "end": 63.189
+        },
+        {
+          "text": "ao",
+          "start": 63.199,
+          "end": 63.273
+        }
+      ]
+    },
+    {
+      "start": 63.284,
+      "end": 65.614,
+      "text": "certo de onde veio essa data Mas",
+      "words": [
+        {
+          "text": "certo",
+          "start": 63.284,
+          "end": 63.644
+        },
+        {
+          "text": "de",
+          "start": 63.655,
+          "end": 63.739
+        },
+        {
+          "text": "onde",
+          "start": 63.75,
+          "end": 63.93
+        },
+        {
+          "text": "veio",
+          "start": 63.941,
+          "end": 64.153
+        },
+        {
+          "text": "essa",
+          "start": 64.163,
+          "end": 64.375
+        },
+        {
+          "text": "data",
+          "start": 64.386,
+          "end": 64.703
+        },
+        {
+          "text": "Mas",
+          "start": 65.434,
+          "end": 65.614
+        }
+      ]
+    },
+    {
+      "start": 65.625,
+      "end": 67.881,
+      "text": "e o pinheiro dentro de casa Essa",
+      "words": [
+        {
+          "text": "e",
+          "start": 65.625,
+          "end": 65.731
+        },
+        {
+          "text": "o",
+          "start": 65.742,
+          "end": 65.794
+        },
+        {
+          "text": "pinheiro",
+          "start": 65.805,
+          "end": 66.176
+        },
+        {
+          "text": "dentro",
+          "start": 66.186,
+          "end": 66.441
+        },
+        {
+          "text": "de",
+          "start": 66.451,
+          "end": 66.547
+        },
+        {
+          "text": "casa",
+          "start": 66.557,
+          "end": 66.917
+        },
+        {
+          "text": "Essa",
+          "start": 67.648,
+          "end": 67.881
+        }
+      ]
+    },
+    {
+      "start": 67.892,
+      "end": 70.699,
+      "text": "história é ainda mais estranha Segue que",
+      "words": [
+        {
+          "text": "história",
+          "start": 67.892,
+          "end": 68.231
+        },
+        {
+          "text": "é",
+          "start": 68.242,
+          "end": 68.273
+        },
+        {
+          "text": "ainda",
+          "start": 68.284,
+          "end": 68.538
+        },
+        {
+          "text": "mais",
+          "start": 68.549,
+          "end": 68.761
+        },
+        {
+          "text": "estranha",
+          "start": 68.771,
+          "end": 69.269
+        },
+        {
+          "text": "Segue",
+          "start": 70.0,
+          "end": 70.456
+        },
+        {
+          "text": "que",
+          "start": 70.625,
+          "end": 70.699
+        }
+      ]
+    },
+    {
+      "start": 70.71,
+      "end": 71.854,
+      "text": "ela vem na parte dois",
+      "words": [
+        {
+          "text": "ela",
+          "start": 70.71,
+          "end": 70.879
+        },
+        {
+          "text": "vem",
+          "start": 70.89,
+          "end": 71.049
+        },
+        {
+          "text": "na",
+          "start": 71.059,
+          "end": 71.186
+        },
+        {
+          "text": "parte",
+          "start": 71.197,
+          "end": 71.494
+        },
+        {
+          "text": "dois",
+          "start": 71.504,
+          "end": 71.854
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "A",
+      "start": 0.092,
+      "end": 0.188
+    },
+    {
+      "text": "Bíblia",
+      "start": 0.198,
+      "end": 0.527
+    },
+    {
+      "text": "nunca",
+      "start": 0.537,
+      "end": 0.823
+    },
+    {
+      "text": "disse",
+      "start": 0.834,
+      "end": 1.12
+    },
+    {
+      "text": "que",
+      "start": 1.131,
+      "end": 1.205
+    },
+    {
+      "text": "Jesus",
+      "start": 1.215,
+      "end": 1.533
+    },
+    {
+      "text": "nasceu",
+      "start": 1.544,
+      "end": 1.851
+    },
+    {
+      "text": "em",
+      "start": 1.861,
+      "end": 1.936
+    },
+    {
+      "text": "25 de dezembro",
+      "start": 1.946,
+      "end": 3.048
+    },
+    {
+      "text": "Nem",
+      "start": 3.771,
+      "end": 4.015
+    },
+    {
+      "text": "o",
+      "start": 4.025,
+      "end": 4.089
+    },
+    {
+      "text": "dia",
+      "start": 4.1,
+      "end": 4.364
+    },
+    {
+      "text": "nem",
+      "start": 4.555,
+      "end": 4.746
+    },
+    {
+      "text": "o",
+      "start": 4.756,
+      "end": 4.809
+    },
+    {
+      "text": "mês",
+      "start": 4.82,
+      "end": 5.18
+    },
+    {
+      "text": "Então",
+      "start": 5.911,
+      "end": 6.377
+    },
+    {
+      "text": "quem",
+      "start": 6.568,
+      "end": 6.748
+    },
+    {
+      "text": "escolheu",
+      "start": 6.758,
+      "end": 7.182
+    },
+    {
+      "text": "essa",
+      "start": 7.193,
+      "end": 7.405
+    },
+    {
+      "text": "data",
+      "start": 7.415,
+      "end": 7.733
+    },
+    {
+      "text": "Por",
+      "start": 8.464,
+      "end": 8.612
+    },
+    {
+      "text": "volta",
+      "start": 8.623,
+      "end": 8.951
+    },
+    {
+      "text": "do",
+      "start": 8.962,
+      "end": 9.068
+    },
+    {
+      "text": "ano",
+      "start": 9.078,
+      "end": 9.227
+    },
+    {
+      "text": "200",
+      "start": 9.237,
+      "end": 9.735
+    },
+    {
+      "text": "os",
+      "start": 9.989,
+      "end": 10.085
+    },
+    {
+      "text": "cristãos",
+      "start": 10.095,
+      "end": 10.498
+    },
+    {
+      "text": "já",
+      "start": 10.508,
+      "end": 10.593
+    },
+    {
+      "text": "tentavam",
+      "start": 10.604,
+      "end": 11.112
+    },
+    {
+      "text": "adivinhar",
+      "start": 11.123,
+      "end": 11.6
+    },
+    {
+      "text": "Um",
+      "start": 12.331,
+      "end": 12.479
+    },
+    {
+      "text": "apostava",
+      "start": 12.489,
+      "end": 12.977
+    },
+    {
+      "text": "em",
+      "start": 12.987,
+      "end": 13.051
+    },
+    {
+      "text": "abril",
+      "start": 13.061,
+      "end": 13.379
+    },
+    {
+      "text": "outro",
+      "start": 13.591,
+      "end": 13.877
+    },
+    {
+      "text": "em",
+      "start": 13.888,
+      "end": 13.962
+    },
+    {
+      "text": "maio",
+      "start": 13.972,
+      "end": 14.301
+    },
+    {
+      "text": "E",
+      "start": 15.032,
+      "end": 15.138
+    },
+    {
+      "text": "o",
+      "start": 15.148,
+      "end": 15.201
+    },
+    {
+      "text": "25 de dezembro",
+      "start": 15.212,
+      "end": 16.345
+    },
+    {
+      "text": "Nem",
+      "start": 17.076,
+      "end": 17.309
+    },
+    {
+      "text": "aparecia",
+      "start": 17.32,
+      "end": 17.807
+    },
+    {
+      "text": "na",
+      "start": 17.818,
+      "end": 17.903
+    },
+    {
+      "text": "lista",
+      "start": 17.913,
+      "end": 18.326
+    },
+    {
+      "text": "A",
+      "start": 19.057,
+      "end": 19.153
+    },
+    {
+      "text": "primeira",
+      "start": 19.163,
+      "end": 19.439
+    },
+    {
+      "text": "pista",
+      "start": 19.449,
+      "end": 19.735
+    },
+    {
+      "text": "surge",
+      "start": 19.746,
+      "end": 20.053
+    },
+    {
+      "text": "em",
+      "start": 20.064,
+      "end": 20.106
+    },
+    {
+      "text": "Roma",
+      "start": 20.117,
+      "end": 20.392
+    },
+    {
+      "text": "num",
+      "start": 20.657,
+      "end": 20.773
+    },
+    {
+      "text": "calendário",
+      "start": 20.784,
+      "end": 21.25
+    },
+    {
+      "text": "do",
+      "start": 21.261,
+      "end": 21.377
+    },
+    {
+      "text": "ano",
+      "start": 21.388,
+      "end": 21.578
+    },
+    {
+      "text": "354",
+      "start": 21.589,
+      "end": 22.924
+    },
+    {
+      "text": "Está",
+      "start": 23.655,
+      "end": 23.919
+    },
+    {
+      "text": "lá",
+      "start": 23.93,
+      "end": 24.153
+    },
+    {
+      "text": "25 de dezembro",
+      "start": 24.386,
+      "end": 25.445
+    },
+    {
+      "text": "nasce",
+      "start": 25.625,
+      "end": 25.9
+    },
+    {
+      "text": "Cristo",
+      "start": 25.911,
+      "end": 26.314
+    },
+    {
+      "text": "em",
+      "start": 26.525,
+      "end": 26.6
+    },
+    {
+      "text": "Belém",
+      "start": 26.61,
+      "end": 26.864
+    },
+    {
+      "text": "da",
+      "start": 26.875,
+      "end": 26.96
+    },
+    {
+      "text": "Judeia",
+      "start": 26.97,
+      "end": 27.373
+    },
+    {
+      "text": "Só",
+      "start": 28.104,
+      "end": 28.358
+    },
+    {
+      "text": "que",
+      "start": 28.369,
+      "end": 28.432
+    },
+    {
+      "text": "o",
+      "start": 28.443,
+      "end": 28.475
+    },
+    {
+      "text": "mesmo",
+      "start": 28.485,
+      "end": 28.761
+    },
+    {
+      "text": "calendário",
+      "start": 28.771,
+      "end": 29.216
+    },
+    {
+      "text": "marca",
+      "start": 29.227,
+      "end": 29.523
+    },
+    {
+      "text": "outra",
+      "start": 29.534,
+      "end": 29.778
+    },
+    {
+      "text": "festa",
+      "start": 29.788,
+      "end": 30.148
+    },
+    {
+      "text": "no",
+      "start": 30.424,
+      "end": 30.519
+    },
+    {
+      "text": "mesmo",
+      "start": 30.53,
+      "end": 30.869
+    },
+    {
+      "text": "dia",
+      "start": 30.879,
+      "end": 31.133
+    },
+    {
+      "text": "o",
+      "start": 31.356,
+      "end": 31.409
+    },
+    {
+      "text": "nascimento",
+      "start": 31.419,
+      "end": 31.949
+    },
+    {
+      "text": "do",
+      "start": 31.96,
+      "end": 32.044
+    },
+    {
+      "text": "Sol",
+      "start": 32.055,
+      "end": 32.278
+    },
+    {
+      "text": "Invencível",
+      "start": 32.288,
+      "end": 32.903
+    },
+    {
+      "text": "Coincidência",
+      "start": 33.633,
+      "end": 34.364
+    },
+    {
+      "text": "Os",
+      "start": 35.095,
+      "end": 35.191
+    },
+    {
+      "text": "historiadores",
+      "start": 35.201,
+      "end": 35.879
+    },
+    {
+      "text": "discutem",
+      "start": 35.89,
+      "end": 36.356
+    },
+    {
+      "text": "até",
+      "start": 36.367,
+      "end": 36.589
+    },
+    {
+      "text": "hoje",
+      "start": 36.6,
+      "end": 36.939
+    },
+    {
+      "text": "Teoria",
+      "start": 37.669,
+      "end": 38.03
+    },
+    {
+      "text": "um",
+      "start": 38.04,
+      "end": 38.199
+    },
+    {
+      "text": "a",
+      "start": 38.432,
+      "end": 38.506
+    },
+    {
+      "text": "Igreja",
+      "start": 38.517,
+      "end": 38.845
+    },
+    {
+      "text": "ocupou",
+      "start": 38.856,
+      "end": 39.174
+    },
+    {
+      "text": "a",
+      "start": 39.184,
+      "end": 39.248
+    },
+    {
+      "text": "festa",
+      "start": 39.258,
+      "end": 39.576
+    },
+    {
+      "text": "do",
+      "start": 39.587,
+      "end": 39.672
+    },
+    {
+      "text": "Sol",
+      "start": 39.682,
+      "end": 39.947
+    },
+    {
+      "text": "na",
+      "start": 40.212,
+      "end": 40.328
+    },
+    {
+      "text": "época",
+      "start": 40.339,
+      "end": 40.657
+    },
+    {
+      "text": "em",
+      "start": 40.667,
+      "end": 40.699
+    },
+    {
+      "text": "que",
+      "start": 40.71,
+      "end": 40.773
+    },
+    {
+      "text": "os",
+      "start": 40.784,
+      "end": 40.869
+    },
+    {
+      "text": "dias",
+      "start": 40.879,
+      "end": 41.165
+    },
+    {
+      "text": "voltam",
+      "start": 41.176,
+      "end": 41.483
+    },
+    {
+      "text": "a",
+      "start": 41.494,
+      "end": 41.525
+    },
+    {
+      "text": "crescer",
+      "start": 41.536,
+      "end": 41.917
+    },
+    {
+      "text": "no",
+      "start": 41.928,
+      "end": 42.002
+    },
+    {
+      "text": "hemisfério",
+      "start": 42.013,
+      "end": 42.447
+    },
+    {
+      "text": "norte",
+      "start": 42.458,
+      "end": 42.839
+    },
+    {
+      "text": "Teoria",
+      "start": 43.57,
+      "end": 43.919
+    },
+    {
+      "text": "dois",
+      "start": 43.93,
+      "end": 44.258
+    },
+    {
+      "text": "foi",
+      "start": 44.481,
+      "end": 44.608
+    },
+    {
+      "text": "matemática",
+      "start": 44.619,
+      "end": 45.244
+    },
+    {
+      "text": "Muitos",
+      "start": 45.975,
+      "end": 46.261
+    },
+    {
+      "text": "acreditavam",
+      "start": 46.271,
+      "end": 46.854
+    },
+    {
+      "text": "que",
+      "start": 46.864,
+      "end": 46.939
+    },
+    {
+      "text": "Jesus",
+      "start": 46.949,
+      "end": 47.32
+    },
+    {
+      "text": "foi",
+      "start": 47.331,
+      "end": 47.458
+    },
+    {
+      "text": "concebido",
+      "start": 47.468,
+      "end": 47.966
+    },
+    {
+      "text": "no",
+      "start": 47.977,
+      "end": 48.051
+    },
+    {
+      "text": "mesmo",
+      "start": 48.061,
+      "end": 48.39
+    },
+    {
+      "text": "dia",
+      "start": 48.4,
+      "end": 48.58
+    },
+    {
+      "text": "em",
+      "start": 48.591,
+      "end": 48.655
+    },
+    {
+      "text": "que",
+      "start": 48.665,
+      "end": 48.75
+    },
+    {
+      "text": "morreu",
+      "start": 48.761,
+      "end": 49.089
+    },
+    {
+      "text": "25 de março",
+      "start": 49.407,
+      "end": 50.403
+    },
+    {
+      "text": "Some",
+      "start": 51.133,
+      "end": 51.462
+    },
+    {
+      "text": "nove",
+      "start": 51.472,
+      "end": 51.695
+    },
+    {
+      "text": "meses",
+      "start": 51.706,
+      "end": 52.087
+    },
+    {
+      "text": "e",
+      "start": 52.309,
+      "end": 52.362
+    },
+    {
+      "text": "você",
+      "start": 52.373,
+      "end": 52.617
+    },
+    {
+      "text": "cai",
+      "start": 52.627,
+      "end": 52.797
+    },
+    {
+      "text": "em",
+      "start": 52.807,
+      "end": 52.881
+    },
+    {
+      "text": "25 de dezembro",
+      "start": 52.892,
+      "end": 53.994
+    },
+    {
+      "text": "E",
+      "start": 54.725,
+      "end": 54.82
+    },
+    {
+      "text": "nem",
+      "start": 54.831,
+      "end": 55.085
+    },
+    {
+      "text": "todo",
+      "start": 55.095,
+      "end": 55.392
+    },
+    {
+      "text": "mundo",
+      "start": 55.403,
+      "end": 55.667
+    },
+    {
+      "text": "aceitou",
+      "start": 55.678,
+      "end": 56.133
+    },
+    {
+      "text": "Na",
+      "start": 56.864,
+      "end": 56.992
+    },
+    {
+      "text": "Armênia",
+      "start": 57.002,
+      "end": 57.426
+    },
+    {
+      "text": "o",
+      "start": 57.701,
+      "end": 57.754
+    },
+    {
+      "text": "Natal",
+      "start": 57.765,
+      "end": 58.146
+    },
+    {
+      "text": "é",
+      "start": 58.157,
+      "end": 58.231
+    },
+    {
+      "text": "até",
+      "start": 58.242,
+      "end": 58.411
+    },
+    {
+      "text": "hoje",
+      "start": 58.422,
+      "end": 58.665
+    },
+    {
+      "text": "em",
+      "start": 58.676,
+      "end": 58.761
+    },
+    {
+      "text": "6 de janeiro",
+      "start": 58.771,
+      "end": 59.513
+    },
+    {
+      "text": "Então",
+      "start": 60.244,
+      "end": 60.699
+    },
+    {
+      "text": "quando",
+      "start": 60.9,
+      "end": 61.112
+    },
+    {
+      "text": "der",
+      "start": 61.123,
+      "end": 61.314
+    },
+    {
+      "text": "meia-noite",
+      "start": 61.324,
+      "end": 61.811
+    },
+    {
+      "text": "lembra",
+      "start": 62.055,
+      "end": 62.373
+    },
+    {
+      "text": "ninguém",
+      "start": 62.606,
+      "end": 62.924
+    },
+    {
+      "text": "sabe",
+      "start": 62.934,
+      "end": 63.189
+    },
+    {
+      "text": "ao",
+      "start": 63.199,
+      "end": 63.273
+    },
+    {
+      "text": "certo",
+      "start": 63.284,
+      "end": 63.644
+    },
+    {
+      "text": "de",
+      "start": 63.655,
+      "end": 63.739
+    },
+    {
+      "text": "onde",
+      "start": 63.75,
+      "end": 63.93
+    },
+    {
+      "text": "veio",
+      "start": 63.941,
+      "end": 64.153
+    },
+    {
+      "text": "essa",
+      "start": 64.163,
+      "end": 64.375
+    },
+    {
+      "text": "data",
+      "start": 64.386,
+      "end": 64.703
+    },
+    {
+      "text": "Mas",
+      "start": 65.434,
+      "end": 65.614
+    },
+    {
+      "text": "e",
+      "start": 65.625,
+      "end": 65.731
+    },
+    {
+      "text": "o",
+      "start": 65.742,
+      "end": 65.794
+    },
+    {
+      "text": "pinheiro",
+      "start": 65.805,
+      "end": 66.176
+    },
+    {
+      "text": "dentro",
+      "start": 66.186,
+      "end": 66.441
+    },
+    {
+      "text": "de",
+      "start": 66.451,
+      "end": 66.547
+    },
+    {
+      "text": "casa",
+      "start": 66.557,
+      "end": 66.917
+    },
+    {
+      "text": "Essa",
+      "start": 67.648,
+      "end": 67.881
+    },
+    {
+      "text": "história",
+      "start": 67.892,
+      "end": 68.231
+    },
+    {
+      "text": "é",
+      "start": 68.242,
+      "end": 68.273
+    },
+    {
+      "text": "ainda",
+      "start": 68.284,
+      "end": 68.538
+    },
+    {
+      "text": "mais",
+      "start": 68.549,
+      "end": 68.761
+    },
+    {
+      "text": "estranha",
+      "start": 68.771,
+      "end": 69.269
+    },
+    {
+      "text": "Segue",
+      "start": 70.0,
+      "end": 70.456
+    },
+    {
+      "text": "que",
+      "start": 70.625,
+      "end": 70.699
+    },
+    {
+      "text": "ela",
+      "start": 70.71,
+      "end": 70.879
+    },
+    {
+      "text": "vem",
+      "start": 70.89,
+      "end": 71.049
+    },
+    {
+      "text": "na",
+      "start": 71.059,
+      "end": 71.186
+    },
+    {
+      "text": "parte",
+      "start": 71.197,
+      "end": 71.494
+    },
+    {
+      "text": "dois",
+      "start": 71.504,
+      "end": 71.854
+    }
+  ]
+}

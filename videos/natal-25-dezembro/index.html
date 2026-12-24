@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<title>Quem inventou o 25 de dezembro?</title>
+<style>
+@font-face{font-family:Slab;src:url(fonts/alfa-slab-one-latin-400-normal.woff2)}
+@font-face{font-family:Rubik;font-weight:800;src:url(fonts/rubik-latin-800-normal.woff2)}
+</style>
+<body>
+<script type="module">
+import { ExplainerStage } from "/core/runtime/stage.js";
+import { clamp, lerp, spring, createRng, Easing, TAU, lerpColor } from "/core/runtime/motion.js";
+
+// Papel recortado em camadas. Todos os tempos saem de narracao.json, gerado junto com a voz.
+const [voz] = await Promise.all([
+  fetch("narracao.json").then((r) => r.json()),
+  document.fonts.load("80px Slab"), document.fonts.load("800 60px Rubik"),
+]);
+const VOICE_OFFSET = 0.25;
+const words = voz.words.map((w) => ({ ...w, start: w.start + VOICE_OFFSET, end: w.end + VOICE_OFFSET }));
+const norm = (s) => s.toLowerCase().replace(/[^\p{L}\p{N} -]/gu, "").trim();
+let cursor = 0;
+/** Início da próxima ocorrência da frase, em ordem de leitura. */
+function at(phrase) {
+  const want = norm(phrase);
+  for (let i = cursor; i < words.length; i++) {
+    let acc = "";
+    for (let j = i; j < words.length && acc.length < want.length; j++) acc = (acc + " " + norm(words[j].text)).trim();
+    if (acc === want) { cursor = i + 1; return words[i].start; }
+  }
+  throw new Error("Frase não encontrada na narração: " + phrase);
+}
+const T = {
+  nunca: at("nunca disse"), d25: at("25 de dezembro"), nem: at("Nem o dia"), mes: at("nem o mês"), quem: at("quem escolheu"),
+  ano200: at("Por volta"), abril: at("abril"), maio: at("maio"), dez: at("25 de dezembro"), lista: at("Nem aparecia"),
+  roma: at("A primeira pista"), cal: at("num calendário"), a354: at("354"), l1: at("25 de dezembro"), l1b: at("nasce Cristo"),
+  soque: at("Só que"), sol: at("o nascimento"), inv: at("Invencível"),
+  coinc: at("Coincidência"), t1: at("Teoria um"), igreja: at("a Igreja"), dias: at("os dias"), crescer: at("a crescer"),
+  t2: at("Teoria dois"), conc: at("concebido"), morreu: at("morreu"), mar: at("25 de março"), some: at("Some nove"), cai: at("25 de dezembro"),
+  arm: at("E nem todo"), na: at("Na Armênia"), jan: at("6 de janeiro"),
+  noite: at("Então quando"), meia: at("meia-noite"), ninguem: at("ninguém"),
+  pin: at("Mas e o"), pinh: at("pinheiro"), estr: at("ainda mais"), segue: at("Segue"), p2: at("parte dois"),
+};
+const DURATION = Math.ceil((words.at(-1).end + 0.9) * 10) / 10;
+const CUTS = [T.ano200, T.roma, T.coinc, T.dias - 0.35, T.t2, T.arm, T.noite, T.pin].map((t) => t - 0.12);
+
+const ev = (t, sfx, gain = 0.55) => ({ t: Math.max(0, t), sfx, gain });
+const st = new ExplainerStage({
+  id: "natal-25-dezembro", title: "Quem inventou o 25 de dezembro?", duration: DURATION, fps: 30,
+  bg: "#12302F", bgm: "docu_drone", lang: "pt",
+  events: [
+    ev(0.02, "stamp", 0.6), ev(T.nunca, "paper_flip", 0.8), ev(T.quem, "sub_drop", 0.6),
+    ...CUTS.map((c) => ev(c - 0.2, "whoosh", 0.45)),
+    ev(T.abril, "pop"), ev(T.maio, "pop"), ev(T.dez, "pop"), ev(T.lista, "stamp", 0.7),
+    ev(T.cal, "paper_flip", 0.7), ev(T.a354, "stamp", 0.55), ev(T.l1, "marker", 0.6), ev(T.soque, "riser", 0.4), ev(T.sol, "marker", 0.6), ev(T.inv, "sub_drop", 0.7),
+    ev(T.t1, "stamp", 0.6), ev(T.igreja, "whoosh", 0.4), ev(T.crescer, "chime", 0.45),
+    ev(T.mar, "stamp", 0.6), ...Array.from({ length: 9 }, (_, i) => ev(monthTime(i + 1), "data_tick", 0.5)), ev(T.cai, "chime", 0.7),
+    ev(T.jan, "stamp", 0.7), ev(T.meia, "chime", 0.7), ev(T.pinh, "sub_drop", 0.8), ev(T.segue, "pop", 0.6), ev(T.p2, "stamp", 0.7),
+  ],
+});
+function monthTime(i) { return lerp(T.some + 0.15, T.cai - 0.1, i / 9); }
+
+const { ctx } = st, C = {
+  pine: "#12302F", pine2: "#1D4A45", pine3: "#2C6A5E", red: "#D8402B", red2: "#A92B1E", cream: "#F6E7C8", cream2: "#E5CFA3",
+  gold: "#F2B43C", gold2: "#D98A1F", ink: "#221A1C", night: "#172447", night2: "#25396B", snow: "#FFF8EA", wood: "#6B3E26", wood2: "#8E5835", sky: "#F08A4B",
+};
+const SLAB = "Slab, serif", RUB = "Rubik, sans-serif";
+const grain = (() => {
+  const c = document.createElement("canvas"); c.width = c.height = 360;
+  const g = c.getContext("2d"), im = g.createImageData(360, 360), r = createRng(9);
+  for (let i = 0; i < im.data.length; i += 4) { const v = r() < 0.5 ? 0 : 255; im.data[i] = im.data[i + 1] = im.data[i + 2] = v; im.data[i + 3] = r() * 20; }
+  g.putImageData(im, 0, 0); return c;
+})();
+
+// ---------- ferramentas de papel ----------
+const pop = (t, t0, k = 210, d = 15) => (t < t0 ? 0 : spring(t - t0, { stiffness: k, damping: d }));
+const ease = (t, a, b) => Easing.easeInOutCubic(clamp((t - a) / (b - a), 0, 1));
+function paper(color, path, sh = 16) {
+  ctx.save();
+  if (sh) { ctx.shadowColor = "rgba(10,6,12,.42)"; ctx.shadowBlur = sh * 1.3; ctx.shadowOffsetY = sh * 0.55; }
+  ctx.fillStyle = color; ctx.beginPath(); path(ctx); ctx.fill(); ctx.restore();
+}
+const box = (x, y, w, h, r = 6) => (c) => c.roundRect(x, y, w, h, r);
+const disc = (x, y, r) => (c) => c.arc(x, y, r, 0, TAU);
+const poly = (...p) => (c) => { p.forEach(([x, y], i) => (i ? c.lineTo(x, y) : c.moveTo(x, y))); c.closePath(); };
+function group(x, y, s, rot, fn) { if (s <= 0.002) return; ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s); fn(); ctx.restore(); }
+const text = (s, x, y, size, color, o = {}) => st.drawText(s, x, y, { size, color, weight: 400, family: SLAB, align: "center", baseline: "middle", ...o });
+function line(pts, color, w) { ctx.save(); ctx.strokeStyle = color; ctx.lineWidth = w; ctx.lineCap = ctx.lineJoin = "round"; ctx.beginPath(); pts.forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y))); ctx.stroke(); ctx.restore(); }
+function rays(x, y, r0, r1, n, rot, color, sh = 0) {
+  paper(color, (c) => { for (let i = 0; i < n; i++) { const a = rot + (i / n) * TAU, h = (TAU / n) * 0.27; c.moveTo(x + Math.cos(a - h) * r0, y + Math.sin(a - h) * r0); c.lineTo(x + Math.cos(a) * r1, y + Math.sin(a) * r1); c.lineTo(x + Math.cos(a + h) * r0, y + Math.sin(a + h) * r0); c.closePath(); } }, sh);
+}
+function hills(y, amp, seed, color, sh = 22) {
+  const W = st.W, k = seed * 1.7;
+  paper(color, (c) => { c.moveTo(-60, st.H + 60); for (let x = -60; x <= W + 60; x += 30) c.lineTo(x, y + Math.sin(x * 0.0042 + k) * amp + Math.sin(x * 0.0093 + k * 2) * amp * 0.4); c.lineTo(W + 60, st.H + 60); c.closePath(); }, sh);
+}
+function bg(top, bottom) { const g = ctx.createLinearGradient(0, 0, 0, st.H); g.addColorStop(0, top); g.addColorStop(1, bottom); ctx.fillStyle = g; ctx.fillRect(0, 0, st.W, st.H); }
+function snow(t, n = 70, alpha = 0.9) {
+  const r = createRng(31); ctx.save(); ctx.fillStyle = C.snow;
+  for (let i = 0; i < n; i++) {
+    const s = 3 + r() * 9, x0 = r() * st.W, y0 = r() * st.H, v = 60 + s * 16;
+    ctx.globalAlpha = alpha * (0.45 + 0.55 * r()); ctx.beginPath();
+    ctx.arc(x0 + Math.sin(t * 0.9 + i) * 26, ((y0 + t * v) % (st.H + 40)) - 20, s, 0, TAU); ctx.fill();
+  }
+  ctx.restore();
+}
+function stars(t, n = 60) {
+  const r = createRng(5); ctx.save(); ctx.fillStyle = C.cream;
+  for (let i = 0; i < n; i++) { ctx.globalAlpha = 0.35 + 0.5 * Math.abs(Math.sin(t * 1.3 + i * 2.1)); ctx.beginPath(); ctx.arc(r() * st.W, r() * st.H * 0.6, 2 + r() * 4, 0, TAU); ctx.fill(); }
+  ctx.restore();
+}
+function sheet(x, y, w, h, top, big, sub, o = {}) { // folhinha de parede
+  paper(o.paper || C.cream, box(x - w / 2, y - h / 2, w, h, 10), 22);
+  paper(o.head || C.red, (c) => c.roundRect(x - w / 2, y - h / 2, w, h * 0.22, [10, 10, 0, 0]), 0);
+  for (const k of [-0.3, 0.3]) { paper(C.ink, disc(x + w * k, y - h * 0.39, w * 0.028), 0); }
+  if (top) text(top, x, y - h * 0.385, h * 0.095, C.cream);
+  text(big, x, y + h * 0.075, h * (o.k || 0.48), o.ink || C.ink, { maxWidth: w * 0.88 });
+  if (sub) text(sub, x, y + h * 0.385, h * 0.105, C.red, { maxWidth: w * 0.86 });
+}
+function stamp(x, y, s, label, t, t0, rot = -0.1, color = C.red) {
+  if (t < t0) return; const p = clamp((t - t0) / 0.16, 0, 1);
+  group(x, y, lerp(2.3, 1, Easing.easeOutCubic(p)), rot, () => {
+    ctx.save(); ctx.globalAlpha = p; ctx.font = `400 ${s}px ${SLAB}`; const w = ctx.measureText(label).width + s * 0.9; ctx.restore();
+    paper(color, box(-w / 2, -s * 0.8, w, s * 1.6, 12), 16); text(label, 0, s * 0.04, s, C.cream, { alpha: p });
+  });
+}
+function man(x, y, s, o) { // sábio de túnica: o.robe, o.skin, o.hair, o.beard, o.raise, o.look, o.mood
+  group(x, y, s, Math.sin(o.t * 1.7 + x) * 0.015, () => {
+    const blink = (o.t * 0.9 + x * 0.01) % 3 < 0.12 ? 0.12 : 1;
+    if (o.raise !== undefined) { ctx.save(); ctx.translate(84, 60); ctx.rotate(lerp(0.9, -0.25, clamp(o.raise, 0, 1.2))); paper(o.robe2, box(-32, -170, 64, 200, 32), 10); paper(o.skin, disc(0, -180, 34), 6); ctx.restore(); }
+    paper(o.robe, (c) => { c.moveTo(-90, 10); c.quadraticCurveTo(0, -50, 90, 10); c.lineTo(165, 430); c.lineTo(-165, 430); c.closePath(); }, 18);
+    paper(o.robe2, (c) => { c.moveTo(-90, 12); c.quadraticCurveTo(-10, 40, 60, 430); c.lineTo(-30, 430); c.quadraticCurveTo(-50, 160, -90, 12); }, 6);
+    paper(o.skin, box(-30, -60, 60, 80, 20), 0);
+    paper(o.hair, disc(0, -138, 96), 10);
+    paper(o.skin, (c) => c.ellipse(0, -122, 78, 84, 0, 0, TAU), 4);
+    if (o.beard) paper(o.hair, (c) => { c.moveTo(-80, -120); c.quadraticCurveTo(-74, 14, 0, 46); c.quadraticCurveTo(74, 14, 80, -120); c.quadraticCurveTo(56, -82, 0, -88); c.quadraticCurveTo(-56, -82, -80, -120); }, 5);
+    for (const e of [-1, 1]) {
+      paper("#fff", (c) => c.ellipse(e * 30, -136, 17, 19 * blink, 0, 0, TAU), 0);
+      if (blink === 1) paper(C.ink, disc(e * 30 + (o.look || 0) * 7, -134, 8.5), 0);
+      line([[e * 48, -172 + (o.mood || 0) * 5], [e * 16, -168 - (o.mood || 0) * 9]], o.hair === C.cream ? C.cream2 : C.ink, 8);
+    }
+    paper(o.skin2, (c) => { c.moveTo(-9, -104); c.quadraticCurveTo(0, -146, 11, -104); c.closePath(); }, 0);
+    if (o.talk) paper("#7a2b22", (c) => c.ellipse(0, -74, 16, 5 + 9 * Math.abs(Math.sin(o.t * 11)), 0, 0, TAU), 0); else line([[-15, -76], [15, -76 - (o.mood || 0) * 5]], "#7a2b22", 6);
+  });
+}
+function tree(x, y, s, o = {}) {
+  group(x, y, s, o.rot || 0, () => {
+    paper(C.wood, box(-34, -70, 68, 120, 6), 10);
+    [[300, 0, 250], [245, -165, 235], [180, -320, 215]].forEach(([w, yy, h], i) => paper(["#1F5A43", "#28704F", "#33875D"][i], (c) => { c.moveTo(0, yy - 60 - h); c.lineTo(w, yy - 40); for (let k = 0; k < 6; k++) { const a = w - (k * w) / 3, b = w - ((k + 1) * w) / 3; c.quadraticCurveTo((a + b) / 2, yy + 2, b, yy - 40); } c.closePath(); }, 16));
+    if (o.deco) {
+      [[-150, -75], [-30, -110], [110, -70], [215, -62], [-215, -58], [-95, -215], [35, -195], [140, -225], [-10, -290], [-60, -385], [65, -375], [5, -470]].forEach(([x, y], i) => { const on = pop(o.t, o.deco + i * 0.07); if (on > 0) paper([C.red, C.gold, C.cream][i % 3], disc(x, y, 21 * on), 6); });
+      const p = pop(o.t, o.deco + 0.6); if (p > 0) group(0, -595, p, Math.sin(o.t * 2) * 0.12, () => paper(C.gold, (c) => { for (let i = 0; i < 10; i++) { const an = -TAU / 4 + (i / 10) * TAU, q = i % 2 ? 30 : 70; c.lineTo(Math.cos(an) * q, Math.sin(an) * q); } c.closePath(); }, 12));
+    }
+  });
+}
+function sun(x, y, r, t, o = {}) {
+  rays(x, y, r * 1.02, r * 1.62, 16, t * 0.18, C.gold2, 14); rays(x, y, r * 1.02, r * 1.42, 16, -t * 0.12 + 0.2, C.gold, 8);
+  paper(C.gold, disc(x, y, r), 18);
+  if (o.face) { const b = (t % 2.8) < 0.12 ? 0.1 : 1; for (const e of [-1, 1]) { paper(C.ink, (c) => c.ellipse(x + e * r * 0.34, y - r * 0.12, r * 0.09, r * 0.13 * b, 0, 0, TAU), 0); line([[x + e * r * 0.52, y - r * 0.36], [x + e * r * 0.18, y - r * 0.3]], C.wood, r * 0.06); paper("#E8792B", disc(x + e * r * 0.58, y + r * 0.2, r * 0.12), 0); }
+    ctx.save(); ctx.strokeStyle = C.ink; ctx.lineWidth = r * 0.07; ctx.lineCap = "round"; ctx.beginPath(); ctx.arc(x, y + r * 0.12, r * 0.34, 0.25, Math.PI - 0.25); ctx.stroke(); ctx.restore(); }
+}
+function temple(x, y, s, color, dark) {
+  group(x, y, s, 0, () => {
+    paper(dark, box(-330, -330, 660, 320, 0), 0);
+    for (let i = 0; i < 6; i++) { const cx = -290 + i * 116; paper(color, box(cx - 27, -330, 54, 330, 4), 12); paper(color, box(cx - 38, -342, 76, 24, 4), 4); paper(color, box(cx - 38, -20, 76, 24, 4), 4); }
+    paper(color, box(-370, -388, 740, 50, 4), 14); paper(color, poly([-385, -386], [0, -540], [385, -386]), 14); paper(dark, poly([-270, -402], [0, -508], [270, -402]), 0);
+    for (let i = 0; i < 3; i++) paper(color, box(-370 - i * 34, i * 26, 740 + i * 68, 28, 2), 6);
+  });
+}
+function church(x, y, s, dome) { // dome=true: cúpula cônica armênia
+  group(x, y, s, 0, () => {
+    if (dome) {
+      paper("#C98A5B", poly([-250, 0], [-250, -230], [0, -330], [250, -230], [250, 0]), 18); paper("#A9683F", box(-250, -20, 500, 26, 2), 0);
+      paper("#D99F70", box(-95, -480, 190, 210, 4), 14); paper(C.red2, poly([-122, -470], [0, -700], [122, -470]), 14);
+      for (const k of [-55, 0, 55]) paper("#5b3020", box(k - 13, -430, 26, 100, 13), 0);
+      paper("#5b3020", (c) => c.roundRect(-46, -150, 92, 150, [46, 46, 0, 0]), 0); line([[0, -700], [0, -765]], C.cream, 11); line([[-22, -742], [22, -742]], C.cream, 11);
+    } else {
+      paper(C.cream, box(-230, -300, 460, 300, 2), 18); paper(C.red, poly([-265, -290], [0, -450], [265, -290]), 14);
+      paper(C.cream, box(-75, -560, 150, 270, 2), 14); paper(C.red2, poly([-98, -550], [0, -720], [98, -550]), 12);
+      paper(C.ink, (c) => c.roundRect(-52, -160, 104, 160, [52, 52, 0, 0]), 0); paper(C.gold, disc(0, -470, 34), 0);
+      line([[0, -720], [0, -800]], C.cream, 13); line([[-28, -770], [28, -770]], C.cream, 13);
+    }
+  });
+}
+
+// ---------- cenas (coordenadas centradas; A = escala da arte) ----------
+let X, Y, A;
+const art = (fn, zoom = 1, dy = 0) => group(X, Y + dy, A * zoom, 0, fn);
+const tag = (s, t, t0, color = C.red) => { const p = pop(t, t0, 240, 17); if (p > 0) stamp(X, st.isPortrait ? 330 : 120, st.isPortrait ? 74 : 56, s, t, t0, -0.035, color); };
+
+function s1(t) {
+  bg("#B53222", "#7E1D16"); rays(X, Y, 10, 1900, 18, t * 0.05, "rgba(242,180,60,.13)");
+  const e = 1 + t * 0.012;
+  art(() => {
+    group(0, 105, 0.95, Math.sin(t * 1.1) * 0.018, () => {
+      paper(C.wood, disc(0, -520, 18), 6); line([[-190, -420], [0, -520], [190, -420]], C.ink, 8);
+      const flip = clamp((t - T.nunca) / 0.75, 0, 1);
+      sheet(0, 0, 700, 830, "DEZEMBRO", "?", "", { ink: C.red, k: 0.56 });
+      const nem = (lbl, tt, y) => { const p = pop(t, tt); if (p > 0 && t < T.quem) group(0, y, p, -0.02, () => { text(lbl, 0, 0, 62, C.ink); line([[-150, 4], [lerp(-150, 150, clamp((t - tt - 0.25) / 0.2, 0, 1)), -4]], C.red, 9); }); };
+      if (t < T.quem) { nem("O DIA", T.nem, 262); nem("O MÊS", T.mes, 340); }
+      if (flip < 1) { const p = Easing.easeInCubic(flip);
+        ctx.save(); ctx.translate(lerp(0, 700, p), lerp(0, 1150, p)); ctx.rotate(p * 0.95); sheet(0, 0, 700, 830, "DEZEMBRO", "25", "NATAL"); ctx.restore(); }
+    });
+  }, e);
+  if (t < T.nem) { const y = st.isPortrait ? 215 : 0; if (y) { text("QUEM INVENTOU", X, y, 92, C.cream, { shadowBlur: 18 }); text("O NATAL EM 25?", X, y + 104, 92, C.gold, { shadowBlur: 18 }); } }
+  else tag("QUEM ESCOLHEU?", t, T.quem, C.ink);
+  snow(t, 46, 0.7);
+}
+function placard(x, y, s, label, t, t0, rot, cross) {
+  group(x, y, pop(t, t0) * s, rot, () => { paper(C.wood2, box(-10, 60, 20, 200, 4), 8); paper(C.cream, box(-165, -80, 330, 165, 12), 16); text(label, 0, 6, 74, C.ink, { maxWidth: 290 });
+    if (cross && t > cross) { const p = clamp((t - cross) / 0.14, 0, 1); line([[-150, -66], [lerp(-150, 150, p), lerp(-66, 70, p)]], C.red, 20); if (t > cross + 0.14) { const q = clamp((t - cross - 0.14) / 0.14, 0, 1); line([[150, -66], [lerp(150, -150, q), lerp(-66, 70, q)]], C.red, 20); } } });
+}
+function s2(t) {
+  bg("#E9A55A", "#C8653A"); const a = CUTS[0];
+  art(() => {
+    paper("#F6CF86", disc(0, -120, 430 + 14 * Math.sin(t)), 0);
+    for (const k of [-430, 430]) { paper("#A8512F", box(k - 62, -560, 124, 1300, 4), 18); paper("#A8512F", box(k - 92, -590, 184, 50, 4), 8); }
+  });
+  hills(Y + 330 * A, 16, 2, "#7C3524"); 
+  art(() => {
+    const m = (tt) => (t > tt && t < tt + 0.9);
+    placard(-215, -330, 1, "ABRIL", t, T.abril, -0.09); placard(285, -330, 1, "MAIO", t, T.maio, 0.08);
+    placard(10, -90, 0.95, "25 DEZ", t, T.dez, 0.02, T.lista + 0.1);
+    man(-275, 130, 0.98, { t, robe: C.pine3, robe2: C.pine2, skin: "#C98A5B", skin2: "#A9683F", hair: C.ink, beard: 1, raise: pop(t, T.abril), talk: m(T.abril), look: 1, mood: 1 });
+    man(265, 130, 0.98, { t, robe: C.red, robe2: C.red2, skin: "#E2AE84", skin2: "#C88A5E", hair: C.cream, beard: 1, raise: pop(t, T.maio), talk: m(T.maio), look: -1, mood: 1 });
+    man(0, 215, 1.0, { t, robe: C.gold, robe2: C.gold2, skin: "#8B5434", skin2: "#6E3F25", hair: "#2A1B18", beard: 0, raise: pop(t, T.dez), talk: m(T.dez), look: 0, mood: t > T.lista ? -1.4 : 0.6 });
+  }, 1 + (t - a) * 0.008);
+  tag("ANO 200", t, a + 0.3, C.pine);
+}
+function s3(t) {
+  const solP = ease(t, T.soque, T.inv + 0.2);
+  bg(lerpColor("#24365F", "#E9713A", solP), lerpColor("#E08A55", "#F5C25B", solP)); if (solP < 0.6) stars(t, 40);
+  const a = CUTS[1];
+  art(() => { sun(0, lerp(700, -330, solP), 250, t, { face: 1 }); });
+  hills(Y + 330 * A, 30, 4, "#8E4A33"); art(() => temple(0, 470, 1.18, "#EBCFA0", "#7C4632"), 1 + (t - a) * 0.006);
+  hills(Y + 520 * A, 14, 6, "#4E2A24");
+  const u = pop(t, T.cal, 120, 16);
+  if (u > 0) art(() => group(0, lerp(900, 130, u), 1, -0.015, () => {
+    const h = 640; paper(C.cream, box(-400, -h / 2, 800, h, 4), 28); for (const k of [-1, 1]) { paper(C.wood2, box(-440, k * h / 2 - 26, 880, 52, 26), 14); paper(C.wood, disc(-440, k * h / 2, 34), 6); paper(C.wood, disc(440, k * h / 2, 34), 6); }
+    if (t > T.a354 - 0.3) text("ROMA, ANO 354", 0, -232, 60, C.red2, { alpha: clamp((t - T.a354 + 0.3) / 0.2, 0, 1) });
+    line([[-330, -182], [330, -182]], C.cream2, 6);
+    const row = (tt, y, big, l1, l2, col) => { const p = clamp((t - tt) / 0.35, 0, 1); if (p <= 0) return; ctx.save(); ctx.beginPath(); ctx.rect(-400, y - 95, 800 * p, 200); ctx.clip(); paper(col, box(-350, y - 78, 225, 156, 10), 0); ctx.restore(); if (p > 0.35) text(big, -237, y - 14, 88, C.cream, { alpha: p }); if (p > 0.35) text("DEZ", -237, y + 48, 38, C.cream, { alpha: p }); if (p > 0.7) { text(l1, -95, y - 30, 54, C.ink, { align: "left", maxWidth: 440 }); text(l2, -95, y + 32, 40, col, { align: "left", maxWidth: 440 }); } };
+    row(T.l1, -72, "25", "NASCE CRISTO", "em Belém da Judeia", C.pine2);
+    row(T.sol - 0.55, 140, "25", "NASCE O SOL", "o Invencível", C.gold2);
+  }));
+  if (t < T.cal + 0.1) tag("ROMA", t, a + 0.35, C.red); else if (t > T.inv) tag("MESMO DIA!", t, T.inv + 0.1, C.red);
+}
+function s4(t) { // coincidência? + igreja sobre o sol
+  bg("#1D3A5F", "#E27A45"); stars(t, 30); const a = CUTS[2], ch = pop(t, T.igreja + 0.1, 90, 13);
+  art(() => { sun(0, -110, 285, t, { face: t < T.igreja + 0.25 }); });
+  hills(Y + 330 * A, 26, 3, C.pine2);
+  art(() => { if (ch > 0) church(0, lerp(1250, 400, ch), 1.12); });
+  hills(Y + 415 * A, 20, 8, C.pine);
+  if (t < T.t1) { art(() => { const p = pop(t, a + 0.2); for (const [i, k] of [[0, -400], [1, 400]]) group(k, -330 + i * 60, p, Math.sin(t * 3 + i) * 0.12, () => text("?", 0, 0, 260, i ? C.cream : C.red, { shadowBlur: 16, decorative: true })); }); tag("COINCIDÊNCIA?", t, a + 0.25, C.ink); }
+  else tag("TEORIA 1", t, T.t1, C.red);
+}
+function s5(t) { // os dias crescem
+  const a = CUTS[3], g = ease(t, a + 0.3, T.crescer + 1.2); bg(lerpColor("#24365F", "#6FB3C4", g), lerpColor("#C76A4A", "#F9DFA0", g));
+  art(() => {
+    const R = lerp(230, 560, g), prog = ((t - a) * 0.42) % 1, w = lerp(300, 460, g), ang = Math.PI * (1 - prog);
+    ctx.save(); ctx.setLineDash([22, 20]); ctx.strokeStyle = C.cream; ctx.lineWidth = 9; ctx.beginPath(); ctx.ellipse(0, 230, w, R, 0, Math.PI, TAU); ctx.stroke(); ctx.restore();
+    sun(Math.cos(ang) * w, 230 - Math.sin(ang) * R, 96, t);
+  });
+  hills(Y + 230 * A, 22, 3, "#EAF0EA"); 
+  art(() => { [[-370, 330, 0.42], [-180, 300, 0.3], [360, 325, 0.44]].forEach(([x, y, s]) => tree(x, y, s)); group(110, 380, 1, 0, () => { paper(C.wood2, box(-130, -150, 260, 170, 4), 16); paper(C.snow, poly([-175, -140], [0, -290], [175, -140]), 12); paper(C.gold, box(-80, -100, 62, 62, 4), 0); paper(C.wood, box(28, -96, 66, 116, 4), 0); }); });
+  hills(Y + 400 * A, 20, 9, C.snow); snow(t, 40, 0.8);
+  tag(t > T.crescer - 0.1 ? "DIAS MAIORES" : "TEORIA 1", t, t > T.crescer - 0.1 ? T.crescer - 0.1 : a - 1, t > T.crescer - 0.1 ? C.gold2 : C.red);
+}
+const MONTHS = ["JAN", "FEV", "MAR", "ABR", "MAI", "JUN", "JUL", "AGO", "SET", "OUT", "NOV", "DEZ"];
+function s6(t) {
+  bg("#1B4A47", "#0E2524"); const a = CUTS[4]; rays(X, Y, 10, 1900, 24, t * 0.03, "rgba(246,231,200,.05)");
+  const n = t < T.some ? 0 : clamp((t - T.some - 0.15) / (T.cai - 0.25 - T.some) * 9, 0, 9), k = Math.floor(n + 1e-6), p0 = pop(t, a + 0.15, 130, 16);
+  art(() => group(0, -10, p0 * 0.93, (1 - p0) * -1.2, () => {
+    paper(C.cream, disc(0, 0, 455), 26); paper(C.cream2, disc(0, 0, 268), 0);
+    MONTHS.forEach((m, i) => { const an = ((i - 3) / 12) * TAU, h = TAU / 24 * 0.92, isM = i === 2 && t > T.mar - 0.1, isD = i === 11 && t > T.cai - 0.1, on = i > 2 && i <= 2 + k;
+      paper(isM ? C.red : isD ? C.gold : on ? C.pine3 : i % 2 ? "#EAD6AE" : "#F1E0BB", (c) => { c.arc(0, 0, 438, an - h, an + h); c.arc(0, 0, 282, an + h, an - h, true); c.closePath(); }, isM || isD ? 12 : 0);
+      text(m, Math.cos(an) * 360, Math.sin(an) * 360, 54, isM || (on && !isD) ? C.cream : C.ink); });
+    if (t > T.mar - 0.1) { const an = ((2 + n - 3) / 12) * TAU; line([[0, 0], [Math.cos(an) * 262, Math.sin(an) * 262]], C.red, 20); }
+    paper(C.pine, disc(0, 0, 178), 14);
+    if (t > T.some) { text(k < 9 || t < T.cai - 0.1 ? String(k) : "25", 0, -28, 150, C.gold); text(t < T.cai - 0.1 ? "MESES" : "DEZEMBRO", 0, 82, t < T.cai - 0.1 ? 52 : 46, C.cream); }
+    else if (t > T.mar - 0.1) { text("25", 0, -28, 150, C.gold); text("MARÇO", 0, 82, 54, C.cream); }
+    else { text("?", 0, 6, 200, C.gold); }
+  }), 1 + (t - a) * 0.004);
+  if (t > T.conc - 0.1 && t < T.some) art(() => { [["CONCEPÇÃO", T.conc, -250], ["MORTE", T.morreu, 250]].forEach(([s, tt, x]) => stamp(x, 505, 52, s, t, tt, x < 0 ? -0.05 : 0.05, C.red2)); });
+  if (t > T.some) art(() => stamp(0, 505, 60, t < T.cai - 0.1 ? "+ 9 MESES" : "= 25 DE DEZEMBRO", t, t < T.cai - 0.1 ? T.some : T.cai - 0.1, 0.02, t < T.cai - 0.1 ? C.pine3 : C.red));
+  tag("TEORIA 2", t, a + 0.3, C.red);
+}
+function s7(t) {
+  const a = CUTS[5]; bg("#6C8FB8", "#F3C9A6");
+  art(() => { paper("#F9E3BE", disc(270, -390, 115), 0);
+    paper("#54688F", poly([-900, 420], [-560, 40], [-330, -90], [-60, -450], [60, -430], [330, -60], [520, -200], [900, 420]), 20);
+    paper(C.snow, poly([-330, -90], [-60, -450], [60, -430], [330, -60], [210, -110], [120, -40], [20, -170], [-70, -70], [-160, -130], [-230, -40]), 0); }, 1 + (t - a) * 0.014);
+  hills(Y + 310 * A, 34, 5, "#8D9B62"); art(() => church(-190, 440, 0.98, true)); hills(Y + 430 * A, 22, 7, C.snow);
+  art(() => { const p = pop(t, T.jan - 0.05); group(265, 190, p, 0.06 + Math.sin(t * 2) * 0.02, () => sheet(0, 0, 390, 470, "JANEIRO", "6", "NATAL", { head: C.pine2 })); });
+  snow(t, 45, 0.85); tag("ARMÊNIA", t, T.na + 0.1, C.red);
+}
+function s8(t) {
+  const a = CUTS[6]; bg(C.night, "#3B4F86"); stars(t, 80);
+  art(() => {
+    const hit = pop(t, T.meia, 260, 9), r = 330, sh = t > T.meia ? Math.sin((t - T.meia) * 30) * 10 * Math.exp(-(t - T.meia) * 3) : 0;
+    if (t > T.meia) rays(0, -130, 350, 350 + 170 * hit, 20, t * 0.12, C.gold, 0);
+    group(sh, -130, 1, 0, () => { paper(C.wood, disc(0, 0, r + 34), 28); paper(C.cream, disc(0, 0, r), 0);
+      for (let i = 0; i < 12; i++) { const an = (i / 12) * TAU; line([[Math.sin(an) * r * 0.84, -Math.cos(an) * r * 0.84], [Math.sin(an) * r * 0.94, -Math.cos(an) * r * 0.94]], C.ink, i % 3 ? 9 : 18); }
+      const m = lerp(-0.55, 0, ease(t, a, T.meia)) * TAU; line([[0, 0], [Math.sin(m / 12) * r * 0.5, -Math.cos(m / 12) * r * 0.5]], C.ink, 26); line([[0, 0], [Math.sin(m) * r * 0.76, -Math.cos(m) * r * 0.76]], C.red, 17); paper(C.ink, disc(0, 0, 26), 0);
+      if (t > T.ninguem) { const p = pop(t, T.ninguem); group(0, 0, p, -0.04, () => { paper(C.cream, disc(0, 0, r * 0.97), 0); text("?", 0, 14, 430, C.red); }); } });
+  });
+  hills(Y + 350 * A, 26, 2, "#C9D6EA");
+  art(() => { [[-370, 450, C.red], [-120, 480, C.gold2], [140, 465, C.pine3], [390, 450, C.red2]].forEach(([x, y, c], i) => { paper(c, box(x - 85, y - 150, 170, 190, 3), 14); paper(C.snow, poly([x - 115, y - 140], [x, y - 255], [x + 115, y - 140]), 10); paper(t > T.meia + i * 0.12 ? "#FFE08A" : "#4a3b35", box(x - 32, y - 95, 64, 70, 4), 0); }); });
+  hills(Y + 480 * A, 18, 6, C.snow); snow(t, 80, 0.95);
+}
+function s9(t) {
+  const a = CUTS[7]; bg("#8F2A20", "#6A1A15");
+  ctx.save(); ctx.globalAlpha = 0.16; for (let x = 0; x < st.W; x += 108) { ctx.fillStyle = C.gold; ctx.fillRect(x, 0, 34, st.H); } ctx.restore();
+  art(() => { // janela e poltrona
+    group(-300, -330, 1, 0, () => { paper(C.wood, box(-150, -190, 300, 380, 8), 16); paper(C.night2, box(-124, -164, 248, 328, 2), 0); paper(C.cream, disc(50, -80, 38), 0); line([[0, -164], [0, 164]], C.wood, 16); line([[-124, 0], [124, 0]], C.wood, 16); });
+  });
+  paper(C.wood2, box(-40, Y + 380 * A, st.W + 80, st.H, 0), 20);
+  art(() => {
+    const land = T.pinh + 0.28, d = clamp((t - T.pinh + 0.1) / 0.38, 0, 1), y = lerp(-1500, 430, d * d), sq = t > land ? 1 + 0.12 * Math.sin((t - land) * 22) * Math.exp(-(t - land) * 6) : 1;
+    paper("#4d120e", (c) => c.ellipse(60, 445, 300 * d, 34 * d, 0, 0, TAU), 0);
+    if (d > 0) { ctx.save(); ctx.translate(60, y); ctx.scale(2 - sq, sq); tree(0, 0, 1.22, { t, deco: T.estr }); ctx.restore(); }
+    if (t > land && t < land + 0.9) { const r = createRng(3); for (let i = 0; i < 26; i++) { const k = t - land, vx = (r() * 2 - 1) * 900, vy = -r() * 800; paper(["#28704F", "#33875D"][i % 2], (c) => c.ellipse(60 + vx * k, 420 + vy * k + 1500 * k * k, 15, 5, i, 0, TAU), 0); } }
+    man(-345, 200, 0.72, { t, robe: C.cream, robe2: C.cream2, skin: "#C98A5B", skin2: "#A9683F", hair: C.ink, beard: 0, look: 1, mood: t > land ? 2 : 0.4, talk: t > land && t < land + 0.8 });
+  }, t > T.pinh + 0.28 ? 1 + 0.012 * Math.sin((t - T.pinh) * 40) * Math.exp(-(t - T.pinh) * 5) : 1);
+  if (t > T.p2 - 0.1) tag("PARTE 2", t, T.p2 - 0.1, C.gold2); else if (t > T.pinh + 0.4) tag("E O PINHEIRO?", t, T.pinh + 0.4, C.ink);
+}
+
+// ---------- legenda palavra a palavra ----------
+const chunks = []; { let b = [];
+  const src = voz.words; // a voz não devolve pontuação; pausas separam as frases
+  src.forEach((_, i) => { const w = words[i]; b.push(w); const len = b.reduce((n, x) => n + x.text.length + 1, 0), next = words[i + 1];
+    if (!next || next.start - w.end > 0.2 || len + next.text.length > 21) { chunks.push(b); b = []; } }); }
+function captions(t) {
+  const i = chunks.findIndex((c, k) => t >= c[0].start - 0.05 && t < Math.min(c.at(-1).end + 0.35, chunks[k + 1]?.[0].start - 0.05 || 1e9)); if (i < 0) return;
+  const c = chunks[i], y = st.isPortrait ? 1455 : 965, size = st.isPortrait ? 72 : 56, s = lerp(0.86, 1, clamp(pop(t, c[0].start - 0.05, 420, 24), 0, 1.05));
+  ctx.save(); ctx.font = `800 ${size}px ${RUB}`; const gap = size * 0.28, ws = c.map((w) => ctx.measureText(w.text).width), tot = ws.reduce((x, w) => x + w, 0) + gap * (c.length - 1); ctx.restore();
+  const k = Math.min(1, (st.isPortrait ? 860 : 1300) / tot);
+  group(st.W / 2, y, s * k, 0, () => { let x = -tot / 2; c.forEach((w, j) => { const on = t >= w.start - 0.03 && (j === c.length - 1 || t < c[j + 1].start - 0.03); st.drawText(w.text, x, 0, { size, weight: 800, family: RUB, color: on ? "#FFD04A" : "#FFFFFF", baseline: "middle", strokeColor: C.ink, strokeWidth: 17, role: "caption" }); x += ws[j] + gap; }); });
+}
+const SHEETS = [C.cream, C.gold, C.pine2, C.cream, C.red, C.gold, C.night2, C.red];
+function wipe(t) { CUTS.forEach((c, i) => { const p = (t - c + 0.24) / 0.48; if (p <= 0 || p >= 1) return; const h = st.H * 1.25, y = lerp(st.H + 60, -h - 60, Easing.easeInOutCubic(p)), r = createRng(i + 40);
+  paper(SHEETS[i], (q) => { q.moveTo(-20, y); for (let x = -20; x <= st.W + 40; x += 45) q.lineTo(x, y + r() * 34); for (let x = st.W + 40; x >= -20; x -= 45) q.lineTo(x, y + h + r() * 34); q.closePath(); }, 34); }); }
+
+const SCENES = [s1, s2, s3, s4, s5, s6, s7, s8, s9];
+st.start((t) => {
+  X = st.W / 2; Y = st.isPortrait ? 830 : 500; A = st.isPortrait ? 1 : 0.64;
+  SCENES[CUTS.filter((c) => t >= c).length](t);
+  wipe(t); captions(t);
+  ctx.save(); ctx.fillStyle = ctx.createPattern(grain, "repeat"); ctx.fillRect(0, 0, st.W, st.H); ctx.restore();
+});
+</script>
