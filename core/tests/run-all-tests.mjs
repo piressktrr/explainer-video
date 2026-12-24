@@ -18,7 +18,7 @@ import os from "node:os";
 import path from "node:path";
 import readline from "node:readline";
 import vm from "node:vm";
-import { spawn, execFileSync } from "node:child_process";
+import { spawn, spawnSync, execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { clamp, lerp, spring, createRng, noise2D, Easing } from "../runtime/motion.js";
 import { launchHeadlessBrowser } from "../render/browser.mjs";
@@ -235,6 +235,22 @@ async function testAudioPipeline() {
       assert.ok(voicePayload.some((b) => b !== 0), "macOS offline TTS fallback should synthesize audible speech via say");
     }
 
+    const tts = (args, env = {}) =>
+      spawnSync(pyBin, [path.join(REPO_ROOT, "core/audio/tts_align.py"), "--text", "Olá, mundo.", ...args], {
+        encoding: "utf-8",
+        env: { ...process.env, ...env },
+      });
+    const ptJson = path.join(tmp, "pt.json");
+    assert.equal(tts(["--offline", "--lang", "pt-BR", "--out-wav", path.join(tmp, "pt.wav"), "--out-json", ptJson]).status, 0);
+    assert.equal(JSON.parse(fs.readFileSync(ptJson, "utf-8")).voice, "pt-BR-AntonioNeural");
+    assert.notEqual(tts(["--offline", "--lang", "xx", "--out-wav", path.join(tmp, "xx.wav")]).status, 0, "Unknown languages must fail");
+    // A dead proxy stands in for an outage of the voice service.
+    const deadWav = path.join(tmp, "dead.wav");
+    const dead = tts(["--lang", "pt", "--out-wav", deadWav], { HTTPS_PROXY: "http://127.0.0.1:9", https_proxy: "http://127.0.0.1:9" });
+    assert.notEqual(dead.status, 0, "A failed neural TTS call must fail loudly");
+    assert.match(dead.stderr, /Neural TTS failed/);
+    assert.ok(!fs.existsSync(deadWav), "A failed neural TTS call must not leave a silent WAV");
+
     const mixWav = path.join(tmp, "mix.wav");
     execFileSync(
       pyBin,
@@ -272,12 +288,14 @@ async function testAllStylesReadcheck(styles) {
       await page.goto(`${srv.baseUrl}/core/runtime/stage.js`);
       const meta = await page.evaluate(async () => {
         const { ExplainerStage } = await import("/core/runtime/stage.js");
-        new ExplainerStage({ bgm: "bento_warm", narration: "Optional narration script." });
+        new ExplainerStage({ bgm: "bento_warm", narration: "Optional narration script.", lang: "pt", voice: "pt-BR-FranciscaNeural" });
         return window.EXPLAINER_META;
       });
       await page.close();
       assert.equal(meta.bgm, "bento_warm", "ExplainerStage must keep the bgm option");
       assert.equal(meta.narration, "Optional narration script.", "ExplainerStage must keep the narration option");
+      assert.equal(meta.lang, "pt", "ExplainerStage must keep the lang option");
+      assert.equal(meta.voice, "pt-BR-FranciscaNeural", "ExplainerStage must keep the voice option");
     } finally {
       await srv.close();
     }
