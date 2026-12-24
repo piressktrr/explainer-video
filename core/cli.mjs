@@ -67,6 +67,8 @@ function printHelp() {
     --fps <number>     Frame rate (default: 30)
     --duration <sec>   Override clip duration in seconds
     --voice            Synthesize neural TTS narration + .srt captions
+    --tts <engine>     Voice engine: edge (free, default) | elevenlabs (needs ELEVENLABS_API_KEY)
+    --voice-id <id>    Voice name or ElevenLabs voice ID
     --silent           Skip -14 LUFS BGM & Foley audio mastering
 `);
 }
@@ -110,7 +112,7 @@ async function runStudio(args) {
   console.log(`\n  ◆ Explainer Video Studio live at: ${srv.baseUrl}/docs/index.html\n  Press Ctrl+C to stop.\n`);
 }
 
-async function renderTargetWithOptions(targetSpec, { aspect, fps, duration, outMp4, outWebp, withVoice, silent }) {
+async function renderTargetWithOptions(targetSpec, { aspect, fps, duration, outMp4, outWebp, withVoice, tts, voiceId, silent }) {
   if (!silent && !duration) {
     const { buildCompleteFilm } = await import("./build-film.mjs");
     return buildCompleteFilm({
@@ -120,6 +122,8 @@ async function renderTargetWithOptions(targetSpec, { aspect, fps, duration, outM
       outMp4,
       outWebp,
       withVoice,
+      tts,
+      voiceId,
       skipQa: false,
     });
   }
@@ -166,6 +170,8 @@ async function main() {
   const outArg = getOpt(args, "--out", null);
   const webpArg = getOpt(args, "--webp", null);
   const withVoice = args.includes("--voice") || args.includes("--with-voice");
+  const tts = getOpt(args, "--tts");
+  const voiceId = getOpt(args, "--voice-id");
   const silent = args.includes("--silent") || args.includes("--no-audio");
 
   // Explicit `render <style-or-html>` subcommand
@@ -183,7 +189,7 @@ async function main() {
           ? outArg.replace(/\.mp4$/i, `-${suf}.mp4`)
           : outArg || path.resolve(process.cwd(), "out", `${sanitizeSlug(target)}-${suf}.mp4`);
       console.log(`  ◆ Rendering ${target} (${asp}) -> ${outMp4}`);
-      await renderTargetWithOptions(target, { aspect: asp, fps, duration, outMp4, outWebp: webpArg, withVoice, silent });
+      await renderTargetWithOptions(target, { aspect: asp, fps, duration, outMp4, outWebp: webpArg, withVoice, tts, voiceId, silent });
       console.log(`  ✓ Saved ${outMp4}`);
     }
     return;
@@ -200,7 +206,7 @@ async function main() {
           ? outArg.replace(/\.mp4$/i, `-${suf}.mp4`)
           : outArg || path.resolve(process.cwd(), "out", `${sub}-${suf}.mp4`);
       console.log(`  ◆ Rendering template ${sub} (${asp}) -> ${outMp4}`);
-      await renderTargetWithOptions(sub, { aspect: asp, fps, duration, outMp4, outWebp: webpArg, withVoice, silent });
+      await renderTargetWithOptions(sub, { aspect: asp, fps, duration, outMp4, outWebp: webpArg, withVoice, tts, voiceId, silent });
       console.log(`  ✓ Saved ${outMp4}`);
     }
     return;
@@ -243,6 +249,8 @@ async function main() {
       outMp4,
       outWebp: webpArg,
       withVoice,
+      tts,
+      voiceId,
       silent,
     });
     console.log(`  ✓ Ship-ready MP4 saved: ${outMp4}\n`);

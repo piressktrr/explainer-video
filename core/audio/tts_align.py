@@ -3,12 +3,15 @@
 explainer-video · core/audio/tts_align.py
 Free Neural TTS & Word/Sentence Timestamp Alignment:
 1. Primary: edge-tts (zero API key, neural English, Portuguese & Chinese voices + exact boundary cues -> captions.json + .srt).
-2. Explicit `--offline` mode: macOS `say`, or a silent timing track elsewhere (tests & previews only).
+2. Optional: `--engine elevenlabs` (your own ELEVENLABS_API_KEY, billed per character, same cues).
+3. Explicit `--offline` mode: macOS `say`, or a silent timing track elsewhere (tests & previews only).
 If neural TTS fails, the script exits with an error. It never swaps in a silent track by itself.
 """
 
 import argparse
 import asyncio
+import base64
+import hashlib
 import json
 import os
 import platform
@@ -16,6 +19,9 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import urllib.error
+import urllib.parse
+import urllib.request
 
 
 DEFAULT_VOICES = {
@@ -87,6 +93,70 @@ async def synthesize_edge_tts(text: str, voice: str, rate: str, out_mp3: str):
                 dur_s = chunk["duration"] / 10_000_000.0
                 sentences.append({"text": chunk["text"], "start": round(offset_s, 3), "end": round(offset_s + dur_s, 3)})
     return words, sentences
+
+
+ELEVENLABS_API = "https://api.elevenlabs.io"
+ELEVENLABS_MODEL = "eleven_multilingual_v2"
+
+
+def elevenlabs_request(path: str, body: dict = None) -> dict:
+    """One attempt only: retrying a billed call could charge twice."""
+    key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+    if not key:
+        raise ValueError("Set ELEVENLABS_API_KEY in the environment to use --engine elevenlabs.")
+    req = urllib.request.Request(
+        ELEVENLABS_API + path,
+        data=json.dumps(body).encode("utf-8") if body is not None else None,
+        headers={"xi-api-key": key, "Content-Type": "application/json"},
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=180) as res:
+            return json.load(res)
+    except urllib.error.HTTPError as err:
+        raise RuntimeError(f"HTTP {err.code}: {err.read().decode('utf-8', 'replace')[:400]}") from err
+
+
+def characters_to_words(alignment: dict) -> list:
+    words = []
+    fresh = True
+    for ch, start, end in zip(
+        alignment["characters"],
+        alignment["character_start_times_seconds"],
+        alignment["character_end_times_seconds"],
+    ):
+        if ch.isspace():
+            fresh = True
+        elif fresh:
+            words.append({"text": ch, "start": round(start, 3), "end": round(end, 3)})
+            fresh = False
+        else:
+            words[-1]["text"] += ch
+            words[-1]["end"] = round(end, 3)
+    return words
+
+
+def synthesize_elevenlabs(text: str, voice: str, model: str, out_mp3: str) -> list:
+    """Paid audio is cached, so rendering the same narration again costs nothing."""
+    digest = hashlib.sha256(json.dumps([text, voice, model]).encode("utf-8")).hexdigest()
+    cache_root = os.environ.get("XDG_CACHE_HOME") or os.path.join(os.path.expanduser("~"), ".cache")
+    cached = os.path.join(cache_root, "explainer-video", "elevenlabs", f"{digest}.json")
+    if os.path.exists(cached):
+        with open(cached, "r", encoding="utf-8") as f:
+            data = json.load(f)
+    else:
+        data = elevenlabs_request(
+            f"/v1/text-to-speech/{urllib.parse.quote(voice, safe='')}/with-timestamps?output_format=mp3_44100_128",
+            {"text": text, "model_id": model},
+        )
+        if not data.get("audio_base64") or not data.get("alignment"):
+            raise RuntimeError("ElevenLabs returned no audio or no timestamps")
+        os.makedirs(os.path.dirname(cached), exist_ok=True)
+        with open(cached + ".tmp", "w", encoding="utf-8") as f:
+            json.dump({"audio_base64": data["audio_base64"], "alignment": data["alignment"]}, f)
+        os.replace(cached + ".tmp", cached)
+    with open(out_mp3, "wb") as f:
+        f.write(base64.b64decode(data["audio_base64"]))
+    return characters_to_words(data["alignment"])
 
 
 def group_words_to_cues(words: list, max_words: int = 7) -> list:
@@ -172,11 +242,18 @@ def fallback_offline_tts(text: str, out_wav: str, lang: str) -> tuple:
     return dur, cues
 
 
-def generate_voiceover(text: str, out_wav: str, out_json: str = None, out_srt: str = None, lang: str = "en", voice: str = None, rate: str = "+0%", force_offline: bool = False) -> dict:
-    chosen_voice = resolve_voice(lang, voice)
+def generate_voiceover(text: str, out_wav: str, out_json: str = None, out_srt: str = None, lang: str = "en", voice: str = None, rate: str = "+0%", force_offline: bool = False, engine: str = "edge", model: str = ELEVENLABS_MODEL) -> dict:
+    if engine == "elevenlabs" and not force_offline:
+        chosen_voice = voice or os.environ.get("ELEVENLABS_VOICE_ID", "").strip()
+        if not chosen_voice:
+            raise ValueError("ElevenLabs needs a voice ID: pass --voice or set ELEVENLABS_VOICE_ID (see --list-voices).")
+        if rate != "+0%":
+            raise ValueError("--rate works only with the edge engine.")
+    else:
+        chosen_voice = resolve_voice(lang, voice)
     os.makedirs(os.path.dirname(os.path.abspath(out_wav)), exist_ok=True)
 
-    engine_used = "edge-tts"
+    engine_used = "elevenlabs" if engine == "elevenlabs" else "edge-tts"
     cues = []
     words = []
 
@@ -184,7 +261,10 @@ def generate_voiceover(text: str, out_wav: str, out_json: str = None, out_srt: s
         with tempfile.NamedTemporaryFile(suffix=".mp3", delete=False) as tf:
             tmp_mp3 = tf.name
         try:
-            words, sentences = asyncio.run(synthesize_edge_tts(text, chosen_voice, rate, tmp_mp3))
+            if engine == "elevenlabs":
+                words, sentences = synthesize_elevenlabs(text, chosen_voice, model, tmp_mp3), []
+            else:
+                words, sentences = asyncio.run(synthesize_edge_tts(text, chosen_voice, rate, tmp_mp3))
             if os.path.getsize(tmp_mp3) > 512:
                 subprocess.run([
                     "ffmpeg", "-y", "-i", tmp_mp3, "-ar", "48000", "-ac", "2", out_wav
@@ -192,11 +272,12 @@ def generate_voiceover(text: str, out_wav: str, out_json: str = None, out_srt: s
                 dur = probe_duration(out_wav)
                 cues = group_words_to_cues(words) if words else sentences
             else:
-                raise RuntimeError("Empty edge-tts stream")
+                raise RuntimeError("Empty audio stream")
         except Exception as err:
             raise RuntimeError(
                 f"Neural TTS failed for voice '{chosen_voice}': {type(err).__name__}: {err}. "
-                "No voiceover was created. Check the network and that edge-tts is installed."
+                "No voiceover was created. "
+                + ("Check the API key, credits and voice ID." if engine == "elevenlabs" else "Check the network and that edge-tts is installed.")
             ) from err
         finally:
             if os.path.exists(tmp_mp3):
@@ -225,13 +306,27 @@ def main():
     p.add_argument("--text", help="Narration script text")
     p.add_argument("--script-file", help="Path to text file containing narration")
     p.add_argument("--lang", default="en", help="Language preset: en, en-female, pt, pt-female, zh, zh-female")
-    p.add_argument("--voice", default=None, help="Explicit edge-tts voice name")
+    p.add_argument("--engine", choices=["edge", "elevenlabs"], default="edge", help="edge (free) or elevenlabs (paid)")
+    p.add_argument("--voice", default=None, help="Explicit edge-tts voice name or ElevenLabs voice ID")
+    p.add_argument("--model", default=ELEVENLABS_MODEL, help="ElevenLabs model ID")
+    p.add_argument("--list-voices", action="store_true", help="List the voices in your ElevenLabs account and exit")
     p.add_argument("--rate", default="+0%", help="Speech rate adjustment, e.g. +5%%")
     p.add_argument("--offline", action="store_true", help="Skip neural TTS: macOS say, or a SILENT timing track on other systems")
-    p.add_argument("--out-wav", required=True, help="Output 48kHz stereo WAV path")
+    p.add_argument("--out-wav", help="Output 48kHz stereo WAV path")
     p.add_argument("--out-json", default=None, help="Output aligned captions JSON path")
     p.add_argument("--out-srt", default=None, help="Output SRT subtitle path")
     args = p.parse_args()
+
+    if args.list_voices:
+        try:
+            for v in elevenlabs_request("/v1/voices")["voices"]:
+                labels = ", ".join(str(x) for x in (v.get("labels") or {}).values())
+                print(f"{v['voice_id']}  {v['name']}  [{labels}]")
+        except (RuntimeError, ValueError, OSError) as err:
+            sys.exit(f"[tts_align] {err}")
+        return
+    if not args.out_wav:
+        p.error("--out-wav is required")
 
     text = args.text
     if args.script_file:
@@ -250,6 +345,8 @@ def main():
             voice=args.voice,
             rate=args.rate,
             force_offline=args.offline,
+            engine=args.engine,
+            model=args.model,
         )
     except (RuntimeError, ValueError) as err:
         sys.exit(f"[tts_align] {err}")

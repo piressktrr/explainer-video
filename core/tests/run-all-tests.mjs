@@ -244,6 +244,46 @@ async function testAudioPipeline() {
     assert.equal(tts(["--offline", "--lang", "pt-BR", "--out-wav", path.join(tmp, "pt.wav"), "--out-json", ptJson]).status, 0);
     assert.equal(JSON.parse(fs.readFileSync(ptJson, "utf-8")).voice, "pt-BR-AntonioNeural");
     assert.notEqual(tts(["--offline", "--lang", "xx", "--out-wav", path.join(tmp, "xx.wav")]).status, 0, "Unknown languages must fail");
+    const noKey = tts(["--engine", "elevenlabs", "--voice", "v", "--out-wav", path.join(tmp, "el.wav")], { ELEVENLABS_API_KEY: "" });
+    assert.notEqual(noKey.status, 0);
+    assert.match(noKey.stderr, /ELEVENLABS_API_KEY/);
+    // ElevenLabs with a stubbed API: words, cache reuse, and errors without a silent WAV.
+    const elevenCheck = `
+import base64, os, subprocess, sys
+sys.path.insert(0, sys.argv[1])
+import tts_align as t
+tmp = sys.argv[2]
+mp3 = os.path.join(tmp, "tone.mp3")
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "sine=d=2", mp3], check=True)
+text = "Olá, mundo novo."
+calls = []
+def fake(path, body=None):
+    calls.append((path, body))
+    return {"audio_base64": base64.b64encode(open(mp3, "rb").read()).decode(), "alignment": {
+        "characters": list(text),
+        "character_start_times_seconds": [i / 10 for i in range(len(text))],
+        "character_end_times_seconds": [(i + 1) / 10 for i in range(len(text))]}}
+t.elevenlabs_request = fake
+for _ in range(2):
+    r = t.generate_voiceover(text, os.path.join(tmp, "el.wav"), engine="elevenlabs", voice="abc")
+assert len(calls) == 1 and calls[0][1]["text"] == text, calls
+assert [w["text"] for w in r["words"]] == ["Olá,", "mundo", "novo."], r
+assert r["words"][1]["start"] == 0.5 and r["engine"] == "elevenlabs", r
+def broken(path, body=None):
+    raise RuntimeError("HTTP 401: quota")
+t.elevenlabs_request = broken
+bad = os.path.join(tmp, "bad.wav")
+try:
+    t.generate_voiceover("Outro texto", bad, engine="elevenlabs", voice="abc")
+    raise SystemExit("must fail")
+except RuntimeError as err:
+    assert "HTTP 401" in str(err)
+assert not os.path.exists(bad)
+`;
+    execFileSync(pyBin, ["-c", elevenCheck, path.join(REPO_ROOT, "core/audio"), tmp], {
+      stdio: "pipe",
+      env: { ...process.env, XDG_CACHE_HOME: path.join(tmp, "cache") },
+    });
     // A dead proxy stands in for an outage of the voice service.
     const deadWav = path.join(tmp, "dead.wav");
     const dead = tts(["--lang", "pt", "--out-wav", deadWav], { HTTPS_PROXY: "http://127.0.0.1:9", https_proxy: "http://127.0.0.1:9" });

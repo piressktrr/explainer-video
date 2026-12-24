@@ -23,7 +23,11 @@
        --out-srt out/captions.srt \
        --allow-network
      ```
-3. **Bring Your Own Voiceover**:
+3. **ElevenLabs with your own account (`tts_align.py --engine elevenlabs`)**:
+   - Set `ELEVENLABS_API_KEY` in the environment (never in chat or in a file of this repo). List voice IDs with `python3 core/audio/tts_align.py --list-voices`.
+   - Draft with the free voice, then render the final cut: `node core/build-film.mjs <scene> --out out/film.mp4 --tts elevenlabs --voice-id <id>`. A scene can also set `tts: "elevenlabs"` and `voice` in `ExplainerStage`; `ELEVENLABS_VOICE_ID` is the default voice.
+   - Billed per character. Identical narration is reused from `~/.cache/explainer-video/elevenlabs`. Errors stop the render; it never switches to the free voice.
+4. **Bring Your Own Voiceover**:
    - Pass any recorded `.wav` or `.mp3` directly to `mix_master.py --voice <path>`.
 
 ## 2. Procedural Foley SFX (`core/audio/synth_audio.py`)
