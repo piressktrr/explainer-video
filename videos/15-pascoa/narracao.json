@@ -1,0 +1,2423 @@
+{
+  "engine": "edge-tts",
+  "voice": "pt-BR-AntonioNeural",
+  "duration": 85.8,
+  "cues": [
+    {
+      "start": 0.092,
+      "end": 2.648,
+      "text": "Coelho não bota ovo Então por que",
+      "words": [
+        {
+          "text": "Coelho",
+          "start": 0.092,
+          "end": 0.484
+        },
+        {
+          "text": "não",
+          "start": 0.495,
+          "end": 0.643
+        },
+        {
+          "text": "bota",
+          "start": 0.654,
+          "end": 0.961
+        },
+        {
+          "text": "ovo",
+          "start": 0.972,
+          "end": 1.215
+        },
+        {
+          "text": "Então",
+          "start": 1.939,
+          "end": 2.288
+        },
+        {
+          "text": "por",
+          "start": 2.299,
+          "end": 2.436
+        },
+        {
+          "text": "que",
+          "start": 2.447,
+          "end": 2.648
+        }
+      ]
+    },
+    {
+      "start": 2.744,
+      "end": 4.788,
+      "text": "na Páscoa ele aparece carregando um monte",
+      "words": [
+        {
+          "text": "na",
+          "start": 2.744,
+          "end": 2.892
+        },
+        {
+          "text": "Páscoa",
+          "start": 2.903,
+          "end": 3.294
+        },
+        {
+          "text": "ele",
+          "start": 3.453,
+          "end": 3.559
+        },
+        {
+          "text": "aparece",
+          "start": 3.57,
+          "end": 3.941
+        },
+        {
+          "text": "carregando",
+          "start": 3.951,
+          "end": 4.364
+        },
+        {
+          "text": "um",
+          "start": 4.375,
+          "end": 4.439
+        },
+        {
+          "text": "monte",
+          "start": 4.449,
+          "end": 4.788
+        }
+      ]
+    },
+    {
+      "start": 5.519,
+      "end": 8.369,
+      "text": "Vamos começar pelo ovo Na Idade Média",
+      "words": [
+        {
+          "text": "Vamos",
+          "start": 5.519,
+          "end": 5.816
+        },
+        {
+          "text": "começar",
+          "start": 5.826,
+          "end": 6.292
+        },
+        {
+          "text": "pelo",
+          "start": 6.303,
+          "end": 6.525
+        },
+        {
+          "text": "ovo",
+          "start": 6.536,
+          "end": 6.822
+        },
+        {
+          "text": "Na",
+          "start": 7.553,
+          "end": 7.712
+        },
+        {
+          "text": "Idade",
+          "start": 7.722,
+          "end": 8.019
+        },
+        {
+          "text": "Média",
+          "start": 8.03,
+          "end": 8.369
+        }
+      ]
+    },
+    {
+      "start": 8.559,
+      "end": 10.477,
+      "text": "a Igreja proibia comer ovo na Quaresma",
+      "words": [
+        {
+          "text": "a",
+          "start": 8.559,
+          "end": 8.623
+        },
+        {
+          "text": "Igreja",
+          "start": 8.633,
+          "end": 8.972
+        },
+        {
+          "text": "proibia",
+          "start": 8.983,
+          "end": 9.311
+        },
+        {
+          "text": "comer",
+          "start": 9.322,
+          "end": 9.597
+        },
+        {
+          "text": "ovo",
+          "start": 9.608,
+          "end": 9.83
+        },
+        {
+          "text": "na",
+          "start": 9.841,
+          "end": 9.947
+        },
+        {
+          "text": "Quaresma",
+          "start": 9.958,
+          "end": 10.477
+        }
+      ]
+    },
+    {
+      "start": 11.208,
+      "end": 14.015,
+      "text": "Só esqueceram de avisar as galinhas Elas",
+      "words": [
+        {
+          "text": "Só",
+          "start": 11.208,
+          "end": 11.398
+        },
+        {
+          "text": "esqueceram",
+          "start": 11.409,
+          "end": 11.907
+        },
+        {
+          "text": "de",
+          "start": 11.917,
+          "end": 11.992
+        },
+        {
+          "text": "avisar",
+          "start": 12.002,
+          "end": 12.341
+        },
+        {
+          "text": "as",
+          "start": 12.352,
+          "end": 12.447
+        },
+        {
+          "text": "galinhas",
+          "start": 12.458,
+          "end": 13.008
+        },
+        {
+          "text": "Elas",
+          "start": 13.739,
+          "end": 14.015
+        }
+      ]
+    },
+    {
+      "start": 14.025,
+      "end": 17.595,
+      "text": "continuavam botando todo dia Resultado quando a",
+      "words": [
+        {
+          "text": "continuavam",
+          "start": 14.025,
+          "end": 14.597
+        },
+        {
+          "text": "botando",
+          "start": 14.608,
+          "end": 15.064
+        },
+        {
+          "text": "todo",
+          "start": 15.233,
+          "end": 15.498
+        },
+        {
+          "text": "dia",
+          "start": 15.508,
+          "end": 15.805
+        },
+        {
+          "text": "Resultado",
+          "start": 16.536,
+          "end": 17.172
+        },
+        {
+          "text": "quando",
+          "start": 17.362,
+          "end": 17.532
+        },
+        {
+          "text": "a",
+          "start": 17.542,
+          "end": 17.595
+        }
+      ]
+    },
+    {
+      "start": 17.606,
+      "end": 20.71,
+      "text": "Páscoa chegava tinha ovo sobrando O povo",
+      "words": [
+        {
+          "text": "Páscoa",
+          "start": 17.606,
+          "end": 17.924
+        },
+        {
+          "text": "chegava",
+          "start": 17.934,
+          "end": 18.39
+        },
+        {
+          "text": "tinha",
+          "start": 18.559,
+          "end": 18.845
+        },
+        {
+          "text": "ovo",
+          "start": 18.856,
+          "end": 19.078
+        },
+        {
+          "text": "sobrando",
+          "start": 19.089,
+          "end": 19.544
+        },
+        {
+          "text": "O",
+          "start": 20.275,
+          "end": 20.392
+        },
+        {
+          "text": "povo",
+          "start": 20.403,
+          "end": 20.71
+        }
+      ]
+    },
+    {
+      "start": 20.72,
+      "end": 23.888,
+      "text": "cozinhava pintava e dava de presente E",
+      "words": [
+        {
+          "text": "cozinhava",
+          "start": 20.72,
+          "end": 21.292
+        },
+        {
+          "text": "pintava",
+          "start": 21.462,
+          "end": 21.97
+        },
+        {
+          "text": "e",
+          "start": 22.15,
+          "end": 22.214
+        },
+        {
+          "text": "dava",
+          "start": 22.225,
+          "end": 22.479
+        },
+        {
+          "text": "de",
+          "start": 22.489,
+          "end": 22.574
+        },
+        {
+          "text": "presente",
+          "start": 22.585,
+          "end": 23.051
+        },
+        {
+          "text": "E",
+          "start": 23.782,
+          "end": 23.888
+        }
+      ]
+    },
+    {
+      "start": 23.898,
+      "end": 27.055,
+      "text": "o coelho Ele nem era coelho Era",
+      "words": [
+        {
+          "text": "o",
+          "start": 23.898,
+          "end": 23.941
+        },
+        {
+          "text": "coelho",
+          "start": 23.951,
+          "end": 24.364
+        },
+        {
+          "text": "Ele",
+          "start": 25.095,
+          "end": 25.265
+        },
+        {
+          "text": "nem",
+          "start": 25.275,
+          "end": 25.498
+        },
+        {
+          "text": "era",
+          "start": 25.508,
+          "end": 25.699
+        },
+        {
+          "text": "coelho",
+          "start": 25.71,
+          "end": 26.133
+        },
+        {
+          "text": "Era",
+          "start": 26.864,
+          "end": 27.055
+        }
+      ]
+    },
+    {
+      "start": 27.066,
+      "end": 30.805,
+      "text": "uma lebre e era alemã Em 1682 um",
+      "words": [
+        {
+          "text": "uma",
+          "start": 27.066,
+          "end": 27.193
+        },
+        {
+          "text": "lebre",
+          "start": 27.203,
+          "end": 27.564
+        },
+        {
+          "text": "e",
+          "start": 27.733,
+          "end": 27.828
+        },
+        {
+          "text": "era",
+          "start": 27.839,
+          "end": 27.977
+        },
+        {
+          "text": "alemã",
+          "start": 27.987,
+          "end": 28.326
+        },
+        {
+          "text": "Em 1682",
+          "start": 29.057,
+          "end": 30.434
+        },
+        {
+          "text": "um",
+          "start": 30.699,
+          "end": 30.805
+        }
+      ]
+    },
+    {
+      "start": 30.816,
+      "end": 32.521,
+      "text": "médico alemão escreveu sobre a lebre da",
+      "words": [
+        {
+          "text": "médico",
+          "start": 30.816,
+          "end": 31.144
+        },
+        {
+          "text": "alemão",
+          "start": 31.155,
+          "end": 31.451
+        },
+        {
+          "text": "escreveu",
+          "start": 31.462,
+          "end": 31.886
+        },
+        {
+          "text": "sobre",
+          "start": 31.896,
+          "end": 32.119
+        },
+        {
+          "text": "a",
+          "start": 32.129,
+          "end": 32.15
+        },
+        {
+          "text": "lebre",
+          "start": 32.161,
+          "end": 32.405
+        },
+        {
+          "text": "da",
+          "start": 32.415,
+          "end": 32.521
+        }
+      ]
+    },
+    {
+      "start": 32.532,
+      "end": 34.778,
+      "text": "Páscoa que escondia ovos no jardim para",
+      "words": [
+        {
+          "text": "Páscoa",
+          "start": 32.532,
+          "end": 32.903
+        },
+        {
+          "text": "que",
+          "start": 33.083,
+          "end": 33.178
+        },
+        {
+          "text": "escondia",
+          "start": 33.189,
+          "end": 33.612
+        },
+        {
+          "text": "ovos",
+          "start": 33.623,
+          "end": 33.941
+        },
+        {
+          "text": "no",
+          "start": 33.951,
+          "end": 34.015
+        },
+        {
+          "text": "jardim",
+          "start": 34.025,
+          "end": 34.428
+        },
+        {
+          "text": "para",
+          "start": 34.629,
+          "end": 34.778
+        }
+      ]
+    },
+    {
+      "start": 34.788,
+      "end": 37.447,
+      "text": "as crianças procurarem É um dos registros",
+      "words": [
+        {
+          "text": "as",
+          "start": 34.788,
+          "end": 34.862
+        },
+        {
+          "text": "crianças",
+          "start": 34.873,
+          "end": 35.307
+        },
+        {
+          "text": "procurarem",
+          "start": 35.318,
+          "end": 35.847
+        },
+        {
+          "text": "É",
+          "start": 36.578,
+          "end": 36.706
+        },
+        {
+          "text": "um",
+          "start": 36.716,
+          "end": 36.822
+        },
+        {
+          "text": "dos",
+          "start": 36.833,
+          "end": 36.97
+        },
+        {
+          "text": "registros",
+          "start": 36.981,
+          "end": 37.447
+        }
+      ]
+    },
+    {
+      "start": 37.458,
+      "end": 40.169,
+      "text": "mais antigos que existem Por que logo",
+      "words": [
+        {
+          "text": "mais",
+          "start": 37.458,
+          "end": 37.659
+        },
+        {
+          "text": "antigos",
+          "start": 37.669,
+          "end": 38.178
+        },
+        {
+          "text": "que",
+          "start": 38.189,
+          "end": 38.273
+        },
+        {
+          "text": "existem",
+          "start": 38.284,
+          "end": 38.771
+        },
+        {
+          "text": "Por",
+          "start": 39.502,
+          "end": 39.672
+        },
+        {
+          "text": "que",
+          "start": 39.682,
+          "end": 39.841
+        },
+        {
+          "text": "logo",
+          "start": 39.852,
+          "end": 40.169
+        }
+      ]
+    },
+    {
+      "start": 40.18,
+      "end": 43.633,
+      "text": "uma lebre Ninguém sabe ao certo Muita",
+      "words": [
+        {
+          "text": "uma",
+          "start": 40.18,
+          "end": 40.307
+        },
+        {
+          "text": "lebre",
+          "start": 40.318,
+          "end": 40.657
+        },
+        {
+          "text": "Ninguém",
+          "start": 41.388,
+          "end": 41.801
+        },
+        {
+          "text": "sabe",
+          "start": 41.811,
+          "end": 42.087
+        },
+        {
+          "text": "ao",
+          "start": 42.097,
+          "end": 42.172
+        },
+        {
+          "text": "certo",
+          "start": 42.182,
+          "end": 42.574
+        },
+        {
+          "text": "Muita",
+          "start": 43.305,
+          "end": 43.633
+        }
+      ]
+    },
+    {
+      "start": 43.644,
+      "end": 45.646,
+      "text": "gente fala de uma deusa antiga chamada",
+      "words": [
+        {
+          "text": "gente",
+          "start": 43.644,
+          "end": 43.93
+        },
+        {
+          "text": "fala",
+          "start": 43.941,
+          "end": 44.174
+        },
+        {
+          "text": "de",
+          "start": 44.184,
+          "end": 44.258
+        },
+        {
+          "text": "uma",
+          "start": 44.269,
+          "end": 44.407
+        },
+        {
+          "text": "deusa",
+          "start": 44.417,
+          "end": 44.661
+        },
+        {
+          "text": "antiga",
+          "start": 44.672,
+          "end": 45.032
+        },
+        {
+          "text": "chamada",
+          "start": 45.244,
+          "end": 45.646
+        }
+      ]
+    },
+    {
+      "start": 45.657,
+      "end": 48.146,
+      "text": "Eostre que teria uma lebre Só que",
+      "words": [
+        {
+          "text": "Eostre",
+          "start": 45.657,
+          "end": 46.07
+        },
+        {
+          "text": "que",
+          "start": 46.197,
+          "end": 46.303
+        },
+        {
+          "text": "teria",
+          "start": 46.314,
+          "end": 46.536
+        },
+        {
+          "text": "uma",
+          "start": 46.547,
+          "end": 46.684
+        },
+        {
+          "text": "lebre",
+          "start": 46.695,
+          "end": 47.044
+        },
+        {
+          "text": "Só",
+          "start": 47.775,
+          "end": 48.03
+        },
+        {
+          "text": "que",
+          "start": 48.04,
+          "end": 48.146
+        }
+      ]
+    },
+    {
+      "start": 48.157,
+      "end": 51.208,
+      "text": "nunca acharam prova dessa lebre Depois os",
+      "words": [
+        {
+          "text": "nunca",
+          "start": 48.157,
+          "end": 48.475
+        },
+        {
+          "text": "acharam",
+          "start": 48.485,
+          "end": 48.792
+        },
+        {
+          "text": "prova",
+          "start": 48.803,
+          "end": 49.078
+        },
+        {
+          "text": "dessa",
+          "start": 49.089,
+          "end": 49.311
+        },
+        {
+          "text": "lebre",
+          "start": 49.322,
+          "end": 49.672
+        },
+        {
+          "text": "Depois",
+          "start": 50.403,
+          "end": 50.911
+        },
+        {
+          "text": "os",
+          "start": 51.155,
+          "end": 51.208
+        }
+      ]
+    },
+    {
+      "start": 51.218,
+      "end": 52.966,
+      "text": "imigrantes levaram a lebre para a América",
+      "words": [
+        {
+          "text": "imigrantes",
+          "start": 51.218,
+          "end": 51.748
+        },
+        {
+          "text": "levaram",
+          "start": 51.758,
+          "end": 52.119
+        },
+        {
+          "text": "a",
+          "start": 52.129,
+          "end": 52.15
+        },
+        {
+          "text": "lebre",
+          "start": 52.161,
+          "end": 52.405
+        },
+        {
+          "text": "para",
+          "start": 52.415,
+          "end": 52.553
+        },
+        {
+          "text": "a",
+          "start": 52.564,
+          "end": 52.574
+        },
+        {
+          "text": "América",
+          "start": 52.585,
+          "end": 52.966
+        }
+      ]
+    },
+    {
+      "start": 53.231,
+      "end": 55.625,
+      "text": "e ela virou coelho E o chocolate",
+      "words": [
+        {
+          "text": "e",
+          "start": 53.231,
+          "end": 53.284
+        },
+        {
+          "text": "ela",
+          "start": 53.294,
+          "end": 53.475
+        },
+        {
+          "text": "virou",
+          "start": 53.485,
+          "end": 53.718
+        },
+        {
+          "text": "coelho",
+          "start": 53.729,
+          "end": 54.1
+        },
+        {
+          "text": "E",
+          "start": 54.831,
+          "end": 54.947
+        },
+        {
+          "text": "o",
+          "start": 54.958,
+          "end": 55.0
+        },
+        {
+          "text": "chocolate",
+          "start": 55.011,
+          "end": 55.625
+        }
+      ]
+    },
+    {
+      "start": 56.356,
+      "end": 60.561,
+      "text": "Só chegou no século dezenove Em 1873 uma",
+      "words": [
+        {
+          "text": "Só",
+          "start": 56.356,
+          "end": 56.578
+        },
+        {
+          "text": "chegou",
+          "start": 56.589,
+          "end": 56.928
+        },
+        {
+          "text": "no",
+          "start": 56.939,
+          "end": 57.023
+        },
+        {
+          "text": "século",
+          "start": 57.034,
+          "end": 57.405
+        },
+        {
+          "text": "dezenove",
+          "start": 57.415,
+          "end": 57.945
+        },
+        {
+          "text": "Em 1873",
+          "start": 58.676,
+          "end": 60.095
+        },
+        {
+          "text": "uma",
+          "start": 60.381,
+          "end": 60.561
+        }
+      ]
+    },
+    {
+      "start": 60.572,
+      "end": 62.532,
+      "text": "fábrica inglesa fez um ovo de chocolate",
+      "words": [
+        {
+          "text": "fábrica",
+          "start": 60.572,
+          "end": 60.911
+        },
+        {
+          "text": "inglesa",
+          "start": 60.922,
+          "end": 61.303
+        },
+        {
+          "text": "fez",
+          "start": 61.314,
+          "end": 61.472
+        },
+        {
+          "text": "um",
+          "start": 61.483,
+          "end": 61.653
+        },
+        {
+          "text": "ovo",
+          "start": 61.663,
+          "end": 61.896
+        },
+        {
+          "text": "de",
+          "start": 61.907,
+          "end": 61.97
+        },
+        {
+          "text": "chocolate",
+          "start": 61.981,
+          "end": 62.532
+        }
+      ]
+    },
+    {
+      "start": 62.542,
+      "end": 64.979,
+      "text": "oco Aí acabou para o ovo de",
+      "words": [
+        {
+          "text": "oco",
+          "start": 62.542,
+          "end": 62.786
+        },
+        {
+          "text": "Aí",
+          "start": 63.517,
+          "end": 63.845
+        },
+        {
+          "text": "acabou",
+          "start": 64.078,
+          "end": 64.439
+        },
+        {
+          "text": "para",
+          "start": 64.449,
+          "end": 64.597
+        },
+        {
+          "text": "o",
+          "start": 64.608,
+          "end": 64.661
+        },
+        {
+          "text": "ovo",
+          "start": 64.672,
+          "end": 64.905
+        },
+        {
+          "text": "de",
+          "start": 64.915,
+          "end": 64.979
+        }
+      ]
+    },
+    {
+      "start": 64.989,
+      "end": 67.521,
+      "text": "galinha Mas a ideia continua a mesma",
+      "words": [
+        {
+          "text": "galinha",
+          "start": 64.989,
+          "end": 65.403
+        },
+        {
+          "text": "Mas",
+          "start": 66.133,
+          "end": 66.303
+        },
+        {
+          "text": "a",
+          "start": 66.314,
+          "end": 66.43
+        },
+        {
+          "text": "ideia",
+          "start": 66.441,
+          "end": 66.737
+        },
+        {
+          "text": "continua",
+          "start": 66.748,
+          "end": 67.129
+        },
+        {
+          "text": "a",
+          "start": 67.14,
+          "end": 67.161
+        },
+        {
+          "text": "mesma",
+          "start": 67.172,
+          "end": 67.521
+        }
+      ]
+    },
+    {
+      "start": 67.765,
+      "end": 69.492,
+      "text": "um ovo parece uma pedra até que",
+      "words": [
+        {
+          "text": "um",
+          "start": 67.765,
+          "end": 67.913
+        },
+        {
+          "text": "ovo",
+          "start": 67.924,
+          "end": 68.157
+        },
+        {
+          "text": "parece",
+          "start": 68.167,
+          "end": 68.496
+        },
+        {
+          "text": "uma",
+          "start": 68.506,
+          "end": 68.655
+        },
+        {
+          "text": "pedra",
+          "start": 68.665,
+          "end": 69.025
+        },
+        {
+          "text": "até",
+          "start": 69.163,
+          "end": 69.407
+        },
+        {
+          "text": "que",
+          "start": 69.417,
+          "end": 69.492
+        }
+      ]
+    },
+    {
+      "start": 69.502,
+      "end": 71.748,
+      "text": "a vida sai de dentro Por isso",
+      "words": [
+        {
+          "text": "a",
+          "start": 69.502,
+          "end": 69.576
+        },
+        {
+          "text": "vida",
+          "start": 69.587,
+          "end": 69.82
+        },
+        {
+          "text": "sai",
+          "start": 69.831,
+          "end": 70.074
+        },
+        {
+          "text": "de",
+          "start": 70.085,
+          "end": 70.201
+        },
+        {
+          "text": "dentro",
+          "start": 70.212,
+          "end": 70.561
+        },
+        {
+          "text": "Por",
+          "start": 71.292,
+          "end": 71.441
+        },
+        {
+          "text": "isso",
+          "start": 71.451,
+          "end": 71.748
+        }
+      ]
+    },
+    {
+      "start": 71.939,
+      "end": 74.725,
+      "text": "ele virou símbolo de recomeço E recomeço",
+      "words": [
+        {
+          "text": "ele",
+          "start": 71.939,
+          "end": 72.055
+        },
+        {
+          "text": "virou",
+          "start": 72.066,
+          "end": 72.288
+        },
+        {
+          "text": "símbolo",
+          "start": 72.299,
+          "end": 72.722
+        },
+        {
+          "text": "de",
+          "start": 72.733,
+          "end": 72.807
+        },
+        {
+          "text": "recomeço",
+          "start": 72.818,
+          "end": 73.358
+        },
+        {
+          "text": "E",
+          "start": 74.089,
+          "end": 74.152
+        },
+        {
+          "text": "recomeço",
+          "start": 74.163,
+          "end": 74.725
+        }
+      ]
+    },
+    {
+      "start": 74.831,
+      "end": 77.129,
+      "text": "a gente divide metade para mim metade",
+      "words": [
+        {
+          "text": "a",
+          "start": 74.831,
+          "end": 74.894
+        },
+        {
+          "text": "gente",
+          "start": 74.905,
+          "end": 75.148
+        },
+        {
+          "text": "divide",
+          "start": 75.159,
+          "end": 75.519
+        },
+        {
+          "text": "metade",
+          "start": 75.742,
+          "end": 76.165
+        },
+        {
+          "text": "para",
+          "start": 76.176,
+          "end": 76.324
+        },
+        {
+          "text": "mim",
+          "start": 76.335,
+          "end": 76.494
+        },
+        {
+          "text": "metade",
+          "start": 76.695,
+          "end": 77.129
+        }
+      ]
+    },
+    {
+      "start": 77.14,
+      "end": 79.915,
+      "text": "para você Conta aqui qual tradição você",
+      "words": [
+        {
+          "text": "para",
+          "start": 77.14,
+          "end": 77.288
+        },
+        {
+          "text": "você",
+          "start": 77.299,
+          "end": 77.648
+        },
+        {
+          "text": "Conta",
+          "start": 78.379,
+          "end": 78.644
+        },
+        {
+          "text": "aqui",
+          "start": 78.655,
+          "end": 78.909
+        },
+        {
+          "text": "qual",
+          "start": 79.078,
+          "end": 79.248
+        },
+        {
+          "text": "tradição",
+          "start": 79.258,
+          "end": 79.672
+        },
+        {
+          "text": "você",
+          "start": 79.682,
+          "end": 79.915
+        }
+      ]
+    },
+    {
+      "start": 79.926,
+      "end": 81.864,
+      "text": "sempre fez e nunca soube por quê",
+      "words": [
+        {
+          "text": "sempre",
+          "start": 79.926,
+          "end": 80.244
+        },
+        {
+          "text": "fez",
+          "start": 80.254,
+          "end": 80.614
+        },
+        {
+          "text": "e",
+          "start": 80.805,
+          "end": 80.869
+        },
+        {
+          "text": "nunca",
+          "start": 80.879,
+          "end": 81.197
+        },
+        {
+          "text": "soube",
+          "start": 81.208,
+          "end": 81.504
+        },
+        {
+          "text": "por",
+          "start": 81.515,
+          "end": 81.653
+        },
+        {
+          "text": "quê",
+          "start": 81.663,
+          "end": 81.864
+        }
+      ]
+    },
+    {
+      "start": 82.595,
+      "end": 84.672,
+      "text": "Segue porque a próxima história pode ser",
+      "words": [
+        {
+          "text": "Segue",
+          "start": 82.595,
+          "end": 83.051
+        },
+        {
+          "text": "porque",
+          "start": 83.273,
+          "end": 83.496
+        },
+        {
+          "text": "a",
+          "start": 83.506,
+          "end": 83.58
+        },
+        {
+          "text": "próxima",
+          "start": 83.591,
+          "end": 83.919
+        },
+        {
+          "text": "história",
+          "start": 83.93,
+          "end": 84.29
+        },
+        {
+          "text": "pode",
+          "start": 84.301,
+          "end": 84.523
+        },
+        {
+          "text": "ser",
+          "start": 84.534,
+          "end": 84.672
+        }
+      ]
+    },
+    {
+      "start": 84.682,
+      "end": 85.132,
+      "text": "a sua",
+      "words": [
+        {
+          "text": "a",
+          "start": 84.682,
+          "end": 84.735
+        },
+        {
+          "text": "sua",
+          "start": 84.746,
+          "end": 85.074
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Coelho",
+      "start": 0.092,
+      "end": 0.484
+    },
+    {
+      "text": "não",
+      "start": 0.495,
+      "end": 0.643
+    },
+    {
+      "text": "bota",
+      "start": 0.654,
+      "end": 0.961
+    },
+    {
+      "text": "ovo",
+      "start": 0.972,
+      "end": 1.215
+    },
+    {
+      "text": "Então",
+      "start": 1.939,
+      "end": 2.288
+    },
+    {
+      "text": "por",
+      "start": 2.299,
+      "end": 2.436
+    },
+    {
+      "text": "que",
+      "start": 2.447,
+      "end": 2.648
+    },
+    {
+      "text": "na",
+      "start": 2.744,
+      "end": 2.892
+    },
+    {
+      "text": "Páscoa",
+      "start": 2.903,
+      "end": 3.294
+    },
+    {
+      "text": "ele",
+      "start": 3.453,
+      "end": 3.559
+    },
+    {
+      "text": "aparece",
+      "start": 3.57,
+      "end": 3.941
+    },
+    {
+      "text": "carregando",
+      "start": 3.951,
+      "end": 4.364
+    },
+    {
+      "text": "um",
+      "start": 4.375,
+      "end": 4.439
+    },
+    {
+      "text": "monte",
+      "start": 4.449,
+      "end": 4.788
+    },
+    {
+      "text": "Vamos",
+      "start": 5.519,
+      "end": 5.816
+    },
+    {
+      "text": "começar",
+      "start": 5.826,
+      "end": 6.292
+    },
+    {
+      "text": "pelo",
+      "start": 6.303,
+      "end": 6.525
+    },
+    {
+      "text": "ovo",
+      "start": 6.536,
+      "end": 6.822
+    },
+    {
+      "text": "Na",
+      "start": 7.553,
+      "end": 7.712
+    },
+    {
+      "text": "Idade",
+      "start": 7.722,
+      "end": 8.019
+    },
+    {
+      "text": "Média",
+      "start": 8.03,
+      "end": 8.369
+    },
+    {
+      "text": "a",
+      "start": 8.559,
+      "end": 8.623
+    },
+    {
+      "text": "Igreja",
+      "start": 8.633,
+      "end": 8.972
+    },
+    {
+      "text": "proibia",
+      "start": 8.983,
+      "end": 9.311
+    },
+    {
+      "text": "comer",
+      "start": 9.322,
+      "end": 9.597
+    },
+    {
+      "text": "ovo",
+      "start": 9.608,
+      "end": 9.83
+    },
+    {
+      "text": "na",
+      "start": 9.841,
+      "end": 9.947
+    },
+    {
+      "text": "Quaresma",
+      "start": 9.958,
+      "end": 10.477
+    },
+    {
+      "text": "Só",
+      "start": 11.208,
+      "end": 11.398
+    },
+    {
+      "text": "esqueceram",
+      "start": 11.409,
+      "end": 11.907
+    },
+    {
+      "text": "de",
+      "start": 11.917,
+      "end": 11.992
+    },
+    {
+      "text": "avisar",
+      "start": 12.002,
+      "end": 12.341
+    },
+    {
+      "text": "as",
+      "start": 12.352,
+      "end": 12.447
+    },
+    {
+      "text": "galinhas",
+      "start": 12.458,
+      "end": 13.008
+    },
+    {
+      "text": "Elas",
+      "start": 13.739,
+      "end": 14.015
+    },
+    {
+      "text": "continuavam",
+      "start": 14.025,
+      "end": 14.597
+    },
+    {
+      "text": "botando",
+      "start": 14.608,
+      "end": 15.064
+    },
+    {
+      "text": "todo",
+      "start": 15.233,
+      "end": 15.498
+    },
+    {
+      "text": "dia",
+      "start": 15.508,
+      "end": 15.805
+    },
+    {
+      "text": "Resultado",
+      "start": 16.536,
+      "end": 17.172
+    },
+    {
+      "text": "quando",
+      "start": 17.362,
+      "end": 17.532
+    },
+    {
+      "text": "a",
+      "start": 17.542,
+      "end": 17.595
+    },
+    {
+      "text": "Páscoa",
+      "start": 17.606,
+      "end": 17.924
+    },
+    {
+      "text": "chegava",
+      "start": 17.934,
+      "end": 18.39
+    },
+    {
+      "text": "tinha",
+      "start": 18.559,
+      "end": 18.845
+    },
+    {
+      "text": "ovo",
+      "start": 18.856,
+      "end": 19.078
+    },
+    {
+      "text": "sobrando",
+      "start": 19.089,
+      "end": 19.544
+    },
+    {
+      "text": "O",
+      "start": 20.275,
+      "end": 20.392
+    },
+    {
+      "text": "povo",
+      "start": 20.403,
+      "end": 20.71
+    },
+    {
+      "text": "cozinhava",
+      "start": 20.72,
+      "end": 21.292
+    },
+    {
+      "text": "pintava",
+      "start": 21.462,
+      "end": 21.97
+    },
+    {
+      "text": "e",
+      "start": 22.15,
+      "end": 22.214
+    },
+    {
+      "text": "dava",
+      "start": 22.225,
+      "end": 22.479
+    },
+    {
+      "text": "de",
+      "start": 22.489,
+      "end": 22.574
+    },
+    {
+      "text": "presente",
+      "start": 22.585,
+      "end": 23.051
+    },
+    {
+      "text": "E",
+      "start": 23.782,
+      "end": 23.888
+    },
+    {
+      "text": "o",
+      "start": 23.898,
+      "end": 23.941
+    },
+    {
+      "text": "coelho",
+      "start": 23.951,
+      "end": 24.364
+    },
+    {
+      "text": "Ele",
+      "start": 25.095,
+      "end": 25.265
+    },
+    {
+      "text": "nem",
+      "start": 25.275,
+      "end": 25.498
+    },
+    {
+      "text": "era",
+      "start": 25.508,
+      "end": 25.699
+    },
+    {
+      "text": "coelho",
+      "start": 25.71,
+      "end": 26.133
+    },
+    {
+      "text": "Era",
+      "start": 26.864,
+      "end": 27.055
+    },
+    {
+      "text": "uma",
+      "start": 27.066,
+      "end": 27.193
+    },
+    {
+      "text": "lebre",
+      "start": 27.203,
+      "end": 27.564
+    },
+    {
+      "text": "e",
+      "start": 27.733,
+      "end": 27.828
+    },
+    {
+      "text": "era",
+      "start": 27.839,
+      "end": 27.977
+    },
+    {
+      "text": "alemã",
+      "start": 27.987,
+      "end": 28.326
+    },
+    {
+      "text": "Em 1682",
+      "start": 29.057,
+      "end": 30.434
+    },
+    {
+      "text": "um",
+      "start": 30.699,
+      "end": 30.805
+    },
+    {
+      "text": "médico",
+      "start": 30.816,
+      "end": 31.144
+    },
+    {
+      "text": "alemão",
+      "start": 31.155,
+      "end": 31.451
+    },
+    {
+      "text": "escreveu",
+      "start": 31.462,
+      "end": 31.886
+    },
+    {
+      "text": "sobre",
+      "start": 31.896,
+      "end": 32.119
+    },
+    {
+      "text": "a",
+      "start": 32.129,
+      "end": 32.15
+    },
+    {
+      "text": "lebre",
+      "start": 32.161,
+      "end": 32.405
+    },
+    {
+      "text": "da",
+      "start": 32.415,
+      "end": 32.521
+    },
+    {
+      "text": "Páscoa",
+      "start": 32.532,
+      "end": 32.903
+    },
+    {
+      "text": "que",
+      "start": 33.083,
+      "end": 33.178
+    },
+    {
+      "text": "escondia",
+      "start": 33.189,
+      "end": 33.612
+    },
+    {
+      "text": "ovos",
+      "start": 33.623,
+      "end": 33.941
+    },
+    {
+      "text": "no",
+      "start": 33.951,
+      "end": 34.015
+    },
+    {
+      "text": "jardim",
+      "start": 34.025,
+      "end": 34.428
+    },
+    {
+      "text": "para",
+      "start": 34.629,
+      "end": 34.778
+    },
+    {
+      "text": "as",
+      "start": 34.788,
+      "end": 34.862
+    },
+    {
+      "text": "crianças",
+      "start": 34.873,
+      "end": 35.307
+    },
+    {
+      "text": "procurarem",
+      "start": 35.318,
+      "end": 35.847
+    },
+    {
+      "text": "É",
+      "start": 36.578,
+      "end": 36.706
+    },
+    {
+      "text": "um",
+      "start": 36.716,
+      "end": 36.822
+    },
+    {
+      "text": "dos",
+      "start": 36.833,
+      "end": 36.97
+    },
+    {
+      "text": "registros",
+      "start": 36.981,
+      "end": 37.447
+    },
+    {
+      "text": "mais",
+      "start": 37.458,
+      "end": 37.659
+    },
+    {
+      "text": "antigos",
+      "start": 37.669,
+      "end": 38.178
+    },
+    {
+      "text": "que",
+      "start": 38.189,
+      "end": 38.273
+    },
+    {
+      "text": "existem",
+      "start": 38.284,
+      "end": 38.771
+    },
+    {
+      "text": "Por",
+      "start": 39.502,
+      "end": 39.672
+    },
+    {
+      "text": "que",
+      "start": 39.682,
+      "end": 39.841
+    },
+    {
+      "text": "logo",
+      "start": 39.852,
+      "end": 40.169
+    },
+    {
+      "text": "uma",
+      "start": 40.18,
+      "end": 40.307
+    },
+    {
+      "text": "lebre",
+      "start": 40.318,
+      "end": 40.657
+    },
+    {
+      "text": "Ninguém",
+      "start": 41.388,
+      "end": 41.801
+    },
+    {
+      "text": "sabe",
+      "start": 41.811,
+      "end": 42.087
+    },
+    {
+      "text": "ao",
+      "start": 42.097,
+      "end": 42.172
+    },
+    {
+      "text": "certo",
+      "start": 42.182,
+      "end": 42.574
+    },
+    {
+      "text": "Muita",
+      "start": 43.305,
+      "end": 43.633
+    },
+    {
+      "text": "gente",
+      "start": 43.644,
+      "end": 43.93
+    },
+    {
+      "text": "fala",
+      "start": 43.941,
+      "end": 44.174
+    },
+    {
+      "text": "de",
+      "start": 44.184,
+      "end": 44.258
+    },
+    {
+      "text": "uma",
+      "start": 44.269,
+      "end": 44.407
+    },
+    {
+      "text": "deusa",
+      "start": 44.417,
+      "end": 44.661
+    },
+    {
+      "text": "antiga",
+      "start": 44.672,
+      "end": 45.032
+    },
+    {
+      "text": "chamada",
+      "start": 45.244,
+      "end": 45.646
+    },
+    {
+      "text": "Eostre",
+      "start": 45.657,
+      "end": 46.07
+    },
+    {
+      "text": "que",
+      "start": 46.197,
+      "end": 46.303
+    },
+    {
+      "text": "teria",
+      "start": 46.314,
+      "end": 46.536
+    },
+    {
+      "text": "uma",
+      "start": 46.547,
+      "end": 46.684
+    },
+    {
+      "text": "lebre",
+      "start": 46.695,
+      "end": 47.044
+    },
+    {
+      "text": "Só",
+      "start": 47.775,
+      "end": 48.03
+    },
+    {
+      "text": "que",
+      "start": 48.04,
+      "end": 48.146
+    },
+    {
+      "text": "nunca",
+      "start": 48.157,
+      "end": 48.475
+    },
+    {
+      "text": "acharam",
+      "start": 48.485,
+      "end": 48.792
+    },
+    {
+      "text": "prova",
+      "start": 48.803,
+      "end": 49.078
+    },
+    {
+      "text": "dessa",
+      "start": 49.089,
+      "end": 49.311
+    },
+    {
+      "text": "lebre",
+      "start": 49.322,
+      "end": 49.672
+    },
+    {
+      "text": "Depois",
+      "start": 50.403,
+      "end": 50.911
+    },
+    {
+      "text": "os",
+      "start": 51.155,
+      "end": 51.208
+    },
+    {
+      "text": "imigrantes",
+      "start": 51.218,
+      "end": 51.748
+    },
+    {
+      "text": "levaram",
+      "start": 51.758,
+      "end": 52.119
+    },
+    {
+      "text": "a",
+      "start": 52.129,
+      "end": 52.15
+    },
+    {
+      "text": "lebre",
+      "start": 52.161,
+      "end": 52.405
+    },
+    {
+      "text": "para",
+      "start": 52.415,
+      "end": 52.553
+    },
+    {
+      "text": "a",
+      "start": 52.564,
+      "end": 52.574
+    },
+    {
+      "text": "América",
+      "start": 52.585,
+      "end": 52.966
+    },
+    {
+      "text": "e",
+      "start": 53.231,
+      "end": 53.284
+    },
+    {
+      "text": "ela",
+      "start": 53.294,
+      "end": 53.475
+    },
+    {
+      "text": "virou",
+      "start": 53.485,
+      "end": 53.718
+    },
+    {
+      "text": "coelho",
+      "start": 53.729,
+      "end": 54.1
+    },
+    {
+      "text": "E",
+      "start": 54.831,
+      "end": 54.947
+    },
+    {
+      "text": "o",
+      "start": 54.958,
+      "end": 55.0
+    },
+    {
+      "text": "chocolate",
+      "start": 55.011,
+      "end": 55.625
+    },
+    {
+      "text": "Só",
+      "start": 56.356,
+      "end": 56.578
+    },
+    {
+      "text": "chegou",
+      "start": 56.589,
+      "end": 56.928
+    },
+    {
+      "text": "no",
+      "start": 56.939,
+      "end": 57.023
+    },
+    {
+      "text": "século",
+      "start": 57.034,
+      "end": 57.405
+    },
+    {
+      "text": "dezenove",
+      "start": 57.415,
+      "end": 57.945
+    },
+    {
+      "text": "Em 1873",
+      "start": 58.676,
+      "end": 60.095
+    },
+    {
+      "text": "uma",
+      "start": 60.381,
+      "end": 60.561
+    },
+    {
+      "text": "fábrica",
+      "start": 60.572,
+      "end": 60.911
+    },
+    {
+      "text": "inglesa",
+      "start": 60.922,
+      "end": 61.303
+    },
+    {
+      "text": "fez",
+      "start": 61.314,
+      "end": 61.472
+    },
+    {
+      "text": "um",
+      "start": 61.483,
+      "end": 61.653
+    },
+    {
+      "text": "ovo",
+      "start": 61.663,
+      "end": 61.896
+    },
+    {
+      "text": "de",
+      "start": 61.907,
+      "end": 61.97
+    },
+    {
+      "text": "chocolate",
+      "start": 61.981,
+      "end": 62.532
+    },
+    {
+      "text": "oco",
+      "start": 62.542,
+      "end": 62.786
+    },
+    {
+      "text": "Aí",
+      "start": 63.517,
+      "end": 63.845
+    },
+    {
+      "text": "acabou",
+      "start": 64.078,
+      "end": 64.439
+    },
+    {
+      "text": "para",
+      "start": 64.449,
+      "end": 64.597
+    },
+    {
+      "text": "o",
+      "start": 64.608,
+      "end": 64.661
+    },
+    {
+      "text": "ovo",
+      "start": 64.672,
+      "end": 64.905
+    },
+    {
+      "text": "de",
+      "start": 64.915,
+      "end": 64.979
+    },
+    {
+      "text": "galinha",
+      "start": 64.989,
+      "end": 65.403
+    },
+    {
+      "text": "Mas",
+      "start": 66.133,
+      "end": 66.303
+    },
+    {
+      "text": "a",
+      "start": 66.314,
+      "end": 66.43
+    },
+    {
+      "text": "ideia",
+      "start": 66.441,
+      "end": 66.737
+    },
+    {
+      "text": "continua",
+      "start": 66.748,
+      "end": 67.129
+    },
+    {
+      "text": "a",
+      "start": 67.14,
+      "end": 67.161
+    },
+    {
+      "text": "mesma",
+      "start": 67.172,
+      "end": 67.521
+    },
+    {
+      "text": "um",
+      "start": 67.765,
+      "end": 67.913
+    },
+    {
+      "text": "ovo",
+      "start": 67.924,
+      "end": 68.157
+    },
+    {
+      "text": "parece",
+      "start": 68.167,
+      "end": 68.496
+    },
+    {
+      "text": "uma",
+      "start": 68.506,
+      "end": 68.655
+    },
+    {
+      "text": "pedra",
+      "start": 68.665,
+      "end": 69.025
+    },
+    {
+      "text": "até",
+      "start": 69.163,
+      "end": 69.407
+    },
+    {
+      "text": "que",
+      "start": 69.417,
+      "end": 69.492
+    },
+    {
+      "text": "a",
+      "start": 69.502,
+      "end": 69.576
+    },
+    {
+      "text": "vida",
+      "start": 69.587,
+      "end": 69.82
+    },
+    {
+      "text": "sai",
+      "start": 69.831,
+      "end": 70.074
+    },
+    {
+      "text": "de",
+      "start": 70.085,
+      "end": 70.201
+    },
+    {
+      "text": "dentro",
+      "start": 70.212,
+      "end": 70.561
+    },
+    {
+      "text": "Por",
+      "start": 71.292,
+      "end": 71.441
+    },
+    {
+      "text": "isso",
+      "start": 71.451,
+      "end": 71.748
+    },
+    {
+      "text": "ele",
+      "start": 71.939,
+      "end": 72.055
+    },
+    {
+      "text": "virou",
+      "start": 72.066,
+      "end": 72.288
+    },
+    {
+      "text": "símbolo",
+      "start": 72.299,
+      "end": 72.722
+    },
+    {
+      "text": "de",
+      "start": 72.733,
+      "end": 72.807
+    },
+    {
+      "text": "recomeço",
+      "start": 72.818,
+      "end": 73.358
+    },
+    {
+      "text": "E",
+      "start": 74.089,
+      "end": 74.152
+    },
+    {
+      "text": "recomeço",
+      "start": 74.163,
+      "end": 74.725
+    },
+    {
+      "text": "a",
+      "start": 74.831,
+      "end": 74.894
+    },
+    {
+      "text": "gente",
+      "start": 74.905,
+      "end": 75.148
+    },
+    {
+      "text": "divide",
+      "start": 75.159,
+      "end": 75.519
+    },
+    {
+      "text": "metade",
+      "start": 75.742,
+      "end": 76.165
+    },
+    {
+      "text": "para",
+      "start": 76.176,
+      "end": 76.324
+    },
+    {
+      "text": "mim",
+      "start": 76.335,
+      "end": 76.494
+    },
+    {
+      "text": "metade",
+      "start": 76.695,
+      "end": 77.129
+    },
+    {
+      "text": "para",
+      "start": 77.14,
+      "end": 77.288
+    },
+    {
+      "text": "você",
+      "start": 77.299,
+      "end": 77.648
+    },
+    {
+      "text": "Conta",
+      "start": 78.379,
+      "end": 78.644
+    },
+    {
+      "text": "aqui",
+      "start": 78.655,
+      "end": 78.909
+    },
+    {
+      "text": "qual",
+      "start": 79.078,
+      "end": 79.248
+    },
+    {
+      "text": "tradição",
+      "start": 79.258,
+      "end": 79.672
+    },
+    {
+      "text": "você",
+      "start": 79.682,
+      "end": 79.915
+    },
+    {
+      "text": "sempre",
+      "start": 79.926,
+      "end": 80.244
+    },
+    {
+      "text": "fez",
+      "start": 80.254,
+      "end": 80.614
+    },
+    {
+      "text": "e",
+      "start": 80.805,
+      "end": 80.869
+    },
+    {
+      "text": "nunca",
+      "start": 80.879,
+      "end": 81.197
+    },
+    {
+      "text": "soube",
+      "start": 81.208,
+      "end": 81.504
+    },
+    {
+      "text": "por",
+      "start": 81.515,
+      "end": 81.653
+    },
+    {
+      "text": "quê",
+      "start": 81.663,
+      "end": 81.864
+    },
+    {
+      "text": "Segue",
+      "start": 82.595,
+      "end": 83.051
+    },
+    {
+      "text": "porque",
+      "start": 83.273,
+      "end": 83.496
+    },
+    {
+      "text": "a",
+      "start": 83.506,
+      "end": 83.58
+    },
+    {
+      "text": "próxima",
+      "start": 83.591,
+      "end": 83.919
+    },
+    {
+      "text": "história",
+      "start": 83.93,
+      "end": 84.29
+    },
+    {
+      "text": "pode",
+      "start": 84.301,
+      "end": 84.523
+    },
+    {
+      "text": "ser",
+      "start": 84.534,
+      "end": 84.672
+    },
+    {
+      "text": "a",
+      "start": 84.682,
+      "end": 84.735
+    },
+    {
+      "text": "sua",
+      "start": 84.746,
+      "end": 85.074
+    }
+  ]
+}

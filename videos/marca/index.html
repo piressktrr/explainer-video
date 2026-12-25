@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><title>Marca: Por Trás da Data</title>
+<body style="margin:0"><canvas id="c"></canvas>
+<script type="module">
+// ?peca=logo | banner | mascote. Gere os PNGs com: node videos/marca/gerar.mjs
+import { criarDesenho } from "../comum/desenho.js";
+const peca = new URLSearchParams(location.search).get("peca") || "logo";
+const [W, H] = { logo: [1080, 1080], banner: [2560, 1440], mascote: [1080, 1080] }[peca];
+const cv = document.getElementById("c"); cv.width = W; cv.height = H; const ctx = cv.getContext("2d");
+for (const [n, f] of [["Slab", "lilita-one-latin-400-normal"], ["Rubik", "rubik-latin-800-normal"]]) document.fonts.add(await new FontFace(n, `url(../comum/fonts/${f}.woff2)`).load());
+function drawText(s, x, y, o) {
+  ctx.save(); ctx.textAlign = o.align; ctx.textBaseline = o.baseline; ctx.lineJoin = "round"; ctx.font = `${o.weight} ${o.size}px ${o.family}`;
+  const m = o.maxWidth ? Math.min(1, o.maxWidth / ctx.measureText(s).width) : 1; ctx.font = `${o.weight} ${o.size * m}px ${o.family}`;
+  if (o.strokeWidth) { ctx.strokeStyle = o.strokeColor; ctx.lineWidth = o.strokeWidth; ctx.strokeText(s, x, y); }
+  ctx.fillStyle = o.color; ctx.fillText(s, x, y); ctx.restore();
+}
+const k = criarDesenho({ W, H, ctx, isPortrait: true, safe: {}, start() {}, drawText }, [], []), { C } = k;
+const contorno = { strokeColor: C.ink, strokeWidth: 34 };
+if (peca === "logo") { k.bg("#F2B43C", "#E8892B"); k.rays(540, 560, 10, 1100, 16, 0.1, "rgba(255,246,214,.34)"); k.group(540, 530, 1.62, -0.04, () => { k.mascote(0, 0, 1, { t: 0.98, acena: true, pula: 0 }); }); }
+if (peca === "mascote") k.mascote(540, 540, 1.7, { t: 0.98, acena: true, pula: 0 });
+if (peca === "banner") { k.bg("#E0533B", "#A92B1E"); k.rays(1280, 720, 10, 2200, 26, 0.1, "rgba(255,214,110,.2)");
+  for (const [x, y, s, a, b, r, c] of [[210, 260, 1, "DEZ", "25", -0.12, C.pine2], [640, 200, 0.8, "OUT", "31", 0.08, C.night2], [1900, 210, 0.85, "FEV", "28", -0.07, C.pine2], [2330, 300, 1, "JAN", "1", 0.12, C.night2], [240, 1160, 0.95, "JUN", "12", 0.1, C.night2], [720, 1240, 0.8, "MAR", "28", -0.08, C.pine2], [1850, 1240, 0.8, "JAN", "6", 0.07, C.night2], [2320, 1150, 1, "FEV", "9", -0.1, C.pine2]]) k.group(x, y, s, r, () => k.sheet(0, 0, 280, 320, a, b, "", { head: c }));
+  k.mascote(800, 712, 0.86, { t: 0.98, acena: true, pula: 0 }); k.text("POR TRÁS", 1390, 598, 150, C.cream, contorno); k.text("DA DATA", 1390, 735, 158, C.gold, contorno); k.text("a história que o calendário esconde", 1390, 860, 50, C.cream, { strokeColor: C.ink, strokeWidth: 14 }); }
+window.PRONTO = true;
+</script>

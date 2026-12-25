@@ -1,0 +1,2135 @@
+{
+  "engine": "edge-tts",
+  "voice": "pt-BR-AntonioNeural",
+  "duration": 71.304,
+  "cues": [
+    {
+      "start": 0.092,
+      "end": 2.486,
+      "text": "Tem um país onde 2027 ainda está muito",
+      "words": [
+        {
+          "text": "Tem",
+          "start": 0.092,
+          "end": 0.219
+        },
+        {
+          "text": "um",
+          "start": 0.23,
+          "end": 0.325
+        },
+        {
+          "text": "país",
+          "start": 0.336,
+          "end": 0.611
+        },
+        {
+          "text": "onde",
+          "start": 0.622,
+          "end": 0.876
+        },
+        {
+          "text": "2027 ainda",
+          "start": 0.887,
+          "end": 1.946
+        },
+        {
+          "text": "está",
+          "start": 1.957,
+          "end": 2.126
+        },
+        {
+          "text": "muito",
+          "start": 2.137,
+          "end": 2.486
+        }
+      ]
+    },
+    {
+      "start": 2.497,
+      "end": 6.176,
+      "text": "longe Lá o ano é 2019 É",
+      "words": [
+        {
+          "text": "longe",
+          "start": 2.497,
+          "end": 2.868
+        },
+        {
+          "text": "Lá",
+          "start": 3.591,
+          "end": 3.803
+        },
+        {
+          "text": "o",
+          "start": 4.047,
+          "end": 4.174
+        },
+        {
+          "text": "ano",
+          "start": 4.184,
+          "end": 4.375
+        },
+        {
+          "text": "é",
+          "start": 4.386,
+          "end": 4.428
+        },
+        {
+          "text": "2019",
+          "start": 4.439,
+          "end": 5.307
+        },
+        {
+          "text": "É",
+          "start": 6.038,
+          "end": 6.176
+        }
+      ]
+    },
+    {
+      "start": 6.186,
+      "end": 8.528,
+      "text": "a Etiópia O calendário de lá tem",
+      "words": [
+        {
+          "text": "a",
+          "start": 6.186,
+          "end": 6.271
+        },
+        {
+          "text": "Etiópia",
+          "start": 6.282,
+          "end": 6.822
+        },
+        {
+          "text": "O",
+          "start": 7.553,
+          "end": 7.638
+        },
+        {
+          "text": "calendário",
+          "start": 7.648,
+          "end": 8.157
+        },
+        {
+          "text": "de",
+          "start": 8.167,
+          "end": 8.242
+        },
+        {
+          "text": "lá",
+          "start": 8.252,
+          "end": 8.347
+        },
+        {
+          "text": "tem",
+          "start": 8.358,
+          "end": 8.528
+        }
+      ]
+    },
+    {
+      "start": 8.538,
+      "end": 10.794,
+      "text": "treze meses doze de trinta dias e",
+      "words": [
+        {
+          "text": "treze",
+          "start": 8.538,
+          "end": 8.835
+        },
+        {
+          "text": "meses",
+          "start": 8.845,
+          "end": 9.237
+        },
+        {
+          "text": "doze",
+          "start": 9.481,
+          "end": 9.788
+        },
+        {
+          "text": "de",
+          "start": 9.799,
+          "end": 9.915
+        },
+        {
+          "text": "trinta",
+          "start": 9.926,
+          "end": 10.212
+        },
+        {
+          "text": "dias",
+          "start": 10.222,
+          "end": 10.561
+        },
+        {
+          "text": "e",
+          "start": 10.742,
+          "end": 10.794
+        }
+      ]
+    },
+    {
+      "start": 10.805,
+      "end": 13.485,
+      "text": "um pequenininho de cinco ou seis E",
+      "words": [
+        {
+          "text": "um",
+          "start": 10.805,
+          "end": 10.9
+        },
+        {
+          "text": "pequenininho",
+          "start": 10.911,
+          "end": 11.462
+        },
+        {
+          "text": "de",
+          "start": 11.663,
+          "end": 11.78
+        },
+        {
+          "text": "cinco",
+          "start": 11.79,
+          "end": 12.129
+        },
+        {
+          "text": "ou",
+          "start": 12.14,
+          "end": 12.203
+        },
+        {
+          "text": "seis",
+          "start": 12.214,
+          "end": 12.638
+        },
+        {
+          "text": "E",
+          "start": 13.369,
+          "end": 13.485
+        }
+      ]
+    },
+    {
+      "start": 13.496,
+      "end": 15.604,
+      "text": "o ano novo é em setembro A",
+      "words": [
+        {
+          "text": "o",
+          "start": 13.496,
+          "end": 13.591
+        },
+        {
+          "text": "ano",
+          "start": 13.602,
+          "end": 13.792
+        },
+        {
+          "text": "novo",
+          "start": 13.803,
+          "end": 14.11
+        },
+        {
+          "text": "é",
+          "start": 14.121,
+          "end": 14.174
+        },
+        {
+          "text": "em",
+          "start": 14.184,
+          "end": 14.248
+        },
+        {
+          "text": "setembro",
+          "start": 14.258,
+          "end": 14.767
+        },
+        {
+          "text": "A",
+          "start": 15.498,
+          "end": 15.604
+        }
+      ]
+    },
+    {
+      "start": 15.614,
+      "end": 17.585,
+      "text": "diferença existe porque eles calculam de outro",
+      "words": [
+        {
+          "text": "diferença",
+          "start": 15.614,
+          "end": 16.102
+        },
+        {
+          "text": "existe",
+          "start": 16.112,
+          "end": 16.419
+        },
+        {
+          "text": "porque",
+          "start": 16.43,
+          "end": 16.663
+        },
+        {
+          "text": "eles",
+          "start": 16.674,
+          "end": 16.833
+        },
+        {
+          "text": "calculam",
+          "start": 16.843,
+          "end": 17.225
+        },
+        {
+          "text": "de",
+          "start": 17.235,
+          "end": 17.352
+        },
+        {
+          "text": "outro",
+          "start": 17.362,
+          "end": 17.585
+        }
+      ]
+    },
+    {
+      "start": 17.595,
+      "end": 19.311,
+      "text": "jeito a data do nascimento de Jesus",
+      "words": [
+        {
+          "text": "jeito",
+          "start": 17.595,
+          "end": 17.839
+        },
+        {
+          "text": "a",
+          "start": 17.85,
+          "end": 17.913
+        },
+        {
+          "text": "data",
+          "start": 17.924,
+          "end": 18.167
+        },
+        {
+          "text": "do",
+          "start": 18.178,
+          "end": 18.241
+        },
+        {
+          "text": "nascimento",
+          "start": 18.252,
+          "end": 18.729
+        },
+        {
+          "text": "de",
+          "start": 18.739,
+          "end": 18.803
+        },
+        {
+          "text": "Jesus",
+          "start": 18.814,
+          "end": 19.311
+        }
+      ]
+    },
+    {
+      "start": 20.042,
+      "end": 22.32,
+      "text": "E não é só lá Na Tailândia",
+      "words": [
+        {
+          "text": "E",
+          "start": 20.042,
+          "end": 20.148
+        },
+        {
+          "text": "não",
+          "start": 20.159,
+          "end": 20.403
+        },
+        {
+          "text": "é",
+          "start": 20.413,
+          "end": 20.477
+        },
+        {
+          "text": "só",
+          "start": 20.487,
+          "end": 20.657
+        },
+        {
+          "text": "lá",
+          "start": 20.667,
+          "end": 20.911
+        },
+        {
+          "text": "Na",
+          "start": 21.642,
+          "end": 21.801
+        },
+        {
+          "text": "Tailândia",
+          "start": 21.811,
+          "end": 22.32
+        }
+      ]
+    },
+    {
+      "start": 22.5,
+      "end": 24.809,
+      "text": "a contagem vem de Buda 2027 é o",
+      "words": [
+        {
+          "text": "a",
+          "start": 22.5,
+          "end": 22.553
+        },
+        {
+          "text": "contagem",
+          "start": 22.564,
+          "end": 23.072
+        },
+        {
+          "text": "vem",
+          "start": 23.083,
+          "end": 23.22
+        },
+        {
+          "text": "de",
+          "start": 23.231,
+          "end": 23.316
+        },
+        {
+          "text": "Buda",
+          "start": 23.326,
+          "end": 23.612
+        },
+        {
+          "text": "2027 é",
+          "start": 23.792,
+          "end": 24.725
+        },
+        {
+          "text": "o",
+          "start": 24.735,
+          "end": 24.809
+        }
+      ]
+    },
+    {
+      "start": 24.82,
+      "end": 28.347,
+      "text": "ano 2570 No Irã o ano novo",
+      "words": [
+        {
+          "text": "ano",
+          "start": 24.82,
+          "end": 24.979
+        },
+        {
+          "text": "2570",
+          "start": 24.989,
+          "end": 26.366
+        },
+        {
+          "text": "No",
+          "start": 27.097,
+          "end": 27.278
+        },
+        {
+          "text": "Irã",
+          "start": 27.288,
+          "end": 27.5
+        },
+        {
+          "text": "o",
+          "start": 27.775,
+          "end": 27.892
+        },
+        {
+          "text": "ano",
+          "start": 27.903,
+          "end": 28.083
+        },
+        {
+          "text": "novo",
+          "start": 28.093,
+          "end": 28.347
+        }
+      ]
+    },
+    {
+      "start": 28.358,
+      "end": 30.254,
+      "text": "chega com a primavera deles em março",
+      "words": [
+        {
+          "text": "chega",
+          "start": 28.358,
+          "end": 28.633
+        },
+        {
+          "text": "com",
+          "start": 28.644,
+          "end": 28.761
+        },
+        {
+          "text": "a",
+          "start": 28.771,
+          "end": 28.803
+        },
+        {
+          "text": "primavera",
+          "start": 28.814,
+          "end": 29.258
+        },
+        {
+          "text": "deles",
+          "start": 29.269,
+          "end": 29.629
+        },
+        {
+          "text": "em",
+          "start": 29.788,
+          "end": 29.873
+        },
+        {
+          "text": "março",
+          "start": 29.883,
+          "end": 30.254
+        }
+      ]
+    },
+    {
+      "start": 30.985,
+      "end": 33.919,
+      "text": "E o ano ainda é 1405 No",
+      "words": [
+        {
+          "text": "E",
+          "start": 30.985,
+          "end": 31.091
+        },
+        {
+          "text": "o",
+          "start": 31.102,
+          "end": 31.208
+        },
+        {
+          "text": "ano",
+          "start": 31.218,
+          "end": 31.43
+        },
+        {
+          "text": "ainda",
+          "start": 31.441,
+          "end": 31.684
+        },
+        {
+          "text": "é",
+          "start": 31.695,
+          "end": 31.737
+        },
+        {
+          "text": "1405",
+          "start": 31.748,
+          "end": 33.072
+        },
+        {
+          "text": "No",
+          "start": 33.803,
+          "end": 33.919
+        }
+      ]
+    },
+    {
+      "start": 33.93,
+      "end": 37.966,
+      "text": "calendário judaico já é 5787 E no",
+      "words": [
+        {
+          "text": "calendário",
+          "start": 33.93,
+          "end": 34.375
+        },
+        {
+          "text": "judaico",
+          "start": 34.386,
+          "end": 34.82
+        },
+        {
+          "text": "já",
+          "start": 35.021,
+          "end": 35.127
+        },
+        {
+          "text": "é",
+          "start": 35.138,
+          "end": 35.18
+        },
+        {
+          "text": "5787",
+          "start": 35.191,
+          "end": 37.066
+        },
+        {
+          "text": "E",
+          "start": 37.797,
+          "end": 37.881
+        },
+        {
+          "text": "no",
+          "start": 37.892,
+          "end": 37.966
+        }
+      ]
+    },
+    {
+      "start": 37.977,
+      "end": 42.839,
+      "text": "Nepal 2083 Então quem está certo Todo",
+      "words": [
+        {
+          "text": "Nepal",
+          "start": 37.977,
+          "end": 38.326
+        },
+        {
+          "text": "2083",
+          "start": 38.517,
+          "end": 39.703
+        },
+        {
+          "text": "Então",
+          "start": 40.434,
+          "end": 40.89
+        },
+        {
+          "text": "quem",
+          "start": 41.07,
+          "end": 41.25
+        },
+        {
+          "text": "está",
+          "start": 41.261,
+          "end": 41.462
+        },
+        {
+          "text": "certo",
+          "start": 41.472,
+          "end": 41.864
+        },
+        {
+          "text": "Todo",
+          "start": 42.595,
+          "end": 42.839
+        }
+      ]
+    },
+    {
+      "start": 42.85,
+      "end": 44.82,
+      "text": "mundo O ano um é só um",
+      "words": [
+        {
+          "text": "mundo",
+          "start": 42.85,
+          "end": 43.189
+        },
+        {
+          "text": "O",
+          "start": 43.919,
+          "end": 44.057
+        },
+        {
+          "text": "ano",
+          "start": 44.068,
+          "end": 44.311
+        },
+        {
+          "text": "um",
+          "start": 44.322,
+          "end": 44.492
+        },
+        {
+          "text": "é",
+          "start": 44.502,
+          "end": 44.544
+        },
+        {
+          "text": "só",
+          "start": 44.555,
+          "end": 44.714
+        },
+        {
+          "text": "um",
+          "start": 44.725,
+          "end": 44.82
+        }
+      ]
+    },
+    {
+      "start": 44.831,
+      "end": 46.864,
+      "text": "ponto de partida que cada povo escolheu",
+      "words": [
+        {
+          "text": "ponto",
+          "start": 44.831,
+          "end": 45.085
+        },
+        {
+          "text": "de",
+          "start": 45.095,
+          "end": 45.169
+        },
+        {
+          "text": "partida",
+          "start": 45.18,
+          "end": 45.657
+        },
+        {
+          "text": "que",
+          "start": 45.826,
+          "end": 45.975
+        },
+        {
+          "text": "cada",
+          "start": 45.985,
+          "end": 46.218
+        },
+        {
+          "text": "povo",
+          "start": 46.229,
+          "end": 46.43
+        },
+        {
+          "text": "escolheu",
+          "start": 46.441,
+          "end": 46.864
+        }
+      ]
+    },
+    {
+      "start": 47.119,
+      "end": 49.386,
+      "text": "um nascimento uma viagem a criação do",
+      "words": [
+        {
+          "text": "um",
+          "start": 47.119,
+          "end": 47.193
+        },
+        {
+          "text": "nascimento",
+          "start": 47.203,
+          "end": 47.765
+        },
+        {
+          "text": "uma",
+          "start": 47.998,
+          "end": 48.167
+        },
+        {
+          "text": "viagem",
+          "start": 48.178,
+          "end": 48.612
+        },
+        {
+          "text": "a",
+          "start": 48.803,
+          "end": 48.866
+        },
+        {
+          "text": "criação",
+          "start": 48.877,
+          "end": 49.29
+        },
+        {
+          "text": "do",
+          "start": 49.301,
+          "end": 49.386
+        }
+      ]
+    },
+    {
+      "start": 49.396,
+      "end": 51.801,
+      "text": "mundo O planeta dá a mesma volta",
+      "words": [
+        {
+          "text": "mundo",
+          "start": 49.396,
+          "end": 49.714
+        },
+        {
+          "text": "O",
+          "start": 50.445,
+          "end": 50.551
+        },
+        {
+          "text": "planeta",
+          "start": 50.561,
+          "end": 50.996
+        },
+        {
+          "text": "dá",
+          "start": 51.006,
+          "end": 51.123
+        },
+        {
+          "text": "a",
+          "start": 51.133,
+          "end": 51.165
+        },
+        {
+          "text": "mesma",
+          "start": 51.176,
+          "end": 51.504
+        },
+        {
+          "text": "volta",
+          "start": 51.515,
+          "end": 51.801
+        }
+      ]
+    },
+    {
+      "start": 51.811,
+      "end": 54.513,
+      "text": "no Sol para todos nós Por isso",
+      "words": [
+        {
+          "text": "no",
+          "start": 51.811,
+          "end": 51.896
+        },
+        {
+          "text": "Sol",
+          "start": 51.907,
+          "end": 52.203
+        },
+        {
+          "text": "para",
+          "start": 52.426,
+          "end": 52.638
+        },
+        {
+          "text": "todos",
+          "start": 52.648,
+          "end": 52.977
+        },
+        {
+          "text": "nós",
+          "start": 52.987,
+          "end": 53.347
+        },
+        {
+          "text": "Por",
+          "start": 54.078,
+          "end": 54.237
+        },
+        {
+          "text": "isso",
+          "start": 54.248,
+          "end": 54.513
+        }
+      ]
+    },
+    {
+      "start": 54.714,
+      "end": 57.076,
+      "text": "quando der meia-noite lembra em algum lugar",
+      "words": [
+        {
+          "text": "quando",
+          "start": 54.714,
+          "end": 54.905
+        },
+        {
+          "text": "der",
+          "start": 54.915,
+          "end": 55.106
+        },
+        {
+          "text": "meia-noite",
+          "start": 55.117,
+          "end": 55.604
+        },
+        {
+          "text": "lembra",
+          "start": 55.826,
+          "end": 56.165
+        },
+        {
+          "text": "em",
+          "start": 56.377,
+          "end": 56.483
+        },
+        {
+          "text": "algum",
+          "start": 56.494,
+          "end": 56.727
+        },
+        {
+          "text": "lugar",
+          "start": 56.737,
+          "end": 57.076
+        }
+      ]
+    },
+    {
+      "start": 57.32,
+      "end": 59.258,
+      "text": "alguém já comemorou e alguém ainda vai",
+      "words": [
+        {
+          "text": "alguém",
+          "start": 57.32,
+          "end": 57.574
+        },
+        {
+          "text": "já",
+          "start": 57.585,
+          "end": 57.701
+        },
+        {
+          "text": "comemorou",
+          "start": 57.712,
+          "end": 58.21
+        },
+        {
+          "text": "e",
+          "start": 58.485,
+          "end": 58.559
+        },
+        {
+          "text": "alguém",
+          "start": 58.57,
+          "end": 58.845
+        },
+        {
+          "text": "ainda",
+          "start": 58.856,
+          "end": 59.121
+        },
+        {
+          "text": "vai",
+          "start": 59.131,
+          "end": 59.258
+        }
+      ]
+    },
+    {
+      "start": 59.269,
+      "end": 61.6,
+      "text": "comemorar Mas o desejo é igual em",
+      "words": [
+        {
+          "text": "comemorar",
+          "start": 59.269,
+          "end": 59.725
+        },
+        {
+          "text": "Mas",
+          "start": 60.456,
+          "end": 60.625
+        },
+        {
+          "text": "o",
+          "start": 60.636,
+          "end": 60.731
+        },
+        {
+          "text": "desejo",
+          "start": 60.742,
+          "end": 61.176
+        },
+        {
+          "text": "é",
+          "start": 61.186,
+          "end": 61.229
+        },
+        {
+          "text": "igual",
+          "start": 61.239,
+          "end": 61.525
+        },
+        {
+          "text": "em",
+          "start": 61.536,
+          "end": 61.6
+        }
+      ]
+    },
+    {
+      "start": 61.61,
+      "end": 63.464,
+      "text": "qualquer língua que o próximo ano seja",
+      "words": [
+        {
+          "text": "qualquer",
+          "start": 61.61,
+          "end": 61.949
+        },
+        {
+          "text": "língua",
+          "start": 61.96,
+          "end": 62.309
+        },
+        {
+          "text": "que",
+          "start": 62.5,
+          "end": 62.574
+        },
+        {
+          "text": "o",
+          "start": 62.585,
+          "end": 62.638
+        },
+        {
+          "text": "próximo",
+          "start": 62.648,
+          "end": 63.03
+        },
+        {
+          "text": "ano",
+          "start": 63.04,
+          "end": 63.242
+        },
+        {
+          "text": "seja",
+          "start": 63.252,
+          "end": 63.464
+        }
+      ]
+    },
+    {
+      "start": 63.475,
+      "end": 65.636,
+      "text": "melhor para todo mundo E tem um",
+      "words": [
+        {
+          "text": "melhor",
+          "start": 63.475,
+          "end": 63.739
+        },
+        {
+          "text": "para",
+          "start": 63.75,
+          "end": 63.951
+        },
+        {
+          "text": "todo",
+          "start": 63.962,
+          "end": 64.184
+        },
+        {
+          "text": "mundo",
+          "start": 64.195,
+          "end": 64.502
+        },
+        {
+          "text": "E",
+          "start": 65.233,
+          "end": 65.328
+        },
+        {
+          "text": "tem",
+          "start": 65.339,
+          "end": 65.498
+        },
+        {
+          "text": "um",
+          "start": 65.508,
+          "end": 65.636
+        }
+      ]
+    },
+    {
+      "start": 65.646,
+      "end": 67.097,
+      "text": "ano novo que muda de data todo",
+      "words": [
+        {
+          "text": "ano",
+          "start": 65.646,
+          "end": 65.816
+        },
+        {
+          "text": "novo",
+          "start": 65.826,
+          "end": 66.144
+        },
+        {
+          "text": "que",
+          "start": 66.155,
+          "end": 66.25
+        },
+        {
+          "text": "muda",
+          "start": 66.261,
+          "end": 66.504
+        },
+        {
+          "text": "de",
+          "start": 66.515,
+          "end": 66.589
+        },
+        {
+          "text": "data",
+          "start": 66.6,
+          "end": 66.811
+        },
+        {
+          "text": "todo",
+          "start": 66.822,
+          "end": 67.097
+        }
+      ]
+    },
+    {
+      "start": 67.108,
+      "end": 69.693,
+      "text": "ano e para a China inteira Segue",
+      "words": [
+        {
+          "text": "ano",
+          "start": 67.108,
+          "end": 67.33
+        },
+        {
+          "text": "e",
+          "start": 67.564,
+          "end": 67.638
+        },
+        {
+          "text": "para",
+          "start": 67.648,
+          "end": 67.786
+        },
+        {
+          "text": "a",
+          "start": 67.797,
+          "end": 67.807
+        },
+        {
+          "text": "China",
+          "start": 67.818,
+          "end": 68.051
+        },
+        {
+          "text": "inteira",
+          "start": 68.061,
+          "end": 68.464
+        },
+        {
+          "text": "Segue",
+          "start": 69.195,
+          "end": 69.693
+        }
+      ]
+    },
+    {
+      "start": 69.852,
+      "end": 70.561,
+      "text": "que é o próximo",
+      "words": [
+        {
+          "text": "que",
+          "start": 69.852,
+          "end": 69.947
+        },
+        {
+          "text": "é",
+          "start": 69.958,
+          "end": 70.021
+        },
+        {
+          "text": "o",
+          "start": 70.032,
+          "end": 70.085
+        },
+        {
+          "text": "próximo",
+          "start": 70.095,
+          "end": 70.561
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Tem",
+      "start": 0.092,
+      "end": 0.219
+    },
+    {
+      "text": "um",
+      "start": 0.23,
+      "end": 0.325
+    },
+    {
+      "text": "país",
+      "start": 0.336,
+      "end": 0.611
+    },
+    {
+      "text": "onde",
+      "start": 0.622,
+      "end": 0.876
+    },
+    {
+      "text": "2027 ainda",
+      "start": 0.887,
+      "end": 1.946
+    },
+    {
+      "text": "está",
+      "start": 1.957,
+      "end": 2.126
+    },
+    {
+      "text": "muito",
+      "start": 2.137,
+      "end": 2.486
+    },
+    {
+      "text": "longe",
+      "start": 2.497,
+      "end": 2.868
+    },
+    {
+      "text": "Lá",
+      "start": 3.591,
+      "end": 3.803
+    },
+    {
+      "text": "o",
+      "start": 4.047,
+      "end": 4.174
+    },
+    {
+      "text": "ano",
+      "start": 4.184,
+      "end": 4.375
+    },
+    {
+      "text": "é",
+      "start": 4.386,
+      "end": 4.428
+    },
+    {
+      "text": "2019",
+      "start": 4.439,
+      "end": 5.307
+    },
+    {
+      "text": "É",
+      "start": 6.038,
+      "end": 6.176
+    },
+    {
+      "text": "a",
+      "start": 6.186,
+      "end": 6.271
+    },
+    {
+      "text": "Etiópia",
+      "start": 6.282,
+      "end": 6.822
+    },
+    {
+      "text": "O",
+      "start": 7.553,
+      "end": 7.638
+    },
+    {
+      "text": "calendário",
+      "start": 7.648,
+      "end": 8.157
+    },
+    {
+      "text": "de",
+      "start": 8.167,
+      "end": 8.242
+    },
+    {
+      "text": "lá",
+      "start": 8.252,
+      "end": 8.347
+    },
+    {
+      "text": "tem",
+      "start": 8.358,
+      "end": 8.528
+    },
+    {
+      "text": "treze",
+      "start": 8.538,
+      "end": 8.835
+    },
+    {
+      "text": "meses",
+      "start": 8.845,
+      "end": 9.237
+    },
+    {
+      "text": "doze",
+      "start": 9.481,
+      "end": 9.788
+    },
+    {
+      "text": "de",
+      "start": 9.799,
+      "end": 9.915
+    },
+    {
+      "text": "trinta",
+      "start": 9.926,
+      "end": 10.212
+    },
+    {
+      "text": "dias",
+      "start": 10.222,
+      "end": 10.561
+    },
+    {
+      "text": "e",
+      "start": 10.742,
+      "end": 10.794
+    },
+    {
+      "text": "um",
+      "start": 10.805,
+      "end": 10.9
+    },
+    {
+      "text": "pequenininho",
+      "start": 10.911,
+      "end": 11.462
+    },
+    {
+      "text": "de",
+      "start": 11.663,
+      "end": 11.78
+    },
+    {
+      "text": "cinco",
+      "start": 11.79,
+      "end": 12.129
+    },
+    {
+      "text": "ou",
+      "start": 12.14,
+      "end": 12.203
+    },
+    {
+      "text": "seis",
+      "start": 12.214,
+      "end": 12.638
+    },
+    {
+      "text": "E",
+      "start": 13.369,
+      "end": 13.485
+    },
+    {
+      "text": "o",
+      "start": 13.496,
+      "end": 13.591
+    },
+    {
+      "text": "ano",
+      "start": 13.602,
+      "end": 13.792
+    },
+    {
+      "text": "novo",
+      "start": 13.803,
+      "end": 14.11
+    },
+    {
+      "text": "é",
+      "start": 14.121,
+      "end": 14.174
+    },
+    {
+      "text": "em",
+      "start": 14.184,
+      "end": 14.248
+    },
+    {
+      "text": "setembro",
+      "start": 14.258,
+      "end": 14.767
+    },
+    {
+      "text": "A",
+      "start": 15.498,
+      "end": 15.604
+    },
+    {
+      "text": "diferença",
+      "start": 15.614,
+      "end": 16.102
+    },
+    {
+      "text": "existe",
+      "start": 16.112,
+      "end": 16.419
+    },
+    {
+      "text": "porque",
+      "start": 16.43,
+      "end": 16.663
+    },
+    {
+      "text": "eles",
+      "start": 16.674,
+      "end": 16.833
+    },
+    {
+      "text": "calculam",
+      "start": 16.843,
+      "end": 17.225
+    },
+    {
+      "text": "de",
+      "start": 17.235,
+      "end": 17.352
+    },
+    {
+      "text": "outro",
+      "start": 17.362,
+      "end": 17.585
+    },
+    {
+      "text": "jeito",
+      "start": 17.595,
+      "end": 17.839
+    },
+    {
+      "text": "a",
+      "start": 17.85,
+      "end": 17.913
+    },
+    {
+      "text": "data",
+      "start": 17.924,
+      "end": 18.167
+    },
+    {
+      "text": "do",
+      "start": 18.178,
+      "end": 18.241
+    },
+    {
+      "text": "nascimento",
+      "start": 18.252,
+      "end": 18.729
+    },
+    {
+      "text": "de",
+      "start": 18.739,
+      "end": 18.803
+    },
+    {
+      "text": "Jesus",
+      "start": 18.814,
+      "end": 19.311
+    },
+    {
+      "text": "E",
+      "start": 20.042,
+      "end": 20.148
+    },
+    {
+      "text": "não",
+      "start": 20.159,
+      "end": 20.403
+    },
+    {
+      "text": "é",
+      "start": 20.413,
+      "end": 20.477
+    },
+    {
+      "text": "só",
+      "start": 20.487,
+      "end": 20.657
+    },
+    {
+      "text": "lá",
+      "start": 20.667,
+      "end": 20.911
+    },
+    {
+      "text": "Na",
+      "start": 21.642,
+      "end": 21.801
+    },
+    {
+      "text": "Tailândia",
+      "start": 21.811,
+      "end": 22.32
+    },
+    {
+      "text": "a",
+      "start": 22.5,
+      "end": 22.553
+    },
+    {
+      "text": "contagem",
+      "start": 22.564,
+      "end": 23.072
+    },
+    {
+      "text": "vem",
+      "start": 23.083,
+      "end": 23.22
+    },
+    {
+      "text": "de",
+      "start": 23.231,
+      "end": 23.316
+    },
+    {
+      "text": "Buda",
+      "start": 23.326,
+      "end": 23.612
+    },
+    {
+      "text": "2027 é",
+      "start": 23.792,
+      "end": 24.725
+    },
+    {
+      "text": "o",
+      "start": 24.735,
+      "end": 24.809
+    },
+    {
+      "text": "ano",
+      "start": 24.82,
+      "end": 24.979
+    },
+    {
+      "text": "2570",
+      "start": 24.989,
+      "end": 26.366
+    },
+    {
+      "text": "No",
+      "start": 27.097,
+      "end": 27.278
+    },
+    {
+      "text": "Irã",
+      "start": 27.288,
+      "end": 27.5
+    },
+    {
+      "text": "o",
+      "start": 27.775,
+      "end": 27.892
+    },
+    {
+      "text": "ano",
+      "start": 27.903,
+      "end": 28.083
+    },
+    {
+      "text": "novo",
+      "start": 28.093,
+      "end": 28.347
+    },
+    {
+      "text": "chega",
+      "start": 28.358,
+      "end": 28.633
+    },
+    {
+      "text": "com",
+      "start": 28.644,
+      "end": 28.761
+    },
+    {
+      "text": "a",
+      "start": 28.771,
+      "end": 28.803
+    },
+    {
+      "text": "primavera",
+      "start": 28.814,
+      "end": 29.258
+    },
+    {
+      "text": "deles",
+      "start": 29.269,
+      "end": 29.629
+    },
+    {
+      "text": "em",
+      "start": 29.788,
+      "end": 29.873
+    },
+    {
+      "text": "março",
+      "start": 29.883,
+      "end": 30.254
+    },
+    {
+      "text": "E",
+      "start": 30.985,
+      "end": 31.091
+    },
+    {
+      "text": "o",
+      "start": 31.102,
+      "end": 31.208
+    },
+    {
+      "text": "ano",
+      "start": 31.218,
+      "end": 31.43
+    },
+    {
+      "text": "ainda",
+      "start": 31.441,
+      "end": 31.684
+    },
+    {
+      "text": "é",
+      "start": 31.695,
+      "end": 31.737
+    },
+    {
+      "text": "1405",
+      "start": 31.748,
+      "end": 33.072
+    },
+    {
+      "text": "No",
+      "start": 33.803,
+      "end": 33.919
+    },
+    {
+      "text": "calendário",
+      "start": 33.93,
+      "end": 34.375
+    },
+    {
+      "text": "judaico",
+      "start": 34.386,
+      "end": 34.82
+    },
+    {
+      "text": "já",
+      "start": 35.021,
+      "end": 35.127
+    },
+    {
+      "text": "é",
+      "start": 35.138,
+      "end": 35.18
+    },
+    {
+      "text": "5787",
+      "start": 35.191,
+      "end": 37.066
+    },
+    {
+      "text": "E",
+      "start": 37.797,
+      "end": 37.881
+    },
+    {
+      "text": "no",
+      "start": 37.892,
+      "end": 37.966
+    },
+    {
+      "text": "Nepal",
+      "start": 37.977,
+      "end": 38.326
+    },
+    {
+      "text": "2083",
+      "start": 38.517,
+      "end": 39.703
+    },
+    {
+      "text": "Então",
+      "start": 40.434,
+      "end": 40.89
+    },
+    {
+      "text": "quem",
+      "start": 41.07,
+      "end": 41.25
+    },
+    {
+      "text": "está",
+      "start": 41.261,
+      "end": 41.462
+    },
+    {
+      "text": "certo",
+      "start": 41.472,
+      "end": 41.864
+    },
+    {
+      "text": "Todo",
+      "start": 42.595,
+      "end": 42.839
+    },
+    {
+      "text": "mundo",
+      "start": 42.85,
+      "end": 43.189
+    },
+    {
+      "text": "O",
+      "start": 43.919,
+      "end": 44.057
+    },
+    {
+      "text": "ano",
+      "start": 44.068,
+      "end": 44.311
+    },
+    {
+      "text": "um",
+      "start": 44.322,
+      "end": 44.492
+    },
+    {
+      "text": "é",
+      "start": 44.502,
+      "end": 44.544
+    },
+    {
+      "text": "só",
+      "start": 44.555,
+      "end": 44.714
+    },
+    {
+      "text": "um",
+      "start": 44.725,
+      "end": 44.82
+    },
+    {
+      "text": "ponto",
+      "start": 44.831,
+      "end": 45.085
+    },
+    {
+      "text": "de",
+      "start": 45.095,
+      "end": 45.169
+    },
+    {
+      "text": "partida",
+      "start": 45.18,
+      "end": 45.657
+    },
+    {
+      "text": "que",
+      "start": 45.826,
+      "end": 45.975
+    },
+    {
+      "text": "cada",
+      "start": 45.985,
+      "end": 46.218
+    },
+    {
+      "text": "povo",
+      "start": 46.229,
+      "end": 46.43
+    },
+    {
+      "text": "escolheu",
+      "start": 46.441,
+      "end": 46.864
+    },
+    {
+      "text": "um",
+      "start": 47.119,
+      "end": 47.193
+    },
+    {
+      "text": "nascimento",
+      "start": 47.203,
+      "end": 47.765
+    },
+    {
+      "text": "uma",
+      "start": 47.998,
+      "end": 48.167
+    },
+    {
+      "text": "viagem",
+      "start": 48.178,
+      "end": 48.612
+    },
+    {
+      "text": "a",
+      "start": 48.803,
+      "end": 48.866
+    },
+    {
+      "text": "criação",
+      "start": 48.877,
+      "end": 49.29
+    },
+    {
+      "text": "do",
+      "start": 49.301,
+      "end": 49.386
+    },
+    {
+      "text": "mundo",
+      "start": 49.396,
+      "end": 49.714
+    },
+    {
+      "text": "O",
+      "start": 50.445,
+      "end": 50.551
+    },
+    {
+      "text": "planeta",
+      "start": 50.561,
+      "end": 50.996
+    },
+    {
+      "text": "dá",
+      "start": 51.006,
+      "end": 51.123
+    },
+    {
+      "text": "a",
+      "start": 51.133,
+      "end": 51.165
+    },
+    {
+      "text": "mesma",
+      "start": 51.176,
+      "end": 51.504
+    },
+    {
+      "text": "volta",
+      "start": 51.515,
+      "end": 51.801
+    },
+    {
+      "text": "no",
+      "start": 51.811,
+      "end": 51.896
+    },
+    {
+      "text": "Sol",
+      "start": 51.907,
+      "end": 52.203
+    },
+    {
+      "text": "para",
+      "start": 52.426,
+      "end": 52.638
+    },
+    {
+      "text": "todos",
+      "start": 52.648,
+      "end": 52.977
+    },
+    {
+      "text": "nós",
+      "start": 52.987,
+      "end": 53.347
+    },
+    {
+      "text": "Por",
+      "start": 54.078,
+      "end": 54.237
+    },
+    {
+      "text": "isso",
+      "start": 54.248,
+      "end": 54.513
+    },
+    {
+      "text": "quando",
+      "start": 54.714,
+      "end": 54.905
+    },
+    {
+      "text": "der",
+      "start": 54.915,
+      "end": 55.106
+    },
+    {
+      "text": "meia-noite",
+      "start": 55.117,
+      "end": 55.604
+    },
+    {
+      "text": "lembra",
+      "start": 55.826,
+      "end": 56.165
+    },
+    {
+      "text": "em",
+      "start": 56.377,
+      "end": 56.483
+    },
+    {
+      "text": "algum",
+      "start": 56.494,
+      "end": 56.727
+    },
+    {
+      "text": "lugar",
+      "start": 56.737,
+      "end": 57.076
+    },
+    {
+      "text": "alguém",
+      "start": 57.32,
+      "end": 57.574
+    },
+    {
+      "text": "já",
+      "start": 57.585,
+      "end": 57.701
+    },
+    {
+      "text": "comemorou",
+      "start": 57.712,
+      "end": 58.21
+    },
+    {
+      "text": "e",
+      "start": 58.485,
+      "end": 58.559
+    },
+    {
+      "text": "alguém",
+      "start": 58.57,
+      "end": 58.845
+    },
+    {
+      "text": "ainda",
+      "start": 58.856,
+      "end": 59.121
+    },
+    {
+      "text": "vai",
+      "start": 59.131,
+      "end": 59.258
+    },
+    {
+      "text": "comemorar",
+      "start": 59.269,
+      "end": 59.725
+    },
+    {
+      "text": "Mas",
+      "start": 60.456,
+      "end": 60.625
+    },
+    {
+      "text": "o",
+      "start": 60.636,
+      "end": 60.731
+    },
+    {
+      "text": "desejo",
+      "start": 60.742,
+      "end": 61.176
+    },
+    {
+      "text": "é",
+      "start": 61.186,
+      "end": 61.229
+    },
+    {
+      "text": "igual",
+      "start": 61.239,
+      "end": 61.525
+    },
+    {
+      "text": "em",
+      "start": 61.536,
+      "end": 61.6
+    },
+    {
+      "text": "qualquer",
+      "start": 61.61,
+      "end": 61.949
+    },
+    {
+      "text": "língua",
+      "start": 61.96,
+      "end": 62.309
+    },
+    {
+      "text": "que",
+      "start": 62.5,
+      "end": 62.574
+    },
+    {
+      "text": "o",
+      "start": 62.585,
+      "end": 62.638
+    },
+    {
+      "text": "próximo",
+      "start": 62.648,
+      "end": 63.03
+    },
+    {
+      "text": "ano",
+      "start": 63.04,
+      "end": 63.242
+    },
+    {
+      "text": "seja",
+      "start": 63.252,
+      "end": 63.464
+    },
+    {
+      "text": "melhor",
+      "start": 63.475,
+      "end": 63.739
+    },
+    {
+      "text": "para",
+      "start": 63.75,
+      "end": 63.951
+    },
+    {
+      "text": "todo",
+      "start": 63.962,
+      "end": 64.184
+    },
+    {
+      "text": "mundo",
+      "start": 64.195,
+      "end": 64.502
+    },
+    {
+      "text": "E",
+      "start": 65.233,
+      "end": 65.328
+    },
+    {
+      "text": "tem",
+      "start": 65.339,
+      "end": 65.498
+    },
+    {
+      "text": "um",
+      "start": 65.508,
+      "end": 65.636
+    },
+    {
+      "text": "ano",
+      "start": 65.646,
+      "end": 65.816
+    },
+    {
+      "text": "novo",
+      "start": 65.826,
+      "end": 66.144
+    },
+    {
+      "text": "que",
+      "start": 66.155,
+      "end": 66.25
+    },
+    {
+      "text": "muda",
+      "start": 66.261,
+      "end": 66.504
+    },
+    {
+      "text": "de",
+      "start": 66.515,
+      "end": 66.589
+    },
+    {
+      "text": "data",
+      "start": 66.6,
+      "end": 66.811
+    },
+    {
+      "text": "todo",
+      "start": 66.822,
+      "end": 67.097
+    },
+    {
+      "text": "ano",
+      "start": 67.108,
+      "end": 67.33
+    },
+    {
+      "text": "e",
+      "start": 67.564,
+      "end": 67.638
+    },
+    {
+      "text": "para",
+      "start": 67.648,
+      "end": 67.786
+    },
+    {
+      "text": "a",
+      "start": 67.797,
+      "end": 67.807
+    },
+    {
+      "text": "China",
+      "start": 67.818,
+      "end": 68.051
+    },
+    {
+      "text": "inteira",
+      "start": 68.061,
+      "end": 68.464
+    },
+    {
+      "text": "Segue",
+      "start": 69.195,
+      "end": 69.693
+    },
+    {
+      "text": "que",
+      "start": 69.852,
+      "end": 69.947
+    },
+    {
+      "text": "é",
+      "start": 69.958,
+      "end": 70.021
+    },
+    {
+      "text": "o",
+      "start": 70.032,
+      "end": 70.085
+    },
+    {
+      "text": "próximo",
+      "start": 70.095,
+      "end": 70.561
+    }
+  ]
+}

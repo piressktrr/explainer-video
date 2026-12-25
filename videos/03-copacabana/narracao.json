@@ -1,0 +1,2165 @@
+{
+  "engine": "edge-tts",
+  "voice": "pt-BR-AntonioNeural",
+  "duration": 73.464,
+  "cues": [
+    {
+      "start": 0.092,
+      "end": 1.755,
+      "text": "O réveillon mais famoso do Brasil tem",
+      "words": [
+        {
+          "text": "O",
+          "start": 0.092,
+          "end": 0.177
+        },
+        {
+          "text": "réveillon",
+          "start": 0.188,
+          "end": 0.548
+        },
+        {
+          "text": "mais",
+          "start": 0.558,
+          "end": 0.749
+        },
+        {
+          "text": "famoso",
+          "start": 0.76,
+          "end": 1.141
+        },
+        {
+          "text": "do",
+          "start": 1.152,
+          "end": 1.215
+        },
+        {
+          "text": "Brasil",
+          "start": 1.226,
+          "end": 1.597
+        },
+        {
+          "text": "tem",
+          "start": 1.607,
+          "end": 1.755
+        }
+      ]
+    },
+    {
+      "start": 1.766,
+      "end": 4.64,
+      "text": "um criador E você provavelmente nunca ouviu",
+      "words": [
+        {
+          "text": "um",
+          "start": 1.766,
+          "end": 1.872
+        },
+        {
+          "text": "criador",
+          "start": 1.883,
+          "end": 2.306
+        },
+        {
+          "text": "E",
+          "start": 3.03,
+          "end": 3.114
+        },
+        {
+          "text": "você",
+          "start": 3.125,
+          "end": 3.379
+        },
+        {
+          "text": "provavelmente",
+          "start": 3.39,
+          "end": 4.078
+        },
+        {
+          "text": "nunca",
+          "start": 4.089,
+          "end": 4.375
+        },
+        {
+          "text": "ouviu",
+          "start": 4.386,
+          "end": 4.64
+        }
+      ]
+    },
+    {
+      "start": 4.65,
+      "end": 7.055,
+      "text": "o nome dele Ele se chamava Tancredo",
+      "words": [
+        {
+          "text": "o",
+          "start": 4.65,
+          "end": 4.682
+        },
+        {
+          "text": "nome",
+          "start": 4.693,
+          "end": 4.926
+        },
+        {
+          "text": "dele",
+          "start": 4.936,
+          "end": 5.233
+        },
+        {
+          "text": "Ele",
+          "start": 5.964,
+          "end": 6.165
+        },
+        {
+          "text": "se",
+          "start": 6.176,
+          "end": 6.261
+        },
+        {
+          "text": "chamava",
+          "start": 6.271,
+          "end": 6.642
+        },
+        {
+          "text": "Tancredo",
+          "start": 6.653,
+          "end": 7.055
+        }
+      ]
+    },
+    {
+      "start": 7.066,
+      "end": 10.127,
+      "text": "da Silva Pinto o Tata Tancredo Sambista",
+      "words": [
+        {
+          "text": "da",
+          "start": 7.066,
+          "end": 7.15
+        },
+        {
+          "text": "Silva",
+          "start": 7.161,
+          "end": 7.489
+        },
+        {
+          "text": "Pinto",
+          "start": 7.5,
+          "end": 7.85
+        },
+        {
+          "text": "o",
+          "start": 8.051,
+          "end": 8.157
+        },
+        {
+          "text": "Tata",
+          "start": 8.167,
+          "end": 8.443
+        },
+        {
+          "text": "Tancredo",
+          "start": 8.453,
+          "end": 8.877
+        },
+        {
+          "text": "Sambista",
+          "start": 9.608,
+          "end": 10.127
+        }
+      ]
+    },
+    {
+      "start": 10.138,
+      "end": 12.225,
+      "text": "e líder religioso ficou conhecido como o",
+      "words": [
+        {
+          "text": "e",
+          "start": 10.138,
+          "end": 10.159
+        },
+        {
+          "text": "líder",
+          "start": 10.169,
+          "end": 10.434
+        },
+        {
+          "text": "religioso",
+          "start": 10.445,
+          "end": 11.017
+        },
+        {
+          "text": "ficou",
+          "start": 11.271,
+          "end": 11.515
+        },
+        {
+          "text": "conhecido",
+          "start": 11.525,
+          "end": 11.991
+        },
+        {
+          "text": "como",
+          "start": 12.002,
+          "end": 12.182
+        },
+        {
+          "text": "o",
+          "start": 12.193,
+          "end": 12.225
+        }
+      ]
+    },
+    {
+      "start": 12.235,
+      "end": 14.608,
+      "text": "papa negro da umbanda Na virada dos",
+      "words": [
+        {
+          "text": "papa",
+          "start": 12.235,
+          "end": 12.479
+        },
+        {
+          "text": "negro",
+          "start": 12.489,
+          "end": 12.797
+        },
+        {
+          "text": "da",
+          "start": 12.807,
+          "end": 12.892
+        },
+        {
+          "text": "umbanda",
+          "start": 12.903,
+          "end": 13.305
+        },
+        {
+          "text": "Na",
+          "start": 14.036,
+          "end": 14.195
+        },
+        {
+          "text": "virada",
+          "start": 14.206,
+          "end": 14.513
+        },
+        {
+          "text": "dos",
+          "start": 14.523,
+          "end": 14.608
+        }
+      ]
+    },
+    {
+      "start": 14.619,
+      "end": 17.15,
+      "text": "anos 40 para os 50 os terreiros sofriam",
+      "words": [
+        {
+          "text": "anos",
+          "start": 14.619,
+          "end": 14.947
+        },
+        {
+          "text": "40 para",
+          "start": 14.958,
+          "end": 15.519
+        },
+        {
+          "text": "os",
+          "start": 15.53,
+          "end": 15.572
+        },
+        {
+          "text": "50",
+          "start": 15.583,
+          "end": 16.059
+        },
+        {
+          "text": "os",
+          "start": 16.303,
+          "end": 16.409
+        },
+        {
+          "text": "terreiros",
+          "start": 16.419,
+          "end": 16.769
+        },
+        {
+          "text": "sofriam",
+          "start": 16.78,
+          "end": 17.15
+        }
+      ]
+    },
+    {
+      "start": 17.161,
+      "end": 19.767,
+      "text": "com o preconceito e a perseguição Então",
+      "words": [
+        {
+          "text": "com",
+          "start": 17.161,
+          "end": 17.267
+        },
+        {
+          "text": "o",
+          "start": 17.278,
+          "end": 17.309
+        },
+        {
+          "text": "preconceito",
+          "start": 17.32,
+          "end": 17.881
+        },
+        {
+          "text": "e",
+          "start": 17.892,
+          "end": 17.934
+        },
+        {
+          "text": "a",
+          "start": 17.945,
+          "end": 18.008
+        },
+        {
+          "text": "perseguição",
+          "start": 18.019,
+          "end": 18.612
+        },
+        {
+          "text": "Então",
+          "start": 19.343,
+          "end": 19.767
+        }
+      ]
+    },
+    {
+      "start": 19.979,
+      "end": 21.886,
+      "text": "ele teve uma ideia chamar todo mundo",
+      "words": [
+        {
+          "text": "ele",
+          "start": 19.979,
+          "end": 20.116
+        },
+        {
+          "text": "teve",
+          "start": 20.127,
+          "end": 20.328
+        },
+        {
+          "text": "uma",
+          "start": 20.339,
+          "end": 20.424
+        },
+        {
+          "text": "ideia",
+          "start": 20.434,
+          "end": 20.773
+        },
+        {
+          "text": "chamar",
+          "start": 21.006,
+          "end": 21.314
+        },
+        {
+          "text": "todo",
+          "start": 21.324,
+          "end": 21.61
+        },
+        {
+          "text": "mundo",
+          "start": 21.621,
+          "end": 21.886
+        }
+      ]
+    },
+    {
+      "start": 21.896,
+      "end": 24.576,
+      "text": "para a praia Vestidos de branco com",
+      "words": [
+        {
+          "text": "para",
+          "start": 21.896,
+          "end": 22.034
+        },
+        {
+          "text": "a",
+          "start": 22.044,
+          "end": 22.066
+        },
+        {
+          "text": "praia",
+          "start": 22.076,
+          "end": 22.436
+        },
+        {
+          "text": "Vestidos",
+          "start": 23.167,
+          "end": 23.718
+        },
+        {
+          "text": "de",
+          "start": 23.729,
+          "end": 23.814
+        },
+        {
+          "text": "branco",
+          "start": 23.824,
+          "end": 24.184
+        },
+        {
+          "text": "com",
+          "start": 24.417,
+          "end": 24.576
+        }
+      ]
+    },
+    {
+      "start": 24.587,
+      "end": 27.383,
+      "text": "flores velas e atabaques os grupos ocuparam",
+      "words": [
+        {
+          "text": "flores",
+          "start": 24.587,
+          "end": 25.011
+        },
+        {
+          "text": "velas",
+          "start": 25.233,
+          "end": 25.561
+        },
+        {
+          "text": "e",
+          "start": 25.572,
+          "end": 25.657
+        },
+        {
+          "text": "atabaques",
+          "start": 25.667,
+          "end": 26.218
+        },
+        {
+          "text": "os",
+          "start": 26.515,
+          "end": 26.631
+        },
+        {
+          "text": "grupos",
+          "start": 26.642,
+          "end": 26.928
+        },
+        {
+          "text": "ocuparam",
+          "start": 26.939,
+          "end": 27.383
+        }
+      ]
+    },
+    {
+      "start": 27.394,
+      "end": 29.269,
+      "text": "a areia de Copacabana uma das praias",
+      "words": [
+        {
+          "text": "a",
+          "start": 27.394,
+          "end": 27.405
+        },
+        {
+          "text": "areia",
+          "start": 27.415,
+          "end": 27.648
+        },
+        {
+          "text": "de",
+          "start": 27.659,
+          "end": 27.744
+        },
+        {
+          "text": "Copacabana",
+          "start": 27.754,
+          "end": 28.358
+        },
+        {
+          "text": "uma",
+          "start": 28.591,
+          "end": 28.739
+        },
+        {
+          "text": "das",
+          "start": 28.75,
+          "end": 28.93
+        },
+        {
+          "text": "praias",
+          "start": 28.941,
+          "end": 29.269
+        }
+      ]
+    },
+    {
+      "start": 29.28,
+      "end": 31.589,
+      "text": "mais chiques do Rio A intenção era",
+      "words": [
+        {
+          "text": "mais",
+          "start": 29.28,
+          "end": 29.481
+        },
+        {
+          "text": "chiques",
+          "start": 29.492,
+          "end": 29.799
+        },
+        {
+          "text": "do",
+          "start": 29.809,
+          "end": 29.905
+        },
+        {
+          "text": "Rio",
+          "start": 29.915,
+          "end": 30.138
+        },
+        {
+          "text": "A",
+          "start": 30.869,
+          "end": 30.943
+        },
+        {
+          "text": "intenção",
+          "start": 30.953,
+          "end": 31.472
+        },
+        {
+          "text": "era",
+          "start": 31.483,
+          "end": 31.589
+        }
+      ]
+    },
+    {
+      "start": 31.6,
+      "end": 33.559,
+      "text": "essa mesmo mostrar a religião de braços",
+      "words": [
+        {
+          "text": "essa",
+          "start": 31.6,
+          "end": 31.801
+        },
+        {
+          "text": "mesmo",
+          "start": 31.811,
+          "end": 32.119
+        },
+        {
+          "text": "mostrar",
+          "start": 32.394,
+          "end": 32.733
+        },
+        {
+          "text": "a",
+          "start": 32.744,
+          "end": 32.775
+        },
+        {
+          "text": "religião",
+          "start": 32.786,
+          "end": 33.189
+        },
+        {
+          "text": "de",
+          "start": 33.199,
+          "end": 33.273
+        },
+        {
+          "text": "braços",
+          "start": 33.284,
+          "end": 33.559
+        }
+      ]
+    },
+    {
+      "start": 33.57,
+      "end": 36.345,
+      "text": "abertos para quem quisesse ver E deu",
+      "words": [
+        {
+          "text": "abertos",
+          "start": 33.57,
+          "end": 34.142
+        },
+        {
+          "text": "para",
+          "start": 34.343,
+          "end": 34.513
+        },
+        {
+          "text": "quem",
+          "start": 34.523,
+          "end": 34.693
+        },
+        {
+          "text": "quisesse",
+          "start": 34.703,
+          "end": 35.106
+        },
+        {
+          "text": "ver",
+          "start": 35.117,
+          "end": 35.307
+        },
+        {
+          "text": "E",
+          "start": 36.038,
+          "end": 36.133
+        },
+        {
+          "text": "deu",
+          "start": 36.144,
+          "end": 36.345
+        }
+      ]
+    },
+    {
+      "start": 36.356,
+      "end": 39.979,
+      "text": "certo Todo ano vinha mais gente Primeiro",
+      "words": [
+        {
+          "text": "certo",
+          "start": 36.356,
+          "end": 36.801
+        },
+        {
+          "text": "Todo",
+          "start": 37.532,
+          "end": 37.828
+        },
+        {
+          "text": "ano",
+          "start": 37.839,
+          "end": 38.04
+        },
+        {
+          "text": "vinha",
+          "start": 38.051,
+          "end": 38.241
+        },
+        {
+          "text": "mais",
+          "start": 38.252,
+          "end": 38.453
+        },
+        {
+          "text": "gente",
+          "start": 38.464,
+          "end": 38.814
+        },
+        {
+          "text": "Primeiro",
+          "start": 39.544,
+          "end": 39.979
+        }
+      ]
+    },
+    {
+      "start": 40.212,
+      "end": 44.82,
+      "text": "os curiosos Depois os vizinhos Depois os",
+      "words": [
+        {
+          "text": "os",
+          "start": 40.212,
+          "end": 40.339
+        },
+        {
+          "text": "curiosos",
+          "start": 40.35,
+          "end": 41.028
+        },
+        {
+          "text": "Depois",
+          "start": 41.758,
+          "end": 42.299
+        },
+        {
+          "text": "os",
+          "start": 42.521,
+          "end": 42.638
+        },
+        {
+          "text": "vizinhos",
+          "start": 42.648,
+          "end": 43.189
+        },
+        {
+          "text": "Depois",
+          "start": 43.919,
+          "end": 44.417
+        },
+        {
+          "text": "os",
+          "start": 44.693,
+          "end": 44.82
+        }
+      ]
+    },
+    {
+      "start": 44.831,
+      "end": 47.797,
+      "text": "turistas Com o tempo chegaram os fogos",
+      "words": [
+        {
+          "text": "turistas",
+          "start": 44.831,
+          "end": 45.403
+        },
+        {
+          "text": "Com",
+          "start": 46.133,
+          "end": 46.303
+        },
+        {
+          "text": "o",
+          "start": 46.314,
+          "end": 46.356
+        },
+        {
+          "text": "tempo",
+          "start": 46.367,
+          "end": 46.674
+        },
+        {
+          "text": "chegaram",
+          "start": 46.928,
+          "end": 47.288
+        },
+        {
+          "text": "os",
+          "start": 47.299,
+          "end": 47.383
+        },
+        {
+          "text": "fogos",
+          "start": 47.394,
+          "end": 47.797
+        }
+      ]
+    },
+    {
+      "start": 47.977,
+      "end": 50.222,
+      "text": "os palcos e os shows A festa",
+      "words": [
+        {
+          "text": "os",
+          "start": 47.977,
+          "end": 48.104
+        },
+        {
+          "text": "palcos",
+          "start": 48.114,
+          "end": 48.453
+        },
+        {
+          "text": "e",
+          "start": 48.464,
+          "end": 48.549
+        },
+        {
+          "text": "os",
+          "start": 48.559,
+          "end": 48.633
+        },
+        {
+          "text": "shows",
+          "start": 48.644,
+          "end": 49.036
+        },
+        {
+          "text": "A",
+          "start": 49.767,
+          "end": 49.883
+        },
+        {
+          "text": "festa",
+          "start": 49.894,
+          "end": 50.222
+        }
+      ]
+    },
+    {
+      "start": 50.233,
+      "end": 52.203,
+      "text": "cresceu tanto que os terreiros foram perdendo",
+      "words": [
+        {
+          "text": "cresceu",
+          "start": 50.233,
+          "end": 50.572
+        },
+        {
+          "text": "tanto",
+          "start": 50.583,
+          "end": 50.922
+        },
+        {
+          "text": "que",
+          "start": 51.123,
+          "end": 51.186
+        },
+        {
+          "text": "os",
+          "start": 51.197,
+          "end": 51.261
+        },
+        {
+          "text": "terreiros",
+          "start": 51.271,
+          "end": 51.663
+        },
+        {
+          "text": "foram",
+          "start": 51.674,
+          "end": 51.875
+        },
+        {
+          "text": "perdendo",
+          "start": 51.886,
+          "end": 52.203
+        }
+      ]
+    },
+    {
+      "start": 52.214,
+      "end": 54.386,
+      "text": "espaço na própria praia onde tudo começou",
+      "words": [
+        {
+          "text": "espaço",
+          "start": 52.214,
+          "end": 52.574
+        },
+        {
+          "text": "na",
+          "start": 52.585,
+          "end": 52.691
+        },
+        {
+          "text": "própria",
+          "start": 52.701,
+          "end": 53.019
+        },
+        {
+          "text": "praia",
+          "start": 53.03,
+          "end": 53.326
+        },
+        {
+          "text": "onde",
+          "start": 53.337,
+          "end": 53.633
+        },
+        {
+          "text": "tudo",
+          "start": 53.644,
+          "end": 53.898
+        },
+        {
+          "text": "começou",
+          "start": 53.909,
+          "end": 54.386
+        }
+      ]
+    },
+    {
+      "start": 55.117,
+      "end": 57.15,
+      "text": "Então quando você vir aquela multidão de",
+      "words": [
+        {
+          "text": "Então",
+          "start": 55.117,
+          "end": 55.572
+        },
+        {
+          "text": "quando",
+          "start": 55.794,
+          "end": 55.985
+        },
+        {
+          "text": "você",
+          "start": 55.996,
+          "end": 56.229
+        },
+        {
+          "text": "vir",
+          "start": 56.239,
+          "end": 56.377
+        },
+        {
+          "text": "aquela",
+          "start": 56.388,
+          "end": 56.6
+        },
+        {
+          "text": "multidão",
+          "start": 56.61,
+          "end": 57.066
+        },
+        {
+          "text": "de",
+          "start": 57.076,
+          "end": 57.15
+        }
+      ]
+    },
+    {
+      "start": 57.161,
+      "end": 60.0,
+      "text": "branco abraçada na areia lembra tudo começou",
+      "words": [
+        {
+          "text": "branco",
+          "start": 57.161,
+          "end": 57.5
+        },
+        {
+          "text": "abraçada",
+          "start": 57.68,
+          "end": 58.21
+        },
+        {
+          "text": "na",
+          "start": 58.22,
+          "end": 58.305
+        },
+        {
+          "text": "areia",
+          "start": 58.316,
+          "end": 58.559
+        },
+        {
+          "text": "lembra",
+          "start": 58.792,
+          "end": 59.142
+        },
+        {
+          "text": "tudo",
+          "start": 59.364,
+          "end": 59.587
+        },
+        {
+          "text": "começou",
+          "start": 59.597,
+          "end": 60.0
+        }
+      ]
+    },
+    {
+      "start": 60.011,
+      "end": 62.299,
+      "text": "com um convite E convite bom é",
+      "words": [
+        {
+          "text": "com",
+          "start": 60.011,
+          "end": 60.127
+        },
+        {
+          "text": "um",
+          "start": 60.138,
+          "end": 60.201
+        },
+        {
+          "text": "convite",
+          "start": 60.212,
+          "end": 60.689
+        },
+        {
+          "text": "E",
+          "start": 61.419,
+          "end": 61.504
+        },
+        {
+          "text": "convite",
+          "start": 61.515,
+          "end": 61.96
+        },
+        {
+          "text": "bom",
+          "start": 61.97,
+          "end": 62.225
+        },
+        {
+          "text": "é",
+          "start": 62.235,
+          "end": 62.299
+        }
+      ]
+    },
+    {
+      "start": 62.309,
+      "end": 64.82,
+      "text": "aquele que junta gente diferente Mas e",
+      "words": [
+        {
+          "text": "aquele",
+          "start": 62.309,
+          "end": 62.585
+        },
+        {
+          "text": "que",
+          "start": 62.595,
+          "end": 62.701
+        },
+        {
+          "text": "junta",
+          "start": 62.712,
+          "end": 63.019
+        },
+        {
+          "text": "gente",
+          "start": 63.03,
+          "end": 63.273
+        },
+        {
+          "text": "diferente",
+          "start": 63.284,
+          "end": 63.792
+        },
+        {
+          "text": "Mas",
+          "start": 64.523,
+          "end": 64.714
+        },
+        {
+          "text": "e",
+          "start": 64.725,
+          "end": 64.82
+        }
+      ]
+    },
+    {
+      "start": 64.831,
+      "end": 67.288,
+      "text": "os fogos Quem decidiu que ano novo",
+      "words": [
+        {
+          "text": "os",
+          "start": 64.831,
+          "end": 64.915
+        },
+        {
+          "text": "fogos",
+          "start": 64.926,
+          "end": 65.371
+        },
+        {
+          "text": "Quem",
+          "start": 66.102,
+          "end": 66.261
+        },
+        {
+          "text": "decidiu",
+          "start": 66.271,
+          "end": 66.653
+        },
+        {
+          "text": "que",
+          "start": 66.663,
+          "end": 66.811
+        },
+        {
+          "text": "ano",
+          "start": 66.822,
+          "end": 67.013
+        },
+        {
+          "text": "novo",
+          "start": 67.023,
+          "end": 67.288
+        }
+      ]
+    },
+    {
+      "start": 67.299,
+      "end": 70.169,
+      "text": "precisa de explosão A resposta começa com",
+      "words": [
+        {
+          "text": "precisa",
+          "start": 67.299,
+          "end": 67.691
+        },
+        {
+          "text": "de",
+          "start": 67.701,
+          "end": 67.775
+        },
+        {
+          "text": "explosão",
+          "start": 67.786,
+          "end": 68.252
+        },
+        {
+          "text": "A",
+          "start": 68.983,
+          "end": 69.068
+        },
+        {
+          "text": "resposta",
+          "start": 69.078,
+          "end": 69.587
+        },
+        {
+          "text": "começa",
+          "start": 69.597,
+          "end": 70.011
+        },
+        {
+          "text": "com",
+          "start": 70.021,
+          "end": 70.169
+        }
+      ]
+    },
+    {
+      "start": 70.18,
+      "end": 72.733,
+      "text": "um bambu Segue que é o próximo",
+      "words": [
+        {
+          "text": "um",
+          "start": 70.18,
+          "end": 70.244
+        },
+        {
+          "text": "bambu",
+          "start": 70.254,
+          "end": 70.636
+        },
+        {
+          "text": "Segue",
+          "start": 71.367,
+          "end": 71.864
+        },
+        {
+          "text": "que",
+          "start": 72.023,
+          "end": 72.119
+        },
+        {
+          "text": "é",
+          "start": 72.129,
+          "end": 72.193
+        },
+        {
+          "text": "o",
+          "start": 72.203,
+          "end": 72.256
+        },
+        {
+          "text": "próximo",
+          "start": 72.267,
+          "end": 72.733
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "O",
+      "start": 0.092,
+      "end": 0.177
+    },
+    {
+      "text": "réveillon",
+      "start": 0.188,
+      "end": 0.548
+    },
+    {
+      "text": "mais",
+      "start": 0.558,
+      "end": 0.749
+    },
+    {
+      "text": "famoso",
+      "start": 0.76,
+      "end": 1.141
+    },
+    {
+      "text": "do",
+      "start": 1.152,
+      "end": 1.215
+    },
+    {
+      "text": "Brasil",
+      "start": 1.226,
+      "end": 1.597
+    },
+    {
+      "text": "tem",
+      "start": 1.607,
+      "end": 1.755
+    },
+    {
+      "text": "um",
+      "start": 1.766,
+      "end": 1.872
+    },
+    {
+      "text": "criador",
+      "start": 1.883,
+      "end": 2.306
+    },
+    {
+      "text": "E",
+      "start": 3.03,
+      "end": 3.114
+    },
+    {
+      "text": "você",
+      "start": 3.125,
+      "end": 3.379
+    },
+    {
+      "text": "provavelmente",
+      "start": 3.39,
+      "end": 4.078
+    },
+    {
+      "text": "nunca",
+      "start": 4.089,
+      "end": 4.375
+    },
+    {
+      "text": "ouviu",
+      "start": 4.386,
+      "end": 4.64
+    },
+    {
+      "text": "o",
+      "start": 4.65,
+      "end": 4.682
+    },
+    {
+      "text": "nome",
+      "start": 4.693,
+      "end": 4.926
+    },
+    {
+      "text": "dele",
+      "start": 4.936,
+      "end": 5.233
+    },
+    {
+      "text": "Ele",
+      "start": 5.964,
+      "end": 6.165
+    },
+    {
+      "text": "se",
+      "start": 6.176,
+      "end": 6.261
+    },
+    {
+      "text": "chamava",
+      "start": 6.271,
+      "end": 6.642
+    },
+    {
+      "text": "Tancredo",
+      "start": 6.653,
+      "end": 7.055
+    },
+    {
+      "text": "da",
+      "start": 7.066,
+      "end": 7.15
+    },
+    {
+      "text": "Silva",
+      "start": 7.161,
+      "end": 7.489
+    },
+    {
+      "text": "Pinto",
+      "start": 7.5,
+      "end": 7.85
+    },
+    {
+      "text": "o",
+      "start": 8.051,
+      "end": 8.157
+    },
+    {
+      "text": "Tata",
+      "start": 8.167,
+      "end": 8.443
+    },
+    {
+      "text": "Tancredo",
+      "start": 8.453,
+      "end": 8.877
+    },
+    {
+      "text": "Sambista",
+      "start": 9.608,
+      "end": 10.127
+    },
+    {
+      "text": "e",
+      "start": 10.138,
+      "end": 10.159
+    },
+    {
+      "text": "líder",
+      "start": 10.169,
+      "end": 10.434
+    },
+    {
+      "text": "religioso",
+      "start": 10.445,
+      "end": 11.017
+    },
+    {
+      "text": "ficou",
+      "start": 11.271,
+      "end": 11.515
+    },
+    {
+      "text": "conhecido",
+      "start": 11.525,
+      "end": 11.991
+    },
+    {
+      "text": "como",
+      "start": 12.002,
+      "end": 12.182
+    },
+    {
+      "text": "o",
+      "start": 12.193,
+      "end": 12.225
+    },
+    {
+      "text": "papa",
+      "start": 12.235,
+      "end": 12.479
+    },
+    {
+      "text": "negro",
+      "start": 12.489,
+      "end": 12.797
+    },
+    {
+      "text": "da",
+      "start": 12.807,
+      "end": 12.892
+    },
+    {
+      "text": "umbanda",
+      "start": 12.903,
+      "end": 13.305
+    },
+    {
+      "text": "Na",
+      "start": 14.036,
+      "end": 14.195
+    },
+    {
+      "text": "virada",
+      "start": 14.206,
+      "end": 14.513
+    },
+    {
+      "text": "dos",
+      "start": 14.523,
+      "end": 14.608
+    },
+    {
+      "text": "anos",
+      "start": 14.619,
+      "end": 14.947
+    },
+    {
+      "text": "40 para",
+      "start": 14.958,
+      "end": 15.519
+    },
+    {
+      "text": "os",
+      "start": 15.53,
+      "end": 15.572
+    },
+    {
+      "text": "50",
+      "start": 15.583,
+      "end": 16.059
+    },
+    {
+      "text": "os",
+      "start": 16.303,
+      "end": 16.409
+    },
+    {
+      "text": "terreiros",
+      "start": 16.419,
+      "end": 16.769
+    },
+    {
+      "text": "sofriam",
+      "start": 16.78,
+      "end": 17.15
+    },
+    {
+      "text": "com",
+      "start": 17.161,
+      "end": 17.267
+    },
+    {
+      "text": "o",
+      "start": 17.278,
+      "end": 17.309
+    },
+    {
+      "text": "preconceito",
+      "start": 17.32,
+      "end": 17.881
+    },
+    {
+      "text": "e",
+      "start": 17.892,
+      "end": 17.934
+    },
+    {
+      "text": "a",
+      "start": 17.945,
+      "end": 18.008
+    },
+    {
+      "text": "perseguição",
+      "start": 18.019,
+      "end": 18.612
+    },
+    {
+      "text": "Então",
+      "start": 19.343,
+      "end": 19.767
+    },
+    {
+      "text": "ele",
+      "start": 19.979,
+      "end": 20.116
+    },
+    {
+      "text": "teve",
+      "start": 20.127,
+      "end": 20.328
+    },
+    {
+      "text": "uma",
+      "start": 20.339,
+      "end": 20.424
+    },
+    {
+      "text": "ideia",
+      "start": 20.434,
+      "end": 20.773
+    },
+    {
+      "text": "chamar",
+      "start": 21.006,
+      "end": 21.314
+    },
+    {
+      "text": "todo",
+      "start": 21.324,
+      "end": 21.61
+    },
+    {
+      "text": "mundo",
+      "start": 21.621,
+      "end": 21.886
+    },
+    {
+      "text": "para",
+      "start": 21.896,
+      "end": 22.034
+    },
+    {
+      "text": "a",
+      "start": 22.044,
+      "end": 22.066
+    },
+    {
+      "text": "praia",
+      "start": 22.076,
+      "end": 22.436
+    },
+    {
+      "text": "Vestidos",
+      "start": 23.167,
+      "end": 23.718
+    },
+    {
+      "text": "de",
+      "start": 23.729,
+      "end": 23.814
+    },
+    {
+      "text": "branco",
+      "start": 23.824,
+      "end": 24.184
+    },
+    {
+      "text": "com",
+      "start": 24.417,
+      "end": 24.576
+    },
+    {
+      "text": "flores",
+      "start": 24.587,
+      "end": 25.011
+    },
+    {
+      "text": "velas",
+      "start": 25.233,
+      "end": 25.561
+    },
+    {
+      "text": "e",
+      "start": 25.572,
+      "end": 25.657
+    },
+    {
+      "text": "atabaques",
+      "start": 25.667,
+      "end": 26.218
+    },
+    {
+      "text": "os",
+      "start": 26.515,
+      "end": 26.631
+    },
+    {
+      "text": "grupos",
+      "start": 26.642,
+      "end": 26.928
+    },
+    {
+      "text": "ocuparam",
+      "start": 26.939,
+      "end": 27.383
+    },
+    {
+      "text": "a",
+      "start": 27.394,
+      "end": 27.405
+    },
+    {
+      "text": "areia",
+      "start": 27.415,
+      "end": 27.648
+    },
+    {
+      "text": "de",
+      "start": 27.659,
+      "end": 27.744
+    },
+    {
+      "text": "Copacabana",
+      "start": 27.754,
+      "end": 28.358
+    },
+    {
+      "text": "uma",
+      "start": 28.591,
+      "end": 28.739
+    },
+    {
+      "text": "das",
+      "start": 28.75,
+      "end": 28.93
+    },
+    {
+      "text": "praias",
+      "start": 28.941,
+      "end": 29.269
+    },
+    {
+      "text": "mais",
+      "start": 29.28,
+      "end": 29.481
+    },
+    {
+      "text": "chiques",
+      "start": 29.492,
+      "end": 29.799
+    },
+    {
+      "text": "do",
+      "start": 29.809,
+      "end": 29.905
+    },
+    {
+      "text": "Rio",
+      "start": 29.915,
+      "end": 30.138
+    },
+    {
+      "text": "A",
+      "start": 30.869,
+      "end": 30.943
+    },
+    {
+      "text": "intenção",
+      "start": 30.953,
+      "end": 31.472
+    },
+    {
+      "text": "era",
+      "start": 31.483,
+      "end": 31.589
+    },
+    {
+      "text": "essa",
+      "start": 31.6,
+      "end": 31.801
+    },
+    {
+      "text": "mesmo",
+      "start": 31.811,
+      "end": 32.119
+    },
+    {
+      "text": "mostrar",
+      "start": 32.394,
+      "end": 32.733
+    },
+    {
+      "text": "a",
+      "start": 32.744,
+      "end": 32.775
+    },
+    {
+      "text": "religião",
+      "start": 32.786,
+      "end": 33.189
+    },
+    {
+      "text": "de",
+      "start": 33.199,
+      "end": 33.273
+    },
+    {
+      "text": "braços",
+      "start": 33.284,
+      "end": 33.559
+    },
+    {
+      "text": "abertos",
+      "start": 33.57,
+      "end": 34.142
+    },
+    {
+      "text": "para",
+      "start": 34.343,
+      "end": 34.513
+    },
+    {
+      "text": "quem",
+      "start": 34.523,
+      "end": 34.693
+    },
+    {
+      "text": "quisesse",
+      "start": 34.703,
+      "end": 35.106
+    },
+    {
+      "text": "ver",
+      "start": 35.117,
+      "end": 35.307
+    },
+    {
+      "text": "E",
+      "start": 36.038,
+      "end": 36.133
+    },
+    {
+      "text": "deu",
+      "start": 36.144,
+      "end": 36.345
+    },
+    {
+      "text": "certo",
+      "start": 36.356,
+      "end": 36.801
+    },
+    {
+      "text": "Todo",
+      "start": 37.532,
+      "end": 37.828
+    },
+    {
+      "text": "ano",
+      "start": 37.839,
+      "end": 38.04
+    },
+    {
+      "text": "vinha",
+      "start": 38.051,
+      "end": 38.241
+    },
+    {
+      "text": "mais",
+      "start": 38.252,
+      "end": 38.453
+    },
+    {
+      "text": "gente",
+      "start": 38.464,
+      "end": 38.814
+    },
+    {
+      "text": "Primeiro",
+      "start": 39.544,
+      "end": 39.979
+    },
+    {
+      "text": "os",
+      "start": 40.212,
+      "end": 40.339
+    },
+    {
+      "text": "curiosos",
+      "start": 40.35,
+      "end": 41.028
+    },
+    {
+      "text": "Depois",
+      "start": 41.758,
+      "end": 42.299
+    },
+    {
+      "text": "os",
+      "start": 42.521,
+      "end": 42.638
+    },
+    {
+      "text": "vizinhos",
+      "start": 42.648,
+      "end": 43.189
+    },
+    {
+      "text": "Depois",
+      "start": 43.919,
+      "end": 44.417
+    },
+    {
+      "text": "os",
+      "start": 44.693,
+      "end": 44.82
+    },
+    {
+      "text": "turistas",
+      "start": 44.831,
+      "end": 45.403
+    },
+    {
+      "text": "Com",
+      "start": 46.133,
+      "end": 46.303
+    },
+    {
+      "text": "o",
+      "start": 46.314,
+      "end": 46.356
+    },
+    {
+      "text": "tempo",
+      "start": 46.367,
+      "end": 46.674
+    },
+    {
+      "text": "chegaram",
+      "start": 46.928,
+      "end": 47.288
+    },
+    {
+      "text": "os",
+      "start": 47.299,
+      "end": 47.383
+    },
+    {
+      "text": "fogos",
+      "start": 47.394,
+      "end": 47.797
+    },
+    {
+      "text": "os",
+      "start": 47.977,
+      "end": 48.104
+    },
+    {
+      "text": "palcos",
+      "start": 48.114,
+      "end": 48.453
+    },
+    {
+      "text": "e",
+      "start": 48.464,
+      "end": 48.549
+    },
+    {
+      "text": "os",
+      "start": 48.559,
+      "end": 48.633
+    },
+    {
+      "text": "shows",
+      "start": 48.644,
+      "end": 49.036
+    },
+    {
+      "text": "A",
+      "start": 49.767,
+      "end": 49.883
+    },
+    {
+      "text": "festa",
+      "start": 49.894,
+      "end": 50.222
+    },
+    {
+      "text": "cresceu",
+      "start": 50.233,
+      "end": 50.572
+    },
+    {
+      "text": "tanto",
+      "start": 50.583,
+      "end": 50.922
+    },
+    {
+      "text": "que",
+      "start": 51.123,
+      "end": 51.186
+    },
+    {
+      "text": "os",
+      "start": 51.197,
+      "end": 51.261
+    },
+    {
+      "text": "terreiros",
+      "start": 51.271,
+      "end": 51.663
+    },
+    {
+      "text": "foram",
+      "start": 51.674,
+      "end": 51.875
+    },
+    {
+      "text": "perdendo",
+      "start": 51.886,
+      "end": 52.203
+    },
+    {
+      "text": "espaço",
+      "start": 52.214,
+      "end": 52.574
+    },
+    {
+      "text": "na",
+      "start": 52.585,
+      "end": 52.691
+    },
+    {
+      "text": "própria",
+      "start": 52.701,
+      "end": 53.019
+    },
+    {
+      "text": "praia",
+      "start": 53.03,
+      "end": 53.326
+    },
+    {
+      "text": "onde",
+      "start": 53.337,
+      "end": 53.633
+    },
+    {
+      "text": "tudo",
+      "start": 53.644,
+      "end": 53.898
+    },
+    {
+      "text": "começou",
+      "start": 53.909,
+      "end": 54.386
+    },
+    {
+      "text": "Então",
+      "start": 55.117,
+      "end": 55.572
+    },
+    {
+      "text": "quando",
+      "start": 55.794,
+      "end": 55.985
+    },
+    {
+      "text": "você",
+      "start": 55.996,
+      "end": 56.229
+    },
+    {
+      "text": "vir",
+      "start": 56.239,
+      "end": 56.377
+    },
+    {
+      "text": "aquela",
+      "start": 56.388,
+      "end": 56.6
+    },
+    {
+      "text": "multidão",
+      "start": 56.61,
+      "end": 57.066
+    },
+    {
+      "text": "de",
+      "start": 57.076,
+      "end": 57.15
+    },
+    {
+      "text": "branco",
+      "start": 57.161,
+      "end": 57.5
+    },
+    {
+      "text": "abraçada",
+      "start": 57.68,
+      "end": 58.21
+    },
+    {
+      "text": "na",
+      "start": 58.22,
+      "end": 58.305
+    },
+    {
+      "text": "areia",
+      "start": 58.316,
+      "end": 58.559
+    },
+    {
+      "text": "lembra",
+      "start": 58.792,
+      "end": 59.142
+    },
+    {
+      "text": "tudo",
+      "start": 59.364,
+      "end": 59.587
+    },
+    {
+      "text": "começou",
+      "start": 59.597,
+      "end": 60.0
+    },
+    {
+      "text": "com",
+      "start": 60.011,
+      "end": 60.127
+    },
+    {
+      "text": "um",
+      "start": 60.138,
+      "end": 60.201
+    },
+    {
+      "text": "convite",
+      "start": 60.212,
+      "end": 60.689
+    },
+    {
+      "text": "E",
+      "start": 61.419,
+      "end": 61.504
+    },
+    {
+      "text": "convite",
+      "start": 61.515,
+      "end": 61.96
+    },
+    {
+      "text": "bom",
+      "start": 61.97,
+      "end": 62.225
+    },
+    {
+      "text": "é",
+      "start": 62.235,
+      "end": 62.299
+    },
+    {
+      "text": "aquele",
+      "start": 62.309,
+      "end": 62.585
+    },
+    {
+      "text": "que",
+      "start": 62.595,
+      "end": 62.701
+    },
+    {
+      "text": "junta",
+      "start": 62.712,
+      "end": 63.019
+    },
+    {
+      "text": "gente",
+      "start": 63.03,
+      "end": 63.273
+    },
+    {
+      "text": "diferente",
+      "start": 63.284,
+      "end": 63.792
+    },
+    {
+      "text": "Mas",
+      "start": 64.523,
+      "end": 64.714
+    },
+    {
+      "text": "e",
+      "start": 64.725,
+      "end": 64.82
+    },
+    {
+      "text": "os",
+      "start": 64.831,
+      "end": 64.915
+    },
+    {
+      "text": "fogos",
+      "start": 64.926,
+      "end": 65.371
+    },
+    {
+      "text": "Quem",
+      "start": 66.102,
+      "end": 66.261
+    },
+    {
+      "text": "decidiu",
+      "start": 66.271,
+      "end": 66.653
+    },
+    {
+      "text": "que",
+      "start": 66.663,
+      "end": 66.811
+    },
+    {
+      "text": "ano",
+      "start": 66.822,
+      "end": 67.013
+    },
+    {
+      "text": "novo",
+      "start": 67.023,
+      "end": 67.288
+    },
+    {
+      "text": "precisa",
+      "start": 67.299,
+      "end": 67.691
+    },
+    {
+      "text": "de",
+      "start": 67.701,
+      "end": 67.775
+    },
+    {
+      "text": "explosão",
+      "start": 67.786,
+      "end": 68.252
+    },
+    {
+      "text": "A",
+      "start": 68.983,
+      "end": 69.068
+    },
+    {
+      "text": "resposta",
+      "start": 69.078,
+      "end": 69.587
+    },
+    {
+      "text": "começa",
+      "start": 69.597,
+      "end": 70.011
+    },
+    {
+      "text": "com",
+      "start": 70.021,
+      "end": 70.169
+    },
+    {
+      "text": "um",
+      "start": 70.18,
+      "end": 70.244
+    },
+    {
+      "text": "bambu",
+      "start": 70.254,
+      "end": 70.636
+    },
+    {
+      "text": "Segue",
+      "start": 71.367,
+      "end": 71.864
+    },
+    {
+      "text": "que",
+      "start": 72.023,
+      "end": 72.119
+    },
+    {
+      "text": "é",
+      "start": 72.129,
+      "end": 72.193
+    },
+    {
+      "text": "o",
+      "start": 72.203,
+      "end": 72.256
+    },
+    {
+      "text": "próximo",
+      "start": 72.267,
+      "end": 72.733
+    }
+  ]
+}

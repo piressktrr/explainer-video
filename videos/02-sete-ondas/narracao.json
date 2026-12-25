@@ -1,0 +1,2289 @@
+{
+  "engine": "edge-tts",
+  "voice": "pt-BR-AntonioNeural",
+  "duration": 71.424,
+  "cues": [
+    {
+      "start": 0.092,
+      "end": 1.989,
+      "text": "Milhões de brasileiros vão repetir o mesmo",
+      "words": [
+        {
+          "text": "Milhões",
+          "start": 0.092,
+          "end": 0.527
+        },
+        {
+          "text": "de",
+          "start": 0.537,
+          "end": 0.59
+        },
+        {
+          "text": "brasileiros",
+          "start": 0.601,
+          "end": 1.088
+        },
+        {
+          "text": "vão",
+          "start": 1.099,
+          "end": 1.226
+        },
+        {
+          "text": "repetir",
+          "start": 1.236,
+          "end": 1.618
+        },
+        {
+          "text": "o",
+          "start": 1.628,
+          "end": 1.671
+        },
+        {
+          "text": "mesmo",
+          "start": 1.681,
+          "end": 1.989
+        }
+      ]
+    },
+    {
+      "start": 1.999,
+      "end": 4.672,
+      "text": "ritual à meia-noite E muita gente não",
+      "words": [
+        {
+          "text": "ritual",
+          "start": 1.999,
+          "end": 2.433
+        },
+        {
+          "text": "à",
+          "start": 2.444,
+          "end": 2.486
+        },
+        {
+          "text": "meia-noite",
+          "start": 2.497,
+          "end": 3.09
+        },
+        {
+          "text": "E",
+          "start": 3.814,
+          "end": 3.898
+        },
+        {
+          "text": "muita",
+          "start": 3.909,
+          "end": 4.269
+        },
+        {
+          "text": "gente",
+          "start": 4.28,
+          "end": 4.534
+        },
+        {
+          "text": "não",
+          "start": 4.545,
+          "end": 4.672
+        }
+      ]
+    },
+    {
+      "start": 4.682,
+      "end": 7.278,
+      "text": "sabe de onde ele veio Vestir branco",
+      "words": [
+        {
+          "text": "sabe",
+          "start": 4.682,
+          "end": 4.979
+        },
+        {
+          "text": "de",
+          "start": 4.989,
+          "end": 5.095
+        },
+        {
+          "text": "onde",
+          "start": 5.106,
+          "end": 5.35
+        },
+        {
+          "text": "ele",
+          "start": 5.36,
+          "end": 5.487
+        },
+        {
+          "text": "veio",
+          "start": 5.498,
+          "end": 5.773
+        },
+        {
+          "text": "Vestir",
+          "start": 6.504,
+          "end": 6.928
+        },
+        {
+          "text": "branco",
+          "start": 6.939,
+          "end": 7.278
+        }
+      ]
+    },
+    {
+      "start": 7.288,
+      "end": 8.782,
+      "text": "e pular sete ondas não nasceu na",
+      "words": [
+        {
+          "text": "e",
+          "start": 7.288,
+          "end": 7.32
+        },
+        {
+          "text": "pular",
+          "start": 7.33,
+          "end": 7.606
+        },
+        {
+          "text": "sete",
+          "start": 7.617,
+          "end": 7.934
+        },
+        {
+          "text": "ondas",
+          "start": 7.945,
+          "end": 8.242
+        },
+        {
+          "text": "não",
+          "start": 8.252,
+          "end": 8.4
+        },
+        {
+          "text": "nasceu",
+          "start": 8.411,
+          "end": 8.686
+        },
+        {
+          "text": "na",
+          "start": 8.697,
+          "end": 8.782
+        }
+      ]
+    },
+    {
+      "start": 8.792,
+      "end": 11.578,
+      "text": "moda nem no marketing Vem da umbanda",
+      "words": [
+        {
+          "text": "moda",
+          "start": 8.792,
+          "end": 9.11
+        },
+        {
+          "text": "nem",
+          "start": 9.29,
+          "end": 9.46
+        },
+        {
+          "text": "no",
+          "start": 9.47,
+          "end": 9.555
+        },
+        {
+          "text": "marketing",
+          "start": 9.566,
+          "end": 10.074
+        },
+        {
+          "text": "Vem",
+          "start": 10.805,
+          "end": 11.028
+        },
+        {
+          "text": "da",
+          "start": 11.038,
+          "end": 11.155
+        },
+        {
+          "text": "umbanda",
+          "start": 11.165,
+          "end": 11.578
+        }
+      ]
+    },
+    {
+      "start": 11.589,
+      "end": 13.008,
+      "text": "e do candomblé da fé que os",
+      "words": [
+        {
+          "text": "e",
+          "start": 11.589,
+          "end": 11.621
+        },
+        {
+          "text": "do",
+          "start": 11.631,
+          "end": 11.727
+        },
+        {
+          "text": "candomblé",
+          "start": 11.737,
+          "end": 12.256
+        },
+        {
+          "text": "da",
+          "start": 12.564,
+          "end": 12.691
+        },
+        {
+          "text": "fé",
+          "start": 12.701,
+          "end": 12.903
+        },
+        {
+          "text": "que",
+          "start": 12.913,
+          "end": 12.977
+        },
+        {
+          "text": "os",
+          "start": 12.987,
+          "end": 13.008
+        }
+      ]
+    },
+    {
+      "start": 13.019,
+      "end": 16.123,
+      "text": "africanos escravizados trouxeram para o Brasil O",
+      "words": [
+        {
+          "text": "africanos",
+          "start": 13.019,
+          "end": 13.528
+        },
+        {
+          "text": "escravizados",
+          "start": 13.538,
+          "end": 14.248
+        },
+        {
+          "text": "trouxeram",
+          "start": 14.258,
+          "end": 14.714
+        },
+        {
+          "text": "para",
+          "start": 14.725,
+          "end": 14.852
+        },
+        {
+          "text": "o",
+          "start": 14.862,
+          "end": 14.873
+        },
+        {
+          "text": "Brasil",
+          "start": 14.883,
+          "end": 15.286
+        },
+        {
+          "text": "O",
+          "start": 16.017,
+          "end": 16.123
+        }
+      ]
+    },
+    {
+      "start": 16.133,
+      "end": 17.638,
+      "text": "branco é a cor de Oxalá o",
+      "words": [
+        {
+          "text": "branco",
+          "start": 16.133,
+          "end": 16.483
+        },
+        {
+          "text": "é",
+          "start": 16.494,
+          "end": 16.568
+        },
+        {
+          "text": "a",
+          "start": 16.578,
+          "end": 16.631
+        },
+        {
+          "text": "cor",
+          "start": 16.642,
+          "end": 16.854
+        },
+        {
+          "text": "de",
+          "start": 16.864,
+          "end": 16.949
+        },
+        {
+          "text": "Oxalá",
+          "start": 16.96,
+          "end": 17.309
+        },
+        {
+          "text": "o",
+          "start": 17.595,
+          "end": 17.638
+        }
+      ]
+    },
+    {
+      "start": 17.648,
+      "end": 19.311,
+      "text": "orixá ligado à paz e à criação",
+      "words": [
+        {
+          "text": "orixá",
+          "start": 17.648,
+          "end": 17.966
+        },
+        {
+          "text": "ligado",
+          "start": 17.977,
+          "end": 18.337
+        },
+        {
+          "text": "à",
+          "start": 18.347,
+          "end": 18.39
+        },
+        {
+          "text": "paz",
+          "start": 18.4,
+          "end": 18.623
+        },
+        {
+          "text": "e",
+          "start": 18.633,
+          "end": 18.75
+        },
+        {
+          "text": "à",
+          "start": 18.761,
+          "end": 18.814
+        },
+        {
+          "text": "criação",
+          "start": 18.824,
+          "end": 19.311
+        }
+      ]
+    },
+    {
+      "start": 20.042,
+      "end": 20.953,
+      "text": "E o mar é a casa de",
+      "words": [
+        {
+          "text": "E",
+          "start": 20.042,
+          "end": 20.148
+        },
+        {
+          "text": "o",
+          "start": 20.159,
+          "end": 20.212
+        },
+        {
+          "text": "mar",
+          "start": 20.222,
+          "end": 20.424
+        },
+        {
+          "text": "é",
+          "start": 20.434,
+          "end": 20.508
+        },
+        {
+          "text": "a",
+          "start": 20.519,
+          "end": 20.572
+        },
+        {
+          "text": "casa",
+          "start": 20.583,
+          "end": 20.869
+        },
+        {
+          "text": "de",
+          "start": 20.879,
+          "end": 20.953
+        }
+      ]
+    },
+    {
+      "start": 20.964,
+      "end": 23.665,
+      "text": "Iemanjá a rainha das águas É para",
+      "words": [
+        {
+          "text": "Iemanjá",
+          "start": 20.964,
+          "end": 21.409
+        },
+        {
+          "text": "a",
+          "start": 21.621,
+          "end": 21.684
+        },
+        {
+          "text": "rainha",
+          "start": 21.695,
+          "end": 22.044
+        },
+        {
+          "text": "das",
+          "start": 22.055,
+          "end": 22.161
+        },
+        {
+          "text": "águas",
+          "start": 22.172,
+          "end": 22.648
+        },
+        {
+          "text": "É",
+          "start": 23.379,
+          "end": 23.475
+        },
+        {
+          "text": "para",
+          "start": 23.485,
+          "end": 23.665
+        }
+      ]
+    },
+    {
+      "start": 23.676,
+      "end": 25.169,
+      "text": "ela que vão as flores na virada",
+      "words": [
+        {
+          "text": "ela",
+          "start": 23.676,
+          "end": 23.919
+        },
+        {
+          "text": "que",
+          "start": 23.93,
+          "end": 24.025
+        },
+        {
+          "text": "vão",
+          "start": 24.036,
+          "end": 24.184
+        },
+        {
+          "text": "as",
+          "start": 24.195,
+          "end": 24.301
+        },
+        {
+          "text": "flores",
+          "start": 24.311,
+          "end": 24.661
+        },
+        {
+          "text": "na",
+          "start": 24.672,
+          "end": 24.756
+        },
+        {
+          "text": "virada",
+          "start": 24.767,
+          "end": 25.169
+        }
+      ]
+    },
+    {
+      "start": 25.9,
+      "end": 28.58,
+      "text": "Mas por que sete ondas A explicação",
+      "words": [
+        {
+          "text": "Mas",
+          "start": 25.9,
+          "end": 26.144
+        },
+        {
+          "text": "por",
+          "start": 26.155,
+          "end": 26.314
+        },
+        {
+          "text": "que",
+          "start": 26.324,
+          "end": 26.472
+        },
+        {
+          "text": "sete",
+          "start": 26.483,
+          "end": 26.79
+        },
+        {
+          "text": "ondas",
+          "start": 26.801,
+          "end": 27.203
+        },
+        {
+          "text": "A",
+          "start": 27.934,
+          "end": 28.04
+        },
+        {
+          "text": "explicação",
+          "start": 28.051,
+          "end": 28.58
+        }
+      ]
+    },
+    {
+      "start": 28.591,
+      "end": 30.169,
+      "text": "mais contada são as sete linhas da",
+      "words": [
+        {
+          "text": "mais",
+          "start": 28.591,
+          "end": 28.771
+        },
+        {
+          "text": "contada",
+          "start": 28.782,
+          "end": 29.216
+        },
+        {
+          "text": "são",
+          "start": 29.227,
+          "end": 29.417
+        },
+        {
+          "text": "as",
+          "start": 29.428,
+          "end": 29.534
+        },
+        {
+          "text": "sete",
+          "start": 29.544,
+          "end": 29.809
+        },
+        {
+          "text": "linhas",
+          "start": 29.82,
+          "end": 30.053
+        },
+        {
+          "text": "da",
+          "start": 30.064,
+          "end": 30.169
+        }
+      ]
+    },
+    {
+      "start": 30.18,
+      "end": 32.977,
+      "text": "umbanda A cada onda um pedido ou",
+      "words": [
+        {
+          "text": "umbanda",
+          "start": 30.18,
+          "end": 30.604
+        },
+        {
+          "text": "A",
+          "start": 31.335,
+          "end": 31.441
+        },
+        {
+          "text": "cada",
+          "start": 31.451,
+          "end": 31.684
+        },
+        {
+          "text": "onda",
+          "start": 31.695,
+          "end": 31.981
+        },
+        {
+          "text": "um",
+          "start": 32.203,
+          "end": 32.32
+        },
+        {
+          "text": "pedido",
+          "start": 32.331,
+          "end": 32.775
+        },
+        {
+          "text": "ou",
+          "start": 32.871,
+          "end": 32.977
+        }
+      ]
+    },
+    {
+      "start": 32.987,
+      "end": 36.091,
+      "text": "um agradecimento Nos anos 50 grupos de",
+      "words": [
+        {
+          "text": "um",
+          "start": 32.987,
+          "end": 33.125
+        },
+        {
+          "text": "agradecimento",
+          "start": 33.136,
+          "end": 33.835
+        },
+        {
+          "text": "Nos",
+          "start": 34.566,
+          "end": 34.725
+        },
+        {
+          "text": "anos",
+          "start": 34.735,
+          "end": 35.021
+        },
+        {
+          "text": "50",
+          "start": 35.032,
+          "end": 35.508
+        },
+        {
+          "text": "grupos",
+          "start": 35.72,
+          "end": 36.017
+        },
+        {
+          "text": "de",
+          "start": 36.028,
+          "end": 36.091
+        }
+      ]
+    },
+    {
+      "start": 36.102,
+      "end": 37.86,
+      "text": "umbanda começaram a se reunir na praia",
+      "words": [
+        {
+          "text": "umbanda",
+          "start": 36.102,
+          "end": 36.472
+        },
+        {
+          "text": "começaram",
+          "start": 36.483,
+          "end": 36.991
+        },
+        {
+          "text": "a",
+          "start": 37.002,
+          "end": 37.034
+        },
+        {
+          "text": "se",
+          "start": 37.044,
+          "end": 37.161
+        },
+        {
+          "text": "reunir",
+          "start": 37.172,
+          "end": 37.489
+        },
+        {
+          "text": "na",
+          "start": 37.5,
+          "end": 37.617
+        },
+        {
+          "text": "praia",
+          "start": 37.627,
+          "end": 37.86
+        }
+      ]
+    },
+    {
+      "start": 37.871,
+      "end": 40.117,
+      "text": "de Copacabana na noite do dia 31",
+      "words": [
+        {
+          "text": "de",
+          "start": 37.871,
+          "end": 37.956
+        },
+        {
+          "text": "Copacabana",
+          "start": 37.966,
+          "end": 38.559
+        },
+        {
+          "text": "na",
+          "start": 38.814,
+          "end": 38.93
+        },
+        {
+          "text": "noite",
+          "start": 38.941,
+          "end": 39.28
+        },
+        {
+          "text": "do",
+          "start": 39.29,
+          "end": 39.396
+        },
+        {
+          "text": "dia",
+          "start": 39.407,
+          "end": 39.608
+        },
+        {
+          "text": "31",
+          "start": 39.619,
+          "end": 40.117
+        }
+      ]
+    },
+    {
+      "start": 40.847,
+      "end": 44.47,
+      "text": "Quem passava parava para olhar Gostou voltou",
+      "words": [
+        {
+          "text": "Quem",
+          "start": 40.847,
+          "end": 41.038
+        },
+        {
+          "text": "passava",
+          "start": 41.049,
+          "end": 41.536
+        },
+        {
+          "text": "parava",
+          "start": 41.737,
+          "end": 42.15
+        },
+        {
+          "text": "para",
+          "start": 42.161,
+          "end": 42.32
+        },
+        {
+          "text": "olhar",
+          "start": 42.331,
+          "end": 42.574
+        },
+        {
+          "text": "Gostou",
+          "start": 43.305,
+          "end": 43.761
+        },
+        {
+          "text": "voltou",
+          "start": 44.015,
+          "end": 44.47
+        }
+      ]
+    },
+    {
+      "start": 44.778,
+      "end": 47.246,
+      "text": "e vestiu branco também O costume se",
+      "words": [
+        {
+          "text": "e",
+          "start": 44.778,
+          "end": 44.852
+        },
+        {
+          "text": "vestiu",
+          "start": 44.862,
+          "end": 45.169
+        },
+        {
+          "text": "branco",
+          "start": 45.18,
+          "end": 45.508
+        },
+        {
+          "text": "também",
+          "start": 45.519,
+          "end": 45.869
+        },
+        {
+          "text": "O",
+          "start": 46.6,
+          "end": 46.695
+        },
+        {
+          "text": "costume",
+          "start": 46.706,
+          "end": 47.15
+        },
+        {
+          "text": "se",
+          "start": 47.161,
+          "end": 47.246
+        }
+      ]
+    },
+    {
+      "start": 47.256,
+      "end": 50.117,
+      "text": "espalhou pelo Brasil Só que por muito",
+      "words": [
+        {
+          "text": "espalhou",
+          "start": 47.256,
+          "end": 47.585
+        },
+        {
+          "text": "pelo",
+          "start": 47.595,
+          "end": 47.765
+        },
+        {
+          "text": "Brasil",
+          "start": 47.775,
+          "end": 48.178
+        },
+        {
+          "text": "Só",
+          "start": 48.909,
+          "end": 49.184
+        },
+        {
+          "text": "que",
+          "start": 49.195,
+          "end": 49.439
+        },
+        {
+          "text": "por",
+          "start": 49.65,
+          "end": 49.778
+        },
+        {
+          "text": "muito",
+          "start": 49.788,
+          "end": 50.117
+        }
+      ]
+    },
+    {
+      "start": 50.127,
+      "end": 52.479,
+      "text": "tempo quem criou a tradição sofreu preconceito",
+      "words": [
+        {
+          "text": "tempo",
+          "start": 50.127,
+          "end": 50.456
+        },
+        {
+          "text": "quem",
+          "start": 50.646,
+          "end": 50.816
+        },
+        {
+          "text": "criou",
+          "start": 50.826,
+          "end": 51.112
+        },
+        {
+          "text": "a",
+          "start": 51.123,
+          "end": 51.165
+        },
+        {
+          "text": "tradição",
+          "start": 51.176,
+          "end": 51.61
+        },
+        {
+          "text": "sofreu",
+          "start": 51.621,
+          "end": 51.928
+        },
+        {
+          "text": "preconceito",
+          "start": 51.939,
+          "end": 52.479
+        }
+      ]
+    },
+    {
+      "start": 52.489,
+      "end": 55.328,
+      "text": "por causa dela Então quando você pular",
+      "words": [
+        {
+          "text": "por",
+          "start": 52.489,
+          "end": 52.617
+        },
+        {
+          "text": "causa",
+          "start": 52.627,
+          "end": 52.913
+        },
+        {
+          "text": "dela",
+          "start": 52.924,
+          "end": 53.199
+        },
+        {
+          "text": "Então",
+          "start": 53.93,
+          "end": 54.364
+        },
+        {
+          "text": "quando",
+          "start": 54.576,
+          "end": 54.767
+        },
+        {
+          "text": "você",
+          "start": 54.778,
+          "end": 55.021
+        },
+        {
+          "text": "pular",
+          "start": 55.032,
+          "end": 55.328
+        }
+      ]
+    },
+    {
+      "start": 55.339,
+      "end": 57.468,
+      "text": "a primeira onda lembra além de pedir",
+      "words": [
+        {
+          "text": "a",
+          "start": 55.339,
+          "end": 55.381
+        },
+        {
+          "text": "primeira",
+          "start": 55.392,
+          "end": 55.699
+        },
+        {
+          "text": "onda",
+          "start": 55.71,
+          "end": 55.996
+        },
+        {
+          "text": "lembra",
+          "start": 56.229,
+          "end": 56.557
+        },
+        {
+          "text": "além",
+          "start": 56.78,
+          "end": 57.013
+        },
+        {
+          "text": "de",
+          "start": 57.023,
+          "end": 57.119
+        },
+        {
+          "text": "pedir",
+          "start": 57.129,
+          "end": 57.468
+        }
+      ]
+    },
+    {
+      "start": 57.68,
+      "end": 59.947,
+      "text": "dá para agradecer e respeitar É um",
+      "words": [
+        {
+          "text": "dá",
+          "start": 57.68,
+          "end": 57.828
+        },
+        {
+          "text": "para",
+          "start": 57.839,
+          "end": 57.966
+        },
+        {
+          "text": "agradecer",
+          "start": 57.977,
+          "end": 58.453
+        },
+        {
+          "text": "e",
+          "start": 58.464,
+          "end": 58.496
+        },
+        {
+          "text": "respeitar",
+          "start": 58.506,
+          "end": 59.036
+        },
+        {
+          "text": "É",
+          "start": 59.767,
+          "end": 59.852
+        },
+        {
+          "text": "um",
+          "start": 59.862,
+          "end": 59.947
+        }
+      ]
+    },
+    {
+      "start": 59.958,
+      "end": 61.695,
+      "text": "ritual de fé que virou um abraço",
+      "words": [
+        {
+          "text": "ritual",
+          "start": 59.958,
+          "end": 60.339
+        },
+        {
+          "text": "de",
+          "start": 60.35,
+          "end": 60.445
+        },
+        {
+          "text": "fé",
+          "start": 60.456,
+          "end": 60.71
+        },
+        {
+          "text": "que",
+          "start": 60.89,
+          "end": 61.006
+        },
+        {
+          "text": "virou",
+          "start": 61.017,
+          "end": 61.218
+        },
+        {
+          "text": "um",
+          "start": 61.229,
+          "end": 61.335
+        },
+        {
+          "text": "abraço",
+          "start": 61.345,
+          "end": 61.695
+        }
+      ]
+    },
+    {
+      "start": 61.706,
+      "end": 64.714,
+      "text": "coletivo E a festa gigante de Copacabana",
+      "words": [
+        {
+          "text": "coletivo",
+          "start": 61.706,
+          "end": 62.235
+        },
+        {
+          "text": "E",
+          "start": 62.966,
+          "end": 63.061
+        },
+        {
+          "text": "a",
+          "start": 63.072,
+          "end": 63.157
+        },
+        {
+          "text": "festa",
+          "start": 63.167,
+          "end": 63.506
+        },
+        {
+          "text": "gigante",
+          "start": 63.517,
+          "end": 63.951
+        },
+        {
+          "text": "de",
+          "start": 63.962,
+          "end": 64.047
+        },
+        {
+          "text": "Copacabana",
+          "start": 64.057,
+          "end": 64.714
+        }
+      ]
+    },
+    {
+      "start": 65.445,
+      "end": 67.362,
+      "text": "Ela tem um criador e quase ninguém",
+      "words": [
+        {
+          "text": "Ela",
+          "start": 65.445,
+          "end": 65.678
+        },
+        {
+          "text": "tem",
+          "start": 65.689,
+          "end": 65.805
+        },
+        {
+          "text": "um",
+          "start": 65.816,
+          "end": 65.911
+        },
+        {
+          "text": "criador",
+          "start": 65.922,
+          "end": 66.367
+        },
+        {
+          "text": "e",
+          "start": 66.663,
+          "end": 66.737
+        },
+        {
+          "text": "quase",
+          "start": 66.748,
+          "end": 67.066
+        },
+        {
+          "text": "ninguém",
+          "start": 67.076,
+          "end": 67.362
+        }
+      ]
+    },
+    {
+      "start": 67.373,
+      "end": 69.746,
+      "text": "sabe o nome dele Segue que eu",
+      "words": [
+        {
+          "text": "sabe",
+          "start": 67.373,
+          "end": 67.638
+        },
+        {
+          "text": "o",
+          "start": 67.648,
+          "end": 67.659
+        },
+        {
+          "text": "nome",
+          "start": 67.669,
+          "end": 67.871
+        },
+        {
+          "text": "dele",
+          "start": 67.881,
+          "end": 68.178
+        },
+        {
+          "text": "Segue",
+          "start": 68.909,
+          "end": 69.386
+        },
+        {
+          "text": "que",
+          "start": 69.555,
+          "end": 69.64
+        },
+        {
+          "text": "eu",
+          "start": 69.65,
+          "end": 69.746
+        }
+      ]
+    },
+    {
+      "start": 69.756,
+      "end": 70.699,
+      "text": "te conto no próximo",
+      "words": [
+        {
+          "text": "te",
+          "start": 69.756,
+          "end": 69.852
+        },
+        {
+          "text": "conto",
+          "start": 69.862,
+          "end": 70.148
+        },
+        {
+          "text": "no",
+          "start": 70.159,
+          "end": 70.254
+        },
+        {
+          "text": "próximo",
+          "start": 70.265,
+          "end": 70.699
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Milhões",
+      "start": 0.092,
+      "end": 0.527
+    },
+    {
+      "text": "de",
+      "start": 0.537,
+      "end": 0.59
+    },
+    {
+      "text": "brasileiros",
+      "start": 0.601,
+      "end": 1.088
+    },
+    {
+      "text": "vão",
+      "start": 1.099,
+      "end": 1.226
+    },
+    {
+      "text": "repetir",
+      "start": 1.236,
+      "end": 1.618
+    },
+    {
+      "text": "o",
+      "start": 1.628,
+      "end": 1.671
+    },
+    {
+      "text": "mesmo",
+      "start": 1.681,
+      "end": 1.989
+    },
+    {
+      "text": "ritual",
+      "start": 1.999,
+      "end": 2.433
+    },
+    {
+      "text": "à",
+      "start": 2.444,
+      "end": 2.486
+    },
+    {
+      "text": "meia-noite",
+      "start": 2.497,
+      "end": 3.09
+    },
+    {
+      "text": "E",
+      "start": 3.814,
+      "end": 3.898
+    },
+    {
+      "text": "muita",
+      "start": 3.909,
+      "end": 4.269
+    },
+    {
+      "text": "gente",
+      "start": 4.28,
+      "end": 4.534
+    },
+    {
+      "text": "não",
+      "start": 4.545,
+      "end": 4.672
+    },
+    {
+      "text": "sabe",
+      "start": 4.682,
+      "end": 4.979
+    },
+    {
+      "text": "de",
+      "start": 4.989,
+      "end": 5.095
+    },
+    {
+      "text": "onde",
+      "start": 5.106,
+      "end": 5.35
+    },
+    {
+      "text": "ele",
+      "start": 5.36,
+      "end": 5.487
+    },
+    {
+      "text": "veio",
+      "start": 5.498,
+      "end": 5.773
+    },
+    {
+      "text": "Vestir",
+      "start": 6.504,
+      "end": 6.928
+    },
+    {
+      "text": "branco",
+      "start": 6.939,
+      "end": 7.278
+    },
+    {
+      "text": "e",
+      "start": 7.288,
+      "end": 7.32
+    },
+    {
+      "text": "pular",
+      "start": 7.33,
+      "end": 7.606
+    },
+    {
+      "text": "sete",
+      "start": 7.617,
+      "end": 7.934
+    },
+    {
+      "text": "ondas",
+      "start": 7.945,
+      "end": 8.242
+    },
+    {
+      "text": "não",
+      "start": 8.252,
+      "end": 8.4
+    },
+    {
+      "text": "nasceu",
+      "start": 8.411,
+      "end": 8.686
+    },
+    {
+      "text": "na",
+      "start": 8.697,
+      "end": 8.782
+    },
+    {
+      "text": "moda",
+      "start": 8.792,
+      "end": 9.11
+    },
+    {
+      "text": "nem",
+      "start": 9.29,
+      "end": 9.46
+    },
+    {
+      "text": "no",
+      "start": 9.47,
+      "end": 9.555
+    },
+    {
+      "text": "marketing",
+      "start": 9.566,
+      "end": 10.074
+    },
+    {
+      "text": "Vem",
+      "start": 10.805,
+      "end": 11.028
+    },
+    {
+      "text": "da",
+      "start": 11.038,
+      "end": 11.155
+    },
+    {
+      "text": "umbanda",
+      "start": 11.165,
+      "end": 11.578
+    },
+    {
+      "text": "e",
+      "start": 11.589,
+      "end": 11.621
+    },
+    {
+      "text": "do",
+      "start": 11.631,
+      "end": 11.727
+    },
+    {
+      "text": "candomblé",
+      "start": 11.737,
+      "end": 12.256
+    },
+    {
+      "text": "da",
+      "start": 12.564,
+      "end": 12.691
+    },
+    {
+      "text": "fé",
+      "start": 12.701,
+      "end": 12.903
+    },
+    {
+      "text": "que",
+      "start": 12.913,
+      "end": 12.977
+    },
+    {
+      "text": "os",
+      "start": 12.987,
+      "end": 13.008
+    },
+    {
+      "text": "africanos",
+      "start": 13.019,
+      "end": 13.528
+    },
+    {
+      "text": "escravizados",
+      "start": 13.538,
+      "end": 14.248
+    },
+    {
+      "text": "trouxeram",
+      "start": 14.258,
+      "end": 14.714
+    },
+    {
+      "text": "para",
+      "start": 14.725,
+      "end": 14.852
+    },
+    {
+      "text": "o",
+      "start": 14.862,
+      "end": 14.873
+    },
+    {
+      "text": "Brasil",
+      "start": 14.883,
+      "end": 15.286
+    },
+    {
+      "text": "O",
+      "start": 16.017,
+      "end": 16.123
+    },
+    {
+      "text": "branco",
+      "start": 16.133,
+      "end": 16.483
+    },
+    {
+      "text": "é",
+      "start": 16.494,
+      "end": 16.568
+    },
+    {
+      "text": "a",
+      "start": 16.578,
+      "end": 16.631
+    },
+    {
+      "text": "cor",
+      "start": 16.642,
+      "end": 16.854
+    },
+    {
+      "text": "de",
+      "start": 16.864,
+      "end": 16.949
+    },
+    {
+      "text": "Oxalá",
+      "start": 16.96,
+      "end": 17.309
+    },
+    {
+      "text": "o",
+      "start": 17.595,
+      "end": 17.638
+    },
+    {
+      "text": "orixá",
+      "start": 17.648,
+      "end": 17.966
+    },
+    {
+      "text": "ligado",
+      "start": 17.977,
+      "end": 18.337
+    },
+    {
+      "text": "à",
+      "start": 18.347,
+      "end": 18.39
+    },
+    {
+      "text": "paz",
+      "start": 18.4,
+      "end": 18.623
+    },
+    {
+      "text": "e",
+      "start": 18.633,
+      "end": 18.75
+    },
+    {
+      "text": "à",
+      "start": 18.761,
+      "end": 18.814
+    },
+    {
+      "text": "criação",
+      "start": 18.824,
+      "end": 19.311
+    },
+    {
+      "text": "E",
+      "start": 20.042,
+      "end": 20.148
+    },
+    {
+      "text": "o",
+      "start": 20.159,
+      "end": 20.212
+    },
+    {
+      "text": "mar",
+      "start": 20.222,
+      "end": 20.424
+    },
+    {
+      "text": "é",
+      "start": 20.434,
+      "end": 20.508
+    },
+    {
+      "text": "a",
+      "start": 20.519,
+      "end": 20.572
+    },
+    {
+      "text": "casa",
+      "start": 20.583,
+      "end": 20.869
+    },
+    {
+      "text": "de",
+      "start": 20.879,
+      "end": 20.953
+    },
+    {
+      "text": "Iemanjá",
+      "start": 20.964,
+      "end": 21.409
+    },
+    {
+      "text": "a",
+      "start": 21.621,
+      "end": 21.684
+    },
+    {
+      "text": "rainha",
+      "start": 21.695,
+      "end": 22.044
+    },
+    {
+      "text": "das",
+      "start": 22.055,
+      "end": 22.161
+    },
+    {
+      "text": "águas",
+      "start": 22.172,
+      "end": 22.648
+    },
+    {
+      "text": "É",
+      "start": 23.379,
+      "end": 23.475
+    },
+    {
+      "text": "para",
+      "start": 23.485,
+      "end": 23.665
+    },
+    {
+      "text": "ela",
+      "start": 23.676,
+      "end": 23.919
+    },
+    {
+      "text": "que",
+      "start": 23.93,
+      "end": 24.025
+    },
+    {
+      "text": "vão",
+      "start": 24.036,
+      "end": 24.184
+    },
+    {
+      "text": "as",
+      "start": 24.195,
+      "end": 24.301
+    },
+    {
+      "text": "flores",
+      "start": 24.311,
+      "end": 24.661
+    },
+    {
+      "text": "na",
+      "start": 24.672,
+      "end": 24.756
+    },
+    {
+      "text": "virada",
+      "start": 24.767,
+      "end": 25.169
+    },
+    {
+      "text": "Mas",
+      "start": 25.9,
+      "end": 26.144
+    },
+    {
+      "text": "por",
+      "start": 26.155,
+      "end": 26.314
+    },
+    {
+      "text": "que",
+      "start": 26.324,
+      "end": 26.472
+    },
+    {
+      "text": "sete",
+      "start": 26.483,
+      "end": 26.79
+    },
+    {
+      "text": "ondas",
+      "start": 26.801,
+      "end": 27.203
+    },
+    {
+      "text": "A",
+      "start": 27.934,
+      "end": 28.04
+    },
+    {
+      "text": "explicação",
+      "start": 28.051,
+      "end": 28.58
+    },
+    {
+      "text": "mais",
+      "start": 28.591,
+      "end": 28.771
+    },
+    {
+      "text": "contada",
+      "start": 28.782,
+      "end": 29.216
+    },
+    {
+      "text": "são",
+      "start": 29.227,
+      "end": 29.417
+    },
+    {
+      "text": "as",
+      "start": 29.428,
+      "end": 29.534
+    },
+    {
+      "text": "sete",
+      "start": 29.544,
+      "end": 29.809
+    },
+    {
+      "text": "linhas",
+      "start": 29.82,
+      "end": 30.053
+    },
+    {
+      "text": "da",
+      "start": 30.064,
+      "end": 30.169
+    },
+    {
+      "text": "umbanda",
+      "start": 30.18,
+      "end": 30.604
+    },
+    {
+      "text": "A",
+      "start": 31.335,
+      "end": 31.441
+    },
+    {
+      "text": "cada",
+      "start": 31.451,
+      "end": 31.684
+    },
+    {
+      "text": "onda",
+      "start": 31.695,
+      "end": 31.981
+    },
+    {
+      "text": "um",
+      "start": 32.203,
+      "end": 32.32
+    },
+    {
+      "text": "pedido",
+      "start": 32.331,
+      "end": 32.775
+    },
+    {
+      "text": "ou",
+      "start": 32.871,
+      "end": 32.977
+    },
+    {
+      "text": "um",
+      "start": 32.987,
+      "end": 33.125
+    },
+    {
+      "text": "agradecimento",
+      "start": 33.136,
+      "end": 33.835
+    },
+    {
+      "text": "Nos",
+      "start": 34.566,
+      "end": 34.725
+    },
+    {
+      "text": "anos",
+      "start": 34.735,
+      "end": 35.021
+    },
+    {
+      "text": "50",
+      "start": 35.032,
+      "end": 35.508
+    },
+    {
+      "text": "grupos",
+      "start": 35.72,
+      "end": 36.017
+    },
+    {
+      "text": "de",
+      "start": 36.028,
+      "end": 36.091
+    },
+    {
+      "text": "umbanda",
+      "start": 36.102,
+      "end": 36.472
+    },
+    {
+      "text": "começaram",
+      "start": 36.483,
+      "end": 36.991
+    },
+    {
+      "text": "a",
+      "start": 37.002,
+      "end": 37.034
+    },
+    {
+      "text": "se",
+      "start": 37.044,
+      "end": 37.161
+    },
+    {
+      "text": "reunir",
+      "start": 37.172,
+      "end": 37.489
+    },
+    {
+      "text": "na",
+      "start": 37.5,
+      "end": 37.617
+    },
+    {
+      "text": "praia",
+      "start": 37.627,
+      "end": 37.86
+    },
+    {
+      "text": "de",
+      "start": 37.871,
+      "end": 37.956
+    },
+    {
+      "text": "Copacabana",
+      "start": 37.966,
+      "end": 38.559
+    },
+    {
+      "text": "na",
+      "start": 38.814,
+      "end": 38.93
+    },
+    {
+      "text": "noite",
+      "start": 38.941,
+      "end": 39.28
+    },
+    {
+      "text": "do",
+      "start": 39.29,
+      "end": 39.396
+    },
+    {
+      "text": "dia",
+      "start": 39.407,
+      "end": 39.608
+    },
+    {
+      "text": "31",
+      "start": 39.619,
+      "end": 40.117
+    },
+    {
+      "text": "Quem",
+      "start": 40.847,
+      "end": 41.038
+    },
+    {
+      "text": "passava",
+      "start": 41.049,
+      "end": 41.536
+    },
+    {
+      "text": "parava",
+      "start": 41.737,
+      "end": 42.15
+    },
+    {
+      "text": "para",
+      "start": 42.161,
+      "end": 42.32
+    },
+    {
+      "text": "olhar",
+      "start": 42.331,
+      "end": 42.574
+    },
+    {
+      "text": "Gostou",
+      "start": 43.305,
+      "end": 43.761
+    },
+    {
+      "text": "voltou",
+      "start": 44.015,
+      "end": 44.47
+    },
+    {
+      "text": "e",
+      "start": 44.778,
+      "end": 44.852
+    },
+    {
+      "text": "vestiu",
+      "start": 44.862,
+      "end": 45.169
+    },
+    {
+      "text": "branco",
+      "start": 45.18,
+      "end": 45.508
+    },
+    {
+      "text": "também",
+      "start": 45.519,
+      "end": 45.869
+    },
+    {
+      "text": "O",
+      "start": 46.6,
+      "end": 46.695
+    },
+    {
+      "text": "costume",
+      "start": 46.706,
+      "end": 47.15
+    },
+    {
+      "text": "se",
+      "start": 47.161,
+      "end": 47.246
+    },
+    {
+      "text": "espalhou",
+      "start": 47.256,
+      "end": 47.585
+    },
+    {
+      "text": "pelo",
+      "start": 47.595,
+      "end": 47.765
+    },
+    {
+      "text": "Brasil",
+      "start": 47.775,
+      "end": 48.178
+    },
+    {
+      "text": "Só",
+      "start": 48.909,
+      "end": 49.184
+    },
+    {
+      "text": "que",
+      "start": 49.195,
+      "end": 49.439
+    },
+    {
+      "text": "por",
+      "start": 49.65,
+      "end": 49.778
+    },
+    {
+      "text": "muito",
+      "start": 49.788,
+      "end": 50.117
+    },
+    {
+      "text": "tempo",
+      "start": 50.127,
+      "end": 50.456
+    },
+    {
+      "text": "quem",
+      "start": 50.646,
+      "end": 50.816
+    },
+    {
+      "text": "criou",
+      "start": 50.826,
+      "end": 51.112
+    },
+    {
+      "text": "a",
+      "start": 51.123,
+      "end": 51.165
+    },
+    {
+      "text": "tradição",
+      "start": 51.176,
+      "end": 51.61
+    },
+    {
+      "text": "sofreu",
+      "start": 51.621,
+      "end": 51.928
+    },
+    {
+      "text": "preconceito",
+      "start": 51.939,
+      "end": 52.479
+    },
+    {
+      "text": "por",
+      "start": 52.489,
+      "end": 52.617
+    },
+    {
+      "text": "causa",
+      "start": 52.627,
+      "end": 52.913
+    },
+    {
+      "text": "dela",
+      "start": 52.924,
+      "end": 53.199
+    },
+    {
+      "text": "Então",
+      "start": 53.93,
+      "end": 54.364
+    },
+    {
+      "text": "quando",
+      "start": 54.576,
+      "end": 54.767
+    },
+    {
+      "text": "você",
+      "start": 54.778,
+      "end": 55.021
+    },
+    {
+      "text": "pular",
+      "start": 55.032,
+      "end": 55.328
+    },
+    {
+      "text": "a",
+      "start": 55.339,
+      "end": 55.381
+    },
+    {
+      "text": "primeira",
+      "start": 55.392,
+      "end": 55.699
+    },
+    {
+      "text": "onda",
+      "start": 55.71,
+      "end": 55.996
+    },
+    {
+      "text": "lembra",
+      "start": 56.229,
+      "end": 56.557
+    },
+    {
+      "text": "além",
+      "start": 56.78,
+      "end": 57.013
+    },
+    {
+      "text": "de",
+      "start": 57.023,
+      "end": 57.119
+    },
+    {
+      "text": "pedir",
+      "start": 57.129,
+      "end": 57.468
+    },
+    {
+      "text": "dá",
+      "start": 57.68,
+      "end": 57.828
+    },
+    {
+      "text": "para",
+      "start": 57.839,
+      "end": 57.966
+    },
+    {
+      "text": "agradecer",
+      "start": 57.977,
+      "end": 58.453
+    },
+    {
+      "text": "e",
+      "start": 58.464,
+      "end": 58.496
+    },
+    {
+      "text": "respeitar",
+      "start": 58.506,
+      "end": 59.036
+    },
+    {
+      "text": "É",
+      "start": 59.767,
+      "end": 59.852
+    },
+    {
+      "text": "um",
+      "start": 59.862,
+      "end": 59.947
+    },
+    {
+      "text": "ritual",
+      "start": 59.958,
+      "end": 60.339
+    },
+    {
+      "text": "de",
+      "start": 60.35,
+      "end": 60.445
+    },
+    {
+      "text": "fé",
+      "start": 60.456,
+      "end": 60.71
+    },
+    {
+      "text": "que",
+      "start": 60.89,
+      "end": 61.006
+    },
+    {
+      "text": "virou",
+      "start": 61.017,
+      "end": 61.218
+    },
+    {
+      "text": "um",
+      "start": 61.229,
+      "end": 61.335
+    },
+    {
+      "text": "abraço",
+      "start": 61.345,
+      "end": 61.695
+    },
+    {
+      "text": "coletivo",
+      "start": 61.706,
+      "end": 62.235
+    },
+    {
+      "text": "E",
+      "start": 62.966,
+      "end": 63.061
+    },
+    {
+      "text": "a",
+      "start": 63.072,
+      "end": 63.157
+    },
+    {
+      "text": "festa",
+      "start": 63.167,
+      "end": 63.506
+    },
+    {
+      "text": "gigante",
+      "start": 63.517,
+      "end": 63.951
+    },
+    {
+      "text": "de",
+      "start": 63.962,
+      "end": 64.047
+    },
+    {
+      "text": "Copacabana",
+      "start": 64.057,
+      "end": 64.714
+    },
+    {
+      "text": "Ela",
+      "start": 65.445,
+      "end": 65.678
+    },
+    {
+      "text": "tem",
+      "start": 65.689,
+      "end": 65.805
+    },
+    {
+      "text": "um",
+      "start": 65.816,
+      "end": 65.911
+    },
+    {
+      "text": "criador",
+      "start": 65.922,
+      "end": 66.367
+    },
+    {
+      "text": "e",
+      "start": 66.663,
+      "end": 66.737
+    },
+    {
+      "text": "quase",
+      "start": 66.748,
+      "end": 67.066
+    },
+    {
+      "text": "ninguém",
+      "start": 67.076,
+      "end": 67.362
+    },
+    {
+      "text": "sabe",
+      "start": 67.373,
+      "end": 67.638
+    },
+    {
+      "text": "o",
+      "start": 67.648,
+      "end": 67.659
+    },
+    {
+      "text": "nome",
+      "start": 67.669,
+      "end": 67.871
+    },
+    {
+      "text": "dele",
+      "start": 67.881,
+      "end": 68.178
+    },
+    {
+      "text": "Segue",
+      "start": 68.909,
+      "end": 69.386
+    },
+    {
+      "text": "que",
+      "start": 69.555,
+      "end": 69.64
+    },
+    {
+      "text": "eu",
+      "start": 69.65,
+      "end": 69.746
+    },
+    {
+      "text": "te",
+      "start": 69.756,
+      "end": 69.852
+    },
+    {
+      "text": "conto",
+      "start": 69.862,
+      "end": 70.148
+    },
+    {
+      "text": "no",
+      "start": 70.159,
+      "end": 70.254
+    },
+    {
+      "text": "próximo",
+      "start": 70.265,
+      "end": 70.699
+    }
+  ]
+}

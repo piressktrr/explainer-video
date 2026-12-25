@@ -1,0 +1,2490 @@
+{
+  "engine": "edge-tts",
+  "voice": "pt-BR-AntonioNeural",
+  "duration": 83.952,
+  "cues": [
+    {
+      "start": 0.092,
+      "end": 1.692,
+      "text": "Quem decide o dia do Carnaval é",
+      "words": [
+        {
+          "text": "Quem",
+          "start": 0.092,
+          "end": 0.283
+        },
+        {
+          "text": "decide",
+          "start": 0.294,
+          "end": 0.696
+        },
+        {
+          "text": "o",
+          "start": 0.707,
+          "end": 0.739
+        },
+        {
+          "text": "dia",
+          "start": 0.749,
+          "end": 0.94
+        },
+        {
+          "text": "do",
+          "start": 0.95,
+          "end": 1.078
+        },
+        {
+          "text": "Carnaval",
+          "start": 1.088,
+          "end": 1.607
+        },
+        {
+          "text": "é",
+          "start": 1.618,
+          "end": 1.692
+        }
+      ]
+    },
+    {
+      "start": 1.703,
+      "end": 5.689,
+      "text": "a Lua Sério E em 2027 ela escolheu",
+      "words": [
+        {
+          "text": "a",
+          "start": 1.703,
+          "end": 1.745
+        },
+        {
+          "text": "Lua",
+          "start": 1.756,
+          "end": 2.084
+        },
+        {
+          "text": "Sério",
+          "start": 2.807,
+          "end": 3.263
+        },
+        {
+          "text": "E",
+          "start": 3.994,
+          "end": 4.078
+        },
+        {
+          "text": "em 2027",
+          "start": 4.089,
+          "end": 5.117
+        },
+        {
+          "text": "ela",
+          "start": 5.222,
+          "end": 5.328
+        },
+        {
+          "text": "escolheu",
+          "start": 5.339,
+          "end": 5.689
+        }
+      ]
+    },
+    {
+      "start": 5.699,
+      "end": 9.841,
+      "text": "o dia 9 de fevereiro Funciona assim Primeiro a",
+      "words": [
+        {
+          "text": "o",
+          "start": 5.699,
+          "end": 5.752
+        },
+        {
+          "text": "dia",
+          "start": 5.763,
+          "end": 5.932
+        },
+        {
+          "text": "9 de fevereiro",
+          "start": 5.943,
+          "end": 6.854
+        },
+        {
+          "text": "Funciona",
+          "start": 7.585,
+          "end": 8.157
+        },
+        {
+          "text": "assim",
+          "start": 8.167,
+          "end": 8.485
+        },
+        {
+          "text": "Primeiro",
+          "start": 9.216,
+          "end": 9.629
+        },
+        {
+          "text": "a",
+          "start": 9.778,
+          "end": 9.841
+        }
+      ]
+    },
+    {
+      "start": 9.852,
+      "end": 12.182,
+      "text": "Igreja marca a Páscoa A regra é",
+      "words": [
+        {
+          "text": "Igreja",
+          "start": 9.852,
+          "end": 10.18
+        },
+        {
+          "text": "marca",
+          "start": 10.191,
+          "end": 10.455
+        },
+        {
+          "text": "a",
+          "start": 10.466,
+          "end": 10.508
+        },
+        {
+          "text": "Páscoa",
+          "start": 10.519,
+          "end": 10.953
+        },
+        {
+          "text": "A",
+          "start": 11.684,
+          "end": 11.801
+        },
+        {
+          "text": "regra",
+          "start": 11.811,
+          "end": 12.14
+        },
+        {
+          "text": "é",
+          "start": 12.15,
+          "end": 12.182
+        }
+      ]
+    },
+    {
+      "start": 12.193,
+      "end": 14.523,
+      "text": "antiga o primeiro domingo depois da primeira",
+      "words": [
+        {
+          "text": "antiga",
+          "start": 12.193,
+          "end": 12.585
+        },
+        {
+          "text": "o",
+          "start": 12.85,
+          "end": 12.924
+        },
+        {
+          "text": "primeiro",
+          "start": 12.934,
+          "end": 13.242
+        },
+        {
+          "text": "domingo",
+          "start": 13.252,
+          "end": 13.591
+        },
+        {
+          "text": "depois",
+          "start": 13.824,
+          "end": 14.163
+        },
+        {
+          "text": "da",
+          "start": 14.174,
+          "end": 14.258
+        },
+        {
+          "text": "primeira",
+          "start": 14.269,
+          "end": 14.523
+        }
+      ]
+    },
+    {
+      "start": 14.534,
+      "end": 17.744,
+      "text": "lua cheia a partir de 21 de março Achou",
+      "words": [
+        {
+          "text": "lua",
+          "start": 14.534,
+          "end": 14.746
+        },
+        {
+          "text": "cheia",
+          "start": 14.756,
+          "end": 15.074
+        },
+        {
+          "text": "a",
+          "start": 15.254,
+          "end": 15.318
+        },
+        {
+          "text": "partir",
+          "start": 15.328,
+          "end": 15.657
+        },
+        {
+          "text": "de",
+          "start": 15.667,
+          "end": 15.773
+        },
+        {
+          "text": "21 de março",
+          "start": 15.784,
+          "end": 16.653
+        },
+        {
+          "text": "Achou",
+          "start": 17.383,
+          "end": 17.744
+        }
+      ]
+    },
+    {
+      "start": 17.754,
+      "end": 22.945,
+      "text": "a Páscoa Agora volta 47 dias Pronto Caiu",
+      "words": [
+        {
+          "text": "a",
+          "start": 17.754,
+          "end": 17.818
+        },
+        {
+          "text": "Páscoa",
+          "start": 17.828,
+          "end": 18.294
+        },
+        {
+          "text": "Agora",
+          "start": 19.025,
+          "end": 19.417
+        },
+        {
+          "text": "volta",
+          "start": 19.428,
+          "end": 19.725
+        },
+        {
+          "text": "47 dias",
+          "start": 19.735,
+          "end": 20.794
+        },
+        {
+          "text": "Pronto",
+          "start": 21.525,
+          "end": 21.939
+        },
+        {
+          "text": "Caiu",
+          "start": 22.669,
+          "end": 22.945
+        }
+      ]
+    },
+    {
+      "start": 22.956,
+      "end": 25.318,
+      "text": "na terça de Carnaval É por isso",
+      "words": [
+        {
+          "text": "na",
+          "start": 22.956,
+          "end": 23.083
+        },
+        {
+          "text": "terça",
+          "start": 23.093,
+          "end": 23.422
+        },
+        {
+          "text": "de",
+          "start": 23.432,
+          "end": 23.517
+        },
+        {
+          "text": "Carnaval",
+          "start": 23.528,
+          "end": 24.068
+        },
+        {
+          "text": "É",
+          "start": 24.799,
+          "end": 24.894
+        },
+        {
+          "text": "por",
+          "start": 24.905,
+          "end": 25.064
+        },
+        {
+          "text": "isso",
+          "start": 25.074,
+          "end": 25.318
+        }
+      ]
+    },
+    {
+      "start": 25.328,
+      "end": 27.542,
+      "text": "que em alguns anos ele chega cedo",
+      "words": [
+        {
+          "text": "que",
+          "start": 25.328,
+          "end": 25.551
+        },
+        {
+          "text": "em",
+          "start": 25.71,
+          "end": 25.805
+        },
+        {
+          "text": "alguns",
+          "start": 25.816,
+          "end": 26.102
+        },
+        {
+          "text": "anos",
+          "start": 26.112,
+          "end": 26.472
+        },
+        {
+          "text": "ele",
+          "start": 26.758,
+          "end": 26.875
+        },
+        {
+          "text": "chega",
+          "start": 26.886,
+          "end": 27.161
+        },
+        {
+          "text": "cedo",
+          "start": 27.172,
+          "end": 27.542
+        }
+      ]
+    },
+    {
+      "start": 27.744,
+      "end": 29.958,
+      "text": "e em outros só em março E",
+      "words": [
+        {
+          "text": "e",
+          "start": 27.744,
+          "end": 27.807
+        },
+        {
+          "text": "em",
+          "start": 27.818,
+          "end": 27.934
+        },
+        {
+          "text": "outros",
+          "start": 27.945,
+          "end": 28.326
+        },
+        {
+          "text": "só",
+          "start": 28.506,
+          "end": 28.644
+        },
+        {
+          "text": "em",
+          "start": 28.655,
+          "end": 28.75
+        },
+        {
+          "text": "março",
+          "start": 28.761,
+          "end": 29.121
+        },
+        {
+          "text": "E",
+          "start": 29.852,
+          "end": 29.958
+        }
+      ]
+    },
+    {
+      "start": 29.968,
+      "end": 31.653,
+      "text": "por que grudar o Carnaval na Páscoa",
+      "words": [
+        {
+          "text": "por",
+          "start": 29.968,
+          "end": 30.127
+        },
+        {
+          "text": "que",
+          "start": 30.138,
+          "end": 30.297
+        },
+        {
+          "text": "grudar",
+          "start": 30.307,
+          "end": 30.593
+        },
+        {
+          "text": "o",
+          "start": 30.604,
+          "end": 30.646
+        },
+        {
+          "text": "Carnaval",
+          "start": 30.657,
+          "end": 31.08
+        },
+        {
+          "text": "na",
+          "start": 31.091,
+          "end": 31.208
+        },
+        {
+          "text": "Páscoa",
+          "start": 31.218,
+          "end": 31.653
+        }
+      ]
+    },
+    {
+      "start": 32.383,
+      "end": 35.053,
+      "text": "Por causa da Quaresma Eram quarenta dias",
+      "words": [
+        {
+          "text": "Por",
+          "start": 32.383,
+          "end": 32.532
+        },
+        {
+          "text": "causa",
+          "start": 32.542,
+          "end": 32.839
+        },
+        {
+          "text": "da",
+          "start": 32.85,
+          "end": 32.934
+        },
+        {
+          "text": "Quaresma",
+          "start": 32.945,
+          "end": 33.411
+        },
+        {
+          "text": "Eram",
+          "start": 34.142,
+          "end": 34.375
+        },
+        {
+          "text": "quarenta",
+          "start": 34.386,
+          "end": 34.799
+        },
+        {
+          "text": "dias",
+          "start": 34.809,
+          "end": 35.053
+        }
+      ]
+    },
+    {
+      "start": 35.064,
+      "end": 38.03,
+      "text": "de jejum sem carne Então antes de",
+      "words": [
+        {
+          "text": "de",
+          "start": 35.064,
+          "end": 35.138
+        },
+        {
+          "text": "jejum",
+          "start": 35.148,
+          "end": 35.519
+        },
+        {
+          "text": "sem",
+          "start": 35.742,
+          "end": 35.932
+        },
+        {
+          "text": "carne",
+          "start": 35.943,
+          "end": 36.314
+        },
+        {
+          "text": "Então",
+          "start": 37.044,
+          "end": 37.468
+        },
+        {
+          "text": "antes",
+          "start": 37.68,
+          "end": 37.945
+        },
+        {
+          "text": "de",
+          "start": 37.956,
+          "end": 38.03
+        }
+      ]
+    },
+    {
+      "start": 38.04,
+      "end": 40.032,
+      "text": "fechar a boca o povo aproveitava para",
+      "words": [
+        {
+          "text": "fechar",
+          "start": 38.04,
+          "end": 38.316
+        },
+        {
+          "text": "a",
+          "start": 38.326,
+          "end": 38.369
+        },
+        {
+          "text": "boca",
+          "start": 38.379,
+          "end": 38.686
+        },
+        {
+          "text": "o",
+          "start": 38.898,
+          "end": 38.994
+        },
+        {
+          "text": "povo",
+          "start": 39.004,
+          "end": 39.29
+        },
+        {
+          "text": "aproveitava",
+          "start": 39.301,
+          "end": 39.862
+        },
+        {
+          "text": "para",
+          "start": 39.873,
+          "end": 40.032
+        }
+      ]
+    },
+    {
+      "start": 40.042,
+      "end": 42.669,
+      "text": "comer beber e dançar Até o nome",
+      "words": [
+        {
+          "text": "comer",
+          "start": 40.042,
+          "end": 40.392
+        },
+        {
+          "text": "beber",
+          "start": 40.593,
+          "end": 40.911
+        },
+        {
+          "text": "e",
+          "start": 40.922,
+          "end": 40.953
+        },
+        {
+          "text": "dançar",
+          "start": 40.964,
+          "end": 41.345
+        },
+        {
+          "text": "Até",
+          "start": 42.076,
+          "end": 42.362
+        },
+        {
+          "text": "o",
+          "start": 42.373,
+          "end": 42.415
+        },
+        {
+          "text": "nome",
+          "start": 42.426,
+          "end": 42.669
+        }
+      ]
+    },
+    {
+      "start": 42.68,
+      "end": 44.883,
+      "text": "conta isso O mais aceito é que",
+      "words": [
+        {
+          "text": "conta",
+          "start": 42.68,
+          "end": 42.987
+        },
+        {
+          "text": "isso",
+          "start": 42.998,
+          "end": 43.284
+        },
+        {
+          "text": "O",
+          "start": 44.015,
+          "end": 44.11
+        },
+        {
+          "text": "mais",
+          "start": 44.121,
+          "end": 44.29
+        },
+        {
+          "text": "aceito",
+          "start": 44.301,
+          "end": 44.725
+        },
+        {
+          "text": "é",
+          "start": 44.735,
+          "end": 44.767
+        },
+        {
+          "text": "que",
+          "start": 44.778,
+          "end": 44.883
+        }
+      ]
+    },
+    {
+      "start": 44.894,
+      "end": 47.85,
+      "text": "Carnaval venha do latim carnem levare Quer",
+      "words": [
+        {
+          "text": "Carnaval",
+          "start": 44.894,
+          "end": 45.35
+        },
+        {
+          "text": "venha",
+          "start": 45.36,
+          "end": 45.561
+        },
+        {
+          "text": "do",
+          "start": 45.572,
+          "end": 45.646
+        },
+        {
+          "text": "latim",
+          "start": 45.657,
+          "end": 46.028
+        },
+        {
+          "text": "carnem",
+          "start": 46.186,
+          "end": 46.504
+        },
+        {
+          "text": "levare",
+          "start": 46.515,
+          "end": 46.917
+        },
+        {
+          "text": "Quer",
+          "start": 47.648,
+          "end": 47.85
+        }
+      ]
+    },
+    {
+      "start": 47.86,
+      "end": 50.731,
+      "text": "dizer tirar a carne No Brasil a",
+      "words": [
+        {
+          "text": "dizer",
+          "start": 47.86,
+          "end": 48.199
+        },
+        {
+          "text": "tirar",
+          "start": 48.369,
+          "end": 48.644
+        },
+        {
+          "text": "a",
+          "start": 48.655,
+          "end": 48.718
+        },
+        {
+          "text": "carne",
+          "start": 48.729,
+          "end": 49.121
+        },
+        {
+          "text": "No",
+          "start": 49.852,
+          "end": 50.0
+        },
+        {
+          "text": "Brasil",
+          "start": 50.011,
+          "end": 50.455
+        },
+        {
+          "text": "a",
+          "start": 50.646,
+          "end": 50.731
+        }
+      ]
+    },
+    {
+      "start": 50.742,
+      "end": 52.606,
+      "text": "festa chegou com os portugueses e se",
+      "words": [
+        {
+          "text": "festa",
+          "start": 50.742,
+          "end": 51.07
+        },
+        {
+          "text": "chegou",
+          "start": 51.081,
+          "end": 51.367
+        },
+        {
+          "text": "com",
+          "start": 51.377,
+          "end": 51.494
+        },
+        {
+          "text": "os",
+          "start": 51.504,
+          "end": 51.589
+        },
+        {
+          "text": "portugueses",
+          "start": 51.6,
+          "end": 52.235
+        },
+        {
+          "text": "e",
+          "start": 52.447,
+          "end": 52.5
+        },
+        {
+          "text": "se",
+          "start": 52.511,
+          "end": 52.606
+        }
+      ]
+    },
+    {
+      "start": 52.617,
+      "end": 55.0,
+      "text": "chamava entrudo Era uma guerra na rua",
+      "words": [
+        {
+          "text": "chamava",
+          "start": 52.617,
+          "end": 52.956
+        },
+        {
+          "text": "entrudo",
+          "start": 52.966,
+          "end": 53.337
+        },
+        {
+          "text": "Era",
+          "start": 54.068,
+          "end": 54.227
+        },
+        {
+          "text": "uma",
+          "start": 54.237,
+          "end": 54.364
+        },
+        {
+          "text": "guerra",
+          "start": 54.375,
+          "end": 54.64
+        },
+        {
+          "text": "na",
+          "start": 54.65,
+          "end": 54.735
+        },
+        {
+          "text": "rua",
+          "start": 54.746,
+          "end": 55.0
+        }
+      ]
+    },
+    {
+      "start": 55.169,
+      "end": 56.833,
+      "text": "água farinha e limão de cheiro na",
+      "words": [
+        {
+          "text": "água",
+          "start": 55.169,
+          "end": 55.456
+        },
+        {
+          "text": "farinha",
+          "start": 55.678,
+          "end": 56.038
+        },
+        {
+          "text": "e",
+          "start": 56.049,
+          "end": 56.07
+        },
+        {
+          "text": "limão",
+          "start": 56.081,
+          "end": 56.324
+        },
+        {
+          "text": "de",
+          "start": 56.335,
+          "end": 56.419
+        },
+        {
+          "text": "cheiro",
+          "start": 56.43,
+          "end": 56.705
+        },
+        {
+          "text": "na",
+          "start": 56.716,
+          "end": 56.833
+        }
+      ]
+    },
+    {
+      "start": 56.843,
+      "end": 59.439,
+      "text": "cara de quem passasse Depois vieram os",
+      "words": [
+        {
+          "text": "cara",
+          "start": 56.843,
+          "end": 57.034
+        },
+        {
+          "text": "de",
+          "start": 57.044,
+          "end": 57.119
+        },
+        {
+          "text": "quem",
+          "start": 57.129,
+          "end": 57.299
+        },
+        {
+          "text": "passasse",
+          "start": 57.309,
+          "end": 57.828
+        },
+        {
+          "text": "Depois",
+          "start": 58.559,
+          "end": 59.015
+        },
+        {
+          "text": "vieram",
+          "start": 59.025,
+          "end": 59.343
+        },
+        {
+          "text": "os",
+          "start": 59.354,
+          "end": 59.439
+        }
+      ]
+    },
+    {
+      "start": 59.449,
+      "end": 61.801,
+      "text": "cordões os blocos e o samba que",
+      "words": [
+        {
+          "text": "cordões",
+          "start": 59.449,
+          "end": 59.936
+        },
+        {
+          "text": "os",
+          "start": 60.191,
+          "end": 60.307
+        },
+        {
+          "text": "blocos",
+          "start": 60.318,
+          "end": 60.773
+        },
+        {
+          "text": "e",
+          "start": 60.996,
+          "end": 61.059
+        },
+        {
+          "text": "o",
+          "start": 61.07,
+          "end": 61.123
+        },
+        {
+          "text": "samba",
+          "start": 61.133,
+          "end": 61.504
+        },
+        {
+          "text": "que",
+          "start": 61.684,
+          "end": 61.801
+        }
+      ]
+    },
+    {
+      "start": 61.811,
+      "end": 64.216,
+      "text": "nasceu do povo negro E a bagunça",
+      "words": [
+        {
+          "text": "nasceu",
+          "start": 61.811,
+          "end": 62.172
+        },
+        {
+          "text": "do",
+          "start": 62.182,
+          "end": 62.278
+        },
+        {
+          "text": "povo",
+          "start": 62.288,
+          "end": 62.564
+        },
+        {
+          "text": "negro",
+          "start": 62.574,
+          "end": 62.913
+        },
+        {
+          "text": "E",
+          "start": 63.644,
+          "end": 63.739
+        },
+        {
+          "text": "a",
+          "start": 63.75,
+          "end": 63.792
+        },
+        {
+          "text": "bagunça",
+          "start": 63.803,
+          "end": 64.216
+        }
+      ]
+    },
+    {
+      "start": 64.227,
+      "end": 65.943,
+      "text": "virou uma das maiores festas do mundo",
+      "words": [
+        {
+          "text": "virou",
+          "start": 64.227,
+          "end": 64.449
+        },
+        {
+          "text": "uma",
+          "start": 64.46,
+          "end": 64.587
+        },
+        {
+          "text": "das",
+          "start": 64.597,
+          "end": 64.725
+        },
+        {
+          "text": "maiores",
+          "start": 64.735,
+          "end": 65.18
+        },
+        {
+          "text": "festas",
+          "start": 65.191,
+          "end": 65.519
+        },
+        {
+          "text": "do",
+          "start": 65.53,
+          "end": 65.625
+        },
+        {
+          "text": "mundo",
+          "start": 65.636,
+          "end": 65.943
+        }
+      ]
+    },
+    {
+      "start": 66.674,
+      "end": 68.814,
+      "text": "E tem uma coisa bonita aí Por",
+      "words": [
+        {
+          "text": "E",
+          "start": 66.674,
+          "end": 66.78
+        },
+        {
+          "text": "tem",
+          "start": 66.79,
+          "end": 66.917
+        },
+        {
+          "text": "uma",
+          "start": 66.928,
+          "end": 67.076
+        },
+        {
+          "text": "coisa",
+          "start": 67.087,
+          "end": 67.362
+        },
+        {
+          "text": "bonita",
+          "start": 67.373,
+          "end": 67.733
+        },
+        {
+          "text": "aí",
+          "start": 67.744,
+          "end": 67.956
+        },
+        {
+          "text": "Por",
+          "start": 68.686,
+          "end": 68.814
+        }
+      ]
+    },
+    {
+      "start": 68.824,
+      "end": 70.816,
+      "text": "uns dias não importa quem é chefe",
+      "words": [
+        {
+          "text": "uns",
+          "start": 68.824,
+          "end": 68.962
+        },
+        {
+          "text": "dias",
+          "start": 68.972,
+          "end": 69.343
+        },
+        {
+          "text": "não",
+          "start": 69.534,
+          "end": 69.725
+        },
+        {
+          "text": "importa",
+          "start": 69.735,
+          "end": 70.159
+        },
+        {
+          "text": "quem",
+          "start": 70.169,
+          "end": 70.328
+        },
+        {
+          "text": "é",
+          "start": 70.339,
+          "end": 70.371
+        },
+        {
+          "text": "chefe",
+          "start": 70.381,
+          "end": 70.816
+        }
+      ]
+    },
+    {
+      "start": 71.006,
+      "end": 73.453,
+      "text": "e quem é empregado Na rua todo",
+      "words": [
+        {
+          "text": "e",
+          "start": 71.006,
+          "end": 71.08
+        },
+        {
+          "text": "quem",
+          "start": 71.091,
+          "end": 71.261
+        },
+        {
+          "text": "é",
+          "start": 71.271,
+          "end": 71.314
+        },
+        {
+          "text": "empregado",
+          "start": 71.324,
+          "end": 71.854
+        },
+        {
+          "text": "Na",
+          "start": 72.585,
+          "end": 72.744
+        },
+        {
+          "text": "rua",
+          "start": 72.754,
+          "end": 73.03
+        },
+        {
+          "text": "todo",
+          "start": 73.242,
+          "end": 73.453
+        }
+      ]
+    },
+    {
+      "start": 73.464,
+      "end": 76.017,
+      "text": "mundo canta a mesma música Depois do",
+      "words": [
+        {
+          "text": "mundo",
+          "start": 73.464,
+          "end": 73.697
+        },
+        {
+          "text": "canta",
+          "start": 73.708,
+          "end": 73.972
+        },
+        {
+          "text": "a",
+          "start": 73.983,
+          "end": 74.004
+        },
+        {
+          "text": "mesma",
+          "start": 74.015,
+          "end": 74.311
+        },
+        {
+          "text": "música",
+          "start": 74.322,
+          "end": 74.767
+        },
+        {
+          "text": "Depois",
+          "start": 75.498,
+          "end": 75.911
+        },
+        {
+          "text": "do",
+          "start": 75.922,
+          "end": 76.017
+        }
+      ]
+    },
+    {
+      "start": 76.028,
+      "end": 78.75,
+      "text": "Carnaval vem o amor Mas por que",
+      "words": [
+        {
+          "text": "Carnaval",
+          "start": 76.028,
+          "end": 76.525
+        },
+        {
+          "text": "vem",
+          "start": 76.822,
+          "end": 77.076
+        },
+        {
+          "text": "o",
+          "start": 77.087,
+          "end": 77.15
+        },
+        {
+          "text": "amor",
+          "start": 77.161,
+          "end": 77.458
+        },
+        {
+          "text": "Mas",
+          "start": 78.189,
+          "end": 78.453
+        },
+        {
+          "text": "por",
+          "start": 78.464,
+          "end": 78.623
+        },
+        {
+          "text": "que",
+          "start": 78.633,
+          "end": 78.75
+        }
+      ]
+    },
+    {
+      "start": 78.761,
+      "end": 80.455,
+      "text": "o Brasil comemora o Dia dos Namorados",
+      "words": [
+        {
+          "text": "o",
+          "start": 78.761,
+          "end": 78.803
+        },
+        {
+          "text": "Brasil",
+          "start": 78.814,
+          "end": 79.153
+        },
+        {
+          "text": "comemora",
+          "start": 79.163,
+          "end": 79.587
+        },
+        {
+          "text": "o",
+          "start": 79.597,
+          "end": 79.629
+        },
+        {
+          "text": "Dia",
+          "start": 79.64,
+          "end": 79.799
+        },
+        {
+          "text": "dos",
+          "start": 79.809,
+          "end": 79.936
+        },
+        {
+          "text": "Namorados",
+          "start": 79.947,
+          "end": 80.455
+        }
+      ]
+    },
+    {
+      "start": 80.466,
+      "end": 82.754,
+      "text": "na data errada Segue que é o",
+      "words": [
+        {
+          "text": "na",
+          "start": 80.466,
+          "end": 80.561
+        },
+        {
+          "text": "data",
+          "start": 80.572,
+          "end": 80.784
+        },
+        {
+          "text": "errada",
+          "start": 80.794,
+          "end": 81.133
+        },
+        {
+          "text": "Segue",
+          "start": 81.864,
+          "end": 82.362
+        },
+        {
+          "text": "que",
+          "start": 82.521,
+          "end": 82.616
+        },
+        {
+          "text": "é",
+          "start": 82.627,
+          "end": 82.691
+        },
+        {
+          "text": "o",
+          "start": 82.701,
+          "end": 82.754
+        }
+      ]
+    },
+    {
+      "start": 82.765,
+      "end": 83.231,
+      "text": "próximo",
+      "words": [
+        {
+          "text": "próximo",
+          "start": 82.765,
+          "end": 83.231
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Quem",
+      "start": 0.092,
+      "end": 0.283
+    },
+    {
+      "text": "decide",
+      "start": 0.294,
+      "end": 0.696
+    },
+    {
+      "text": "o",
+      "start": 0.707,
+      "end": 0.739
+    },
+    {
+      "text": "dia",
+      "start": 0.749,
+      "end": 0.94
+    },
+    {
+      "text": "do",
+      "start": 0.95,
+      "end": 1.078
+    },
+    {
+      "text": "Carnaval",
+      "start": 1.088,
+      "end": 1.607
+    },
+    {
+      "text": "é",
+      "start": 1.618,
+      "end": 1.692
+    },
+    {
+      "text": "a",
+      "start": 1.703,
+      "end": 1.745
+    },
+    {
+      "text": "Lua",
+      "start": 1.756,
+      "end": 2.084
+    },
+    {
+      "text": "Sério",
+      "start": 2.807,
+      "end": 3.263
+    },
+    {
+      "text": "E",
+      "start": 3.994,
+      "end": 4.078
+    },
+    {
+      "text": "em 2027",
+      "start": 4.089,
+      "end": 5.117
+    },
+    {
+      "text": "ela",
+      "start": 5.222,
+      "end": 5.328
+    },
+    {
+      "text": "escolheu",
+      "start": 5.339,
+      "end": 5.689
+    },
+    {
+      "text": "o",
+      "start": 5.699,
+      "end": 5.752
+    },
+    {
+      "text": "dia",
+      "start": 5.763,
+      "end": 5.932
+    },
+    {
+      "text": "9 de fevereiro",
+      "start": 5.943,
+      "end": 6.854
+    },
+    {
+      "text": "Funciona",
+      "start": 7.585,
+      "end": 8.157
+    },
+    {
+      "text": "assim",
+      "start": 8.167,
+      "end": 8.485
+    },
+    {
+      "text": "Primeiro",
+      "start": 9.216,
+      "end": 9.629
+    },
+    {
+      "text": "a",
+      "start": 9.778,
+      "end": 9.841
+    },
+    {
+      "text": "Igreja",
+      "start": 9.852,
+      "end": 10.18
+    },
+    {
+      "text": "marca",
+      "start": 10.191,
+      "end": 10.455
+    },
+    {
+      "text": "a",
+      "start": 10.466,
+      "end": 10.508
+    },
+    {
+      "text": "Páscoa",
+      "start": 10.519,
+      "end": 10.953
+    },
+    {
+      "text": "A",
+      "start": 11.684,
+      "end": 11.801
+    },
+    {
+      "text": "regra",
+      "start": 11.811,
+      "end": 12.14
+    },
+    {
+      "text": "é",
+      "start": 12.15,
+      "end": 12.182
+    },
+    {
+      "text": "antiga",
+      "start": 12.193,
+      "end": 12.585
+    },
+    {
+      "text": "o",
+      "start": 12.85,
+      "end": 12.924
+    },
+    {
+      "text": "primeiro",
+      "start": 12.934,
+      "end": 13.242
+    },
+    {
+      "text": "domingo",
+      "start": 13.252,
+      "end": 13.591
+    },
+    {
+      "text": "depois",
+      "start": 13.824,
+      "end": 14.163
+    },
+    {
+      "text": "da",
+      "start": 14.174,
+      "end": 14.258
+    },
+    {
+      "text": "primeira",
+      "start": 14.269,
+      "end": 14.523
+    },
+    {
+      "text": "lua",
+      "start": 14.534,
+      "end": 14.746
+    },
+    {
+      "text": "cheia",
+      "start": 14.756,
+      "end": 15.074
+    },
+    {
+      "text": "a",
+      "start": 15.254,
+      "end": 15.318
+    },
+    {
+      "text": "partir",
+      "start": 15.328,
+      "end": 15.657
+    },
+    {
+      "text": "de",
+      "start": 15.667,
+      "end": 15.773
+    },
+    {
+      "text": "21 de março",
+      "start": 15.784,
+      "end": 16.653
+    },
+    {
+      "text": "Achou",
+      "start": 17.383,
+      "end": 17.744
+    },
+    {
+      "text": "a",
+      "start": 17.754,
+      "end": 17.818
+    },
+    {
+      "text": "Páscoa",
+      "start": 17.828,
+      "end": 18.294
+    },
+    {
+      "text": "Agora",
+      "start": 19.025,
+      "end": 19.417
+    },
+    {
+      "text": "volta",
+      "start": 19.428,
+      "end": 19.725
+    },
+    {
+      "text": "47 dias",
+      "start": 19.735,
+      "end": 20.794
+    },
+    {
+      "text": "Pronto",
+      "start": 21.525,
+      "end": 21.939
+    },
+    {
+      "text": "Caiu",
+      "start": 22.669,
+      "end": 22.945
+    },
+    {
+      "text": "na",
+      "start": 22.956,
+      "end": 23.083
+    },
+    {
+      "text": "terça",
+      "start": 23.093,
+      "end": 23.422
+    },
+    {
+      "text": "de",
+      "start": 23.432,
+      "end": 23.517
+    },
+    {
+      "text": "Carnaval",
+      "start": 23.528,
+      "end": 24.068
+    },
+    {
+      "text": "É",
+      "start": 24.799,
+      "end": 24.894
+    },
+    {
+      "text": "por",
+      "start": 24.905,
+      "end": 25.064
+    },
+    {
+      "text": "isso",
+      "start": 25.074,
+      "end": 25.318
+    },
+    {
+      "text": "que",
+      "start": 25.328,
+      "end": 25.551
+    },
+    {
+      "text": "em",
+      "start": 25.71,
+      "end": 25.805
+    },
+    {
+      "text": "alguns",
+      "start": 25.816,
+      "end": 26.102
+    },
+    {
+      "text": "anos",
+      "start": 26.112,
+      "end": 26.472
+    },
+    {
+      "text": "ele",
+      "start": 26.758,
+      "end": 26.875
+    },
+    {
+      "text": "chega",
+      "start": 26.886,
+      "end": 27.161
+    },
+    {
+      "text": "cedo",
+      "start": 27.172,
+      "end": 27.542
+    },
+    {
+      "text": "e",
+      "start": 27.744,
+      "end": 27.807
+    },
+    {
+      "text": "em",
+      "start": 27.818,
+      "end": 27.934
+    },
+    {
+      "text": "outros",
+      "start": 27.945,
+      "end": 28.326
+    },
+    {
+      "text": "só",
+      "start": 28.506,
+      "end": 28.644
+    },
+    {
+      "text": "em",
+      "start": 28.655,
+      "end": 28.75
+    },
+    {
+      "text": "março",
+      "start": 28.761,
+      "end": 29.121
+    },
+    {
+      "text": "E",
+      "start": 29.852,
+      "end": 29.958
+    },
+    {
+      "text": "por",
+      "start": 29.968,
+      "end": 30.127
+    },
+    {
+      "text": "que",
+      "start": 30.138,
+      "end": 30.297
+    },
+    {
+      "text": "grudar",
+      "start": 30.307,
+      "end": 30.593
+    },
+    {
+      "text": "o",
+      "start": 30.604,
+      "end": 30.646
+    },
+    {
+      "text": "Carnaval",
+      "start": 30.657,
+      "end": 31.08
+    },
+    {
+      "text": "na",
+      "start": 31.091,
+      "end": 31.208
+    },
+    {
+      "text": "Páscoa",
+      "start": 31.218,
+      "end": 31.653
+    },
+    {
+      "text": "Por",
+      "start": 32.383,
+      "end": 32.532
+    },
+    {
+      "text": "causa",
+      "start": 32.542,
+      "end": 32.839
+    },
+    {
+      "text": "da",
+      "start": 32.85,
+      "end": 32.934
+    },
+    {
+      "text": "Quaresma",
+      "start": 32.945,
+      "end": 33.411
+    },
+    {
+      "text": "Eram",
+      "start": 34.142,
+      "end": 34.375
+    },
+    {
+      "text": "quarenta",
+      "start": 34.386,
+      "end": 34.799
+    },
+    {
+      "text": "dias",
+      "start": 34.809,
+      "end": 35.053
+    },
+    {
+      "text": "de",
+      "start": 35.064,
+      "end": 35.138
+    },
+    {
+      "text": "jejum",
+      "start": 35.148,
+      "end": 35.519
+    },
+    {
+      "text": "sem",
+      "start": 35.742,
+      "end": 35.932
+    },
+    {
+      "text": "carne",
+      "start": 35.943,
+      "end": 36.314
+    },
+    {
+      "text": "Então",
+      "start": 37.044,
+      "end": 37.468
+    },
+    {
+      "text": "antes",
+      "start": 37.68,
+      "end": 37.945
+    },
+    {
+      "text": "de",
+      "start": 37.956,
+      "end": 38.03
+    },
+    {
+      "text": "fechar",
+      "start": 38.04,
+      "end": 38.316
+    },
+    {
+      "text": "a",
+      "start": 38.326,
+      "end": 38.369
+    },
+    {
+      "text": "boca",
+      "start": 38.379,
+      "end": 38.686
+    },
+    {
+      "text": "o",
+      "start": 38.898,
+      "end": 38.994
+    },
+    {
+      "text": "povo",
+      "start": 39.004,
+      "end": 39.29
+    },
+    {
+      "text": "aproveitava",
+      "start": 39.301,
+      "end": 39.862
+    },
+    {
+      "text": "para",
+      "start": 39.873,
+      "end": 40.032
+    },
+    {
+      "text": "comer",
+      "start": 40.042,
+      "end": 40.392
+    },
+    {
+      "text": "beber",
+      "start": 40.593,
+      "end": 40.911
+    },
+    {
+      "text": "e",
+      "start": 40.922,
+      "end": 40.953
+    },
+    {
+      "text": "dançar",
+      "start": 40.964,
+      "end": 41.345
+    },
+    {
+      "text": "Até",
+      "start": 42.076,
+      "end": 42.362
+    },
+    {
+      "text": "o",
+      "start": 42.373,
+      "end": 42.415
+    },
+    {
+      "text": "nome",
+      "start": 42.426,
+      "end": 42.669
+    },
+    {
+      "text": "conta",
+      "start": 42.68,
+      "end": 42.987
+    },
+    {
+      "text": "isso",
+      "start": 42.998,
+      "end": 43.284
+    },
+    {
+      "text": "O",
+      "start": 44.015,
+      "end": 44.11
+    },
+    {
+      "text": "mais",
+      "start": 44.121,
+      "end": 44.29
+    },
+    {
+      "text": "aceito",
+      "start": 44.301,
+      "end": 44.725
+    },
+    {
+      "text": "é",
+      "start": 44.735,
+      "end": 44.767
+    },
+    {
+      "text": "que",
+      "start": 44.778,
+      "end": 44.883
+    },
+    {
+      "text": "Carnaval",
+      "start": 44.894,
+      "end": 45.35
+    },
+    {
+      "text": "venha",
+      "start": 45.36,
+      "end": 45.561
+    },
+    {
+      "text": "do",
+      "start": 45.572,
+      "end": 45.646
+    },
+    {
+      "text": "latim",
+      "start": 45.657,
+      "end": 46.028
+    },
+    {
+      "text": "carnem",
+      "start": 46.186,
+      "end": 46.504
+    },
+    {
+      "text": "levare",
+      "start": 46.515,
+      "end": 46.917
+    },
+    {
+      "text": "Quer",
+      "start": 47.648,
+      "end": 47.85
+    },
+    {
+      "text": "dizer",
+      "start": 47.86,
+      "end": 48.199
+    },
+    {
+      "text": "tirar",
+      "start": 48.369,
+      "end": 48.644
+    },
+    {
+      "text": "a",
+      "start": 48.655,
+      "end": 48.718
+    },
+    {
+      "text": "carne",
+      "start": 48.729,
+      "end": 49.121
+    },
+    {
+      "text": "No",
+      "start": 49.852,
+      "end": 50.0
+    },
+    {
+      "text": "Brasil",
+      "start": 50.011,
+      "end": 50.455
+    },
+    {
+      "text": "a",
+      "start": 50.646,
+      "end": 50.731
+    },
+    {
+      "text": "festa",
+      "start": 50.742,
+      "end": 51.07
+    },
+    {
+      "text": "chegou",
+      "start": 51.081,
+      "end": 51.367
+    },
+    {
+      "text": "com",
+      "start": 51.377,
+      "end": 51.494
+    },
+    {
+      "text": "os",
+      "start": 51.504,
+      "end": 51.589
+    },
+    {
+      "text": "portugueses",
+      "start": 51.6,
+      "end": 52.235
+    },
+    {
+      "text": "e",
+      "start": 52.447,
+      "end": 52.5
+    },
+    {
+      "text": "se",
+      "start": 52.511,
+      "end": 52.606
+    },
+    {
+      "text": "chamava",
+      "start": 52.617,
+      "end": 52.956
+    },
+    {
+      "text": "entrudo",
+      "start": 52.966,
+      "end": 53.337
+    },
+    {
+      "text": "Era",
+      "start": 54.068,
+      "end": 54.227
+    },
+    {
+      "text": "uma",
+      "start": 54.237,
+      "end": 54.364
+    },
+    {
+      "text": "guerra",
+      "start": 54.375,
+      "end": 54.64
+    },
+    {
+      "text": "na",
+      "start": 54.65,
+      "end": 54.735
+    },
+    {
+      "text": "rua",
+      "start": 54.746,
+      "end": 55.0
+    },
+    {
+      "text": "água",
+      "start": 55.169,
+      "end": 55.456
+    },
+    {
+      "text": "farinha",
+      "start": 55.678,
+      "end": 56.038
+    },
+    {
+      "text": "e",
+      "start": 56.049,
+      "end": 56.07
+    },
+    {
+      "text": "limão",
+      "start": 56.081,
+      "end": 56.324
+    },
+    {
+      "text": "de",
+      "start": 56.335,
+      "end": 56.419
+    },
+    {
+      "text": "cheiro",
+      "start": 56.43,
+      "end": 56.705
+    },
+    {
+      "text": "na",
+      "start": 56.716,
+      "end": 56.833
+    },
+    {
+      "text": "cara",
+      "start": 56.843,
+      "end": 57.034
+    },
+    {
+      "text": "de",
+      "start": 57.044,
+      "end": 57.119
+    },
+    {
+      "text": "quem",
+      "start": 57.129,
+      "end": 57.299
+    },
+    {
+      "text": "passasse",
+      "start": 57.309,
+      "end": 57.828
+    },
+    {
+      "text": "Depois",
+      "start": 58.559,
+      "end": 59.015
+    },
+    {
+      "text": "vieram",
+      "start": 59.025,
+      "end": 59.343
+    },
+    {
+      "text": "os",
+      "start": 59.354,
+      "end": 59.439
+    },
+    {
+      "text": "cordões",
+      "start": 59.449,
+      "end": 59.936
+    },
+    {
+      "text": "os",
+      "start": 60.191,
+      "end": 60.307
+    },
+    {
+      "text": "blocos",
+      "start": 60.318,
+      "end": 60.773
+    },
+    {
+      "text": "e",
+      "start": 60.996,
+      "end": 61.059
+    },
+    {
+      "text": "o",
+      "start": 61.07,
+      "end": 61.123
+    },
+    {
+      "text": "samba",
+      "start": 61.133,
+      "end": 61.504
+    },
+    {
+      "text": "que",
+      "start": 61.684,
+      "end": 61.801
+    },
+    {
+      "text": "nasceu",
+      "start": 61.811,
+      "end": 62.172
+    },
+    {
+      "text": "do",
+      "start": 62.182,
+      "end": 62.278
+    },
+    {
+      "text": "povo",
+      "start": 62.288,
+      "end": 62.564
+    },
+    {
+      "text": "negro",
+      "start": 62.574,
+      "end": 62.913
+    },
+    {
+      "text": "E",
+      "start": 63.644,
+      "end": 63.739
+    },
+    {
+      "text": "a",
+      "start": 63.75,
+      "end": 63.792
+    },
+    {
+      "text": "bagunça",
+      "start": 63.803,
+      "end": 64.216
+    },
+    {
+      "text": "virou",
+      "start": 64.227,
+      "end": 64.449
+    },
+    {
+      "text": "uma",
+      "start": 64.46,
+      "end": 64.587
+    },
+    {
+      "text": "das",
+      "start": 64.597,
+      "end": 64.725
+    },
+    {
+      "text": "maiores",
+      "start": 64.735,
+      "end": 65.18
+    },
+    {
+      "text": "festas",
+      "start": 65.191,
+      "end": 65.519
+    },
+    {
+      "text": "do",
+      "start": 65.53,
+      "end": 65.625
+    },
+    {
+      "text": "mundo",
+      "start": 65.636,
+      "end": 65.943
+    },
+    {
+      "text": "E",
+      "start": 66.674,
+      "end": 66.78
+    },
+    {
+      "text": "tem",
+      "start": 66.79,
+      "end": 66.917
+    },
+    {
+      "text": "uma",
+      "start": 66.928,
+      "end": 67.076
+    },
+    {
+      "text": "coisa",
+      "start": 67.087,
+      "end": 67.362
+    },
+    {
+      "text": "bonita",
+      "start": 67.373,
+      "end": 67.733
+    },
+    {
+      "text": "aí",
+      "start": 67.744,
+      "end": 67.956
+    },
+    {
+      "text": "Por",
+      "start": 68.686,
+      "end": 68.814
+    },
+    {
+      "text": "uns",
+      "start": 68.824,
+      "end": 68.962
+    },
+    {
+      "text": "dias",
+      "start": 68.972,
+      "end": 69.343
+    },
+    {
+      "text": "não",
+      "start": 69.534,
+      "end": 69.725
+    },
+    {
+      "text": "importa",
+      "start": 69.735,
+      "end": 70.159
+    },
+    {
+      "text": "quem",
+      "start": 70.169,
+      "end": 70.328
+    },
+    {
+      "text": "é",
+      "start": 70.339,
+      "end": 70.371
+    },
+    {
+      "text": "chefe",
+      "start": 70.381,
+      "end": 70.816
+    },
+    {
+      "text": "e",
+      "start": 71.006,
+      "end": 71.08
+    },
+    {
+      "text": "quem",
+      "start": 71.091,
+      "end": 71.261
+    },
+    {
+      "text": "é",
+      "start": 71.271,
+      "end": 71.314
+    },
+    {
+      "text": "empregado",
+      "start": 71.324,
+      "end": 71.854
+    },
+    {
+      "text": "Na",
+      "start": 72.585,
+      "end": 72.744
+    },
+    {
+      "text": "rua",
+      "start": 72.754,
+      "end": 73.03
+    },
+    {
+      "text": "todo",
+      "start": 73.242,
+      "end": 73.453
+    },
+    {
+      "text": "mundo",
+      "start": 73.464,
+      "end": 73.697
+    },
+    {
+      "text": "canta",
+      "start": 73.708,
+      "end": 73.972
+    },
+    {
+      "text": "a",
+      "start": 73.983,
+      "end": 74.004
+    },
+    {
+      "text": "mesma",
+      "start": 74.015,
+      "end": 74.311
+    },
+    {
+      "text": "música",
+      "start": 74.322,
+      "end": 74.767
+    },
+    {
+      "text": "Depois",
+      "start": 75.498,
+      "end": 75.911
+    },
+    {
+      "text": "do",
+      "start": 75.922,
+      "end": 76.017
+    },
+    {
+      "text": "Carnaval",
+      "start": 76.028,
+      "end": 76.525
+    },
+    {
+      "text": "vem",
+      "start": 76.822,
+      "end": 77.076
+    },
+    {
+      "text": "o",
+      "start": 77.087,
+      "end": 77.15
+    },
+    {
+      "text": "amor",
+      "start": 77.161,
+      "end": 77.458
+    },
+    {
+      "text": "Mas",
+      "start": 78.189,
+      "end": 78.453
+    },
+    {
+      "text": "por",
+      "start": 78.464,
+      "end": 78.623
+    },
+    {
+      "text": "que",
+      "start": 78.633,
+      "end": 78.75
+    },
+    {
+      "text": "o",
+      "start": 78.761,
+      "end": 78.803
+    },
+    {
+      "text": "Brasil",
+      "start": 78.814,
+      "end": 79.153
+    },
+    {
+      "text": "comemora",
+      "start": 79.163,
+      "end": 79.587
+    },
+    {
+      "text": "o",
+      "start": 79.597,
+      "end": 79.629
+    },
+    {
+      "text": "Dia",
+      "start": 79.64,
+      "end": 79.799
+    },
+    {
+      "text": "dos",
+      "start": 79.809,
+      "end": 79.936
+    },
+    {
+      "text": "Namorados",
+      "start": 79.947,
+      "end": 80.455
+    },
+    {
+      "text": "na",
+      "start": 80.466,
+      "end": 80.561
+    },
+    {
+      "text": "data",
+      "start": 80.572,
+      "end": 80.784
+    },
+    {
+      "text": "errada",
+      "start": 80.794,
+      "end": 81.133
+    },
+    {
+      "text": "Segue",
+      "start": 81.864,
+      "end": 82.362
+    },
+    {
+      "text": "que",
+      "start": 82.521,
+      "end": 82.616
+    },
+    {
+      "text": "é",
+      "start": 82.627,
+      "end": 82.691
+    },
+    {
+      "text": "o",
+      "start": 82.701,
+      "end": 82.754
+    },
+    {
+      "text": "próximo",
+      "start": 82.765,
+      "end": 83.231
+    }
+  ]
+}

@@ -1,0 +1,2607 @@
+{
+  "engine": "edge-tts",
+  "voice": "pt-BR-AntonioNeural",
+  "duration": 84.96,
+  "cues": [
+    {
+      "start": 0.092,
+      "end": 1.904,
+      "text": "Uma vez por ano você põe fogo",
+      "words": [
+        {
+          "text": "Uma",
+          "start": 0.092,
+          "end": 0.325
+        },
+        {
+          "text": "vez",
+          "start": 0.336,
+          "end": 0.569
+        },
+        {
+          "text": "por",
+          "start": 0.58,
+          "end": 0.728
+        },
+        {
+          "text": "ano",
+          "start": 0.739,
+          "end": 0.95
+        },
+        {
+          "text": "você",
+          "start": 1.226,
+          "end": 1.448
+        },
+        {
+          "text": "põe",
+          "start": 1.459,
+          "end": 1.628
+        },
+        {
+          "text": "fogo",
+          "start": 1.639,
+          "end": 1.904
+        }
+      ]
+    },
+    {
+      "start": 1.914,
+      "end": 3.906,
+      "text": "num bolo canta para ele e sopra",
+      "words": [
+        {
+          "text": "num",
+          "start": 1.914,
+          "end": 2.063
+        },
+        {
+          "text": "bolo",
+          "start": 2.073,
+          "end": 2.349
+        },
+        {
+          "text": "canta",
+          "start": 2.529,
+          "end": 2.804
+        },
+        {
+          "text": "para",
+          "start": 2.815,
+          "end": 2.995
+        },
+        {
+          "text": "ele",
+          "start": 3.006,
+          "end": 3.26
+        },
+        {
+          "text": "e",
+          "start": 3.419,
+          "end": 3.472
+        },
+        {
+          "text": "sopra",
+          "start": 3.482,
+          "end": 3.906
+        }
+      ]
+    },
+    {
+      "start": 4.629,
+      "end": 7.235,
+      "text": "E ninguém acha estranho De onde veio",
+      "words": [
+        {
+          "text": "E",
+          "start": 4.629,
+          "end": 4.714
+        },
+        {
+          "text": "ninguém",
+          "start": 4.725,
+          "end": 5.074
+        },
+        {
+          "text": "acha",
+          "start": 5.085,
+          "end": 5.275
+        },
+        {
+          "text": "estranho",
+          "start": 5.286,
+          "end": 5.731
+        },
+        {
+          "text": "De",
+          "start": 6.462,
+          "end": 6.631
+        },
+        {
+          "text": "onde",
+          "start": 6.642,
+          "end": 6.928
+        },
+        {
+          "text": "veio",
+          "start": 6.939,
+          "end": 7.235
+        }
+      ]
+    },
+    {
+      "start": 7.246,
+      "end": 9.884,
+      "text": "isso Tem uma história famosa que fala",
+      "words": [
+        {
+          "text": "isso",
+          "start": 7.246,
+          "end": 7.521
+        },
+        {
+          "text": "Tem",
+          "start": 8.252,
+          "end": 8.379
+        },
+        {
+          "text": "uma",
+          "start": 8.39,
+          "end": 8.475
+        },
+        {
+          "text": "história",
+          "start": 8.485,
+          "end": 8.792
+        },
+        {
+          "text": "famosa",
+          "start": 8.803,
+          "end": 9.269
+        },
+        {
+          "text": "que",
+          "start": 9.481,
+          "end": 9.619
+        },
+        {
+          "text": "fala",
+          "start": 9.629,
+          "end": 9.884
+        }
+      ]
+    },
+    {
+      "start": 9.894,
+      "end": 12.722,
+      "text": "da Grécia antiga As pessoas levariam bolos",
+      "words": [
+        {
+          "text": "da",
+          "start": 9.894,
+          "end": 10.0
+        },
+        {
+          "text": "Grécia",
+          "start": 10.011,
+          "end": 10.307
+        },
+        {
+          "text": "antiga",
+          "start": 10.318,
+          "end": 10.71
+        },
+        {
+          "text": "As",
+          "start": 11.441,
+          "end": 11.589
+        },
+        {
+          "text": "pessoas",
+          "start": 11.6,
+          "end": 11.981
+        },
+        {
+          "text": "levariam",
+          "start": 11.992,
+          "end": 12.383
+        },
+        {
+          "text": "bolos",
+          "start": 12.394,
+          "end": 12.722
+        }
+      ]
+    },
+    {
+      "start": 12.733,
+      "end": 15.106,
+      "text": "redondos com velas para Ártemis a deusa",
+      "words": [
+        {
+          "text": "redondos",
+          "start": 12.733,
+          "end": 13.167
+        },
+        {
+          "text": "com",
+          "start": 13.178,
+          "end": 13.316
+        },
+        {
+          "text": "velas",
+          "start": 13.326,
+          "end": 13.718
+        },
+        {
+          "text": "para",
+          "start": 13.898,
+          "end": 14.057
+        },
+        {
+          "text": "Ártemis",
+          "start": 14.068,
+          "end": 14.555
+        },
+        {
+          "text": "a",
+          "start": 14.725,
+          "end": 14.809
+        },
+        {
+          "text": "deusa",
+          "start": 14.82,
+          "end": 15.106
+        }
+      ]
+    },
+    {
+      "start": 15.117,
+      "end": 18.337,
+      "text": "da Lua É linda Mas ninguém achou",
+      "words": [
+        {
+          "text": "da",
+          "start": 15.117,
+          "end": 15.191
+        },
+        {
+          "text": "Lua",
+          "start": 15.201,
+          "end": 15.498
+        },
+        {
+          "text": "É",
+          "start": 16.229,
+          "end": 16.335
+        },
+        {
+          "text": "linda",
+          "start": 16.345,
+          "end": 16.769
+        },
+        {
+          "text": "Mas",
+          "start": 17.5,
+          "end": 17.765
+        },
+        {
+          "text": "ninguém",
+          "start": 17.775,
+          "end": 18.093
+        },
+        {
+          "text": "achou",
+          "start": 18.104,
+          "end": 18.337
+        }
+      ]
+    },
+    {
+      "start": 18.347,
+      "end": 19.852,
+      "text": "uma ligação entre esses bolos e os",
+      "words": [
+        {
+          "text": "uma",
+          "start": 18.347,
+          "end": 18.443
+        },
+        {
+          "text": "ligação",
+          "start": 18.453,
+          "end": 18.898
+        },
+        {
+          "text": "entre",
+          "start": 18.909,
+          "end": 19.1
+        },
+        {
+          "text": "esses",
+          "start": 19.11,
+          "end": 19.333
+        },
+        {
+          "text": "bolos",
+          "start": 19.343,
+          "end": 19.65
+        },
+        {
+          "text": "e",
+          "start": 19.661,
+          "end": 19.746
+        },
+        {
+          "text": "os",
+          "start": 19.756,
+          "end": 19.852
+        }
+      ]
+    },
+    {
+      "start": 19.862,
+      "end": 22.542,
+      "text": "nossos O registro mais concreto vem da",
+      "words": [
+        {
+          "text": "nossos",
+          "start": 19.862,
+          "end": 20.339
+        },
+        {
+          "text": "O",
+          "start": 21.07,
+          "end": 21.155
+        },
+        {
+          "text": "registro",
+          "start": 21.165,
+          "end": 21.621
+        },
+        {
+          "text": "mais",
+          "start": 21.631,
+          "end": 21.801
+        },
+        {
+          "text": "concreto",
+          "start": 21.811,
+          "end": 22.309
+        },
+        {
+          "text": "vem",
+          "start": 22.32,
+          "end": 22.458
+        },
+        {
+          "text": "da",
+          "start": 22.468,
+          "end": 22.542
+        }
+      ]
+    },
+    {
+      "start": 22.553,
+      "end": 26.748,
+      "text": "Alemanha Em 1746 um conde fez uma festa",
+      "words": [
+        {
+          "text": "Alemanha",
+          "start": 22.553,
+          "end": 23.03
+        },
+        {
+          "text": "Em 1746",
+          "start": 23.761,
+          "end": 25.371
+        },
+        {
+          "text": "um",
+          "start": 25.646,
+          "end": 25.784
+        },
+        {
+          "text": "conde",
+          "start": 25.794,
+          "end": 26.049
+        },
+        {
+          "text": "fez",
+          "start": 26.059,
+          "end": 26.197
+        },
+        {
+          "text": "uma",
+          "start": 26.208,
+          "end": 26.398
+        },
+        {
+          "text": "festa",
+          "start": 26.409,
+          "end": 26.748
+        }
+      ]
+    },
+    {
+      "start": 26.758,
+      "end": 29.216,
+      "text": "de aniversário enorme E tinha um bolo",
+      "words": [
+        {
+          "text": "de",
+          "start": 26.758,
+          "end": 26.811
+        },
+        {
+          "text": "aniversário",
+          "start": 26.822,
+          "end": 27.362
+        },
+        {
+          "text": "enorme",
+          "start": 27.373,
+          "end": 27.775
+        },
+        {
+          "text": "E",
+          "start": 28.506,
+          "end": 28.612
+        },
+        {
+          "text": "tinha",
+          "start": 28.623,
+          "end": 28.824
+        },
+        {
+          "text": "um",
+          "start": 28.835,
+          "end": 28.919
+        },
+        {
+          "text": "bolo",
+          "start": 28.93,
+          "end": 29.216
+        }
+      ]
+    },
+    {
+      "start": 29.227,
+      "end": 31.907,
+      "text": "do tamanho de um forno Nele abriram",
+      "words": [
+        {
+          "text": "do",
+          "start": 29.227,
+          "end": 29.301
+        },
+        {
+          "text": "tamanho",
+          "start": 29.311,
+          "end": 29.714
+        },
+        {
+          "text": "de",
+          "start": 29.725,
+          "end": 29.799
+        },
+        {
+          "text": "um",
+          "start": 29.809,
+          "end": 29.894
+        },
+        {
+          "text": "forno",
+          "start": 29.905,
+          "end": 30.286
+        },
+        {
+          "text": "Nele",
+          "start": 31.017,
+          "end": 31.377
+        },
+        {
+          "text": "abriram",
+          "start": 31.557,
+          "end": 31.907
+        }
+      ]
+    },
+    {
+      "start": 31.917,
+      "end": 33.697,
+      "text": "furos um para cada ano de vida",
+      "words": [
+        {
+          "text": "furos",
+          "start": 31.917,
+          "end": 32.309
+        },
+        {
+          "text": "um",
+          "start": 32.595,
+          "end": 32.691
+        },
+        {
+          "text": "para",
+          "start": 32.701,
+          "end": 32.871
+        },
+        {
+          "text": "cada",
+          "start": 32.881,
+          "end": 33.083
+        },
+        {
+          "text": "ano",
+          "start": 33.093,
+          "end": 33.284
+        },
+        {
+          "text": "de",
+          "start": 33.294,
+          "end": 33.369
+        },
+        {
+          "text": "vida",
+          "start": 33.379,
+          "end": 33.697
+        }
+      ]
+    },
+    {
+      "start": 33.909,
+      "end": 35.869,
+      "text": "e uma vela em cada furo E",
+      "words": [
+        {
+          "text": "e",
+          "start": 33.909,
+          "end": 33.983
+        },
+        {
+          "text": "uma",
+          "start": 33.994,
+          "end": 34.131
+        },
+        {
+          "text": "vela",
+          "start": 34.142,
+          "end": 34.354
+        },
+        {
+          "text": "em",
+          "start": 34.364,
+          "end": 34.46
+        },
+        {
+          "text": "cada",
+          "start": 34.47,
+          "end": 34.735
+        },
+        {
+          "text": "furo",
+          "start": 34.746,
+          "end": 35.042
+        },
+        {
+          "text": "E",
+          "start": 35.773,
+          "end": 35.869
+        }
+      ]
+    },
+    {
+      "start": 35.879,
+      "end": 38.263,
+      "text": "mais uma bem no meio Por lá",
+      "words": [
+        {
+          "text": "mais",
+          "start": 35.879,
+          "end": 36.07
+        },
+        {
+          "text": "uma",
+          "start": 36.081,
+          "end": 36.367
+        },
+        {
+          "text": "bem",
+          "start": 36.525,
+          "end": 36.705
+        },
+        {
+          "text": "no",
+          "start": 36.716,
+          "end": 36.801
+        },
+        {
+          "text": "meio",
+          "start": 36.811,
+          "end": 37.129
+        },
+        {
+          "text": "Por",
+          "start": 37.86,
+          "end": 38.019
+        },
+        {
+          "text": "lá",
+          "start": 38.03,
+          "end": 38.263
+        }
+      ]
+    },
+    {
+      "start": 38.464,
+      "end": 40.667,
+      "text": "também existia a Kinderfest a festa das",
+      "words": [
+        {
+          "text": "também",
+          "start": 38.464,
+          "end": 38.782
+        },
+        {
+          "text": "existia",
+          "start": 38.792,
+          "end": 39.142
+        },
+        {
+          "text": "a",
+          "start": 39.153,
+          "end": 39.184
+        },
+        {
+          "text": "Kinderfest",
+          "start": 39.195,
+          "end": 39.883
+        },
+        {
+          "text": "a",
+          "start": 40.053,
+          "end": 40.148
+        },
+        {
+          "text": "festa",
+          "start": 40.159,
+          "end": 40.508
+        },
+        {
+          "text": "das",
+          "start": 40.519,
+          "end": 40.667
+        }
+      ]
+    },
+    {
+      "start": 40.678,
+      "end": 43.369,
+      "text": "crianças As velas no bolo eram parte",
+      "words": [
+        {
+          "text": "crianças",
+          "start": 40.678,
+          "end": 41.218
+        },
+        {
+          "text": "As",
+          "start": 41.949,
+          "end": 42.15
+        },
+        {
+          "text": "velas",
+          "start": 42.161,
+          "end": 42.468
+        },
+        {
+          "text": "no",
+          "start": 42.479,
+          "end": 42.564
+        },
+        {
+          "text": "bolo",
+          "start": 42.574,
+          "end": 42.871
+        },
+        {
+          "text": "eram",
+          "start": 42.881,
+          "end": 43.051
+        },
+        {
+          "text": "parte",
+          "start": 43.061,
+          "end": 43.369
+        }
+      ]
+    },
+    {
+      "start": 43.379,
+      "end": 46.335,
+      "text": "dela E o desejo Dizem que a",
+      "words": [
+        {
+          "text": "dela",
+          "start": 43.379,
+          "end": 43.665
+        },
+        {
+          "text": "E",
+          "start": 44.396,
+          "end": 44.513
+        },
+        {
+          "text": "o",
+          "start": 44.523,
+          "end": 44.566
+        },
+        {
+          "text": "desejo",
+          "start": 44.576,
+          "end": 45.064
+        },
+        {
+          "text": "Dizem",
+          "start": 45.794,
+          "end": 46.186
+        },
+        {
+          "text": "que",
+          "start": 46.197,
+          "end": 46.271
+        },
+        {
+          "text": "a",
+          "start": 46.282,
+          "end": 46.335
+        }
+      ]
+    },
+    {
+      "start": 46.345,
+      "end": 48.03,
+      "text": "fumaça levava o pedido para o céu",
+      "words": [
+        {
+          "text": "fumaça",
+          "start": 46.345,
+          "end": 46.78
+        },
+        {
+          "text": "levava",
+          "start": 46.79,
+          "end": 47.129
+        },
+        {
+          "text": "o",
+          "start": 47.14,
+          "end": 47.172
+        },
+        {
+          "text": "pedido",
+          "start": 47.182,
+          "end": 47.521
+        },
+        {
+          "text": "para",
+          "start": 47.532,
+          "end": 47.669
+        },
+        {
+          "text": "o",
+          "start": 47.68,
+          "end": 47.701
+        },
+        {
+          "text": "céu",
+          "start": 47.712,
+          "end": 48.03
+        }
+      ]
+    },
+    {
+      "start": 48.761,
+      "end": 50.54,
+      "text": "Mas isso é tradição sem data e",
+      "words": [
+        {
+          "text": "Mas",
+          "start": 48.761,
+          "end": 48.951
+        },
+        {
+          "text": "isso",
+          "start": 48.962,
+          "end": 49.269
+        },
+        {
+          "text": "é",
+          "start": 49.28,
+          "end": 49.301
+        },
+        {
+          "text": "tradição",
+          "start": 49.311,
+          "end": 49.799
+        },
+        {
+          "text": "sem",
+          "start": 50.042,
+          "end": 50.222
+        },
+        {
+          "text": "data",
+          "start": 50.233,
+          "end": 50.508
+        },
+        {
+          "text": "e",
+          "start": 50.519,
+          "end": 50.54
+        }
+      ]
+    },
+    {
+      "start": 50.551,
+      "end": 52.712,
+      "text": "sem autor E por que não pode",
+      "words": [
+        {
+          "text": "sem",
+          "start": 50.551,
+          "end": 50.699
+        },
+        {
+          "text": "autor",
+          "start": 50.71,
+          "end": 51.049
+        },
+        {
+          "text": "E",
+          "start": 51.78,
+          "end": 51.886
+        },
+        {
+          "text": "por",
+          "start": 51.896,
+          "end": 52.066
+        },
+        {
+          "text": "que",
+          "start": 52.076,
+          "end": 52.235
+        },
+        {
+          "text": "não",
+          "start": 52.246,
+          "end": 52.426
+        },
+        {
+          "text": "pode",
+          "start": 52.436,
+          "end": 52.712
+        }
+      ]
+    },
+    {
+      "start": 52.722,
+      "end": 55.434,
+      "text": "contar o que pediu Também ninguém sabe",
+      "words": [
+        {
+          "text": "contar",
+          "start": 52.722,
+          "end": 53.061
+        },
+        {
+          "text": "o",
+          "start": 53.072,
+          "end": 53.114
+        },
+        {
+          "text": "que",
+          "start": 53.125,
+          "end": 53.22
+        },
+        {
+          "text": "pediu",
+          "start": 53.231,
+          "end": 53.58
+        },
+        {
+          "text": "Também",
+          "start": 54.311,
+          "end": 54.672
+        },
+        {
+          "text": "ninguém",
+          "start": 54.682,
+          "end": 55.032
+        },
+        {
+          "text": "sabe",
+          "start": 55.042,
+          "end": 55.434
+        }
+      ]
+    },
+    {
+      "start": 56.165,
+      "end": 58.877,
+      "text": "Só sabe que dá azar Agora pensa",
+      "words": [
+        {
+          "text": "Só",
+          "start": 56.165,
+          "end": 56.377
+        },
+        {
+          "text": "sabe",
+          "start": 56.388,
+          "end": 56.674
+        },
+        {
+          "text": "que",
+          "start": 56.684,
+          "end": 56.758
+        },
+        {
+          "text": "dá",
+          "start": 56.769,
+          "end": 56.896
+        },
+        {
+          "text": "azar",
+          "start": 56.907,
+          "end": 57.172
+        },
+        {
+          "text": "Agora",
+          "start": 57.903,
+          "end": 58.326
+        },
+        {
+          "text": "pensa",
+          "start": 58.559,
+          "end": 58.877
+        }
+      ]
+    },
+    {
+      "start": 58.888,
+      "end": 61.197,
+      "text": "no que acontece naquele minuto A luz",
+      "words": [
+        {
+          "text": "no",
+          "start": 58.888,
+          "end": 58.962
+        },
+        {
+          "text": "que",
+          "start": 58.972,
+          "end": 59.015
+        },
+        {
+          "text": "acontece",
+          "start": 59.025,
+          "end": 59.502
+        },
+        {
+          "text": "naquele",
+          "start": 59.513,
+          "end": 59.841
+        },
+        {
+          "text": "minuto",
+          "start": 59.852,
+          "end": 60.222
+        },
+        {
+          "text": "A",
+          "start": 60.953,
+          "end": 61.049
+        },
+        {
+          "text": "luz",
+          "start": 61.059,
+          "end": 61.197
+        }
+      ]
+    },
+    {
+      "start": 61.208,
+      "end": 63.432,
+      "text": "apaga Todo mundo para o que está",
+      "words": [
+        {
+          "text": "apaga",
+          "start": 61.208,
+          "end": 61.706
+        },
+        {
+          "text": "Todo",
+          "start": 62.436,
+          "end": 62.691
+        },
+        {
+          "text": "mundo",
+          "start": 62.701,
+          "end": 62.998
+        },
+        {
+          "text": "para",
+          "start": 63.008,
+          "end": 63.157
+        },
+        {
+          "text": "o",
+          "start": 63.167,
+          "end": 63.199
+        },
+        {
+          "text": "que",
+          "start": 63.21,
+          "end": 63.263
+        },
+        {
+          "text": "está",
+          "start": 63.273,
+          "end": 63.432
+        }
+      ]
+    },
+    {
+      "start": 63.443,
+      "end": 66.388,
+      "text": "fazendo E canta olhando para uma pessoa",
+      "words": [
+        {
+          "text": "fazendo",
+          "start": 63.443,
+          "end": 63.93
+        },
+        {
+          "text": "E",
+          "start": 64.661,
+          "end": 64.778
+        },
+        {
+          "text": "canta",
+          "start": 64.788,
+          "end": 65.159
+        },
+        {
+          "text": "olhando",
+          "start": 65.381,
+          "end": 65.741
+        },
+        {
+          "text": "para",
+          "start": 65.752,
+          "end": 65.911
+        },
+        {
+          "text": "uma",
+          "start": 65.922,
+          "end": 66.049
+        },
+        {
+          "text": "pessoa",
+          "start": 66.059,
+          "end": 66.388
+        }
+      ]
+    },
+    {
+      "start": 66.398,
+      "end": 69.862,
+      "text": "só Talvez seja esse o presente Cada",
+      "words": [
+        {
+          "text": "só",
+          "start": 66.398,
+          "end": 66.653
+        },
+        {
+          "text": "Talvez",
+          "start": 67.383,
+          "end": 67.797
+        },
+        {
+          "text": "seja",
+          "start": 67.807,
+          "end": 68.093
+        },
+        {
+          "text": "esse",
+          "start": 68.104,
+          "end": 68.326
+        },
+        {
+          "text": "o",
+          "start": 68.337,
+          "end": 68.369
+        },
+        {
+          "text": "presente",
+          "start": 68.379,
+          "end": 68.888
+        },
+        {
+          "text": "Cada",
+          "start": 69.619,
+          "end": 69.862
+        }
+      ]
+    },
+    {
+      "start": 69.873,
+      "end": 71.186,
+      "text": "vela é um ano que você passou",
+      "words": [
+        {
+          "text": "vela",
+          "start": 69.873,
+          "end": 70.106
+        },
+        {
+          "text": "é",
+          "start": 70.117,
+          "end": 70.148
+        },
+        {
+          "text": "um",
+          "start": 70.159,
+          "end": 70.318
+        },
+        {
+          "text": "ano",
+          "start": 70.328,
+          "end": 70.519
+        },
+        {
+          "text": "que",
+          "start": 70.53,
+          "end": 70.614
+        },
+        {
+          "text": "você",
+          "start": 70.625,
+          "end": 70.847
+        },
+        {
+          "text": "passou",
+          "start": 70.858,
+          "end": 71.186
+        }
+      ]
+    },
+    {
+      "start": 71.197,
+      "end": 73.273,
+      "text": "por aqui E quem está em volta",
+      "words": [
+        {
+          "text": "por",
+          "start": 71.197,
+          "end": 71.314
+        },
+        {
+          "text": "aqui",
+          "start": 71.324,
+          "end": 71.61
+        },
+        {
+          "text": "E",
+          "start": 72.341,
+          "end": 72.447
+        },
+        {
+          "text": "quem",
+          "start": 72.458,
+          "end": 72.606
+        },
+        {
+          "text": "está",
+          "start": 72.617,
+          "end": 72.797
+        },
+        {
+          "text": "em",
+          "start": 72.807,
+          "end": 72.903
+        },
+        {
+          "text": "volta",
+          "start": 72.913,
+          "end": 73.273
+        }
+      ]
+    },
+    {
+      "start": 73.453,
+      "end": 75.54,
+      "text": "está dizendo que bom que você existe",
+      "words": [
+        {
+          "text": "está",
+          "start": 73.453,
+          "end": 73.665
+        },
+        {
+          "text": "dizendo",
+          "start": 73.676,
+          "end": 74.131
+        },
+        {
+          "text": "que",
+          "start": 74.322,
+          "end": 74.449
+        },
+        {
+          "text": "bom",
+          "start": 74.46,
+          "end": 74.703
+        },
+        {
+          "text": "que",
+          "start": 74.714,
+          "end": 74.799
+        },
+        {
+          "text": "você",
+          "start": 74.809,
+          "end": 75.053
+        },
+        {
+          "text": "existe",
+          "start": 75.064,
+          "end": 75.54
+        }
+      ]
+    },
+    {
+      "start": 76.271,
+      "end": 78.326,
+      "text": "Marca aqui quem faz aniversário este mês",
+      "words": [
+        {
+          "text": "Marca",
+          "start": 76.271,
+          "end": 76.589
+        },
+        {
+          "text": "aqui",
+          "start": 76.6,
+          "end": 76.78
+        },
+        {
+          "text": "quem",
+          "start": 76.79,
+          "end": 76.928
+        },
+        {
+          "text": "faz",
+          "start": 76.939,
+          "end": 77.066
+        },
+        {
+          "text": "aniversário",
+          "start": 77.076,
+          "end": 77.712
+        },
+        {
+          "text": "este",
+          "start": 77.722,
+          "end": 77.945
+        },
+        {
+          "text": "mês",
+          "start": 77.956,
+          "end": 78.326
+        }
+      ]
+    },
+    {
+      "start": 79.057,
+      "end": 80.318,
+      "text": "E tem uma festa que muda de",
+      "words": [
+        {
+          "text": "E",
+          "start": 79.057,
+          "end": 79.153
+        },
+        {
+          "text": "tem",
+          "start": 79.163,
+          "end": 79.301
+        },
+        {
+          "text": "uma",
+          "start": 79.311,
+          "end": 79.449
+        },
+        {
+          "text": "festa",
+          "start": 79.46,
+          "end": 79.809
+        },
+        {
+          "text": "que",
+          "start": 79.82,
+          "end": 79.926
+        },
+        {
+          "text": "muda",
+          "start": 79.936,
+          "end": 80.222
+        },
+        {
+          "text": "de",
+          "start": 80.233,
+          "end": 80.318
+        }
+      ]
+    },
+    {
+      "start": 80.328,
+      "end": 82.129,
+      "text": "data todo ano por causa da Lua",
+      "words": [
+        {
+          "text": "data",
+          "start": 80.328,
+          "end": 80.561
+        },
+        {
+          "text": "todo",
+          "start": 80.572,
+          "end": 80.879
+        },
+        {
+          "text": "ano",
+          "start": 80.89,
+          "end": 81.112
+        },
+        {
+          "text": "por",
+          "start": 81.303,
+          "end": 81.441
+        },
+        {
+          "text": "causa",
+          "start": 81.451,
+          "end": 81.727
+        },
+        {
+          "text": "da",
+          "start": 81.737,
+          "end": 81.811
+        },
+        {
+          "text": "Lua",
+          "start": 81.822,
+          "end": 82.129
+        }
+      ]
+    },
+    {
+      "start": 82.86,
+      "end": 84.227,
+      "text": "Segue que é o próximo",
+      "words": [
+        {
+          "text": "Segue",
+          "start": 82.86,
+          "end": 83.358
+        },
+        {
+          "text": "que",
+          "start": 83.517,
+          "end": 83.612
+        },
+        {
+          "text": "é",
+          "start": 83.623,
+          "end": 83.686
+        },
+        {
+          "text": "o",
+          "start": 83.697,
+          "end": 83.75
+        },
+        {
+          "text": "próximo",
+          "start": 83.761,
+          "end": 84.227
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Uma",
+      "start": 0.092,
+      "end": 0.325
+    },
+    {
+      "text": "vez",
+      "start": 0.336,
+      "end": 0.569
+    },
+    {
+      "text": "por",
+      "start": 0.58,
+      "end": 0.728
+    },
+    {
+      "text": "ano",
+      "start": 0.739,
+      "end": 0.95
+    },
+    {
+      "text": "você",
+      "start": 1.226,
+      "end": 1.448
+    },
+    {
+      "text": "põe",
+      "start": 1.459,
+      "end": 1.628
+    },
+    {
+      "text": "fogo",
+      "start": 1.639,
+      "end": 1.904
+    },
+    {
+      "text": "num",
+      "start": 1.914,
+      "end": 2.063
+    },
+    {
+      "text": "bolo",
+      "start": 2.073,
+      "end": 2.349
+    },
+    {
+      "text": "canta",
+      "start": 2.529,
+      "end": 2.804
+    },
+    {
+      "text": "para",
+      "start": 2.815,
+      "end": 2.995
+    },
+    {
+      "text": "ele",
+      "start": 3.006,
+      "end": 3.26
+    },
+    {
+      "text": "e",
+      "start": 3.419,
+      "end": 3.472
+    },
+    {
+      "text": "sopra",
+      "start": 3.482,
+      "end": 3.906
+    },
+    {
+      "text": "E",
+      "start": 4.629,
+      "end": 4.714
+    },
+    {
+      "text": "ninguém",
+      "start": 4.725,
+      "end": 5.074
+    },
+    {
+      "text": "acha",
+      "start": 5.085,
+      "end": 5.275
+    },
+    {
+      "text": "estranho",
+      "start": 5.286,
+      "end": 5.731
+    },
+    {
+      "text": "De",
+      "start": 6.462,
+      "end": 6.631
+    },
+    {
+      "text": "onde",
+      "start": 6.642,
+      "end": 6.928
+    },
+    {
+      "text": "veio",
+      "start": 6.939,
+      "end": 7.235
+    },
+    {
+      "text": "isso",
+      "start": 7.246,
+      "end": 7.521
+    },
+    {
+      "text": "Tem",
+      "start": 8.252,
+      "end": 8.379
+    },
+    {
+      "text": "uma",
+      "start": 8.39,
+      "end": 8.475
+    },
+    {
+      "text": "história",
+      "start": 8.485,
+      "end": 8.792
+    },
+    {
+      "text": "famosa",
+      "start": 8.803,
+      "end": 9.269
+    },
+    {
+      "text": "que",
+      "start": 9.481,
+      "end": 9.619
+    },
+    {
+      "text": "fala",
+      "start": 9.629,
+      "end": 9.884
+    },
+    {
+      "text": "da",
+      "start": 9.894,
+      "end": 10.0
+    },
+    {
+      "text": "Grécia",
+      "start": 10.011,
+      "end": 10.307
+    },
+    {
+      "text": "antiga",
+      "start": 10.318,
+      "end": 10.71
+    },
+    {
+      "text": "As",
+      "start": 11.441,
+      "end": 11.589
+    },
+    {
+      "text": "pessoas",
+      "start": 11.6,
+      "end": 11.981
+    },
+    {
+      "text": "levariam",
+      "start": 11.992,
+      "end": 12.383
+    },
+    {
+      "text": "bolos",
+      "start": 12.394,
+      "end": 12.722
+    },
+    {
+      "text": "redondos",
+      "start": 12.733,
+      "end": 13.167
+    },
+    {
+      "text": "com",
+      "start": 13.178,
+      "end": 13.316
+    },
+    {
+      "text": "velas",
+      "start": 13.326,
+      "end": 13.718
+    },
+    {
+      "text": "para",
+      "start": 13.898,
+      "end": 14.057
+    },
+    {
+      "text": "Ártemis",
+      "start": 14.068,
+      "end": 14.555
+    },
+    {
+      "text": "a",
+      "start": 14.725,
+      "end": 14.809
+    },
+    {
+      "text": "deusa",
+      "start": 14.82,
+      "end": 15.106
+    },
+    {
+      "text": "da",
+      "start": 15.117,
+      "end": 15.191
+    },
+    {
+      "text": "Lua",
+      "start": 15.201,
+      "end": 15.498
+    },
+    {
+      "text": "É",
+      "start": 16.229,
+      "end": 16.335
+    },
+    {
+      "text": "linda",
+      "start": 16.345,
+      "end": 16.769
+    },
+    {
+      "text": "Mas",
+      "start": 17.5,
+      "end": 17.765
+    },
+    {
+      "text": "ninguém",
+      "start": 17.775,
+      "end": 18.093
+    },
+    {
+      "text": "achou",
+      "start": 18.104,
+      "end": 18.337
+    },
+    {
+      "text": "uma",
+      "start": 18.347,
+      "end": 18.443
+    },
+    {
+      "text": "ligação",
+      "start": 18.453,
+      "end": 18.898
+    },
+    {
+      "text": "entre",
+      "start": 18.909,
+      "end": 19.1
+    },
+    {
+      "text": "esses",
+      "start": 19.11,
+      "end": 19.333
+    },
+    {
+      "text": "bolos",
+      "start": 19.343,
+      "end": 19.65
+    },
+    {
+      "text": "e",
+      "start": 19.661,
+      "end": 19.746
+    },
+    {
+      "text": "os",
+      "start": 19.756,
+      "end": 19.852
+    },
+    {
+      "text": "nossos",
+      "start": 19.862,
+      "end": 20.339
+    },
+    {
+      "text": "O",
+      "start": 21.07,
+      "end": 21.155
+    },
+    {
+      "text": "registro",
+      "start": 21.165,
+      "end": 21.621
+    },
+    {
+      "text": "mais",
+      "start": 21.631,
+      "end": 21.801
+    },
+    {
+      "text": "concreto",
+      "start": 21.811,
+      "end": 22.309
+    },
+    {
+      "text": "vem",
+      "start": 22.32,
+      "end": 22.458
+    },
+    {
+      "text": "da",
+      "start": 22.468,
+      "end": 22.542
+    },
+    {
+      "text": "Alemanha",
+      "start": 22.553,
+      "end": 23.03
+    },
+    {
+      "text": "Em 1746",
+      "start": 23.761,
+      "end": 25.371
+    },
+    {
+      "text": "um",
+      "start": 25.646,
+      "end": 25.784
+    },
+    {
+      "text": "conde",
+      "start": 25.794,
+      "end": 26.049
+    },
+    {
+      "text": "fez",
+      "start": 26.059,
+      "end": 26.197
+    },
+    {
+      "text": "uma",
+      "start": 26.208,
+      "end": 26.398
+    },
+    {
+      "text": "festa",
+      "start": 26.409,
+      "end": 26.748
+    },
+    {
+      "text": "de",
+      "start": 26.758,
+      "end": 26.811
+    },
+    {
+      "text": "aniversário",
+      "start": 26.822,
+      "end": 27.362
+    },
+    {
+      "text": "enorme",
+      "start": 27.373,
+      "end": 27.775
+    },
+    {
+      "text": "E",
+      "start": 28.506,
+      "end": 28.612
+    },
+    {
+      "text": "tinha",
+      "start": 28.623,
+      "end": 28.824
+    },
+    {
+      "text": "um",
+      "start": 28.835,
+      "end": 28.919
+    },
+    {
+      "text": "bolo",
+      "start": 28.93,
+      "end": 29.216
+    },
+    {
+      "text": "do",
+      "start": 29.227,
+      "end": 29.301
+    },
+    {
+      "text": "tamanho",
+      "start": 29.311,
+      "end": 29.714
+    },
+    {
+      "text": "de",
+      "start": 29.725,
+      "end": 29.799
+    },
+    {
+      "text": "um",
+      "start": 29.809,
+      "end": 29.894
+    },
+    {
+      "text": "forno",
+      "start": 29.905,
+      "end": 30.286
+    },
+    {
+      "text": "Nele",
+      "start": 31.017,
+      "end": 31.377
+    },
+    {
+      "text": "abriram",
+      "start": 31.557,
+      "end": 31.907
+    },
+    {
+      "text": "furos",
+      "start": 31.917,
+      "end": 32.309
+    },
+    {
+      "text": "um",
+      "start": 32.595,
+      "end": 32.691
+    },
+    {
+      "text": "para",
+      "start": 32.701,
+      "end": 32.871
+    },
+    {
+      "text": "cada",
+      "start": 32.881,
+      "end": 33.083
+    },
+    {
+      "text": "ano",
+      "start": 33.093,
+      "end": 33.284
+    },
+    {
+      "text": "de",
+      "start": 33.294,
+      "end": 33.369
+    },
+    {
+      "text": "vida",
+      "start": 33.379,
+      "end": 33.697
+    },
+    {
+      "text": "e",
+      "start": 33.909,
+      "end": 33.983
+    },
+    {
+      "text": "uma",
+      "start": 33.994,
+      "end": 34.131
+    },
+    {
+      "text": "vela",
+      "start": 34.142,
+      "end": 34.354
+    },
+    {
+      "text": "em",
+      "start": 34.364,
+      "end": 34.46
+    },
+    {
+      "text": "cada",
+      "start": 34.47,
+      "end": 34.735
+    },
+    {
+      "text": "furo",
+      "start": 34.746,
+      "end": 35.042
+    },
+    {
+      "text": "E",
+      "start": 35.773,
+      "end": 35.869
+    },
+    {
+      "text": "mais",
+      "start": 35.879,
+      "end": 36.07
+    },
+    {
+      "text": "uma",
+      "start": 36.081,
+      "end": 36.367
+    },
+    {
+      "text": "bem",
+      "start": 36.525,
+      "end": 36.705
+    },
+    {
+      "text": "no",
+      "start": 36.716,
+      "end": 36.801
+    },
+    {
+      "text": "meio",
+      "start": 36.811,
+      "end": 37.129
+    },
+    {
+      "text": "Por",
+      "start": 37.86,
+      "end": 38.019
+    },
+    {
+      "text": "lá",
+      "start": 38.03,
+      "end": 38.263
+    },
+    {
+      "text": "também",
+      "start": 38.464,
+      "end": 38.782
+    },
+    {
+      "text": "existia",
+      "start": 38.792,
+      "end": 39.142
+    },
+    {
+      "text": "a",
+      "start": 39.153,
+      "end": 39.184
+    },
+    {
+      "text": "Kinderfest",
+      "start": 39.195,
+      "end": 39.883
+    },
+    {
+      "text": "a",
+      "start": 40.053,
+      "end": 40.148
+    },
+    {
+      "text": "festa",
+      "start": 40.159,
+      "end": 40.508
+    },
+    {
+      "text": "das",
+      "start": 40.519,
+      "end": 40.667
+    },
+    {
+      "text": "crianças",
+      "start": 40.678,
+      "end": 41.218
+    },
+    {
+      "text": "As",
+      "start": 41.949,
+      "end": 42.15
+    },
+    {
+      "text": "velas",
+      "start": 42.161,
+      "end": 42.468
+    },
+    {
+      "text": "no",
+      "start": 42.479,
+      "end": 42.564
+    },
+    {
+      "text": "bolo",
+      "start": 42.574,
+      "end": 42.871
+    },
+    {
+      "text": "eram",
+      "start": 42.881,
+      "end": 43.051
+    },
+    {
+      "text": "parte",
+      "start": 43.061,
+      "end": 43.369
+    },
+    {
+      "text": "dela",
+      "start": 43.379,
+      "end": 43.665
+    },
+    {
+      "text": "E",
+      "start": 44.396,
+      "end": 44.513
+    },
+    {
+      "text": "o",
+      "start": 44.523,
+      "end": 44.566
+    },
+    {
+      "text": "desejo",
+      "start": 44.576,
+      "end": 45.064
+    },
+    {
+      "text": "Dizem",
+      "start": 45.794,
+      "end": 46.186
+    },
+    {
+      "text": "que",
+      "start": 46.197,
+      "end": 46.271
+    },
+    {
+      "text": "a",
+      "start": 46.282,
+      "end": 46.335
+    },
+    {
+      "text": "fumaça",
+      "start": 46.345,
+      "end": 46.78
+    },
+    {
+      "text": "levava",
+      "start": 46.79,
+      "end": 47.129
+    },
+    {
+      "text": "o",
+      "start": 47.14,
+      "end": 47.172
+    },
+    {
+      "text": "pedido",
+      "start": 47.182,
+      "end": 47.521
+    },
+    {
+      "text": "para",
+      "start": 47.532,
+      "end": 47.669
+    },
+    {
+      "text": "o",
+      "start": 47.68,
+      "end": 47.701
+    },
+    {
+      "text": "céu",
+      "start": 47.712,
+      "end": 48.03
+    },
+    {
+      "text": "Mas",
+      "start": 48.761,
+      "end": 48.951
+    },
+    {
+      "text": "isso",
+      "start": 48.962,
+      "end": 49.269
+    },
+    {
+      "text": "é",
+      "start": 49.28,
+      "end": 49.301
+    },
+    {
+      "text": "tradição",
+      "start": 49.311,
+      "end": 49.799
+    },
+    {
+      "text": "sem",
+      "start": 50.042,
+      "end": 50.222
+    },
+    {
+      "text": "data",
+      "start": 50.233,
+      "end": 50.508
+    },
+    {
+      "text": "e",
+      "start": 50.519,
+      "end": 50.54
+    },
+    {
+      "text": "sem",
+      "start": 50.551,
+      "end": 50.699
+    },
+    {
+      "text": "autor",
+      "start": 50.71,
+      "end": 51.049
+    },
+    {
+      "text": "E",
+      "start": 51.78,
+      "end": 51.886
+    },
+    {
+      "text": "por",
+      "start": 51.896,
+      "end": 52.066
+    },
+    {
+      "text": "que",
+      "start": 52.076,
+      "end": 52.235
+    },
+    {
+      "text": "não",
+      "start": 52.246,
+      "end": 52.426
+    },
+    {
+      "text": "pode",
+      "start": 52.436,
+      "end": 52.712
+    },
+    {
+      "text": "contar",
+      "start": 52.722,
+      "end": 53.061
+    },
+    {
+      "text": "o",
+      "start": 53.072,
+      "end": 53.114
+    },
+    {
+      "text": "que",
+      "start": 53.125,
+      "end": 53.22
+    },
+    {
+      "text": "pediu",
+      "start": 53.231,
+      "end": 53.58
+    },
+    {
+      "text": "Também",
+      "start": 54.311,
+      "end": 54.672
+    },
+    {
+      "text": "ninguém",
+      "start": 54.682,
+      "end": 55.032
+    },
+    {
+      "text": "sabe",
+      "start": 55.042,
+      "end": 55.434
+    },
+    {
+      "text": "Só",
+      "start": 56.165,
+      "end": 56.377
+    },
+    {
+      "text": "sabe",
+      "start": 56.388,
+      "end": 56.674
+    },
+    {
+      "text": "que",
+      "start": 56.684,
+      "end": 56.758
+    },
+    {
+      "text": "dá",
+      "start": 56.769,
+      "end": 56.896
+    },
+    {
+      "text": "azar",
+      "start": 56.907,
+      "end": 57.172
+    },
+    {
+      "text": "Agora",
+      "start": 57.903,
+      "end": 58.326
+    },
+    {
+      "text": "pensa",
+      "start": 58.559,
+      "end": 58.877
+    },
+    {
+      "text": "no",
+      "start": 58.888,
+      "end": 58.962
+    },
+    {
+      "text": "que",
+      "start": 58.972,
+      "end": 59.015
+    },
+    {
+      "text": "acontece",
+      "start": 59.025,
+      "end": 59.502
+    },
+    {
+      "text": "naquele",
+      "start": 59.513,
+      "end": 59.841
+    },
+    {
+      "text": "minuto",
+      "start": 59.852,
+      "end": 60.222
+    },
+    {
+      "text": "A",
+      "start": 60.953,
+      "end": 61.049
+    },
+    {
+      "text": "luz",
+      "start": 61.059,
+      "end": 61.197
+    },
+    {
+      "text": "apaga",
+      "start": 61.208,
+      "end": 61.706
+    },
+    {
+      "text": "Todo",
+      "start": 62.436,
+      "end": 62.691
+    },
+    {
+      "text": "mundo",
+      "start": 62.701,
+      "end": 62.998
+    },
+    {
+      "text": "para",
+      "start": 63.008,
+      "end": 63.157
+    },
+    {
+      "text": "o",
+      "start": 63.167,
+      "end": 63.199
+    },
+    {
+      "text": "que",
+      "start": 63.21,
+      "end": 63.263
+    },
+    {
+      "text": "está",
+      "start": 63.273,
+      "end": 63.432
+    },
+    {
+      "text": "fazendo",
+      "start": 63.443,
+      "end": 63.93
+    },
+    {
+      "text": "E",
+      "start": 64.661,
+      "end": 64.778
+    },
+    {
+      "text": "canta",
+      "start": 64.788,
+      "end": 65.159
+    },
+    {
+      "text": "olhando",
+      "start": 65.381,
+      "end": 65.741
+    },
+    {
+      "text": "para",
+      "start": 65.752,
+      "end": 65.911
+    },
+    {
+      "text": "uma",
+      "start": 65.922,
+      "end": 66.049
+    },
+    {
+      "text": "pessoa",
+      "start": 66.059,
+      "end": 66.388
+    },
+    {
+      "text": "só",
+      "start": 66.398,
+      "end": 66.653
+    },
+    {
+      "text": "Talvez",
+      "start": 67.383,
+      "end": 67.797
+    },
+    {
+      "text": "seja",
+      "start": 67.807,
+      "end": 68.093
+    },
+    {
+      "text": "esse",
+      "start": 68.104,
+      "end": 68.326
+    },
+    {
+      "text": "o",
+      "start": 68.337,
+      "end": 68.369
+    },
+    {
+      "text": "presente",
+      "start": 68.379,
+      "end": 68.888
+    },
+    {
+      "text": "Cada",
+      "start": 69.619,
+      "end": 69.862
+    },
+    {
+      "text": "vela",
+      "start": 69.873,
+      "end": 70.106
+    },
+    {
+      "text": "é",
+      "start": 70.117,
+      "end": 70.148
+    },
+    {
+      "text": "um",
+      "start": 70.159,
+      "end": 70.318
+    },
+    {
+      "text": "ano",
+      "start": 70.328,
+      "end": 70.519
+    },
+    {
+      "text": "que",
+      "start": 70.53,
+      "end": 70.614
+    },
+    {
+      "text": "você",
+      "start": 70.625,
+      "end": 70.847
+    },
+    {
+      "text": "passou",
+      "start": 70.858,
+      "end": 71.186
+    },
+    {
+      "text": "por",
+      "start": 71.197,
+      "end": 71.314
+    },
+    {
+      "text": "aqui",
+      "start": 71.324,
+      "end": 71.61
+    },
+    {
+      "text": "E",
+      "start": 72.341,
+      "end": 72.447
+    },
+    {
+      "text": "quem",
+      "start": 72.458,
+      "end": 72.606
+    },
+    {
+      "text": "está",
+      "start": 72.617,
+      "end": 72.797
+    },
+    {
+      "text": "em",
+      "start": 72.807,
+      "end": 72.903
+    },
+    {
+      "text": "volta",
+      "start": 72.913,
+      "end": 73.273
+    },
+    {
+      "text": "está",
+      "start": 73.453,
+      "end": 73.665
+    },
+    {
+      "text": "dizendo",
+      "start": 73.676,
+      "end": 74.131
+    },
+    {
+      "text": "que",
+      "start": 74.322,
+      "end": 74.449
+    },
+    {
+      "text": "bom",
+      "start": 74.46,
+      "end": 74.703
+    },
+    {
+      "text": "que",
+      "start": 74.714,
+      "end": 74.799
+    },
+    {
+      "text": "você",
+      "start": 74.809,
+      "end": 75.053
+    },
+    {
+      "text": "existe",
+      "start": 75.064,
+      "end": 75.54
+    },
+    {
+      "text": "Marca",
+      "start": 76.271,
+      "end": 76.589
+    },
+    {
+      "text": "aqui",
+      "start": 76.6,
+      "end": 76.78
+    },
+    {
+      "text": "quem",
+      "start": 76.79,
+      "end": 76.928
+    },
+    {
+      "text": "faz",
+      "start": 76.939,
+      "end": 77.066
+    },
+    {
+      "text": "aniversário",
+      "start": 77.076,
+      "end": 77.712
+    },
+    {
+      "text": "este",
+      "start": 77.722,
+      "end": 77.945
+    },
+    {
+      "text": "mês",
+      "start": 77.956,
+      "end": 78.326
+    },
+    {
+      "text": "E",
+      "start": 79.057,
+      "end": 79.153
+    },
+    {
+      "text": "tem",
+      "start": 79.163,
+      "end": 79.301
+    },
+    {
+      "text": "uma",
+      "start": 79.311,
+      "end": 79.449
+    },
+    {
+      "text": "festa",
+      "start": 79.46,
+      "end": 79.809
+    },
+    {
+      "text": "que",
+      "start": 79.82,
+      "end": 79.926
+    },
+    {
+      "text": "muda",
+      "start": 79.936,
+      "end": 80.222
+    },
+    {
+      "text": "de",
+      "start": 80.233,
+      "end": 80.318
+    },
+    {
+      "text": "data",
+      "start": 80.328,
+      "end": 80.561
+    },
+    {
+      "text": "todo",
+      "start": 80.572,
+      "end": 80.879
+    },
+    {
+      "text": "ano",
+      "start": 80.89,
+      "end": 81.112
+    },
+    {
+      "text": "por",
+      "start": 81.303,
+      "end": 81.441
+    },
+    {
+      "text": "causa",
+      "start": 81.451,
+      "end": 81.727
+    },
+    {
+      "text": "da",
+      "start": 81.737,
+      "end": 81.811
+    },
+    {
+      "text": "Lua",
+      "start": 81.822,
+      "end": 82.129
+    },
+    {
+      "text": "Segue",
+      "start": 82.86,
+      "end": 83.358
+    },
+    {
+      "text": "que",
+      "start": 83.517,
+      "end": 83.612
+    },
+    {
+      "text": "é",
+      "start": 83.623,
+      "end": 83.686
+    },
+    {
+      "text": "o",
+      "start": 83.697,
+      "end": 83.75
+    },
+    {
+      "text": "próximo",
+      "start": 83.761,
+      "end": 84.227
+    }
+  ]
+}

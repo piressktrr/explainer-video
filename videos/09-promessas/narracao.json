@@ -1,0 +1,2259 @@
+{
+  "engine": "edge-tts",
+  "voice": "pt-BR-AntonioNeural",
+  "duration": 79.968,
+  "cues": [
+    {
+      "start": 0.092,
+      "end": 1.851,
+      "text": "Promessa de ano novo existe há quatro",
+      "words": [
+        {
+          "text": "Promessa",
+          "start": 0.092,
+          "end": 0.537
+        },
+        {
+          "text": "de",
+          "start": 0.548,
+          "end": 0.675
+        },
+        {
+          "text": "ano",
+          "start": 0.686,
+          "end": 0.866
+        },
+        {
+          "text": "novo",
+          "start": 0.876,
+          "end": 1.141
+        },
+        {
+          "text": "existe",
+          "start": 1.152,
+          "end": 1.491
+        },
+        {
+          "text": "há",
+          "start": 1.501,
+          "end": 1.544
+        },
+        {
+          "text": "quatro",
+          "start": 1.554,
+          "end": 1.851
+        }
+      ]
+    },
+    {
+      "start": 1.861,
+      "end": 4.036,
+      "text": "mil anos E a primeira não era",
+      "words": [
+        {
+          "text": "mil",
+          "start": 1.861,
+          "end": 2.084
+        },
+        {
+          "text": "anos",
+          "start": 2.095,
+          "end": 2.444
+        },
+        {
+          "text": "E",
+          "start": 3.167,
+          "end": 3.263
+        },
+        {
+          "text": "a",
+          "start": 3.273,
+          "end": 3.337
+        },
+        {
+          "text": "primeira",
+          "start": 3.347,
+          "end": 3.718
+        },
+        {
+          "text": "não",
+          "start": 3.729,
+          "end": 3.898
+        },
+        {
+          "text": "era",
+          "start": 3.909,
+          "end": 4.036
+        }
+      ]
+    },
+    {
+      "start": 4.047,
+      "end": 7.786,
+      "text": "emagrecer Era pagar dívida Na Babilônia o",
+      "words": [
+        {
+          "text": "emagrecer",
+          "start": 4.047,
+          "end": 4.555
+        },
+        {
+          "text": "Era",
+          "start": 5.286,
+          "end": 5.498
+        },
+        {
+          "text": "pagar",
+          "start": 5.508,
+          "end": 5.784
+        },
+        {
+          "text": "dívida",
+          "start": 5.795,
+          "end": 6.218
+        },
+        {
+          "text": "Na",
+          "start": 6.949,
+          "end": 7.076
+        },
+        {
+          "text": "Babilônia",
+          "start": 7.087,
+          "end": 7.574
+        },
+        {
+          "text": "o",
+          "start": 7.691,
+          "end": 7.786
+        }
+      ]
+    },
+    {
+      "start": 7.797,
+      "end": 9.311,
+      "text": "ano novo era uma festa de doze",
+      "words": [
+        {
+          "text": "ano",
+          "start": 7.797,
+          "end": 7.977
+        },
+        {
+          "text": "novo",
+          "start": 7.987,
+          "end": 8.284
+        },
+        {
+          "text": "era",
+          "start": 8.294,
+          "end": 8.4
+        },
+        {
+          "text": "uma",
+          "start": 8.411,
+          "end": 8.538
+        },
+        {
+          "text": "festa",
+          "start": 8.549,
+          "end": 8.877
+        },
+        {
+          "text": "de",
+          "start": 8.888,
+          "end": 8.994
+        },
+        {
+          "text": "doze",
+          "start": 9.004,
+          "end": 9.311
+        }
+      ]
+    },
+    {
+      "start": 9.322,
+      "end": 11.854,
+      "text": "dias E o povo prometia aos deuses",
+      "words": [
+        {
+          "text": "dias",
+          "start": 9.322,
+          "end": 9.735
+        },
+        {
+          "text": "E",
+          "start": 10.466,
+          "end": 10.572
+        },
+        {
+          "text": "o",
+          "start": 10.583,
+          "end": 10.646
+        },
+        {
+          "text": "povo",
+          "start": 10.657,
+          "end": 10.975
+        },
+        {
+          "text": "prometia",
+          "start": 10.985,
+          "end": 11.388
+        },
+        {
+          "text": "aos",
+          "start": 11.398,
+          "end": 11.515
+        },
+        {
+          "text": "deuses",
+          "start": 11.525,
+          "end": 11.854
+        }
+      ]
+    },
+    {
+      "start": 11.864,
+      "end": 13.475,
+      "text": "pagar o que devia e devolver o",
+      "words": [
+        {
+          "text": "pagar",
+          "start": 11.864,
+          "end": 12.129
+        },
+        {
+          "text": "o",
+          "start": 12.14,
+          "end": 12.182
+        },
+        {
+          "text": "que",
+          "start": 12.193,
+          "end": 12.278
+        },
+        {
+          "text": "devia",
+          "start": 12.288,
+          "end": 12.659
+        },
+        {
+          "text": "e",
+          "start": 12.924,
+          "end": 12.966
+        },
+        {
+          "text": "devolver",
+          "start": 12.977,
+          "end": 13.422
+        },
+        {
+          "text": "o",
+          "start": 13.432,
+          "end": 13.475
+        }
+      ]
+    },
+    {
+      "start": 13.485,
+      "end": 16.43,
+      "text": "que pegou emprestado Quem cumpria ganhava a",
+      "words": [
+        {
+          "text": "que",
+          "start": 13.485,
+          "end": 13.57
+        },
+        {
+          "text": "pegou",
+          "start": 13.581,
+          "end": 13.856
+        },
+        {
+          "text": "emprestado",
+          "start": 13.867,
+          "end": 14.449
+        },
+        {
+          "text": "Quem",
+          "start": 15.18,
+          "end": 15.36
+        },
+        {
+          "text": "cumpria",
+          "start": 15.371,
+          "end": 15.805
+        },
+        {
+          "text": "ganhava",
+          "start": 15.996,
+          "end": 16.409
+        },
+        {
+          "text": "a",
+          "start": 16.419,
+          "end": 16.43
+        }
+      ]
+    },
+    {
+      "start": 16.441,
+      "end": 19.502,
+      "text": "ajuda dos deuses Quem não cumpria melhor",
+      "words": [
+        {
+          "text": "ajuda",
+          "start": 16.441,
+          "end": 16.758
+        },
+        {
+          "text": "dos",
+          "start": 16.769,
+          "end": 16.928
+        },
+        {
+          "text": "deuses",
+          "start": 16.939,
+          "end": 17.415
+        },
+        {
+          "text": "Quem",
+          "start": 18.146,
+          "end": 18.316
+        },
+        {
+          "text": "não",
+          "start": 18.326,
+          "end": 18.485
+        },
+        {
+          "text": "cumpria",
+          "start": 18.496,
+          "end": 18.941
+        },
+        {
+          "text": "melhor",
+          "start": 19.163,
+          "end": 19.502
+        }
+      ]
+    },
+    {
+      "start": 19.513,
+      "end": 22.542,
+      "text": "nem pensar Depois em Roma a promessa",
+      "words": [
+        {
+          "text": "nem",
+          "start": 19.513,
+          "end": 19.693
+        },
+        {
+          "text": "pensar",
+          "start": 19.703,
+          "end": 20.074
+        },
+        {
+          "text": "Depois",
+          "start": 20.805,
+          "end": 21.303
+        },
+        {
+          "text": "em",
+          "start": 21.483,
+          "end": 21.568
+        },
+        {
+          "text": "Roma",
+          "start": 21.578,
+          "end": 21.875
+        },
+        {
+          "text": "a",
+          "start": 22.055,
+          "end": 22.119
+        },
+        {
+          "text": "promessa",
+          "start": 22.129,
+          "end": 22.542
+        }
+      ]
+    },
+    {
+      "start": 22.553,
+      "end": 24.375,
+      "text": "passou para janeiro o mês de Jano",
+      "words": [
+        {
+          "text": "passou",
+          "start": 22.553,
+          "end": 22.85
+        },
+        {
+          "text": "para",
+          "start": 22.86,
+          "end": 22.998
+        },
+        {
+          "text": "janeiro",
+          "start": 23.008,
+          "end": 23.379
+        },
+        {
+          "text": "o",
+          "start": 23.612,
+          "end": 23.686
+        },
+        {
+          "text": "mês",
+          "start": 23.697,
+          "end": 23.941
+        },
+        {
+          "text": "de",
+          "start": 23.951,
+          "end": 24.025
+        },
+        {
+          "text": "Jano",
+          "start": 24.036,
+          "end": 24.375
+        }
+      ]
+    },
+    {
+      "start": 24.619,
+      "end": 27.076,
+      "text": "o deus de dois rostos E hoje",
+      "words": [
+        {
+          "text": "o",
+          "start": 24.619,
+          "end": 24.703
+        },
+        {
+          "text": "deus",
+          "start": 24.714,
+          "end": 24.989
+        },
+        {
+          "text": "de",
+          "start": 25.0,
+          "end": 25.085
+        },
+        {
+          "text": "dois",
+          "start": 25.095,
+          "end": 25.381
+        },
+        {
+          "text": "rostos",
+          "start": 25.392,
+          "end": 25.858
+        },
+        {
+          "text": "E",
+          "start": 26.589,
+          "end": 26.737
+        },
+        {
+          "text": "hoje",
+          "start": 26.748,
+          "end": 27.076
+        }
+      ]
+    },
+    {
+      "start": 27.807,
+      "end": 29.979,
+      "text": "Um estudo acompanhou duzentas pessoas que fizeram",
+      "words": [
+        {
+          "text": "Um",
+          "start": 27.807,
+          "end": 27.945
+        },
+        {
+          "text": "estudo",
+          "start": 27.956,
+          "end": 28.263
+        },
+        {
+          "text": "acompanhou",
+          "start": 28.273,
+          "end": 28.686
+        },
+        {
+          "text": "duzentas",
+          "start": 28.697,
+          "end": 29.11
+        },
+        {
+          "text": "pessoas",
+          "start": 29.121,
+          "end": 29.544
+        },
+        {
+          "text": "que",
+          "start": 29.555,
+          "end": 29.661
+        },
+        {
+          "text": "fizeram",
+          "start": 29.672,
+          "end": 29.979
+        }
+      ]
+    },
+    {
+      "start": 29.989,
+      "end": 33.432,
+      "text": "promessas Depois de seis meses 40 por cento",
+      "words": [
+        {
+          "text": "promessas",
+          "start": 29.989,
+          "end": 30.551
+        },
+        {
+          "text": "Depois",
+          "start": 31.282,
+          "end": 31.663
+        },
+        {
+          "text": "de",
+          "start": 31.674,
+          "end": 31.769
+        },
+        {
+          "text": "seis",
+          "start": 31.78,
+          "end": 32.034
+        },
+        {
+          "text": "meses",
+          "start": 32.044,
+          "end": 32.436
+        },
+        {
+          "text": "40 por",
+          "start": 32.627,
+          "end": 33.136
+        },
+        {
+          "text": "cento",
+          "start": 33.146,
+          "end": 33.432
+        }
+      ]
+    },
+    {
+      "start": 33.443,
+      "end": 36.589,
+      "text": "continuavam firmes Depois de dois anos só",
+      "words": [
+        {
+          "text": "continuavam",
+          "start": 33.443,
+          "end": 34.047
+        },
+        {
+          "text": "firmes",
+          "start": 34.057,
+          "end": 34.523
+        },
+        {
+          "text": "Depois",
+          "start": 35.254,
+          "end": 35.646
+        },
+        {
+          "text": "de",
+          "start": 35.657,
+          "end": 35.731
+        },
+        {
+          "text": "dois",
+          "start": 35.742,
+          "end": 35.869
+        },
+        {
+          "text": "anos",
+          "start": 35.879,
+          "end": 36.261
+        },
+        {
+          "text": "só",
+          "start": 36.472,
+          "end": 36.589
+        }
+      ]
+    },
+    {
+      "start": 36.6,
+      "end": 39.301,
+      "text": "19 por cento Existe até o dia da",
+      "words": [
+        {
+          "text": "19 por",
+          "start": 36.6,
+          "end": 37.182
+        },
+        {
+          "text": "cento",
+          "start": 37.193,
+          "end": 37.564
+        },
+        {
+          "text": "Existe",
+          "start": 38.294,
+          "end": 38.708
+        },
+        {
+          "text": "até",
+          "start": 38.718,
+          "end": 38.909
+        },
+        {
+          "text": "o",
+          "start": 38.919,
+          "end": 38.972
+        },
+        {
+          "text": "dia",
+          "start": 38.983,
+          "end": 39.195
+        },
+        {
+          "text": "da",
+          "start": 39.206,
+          "end": 39.301
+        }
+      ]
+    },
+    {
+      "start": 39.311,
+      "end": 42.638,
+      "text": "desistência a segunda sexta-feira de janeiro Mas",
+      "words": [
+        {
+          "text": "desistência",
+          "start": 39.311,
+          "end": 39.915
+        },
+        {
+          "text": "a",
+          "start": 40.148,
+          "end": 40.201
+        },
+        {
+          "text": "segunda",
+          "start": 40.212,
+          "end": 40.583
+        },
+        {
+          "text": "sexta-feira",
+          "start": 40.593,
+          "end": 41.186
+        },
+        {
+          "text": "de",
+          "start": 41.197,
+          "end": 41.271
+        },
+        {
+          "text": "janeiro",
+          "start": 41.282,
+          "end": 41.674
+        },
+        {
+          "text": "Mas",
+          "start": 42.405,
+          "end": 42.638
+        }
+      ]
+    },
+    {
+      "start": 42.648,
+      "end": 45.191,
+      "text": "talvez o problema não seja você É",
+      "words": [
+        {
+          "text": "talvez",
+          "start": 42.648,
+          "end": 42.977
+        },
+        {
+          "text": "o",
+          "start": 42.987,
+          "end": 43.072
+        },
+        {
+          "text": "problema",
+          "start": 43.083,
+          "end": 43.496
+        },
+        {
+          "text": "não",
+          "start": 43.506,
+          "end": 43.676
+        },
+        {
+          "text": "seja",
+          "start": 43.686,
+          "end": 43.962
+        },
+        {
+          "text": "você",
+          "start": 43.972,
+          "end": 44.343
+        },
+        {
+          "text": "É",
+          "start": 45.074,
+          "end": 45.191
+        }
+      ]
+    },
+    {
+      "start": 45.201,
+      "end": 47.68,
+      "text": "o tamanho da promessa Mudar de vida",
+      "words": [
+        {
+          "text": "o",
+          "start": 45.201,
+          "end": 45.254
+        },
+        {
+          "text": "tamanho",
+          "start": 45.265,
+          "end": 45.625
+        },
+        {
+          "text": "da",
+          "start": 45.636,
+          "end": 45.72
+        },
+        {
+          "text": "promessa",
+          "start": 45.731,
+          "end": 46.218
+        },
+        {
+          "text": "Mudar",
+          "start": 46.949,
+          "end": 47.309
+        },
+        {
+          "text": "de",
+          "start": 47.32,
+          "end": 47.426
+        },
+        {
+          "text": "vida",
+          "start": 47.436,
+          "end": 47.68
+        }
+      ]
+    },
+    {
+      "start": 47.691,
+      "end": 50.731,
+      "text": "é grande demais Caminhar dez minutos depois",
+      "words": [
+        {
+          "text": "é",
+          "start": 47.691,
+          "end": 47.722
+        },
+        {
+          "text": "grande",
+          "start": 47.733,
+          "end": 48.083
+        },
+        {
+          "text": "demais",
+          "start": 48.093,
+          "end": 48.559
+        },
+        {
+          "text": "Caminhar",
+          "start": 49.29,
+          "end": 49.746
+        },
+        {
+          "text": "dez",
+          "start": 49.756,
+          "end": 50.021
+        },
+        {
+          "text": "minutos",
+          "start": 50.032,
+          "end": 50.424
+        },
+        {
+          "text": "depois",
+          "start": 50.434,
+          "end": 50.731
+        }
+      ]
+    },
+    {
+      "start": 50.742,
+      "end": 53.528,
+      "text": "do almoço cabe no dia Então faz",
+      "words": [
+        {
+          "text": "do",
+          "start": 50.742,
+          "end": 50.805
+        },
+        {
+          "text": "almoço",
+          "start": 50.816,
+          "end": 51.208
+        },
+        {
+          "text": "cabe",
+          "start": 51.377,
+          "end": 51.61
+        },
+        {
+          "text": "no",
+          "start": 51.621,
+          "end": 51.716
+        },
+        {
+          "text": "dia",
+          "start": 51.727,
+          "end": 52.002
+        },
+        {
+          "text": "Então",
+          "start": 52.733,
+          "end": 53.157
+        },
+        {
+          "text": "faz",
+          "start": 53.379,
+          "end": 53.528
+        }
+      ]
+    },
+    {
+      "start": 53.538,
+      "end": 56.695,
+      "text": "assim escolhe uma coisa só Pequena com",
+      "words": [
+        {
+          "text": "assim",
+          "start": 53.538,
+          "end": 53.898
+        },
+        {
+          "text": "escolhe",
+          "start": 54.1,
+          "end": 54.449
+        },
+        {
+          "text": "uma",
+          "start": 54.46,
+          "end": 54.597
+        },
+        {
+          "text": "coisa",
+          "start": 54.608,
+          "end": 54.894
+        },
+        {
+          "text": "só",
+          "start": 54.905,
+          "end": 55.159
+        },
+        {
+          "text": "Pequena",
+          "start": 55.89,
+          "end": 56.377
+        },
+        {
+          "text": "com",
+          "start": 56.515,
+          "end": 56.695
+        }
+      ]
+    },
+    {
+      "start": 56.706,
+      "end": 58.909,
+      "text": "dia e hora E conta para alguém",
+      "words": [
+        {
+          "text": "dia",
+          "start": 56.706,
+          "end": 56.97
+        },
+        {
+          "text": "e",
+          "start": 56.981,
+          "end": 57.066
+        },
+        {
+          "text": "hora",
+          "start": 57.076,
+          "end": 57.352
+        },
+        {
+          "text": "E",
+          "start": 58.083,
+          "end": 58.199
+        },
+        {
+          "text": "conta",
+          "start": 58.21,
+          "end": 58.538
+        },
+        {
+          "text": "para",
+          "start": 58.549,
+          "end": 58.665
+        },
+        {
+          "text": "alguém",
+          "start": 58.676,
+          "end": 58.909
+        }
+      ]
+    },
+    {
+      "start": 58.919,
+      "end": 61.769,
+      "text": "que torce por você Promessa dividida pesa",
+      "words": [
+        {
+          "text": "que",
+          "start": 58.919,
+          "end": 59.036
+        },
+        {
+          "text": "torce",
+          "start": 59.047,
+          "end": 59.354
+        },
+        {
+          "text": "por",
+          "start": 59.364,
+          "end": 59.47
+        },
+        {
+          "text": "você",
+          "start": 59.481,
+          "end": 59.841
+        },
+        {
+          "text": "Promessa",
+          "start": 60.572,
+          "end": 61.017
+        },
+        {
+          "text": "dividida",
+          "start": 61.028,
+          "end": 61.462
+        },
+        {
+          "text": "pesa",
+          "start": 61.472,
+          "end": 61.769
+        }
+      ]
+    },
+    {
+      "start": 61.78,
+      "end": 64.544,
+      "text": "menos E que tal copiar os babilônios",
+      "words": [
+        {
+          "text": "menos",
+          "start": 61.78,
+          "end": 62.172
+        },
+        {
+          "text": "E",
+          "start": 62.903,
+          "end": 62.998
+        },
+        {
+          "text": "que",
+          "start": 63.008,
+          "end": 63.157
+        },
+        {
+          "text": "tal",
+          "start": 63.167,
+          "end": 63.347
+        },
+        {
+          "text": "copiar",
+          "start": 63.358,
+          "end": 63.739
+        },
+        {
+          "text": "os",
+          "start": 63.75,
+          "end": 63.835
+        },
+        {
+          "text": "babilônios",
+          "start": 63.845,
+          "end": 64.544
+        }
+      ]
+    },
+    {
+      "start": 65.275,
+      "end": 68.898,
+      "text": "Devolve aquele livro Paga aquele amigo Pede",
+      "words": [
+        {
+          "text": "Devolve",
+          "start": 65.275,
+          "end": 65.741
+        },
+        {
+          "text": "aquele",
+          "start": 65.752,
+          "end": 66.028
+        },
+        {
+          "text": "livro",
+          "start": 66.038,
+          "end": 66.366
+        },
+        {
+          "text": "Paga",
+          "start": 67.097,
+          "end": 67.32
+        },
+        {
+          "text": "aquele",
+          "start": 67.331,
+          "end": 67.564
+        },
+        {
+          "text": "amigo",
+          "start": 67.574,
+          "end": 67.934
+        },
+        {
+          "text": "Pede",
+          "start": 68.665,
+          "end": 68.898
+        }
+      ]
+    },
+    {
+      "start": 68.909,
+      "end": 71.886,
+      "text": "aquela desculpa Começar o ano leve já",
+      "words": [
+        {
+          "text": "aquela",
+          "start": 68.909,
+          "end": 69.206
+        },
+        {
+          "text": "desculpa",
+          "start": 69.216,
+          "end": 69.725
+        },
+        {
+          "text": "Começar",
+          "start": 70.456,
+          "end": 70.922
+        },
+        {
+          "text": "o",
+          "start": 70.932,
+          "end": 71.028
+        },
+        {
+          "text": "ano",
+          "start": 71.038,
+          "end": 71.165
+        },
+        {
+          "text": "leve",
+          "start": 71.176,
+          "end": 71.483
+        },
+        {
+          "text": "já",
+          "start": 71.737,
+          "end": 71.886
+        }
+      ]
+    },
+    {
+      "start": 71.896,
+      "end": 74.619,
+      "text": "é um bom começo Comenta aqui qual",
+      "words": [
+        {
+          "text": "é",
+          "start": 71.896,
+          "end": 71.981
+        },
+        {
+          "text": "um",
+          "start": 71.992,
+          "end": 72.108
+        },
+        {
+          "text": "bom",
+          "start": 72.119,
+          "end": 72.32
+        },
+        {
+          "text": "começo",
+          "start": 72.331,
+          "end": 72.765
+        },
+        {
+          "text": "Comenta",
+          "start": 73.496,
+          "end": 73.919
+        },
+        {
+          "text": "aqui",
+          "start": 73.93,
+          "end": 74.205
+        },
+        {
+          "text": "qual",
+          "start": 74.417,
+          "end": 74.619
+        }
+      ]
+    },
+    {
+      "start": 74.629,
+      "end": 77.182,
+      "text": "é a sua promessa E segue porque",
+      "words": [
+        {
+          "text": "é",
+          "start": 74.629,
+          "end": 74.735
+        },
+        {
+          "text": "a",
+          "start": 74.746,
+          "end": 74.778
+        },
+        {
+          "text": "sua",
+          "start": 74.788,
+          "end": 75.011
+        },
+        {
+          "text": "promessa",
+          "start": 75.021,
+          "end": 75.498
+        },
+        {
+          "text": "E",
+          "start": 76.229,
+          "end": 76.324
+        },
+        {
+          "text": "segue",
+          "start": 76.335,
+          "end": 76.695
+        },
+        {
+          "text": "porque",
+          "start": 76.907,
+          "end": 77.182
+        }
+      ]
+    },
+    {
+      "start": 77.193,
+      "end": 78.697,
+      "text": "todo dia tem uma história escondida no",
+      "words": [
+        {
+          "text": "todo",
+          "start": 77.193,
+          "end": 77.447
+        },
+        {
+          "text": "dia",
+          "start": 77.458,
+          "end": 77.638
+        },
+        {
+          "text": "tem",
+          "start": 77.648,
+          "end": 77.754
+        },
+        {
+          "text": "uma",
+          "start": 77.765,
+          "end": 77.85
+        },
+        {
+          "text": "história",
+          "start": 77.86,
+          "end": 78.157
+        },
+        {
+          "text": "escondida",
+          "start": 78.167,
+          "end": 78.612
+        },
+        {
+          "text": "no",
+          "start": 78.623,
+          "end": 78.697
+        }
+      ]
+    },
+    {
+      "start": 78.708,
+      "end": 79.237,
+      "text": "calendário",
+      "words": [
+        {
+          "text": "calendário",
+          "start": 78.708,
+          "end": 79.237
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Promessa",
+      "start": 0.092,
+      "end": 0.537
+    },
+    {
+      "text": "de",
+      "start": 0.548,
+      "end": 0.675
+    },
+    {
+      "text": "ano",
+      "start": 0.686,
+      "end": 0.866
+    },
+    {
+      "text": "novo",
+      "start": 0.876,
+      "end": 1.141
+    },
+    {
+      "text": "existe",
+      "start": 1.152,
+      "end": 1.491
+    },
+    {
+      "text": "há",
+      "start": 1.501,
+      "end": 1.544
+    },
+    {
+      "text": "quatro",
+      "start": 1.554,
+      "end": 1.851
+    },
+    {
+      "text": "mil",
+      "start": 1.861,
+      "end": 2.084
+    },
+    {
+      "text": "anos",
+      "start": 2.095,
+      "end": 2.444
+    },
+    {
+      "text": "E",
+      "start": 3.167,
+      "end": 3.263
+    },
+    {
+      "text": "a",
+      "start": 3.273,
+      "end": 3.337
+    },
+    {
+      "text": "primeira",
+      "start": 3.347,
+      "end": 3.718
+    },
+    {
+      "text": "não",
+      "start": 3.729,
+      "end": 3.898
+    },
+    {
+      "text": "era",
+      "start": 3.909,
+      "end": 4.036
+    },
+    {
+      "text": "emagrecer",
+      "start": 4.047,
+      "end": 4.555
+    },
+    {
+      "text": "Era",
+      "start": 5.286,
+      "end": 5.498
+    },
+    {
+      "text": "pagar",
+      "start": 5.508,
+      "end": 5.784
+    },
+    {
+      "text": "dívida",
+      "start": 5.795,
+      "end": 6.218
+    },
+    {
+      "text": "Na",
+      "start": 6.949,
+      "end": 7.076
+    },
+    {
+      "text": "Babilônia",
+      "start": 7.087,
+      "end": 7.574
+    },
+    {
+      "text": "o",
+      "start": 7.691,
+      "end": 7.786
+    },
+    {
+      "text": "ano",
+      "start": 7.797,
+      "end": 7.977
+    },
+    {
+      "text": "novo",
+      "start": 7.987,
+      "end": 8.284
+    },
+    {
+      "text": "era",
+      "start": 8.294,
+      "end": 8.4
+    },
+    {
+      "text": "uma",
+      "start": 8.411,
+      "end": 8.538
+    },
+    {
+      "text": "festa",
+      "start": 8.549,
+      "end": 8.877
+    },
+    {
+      "text": "de",
+      "start": 8.888,
+      "end": 8.994
+    },
+    {
+      "text": "doze",
+      "start": 9.004,
+      "end": 9.311
+    },
+    {
+      "text": "dias",
+      "start": 9.322,
+      "end": 9.735
+    },
+    {
+      "text": "E",
+      "start": 10.466,
+      "end": 10.572
+    },
+    {
+      "text": "o",
+      "start": 10.583,
+      "end": 10.646
+    },
+    {
+      "text": "povo",
+      "start": 10.657,
+      "end": 10.975
+    },
+    {
+      "text": "prometia",
+      "start": 10.985,
+      "end": 11.388
+    },
+    {
+      "text": "aos",
+      "start": 11.398,
+      "end": 11.515
+    },
+    {
+      "text": "deuses",
+      "start": 11.525,
+      "end": 11.854
+    },
+    {
+      "text": "pagar",
+      "start": 11.864,
+      "end": 12.129
+    },
+    {
+      "text": "o",
+      "start": 12.14,
+      "end": 12.182
+    },
+    {
+      "text": "que",
+      "start": 12.193,
+      "end": 12.278
+    },
+    {
+      "text": "devia",
+      "start": 12.288,
+      "end": 12.659
+    },
+    {
+      "text": "e",
+      "start": 12.924,
+      "end": 12.966
+    },
+    {
+      "text": "devolver",
+      "start": 12.977,
+      "end": 13.422
+    },
+    {
+      "text": "o",
+      "start": 13.432,
+      "end": 13.475
+    },
+    {
+      "text": "que",
+      "start": 13.485,
+      "end": 13.57
+    },
+    {
+      "text": "pegou",
+      "start": 13.581,
+      "end": 13.856
+    },
+    {
+      "text": "emprestado",
+      "start": 13.867,
+      "end": 14.449
+    },
+    {
+      "text": "Quem",
+      "start": 15.18,
+      "end": 15.36
+    },
+    {
+      "text": "cumpria",
+      "start": 15.371,
+      "end": 15.805
+    },
+    {
+      "text": "ganhava",
+      "start": 15.996,
+      "end": 16.409
+    },
+    {
+      "text": "a",
+      "start": 16.419,
+      "end": 16.43
+    },
+    {
+      "text": "ajuda",
+      "start": 16.441,
+      "end": 16.758
+    },
+    {
+      "text": "dos",
+      "start": 16.769,
+      "end": 16.928
+    },
+    {
+      "text": "deuses",
+      "start": 16.939,
+      "end": 17.415
+    },
+    {
+      "text": "Quem",
+      "start": 18.146,
+      "end": 18.316
+    },
+    {
+      "text": "não",
+      "start": 18.326,
+      "end": 18.485
+    },
+    {
+      "text": "cumpria",
+      "start": 18.496,
+      "end": 18.941
+    },
+    {
+      "text": "melhor",
+      "start": 19.163,
+      "end": 19.502
+    },
+    {
+      "text": "nem",
+      "start": 19.513,
+      "end": 19.693
+    },
+    {
+      "text": "pensar",
+      "start": 19.703,
+      "end": 20.074
+    },
+    {
+      "text": "Depois",
+      "start": 20.805,
+      "end": 21.303
+    },
+    {
+      "text": "em",
+      "start": 21.483,
+      "end": 21.568
+    },
+    {
+      "text": "Roma",
+      "start": 21.578,
+      "end": 21.875
+    },
+    {
+      "text": "a",
+      "start": 22.055,
+      "end": 22.119
+    },
+    {
+      "text": "promessa",
+      "start": 22.129,
+      "end": 22.542
+    },
+    {
+      "text": "passou",
+      "start": 22.553,
+      "end": 22.85
+    },
+    {
+      "text": "para",
+      "start": 22.86,
+      "end": 22.998
+    },
+    {
+      "text": "janeiro",
+      "start": 23.008,
+      "end": 23.379
+    },
+    {
+      "text": "o",
+      "start": 23.612,
+      "end": 23.686
+    },
+    {
+      "text": "mês",
+      "start": 23.697,
+      "end": 23.941
+    },
+    {
+      "text": "de",
+      "start": 23.951,
+      "end": 24.025
+    },
+    {
+      "text": "Jano",
+      "start": 24.036,
+      "end": 24.375
+    },
+    {
+      "text": "o",
+      "start": 24.619,
+      "end": 24.703
+    },
+    {
+      "text": "deus",
+      "start": 24.714,
+      "end": 24.989
+    },
+    {
+      "text": "de",
+      "start": 25.0,
+      "end": 25.085
+    },
+    {
+      "text": "dois",
+      "start": 25.095,
+      "end": 25.381
+    },
+    {
+      "text": "rostos",
+      "start": 25.392,
+      "end": 25.858
+    },
+    {
+      "text": "E",
+      "start": 26.589,
+      "end": 26.737
+    },
+    {
+      "text": "hoje",
+      "start": 26.748,
+      "end": 27.076
+    },
+    {
+      "text": "Um",
+      "start": 27.807,
+      "end": 27.945
+    },
+    {
+      "text": "estudo",
+      "start": 27.956,
+      "end": 28.263
+    },
+    {
+      "text": "acompanhou",
+      "start": 28.273,
+      "end": 28.686
+    },
+    {
+      "text": "duzentas",
+      "start": 28.697,
+      "end": 29.11
+    },
+    {
+      "text": "pessoas",
+      "start": 29.121,
+      "end": 29.544
+    },
+    {
+      "text": "que",
+      "start": 29.555,
+      "end": 29.661
+    },
+    {
+      "text": "fizeram",
+      "start": 29.672,
+      "end": 29.979
+    },
+    {
+      "text": "promessas",
+      "start": 29.989,
+      "end": 30.551
+    },
+    {
+      "text": "Depois",
+      "start": 31.282,
+      "end": 31.663
+    },
+    {
+      "text": "de",
+      "start": 31.674,
+      "end": 31.769
+    },
+    {
+      "text": "seis",
+      "start": 31.78,
+      "end": 32.034
+    },
+    {
+      "text": "meses",
+      "start": 32.044,
+      "end": 32.436
+    },
+    {
+      "text": "40 por",
+      "start": 32.627,
+      "end": 33.136
+    },
+    {
+      "text": "cento",
+      "start": 33.146,
+      "end": 33.432
+    },
+    {
+      "text": "continuavam",
+      "start": 33.443,
+      "end": 34.047
+    },
+    {
+      "text": "firmes",
+      "start": 34.057,
+      "end": 34.523
+    },
+    {
+      "text": "Depois",
+      "start": 35.254,
+      "end": 35.646
+    },
+    {
+      "text": "de",
+      "start": 35.657,
+      "end": 35.731
+    },
+    {
+      "text": "dois",
+      "start": 35.742,
+      "end": 35.869
+    },
+    {
+      "text": "anos",
+      "start": 35.879,
+      "end": 36.261
+    },
+    {
+      "text": "só",
+      "start": 36.472,
+      "end": 36.589
+    },
+    {
+      "text": "19 por",
+      "start": 36.6,
+      "end": 37.182
+    },
+    {
+      "text": "cento",
+      "start": 37.193,
+      "end": 37.564
+    },
+    {
+      "text": "Existe",
+      "start": 38.294,
+      "end": 38.708
+    },
+    {
+      "text": "até",
+      "start": 38.718,
+      "end": 38.909
+    },
+    {
+      "text": "o",
+      "start": 38.919,
+      "end": 38.972
+    },
+    {
+      "text": "dia",
+      "start": 38.983,
+      "end": 39.195
+    },
+    {
+      "text": "da",
+      "start": 39.206,
+      "end": 39.301
+    },
+    {
+      "text": "desistência",
+      "start": 39.311,
+      "end": 39.915
+    },
+    {
+      "text": "a",
+      "start": 40.148,
+      "end": 40.201
+    },
+    {
+      "text": "segunda",
+      "start": 40.212,
+      "end": 40.583
+    },
+    {
+      "text": "sexta-feira",
+      "start": 40.593,
+      "end": 41.186
+    },
+    {
+      "text": "de",
+      "start": 41.197,
+      "end": 41.271
+    },
+    {
+      "text": "janeiro",
+      "start": 41.282,
+      "end": 41.674
+    },
+    {
+      "text": "Mas",
+      "start": 42.405,
+      "end": 42.638
+    },
+    {
+      "text": "talvez",
+      "start": 42.648,
+      "end": 42.977
+    },
+    {
+      "text": "o",
+      "start": 42.987,
+      "end": 43.072
+    },
+    {
+      "text": "problema",
+      "start": 43.083,
+      "end": 43.496
+    },
+    {
+      "text": "não",
+      "start": 43.506,
+      "end": 43.676
+    },
+    {
+      "text": "seja",
+      "start": 43.686,
+      "end": 43.962
+    },
+    {
+      "text": "você",
+      "start": 43.972,
+      "end": 44.343
+    },
+    {
+      "text": "É",
+      "start": 45.074,
+      "end": 45.191
+    },
+    {
+      "text": "o",
+      "start": 45.201,
+      "end": 45.254
+    },
+    {
+      "text": "tamanho",
+      "start": 45.265,
+      "end": 45.625
+    },
+    {
+      "text": "da",
+      "start": 45.636,
+      "end": 45.72
+    },
+    {
+      "text": "promessa",
+      "start": 45.731,
+      "end": 46.218
+    },
+    {
+      "text": "Mudar",
+      "start": 46.949,
+      "end": 47.309
+    },
+    {
+      "text": "de",
+      "start": 47.32,
+      "end": 47.426
+    },
+    {
+      "text": "vida",
+      "start": 47.436,
+      "end": 47.68
+    },
+    {
+      "text": "é",
+      "start": 47.691,
+      "end": 47.722
+    },
+    {
+      "text": "grande",
+      "start": 47.733,
+      "end": 48.083
+    },
+    {
+      "text": "demais",
+      "start": 48.093,
+      "end": 48.559
+    },
+    {
+      "text": "Caminhar",
+      "start": 49.29,
+      "end": 49.746
+    },
+    {
+      "text": "dez",
+      "start": 49.756,
+      "end": 50.021
+    },
+    {
+      "text": "minutos",
+      "start": 50.032,
+      "end": 50.424
+    },
+    {
+      "text": "depois",
+      "start": 50.434,
+      "end": 50.731
+    },
+    {
+      "text": "do",
+      "start": 50.742,
+      "end": 50.805
+    },
+    {
+      "text": "almoço",
+      "start": 50.816,
+      "end": 51.208
+    },
+    {
+      "text": "cabe",
+      "start": 51.377,
+      "end": 51.61
+    },
+    {
+      "text": "no",
+      "start": 51.621,
+      "end": 51.716
+    },
+    {
+      "text": "dia",
+      "start": 51.727,
+      "end": 52.002
+    },
+    {
+      "text": "Então",
+      "start": 52.733,
+      "end": 53.157
+    },
+    {
+      "text": "faz",
+      "start": 53.379,
+      "end": 53.528
+    },
+    {
+      "text": "assim",
+      "start": 53.538,
+      "end": 53.898
+    },
+    {
+      "text": "escolhe",
+      "start": 54.1,
+      "end": 54.449
+    },
+    {
+      "text": "uma",
+      "start": 54.46,
+      "end": 54.597
+    },
+    {
+      "text": "coisa",
+      "start": 54.608,
+      "end": 54.894
+    },
+    {
+      "text": "só",
+      "start": 54.905,
+      "end": 55.159
+    },
+    {
+      "text": "Pequena",
+      "start": 55.89,
+      "end": 56.377
+    },
+    {
+      "text": "com",
+      "start": 56.515,
+      "end": 56.695
+    },
+    {
+      "text": "dia",
+      "start": 56.706,
+      "end": 56.97
+    },
+    {
+      "text": "e",
+      "start": 56.981,
+      "end": 57.066
+    },
+    {
+      "text": "hora",
+      "start": 57.076,
+      "end": 57.352
+    },
+    {
+      "text": "E",
+      "start": 58.083,
+      "end": 58.199
+    },
+    {
+      "text": "conta",
+      "start": 58.21,
+      "end": 58.538
+    },
+    {
+      "text": "para",
+      "start": 58.549,
+      "end": 58.665
+    },
+    {
+      "text": "alguém",
+      "start": 58.676,
+      "end": 58.909
+    },
+    {
+      "text": "que",
+      "start": 58.919,
+      "end": 59.036
+    },
+    {
+      "text": "torce",
+      "start": 59.047,
+      "end": 59.354
+    },
+    {
+      "text": "por",
+      "start": 59.364,
+      "end": 59.47
+    },
+    {
+      "text": "você",
+      "start": 59.481,
+      "end": 59.841
+    },
+    {
+      "text": "Promessa",
+      "start": 60.572,
+      "end": 61.017
+    },
+    {
+      "text": "dividida",
+      "start": 61.028,
+      "end": 61.462
+    },
+    {
+      "text": "pesa",
+      "start": 61.472,
+      "end": 61.769
+    },
+    {
+      "text": "menos",
+      "start": 61.78,
+      "end": 62.172
+    },
+    {
+      "text": "E",
+      "start": 62.903,
+      "end": 62.998
+    },
+    {
+      "text": "que",
+      "start": 63.008,
+      "end": 63.157
+    },
+    {
+      "text": "tal",
+      "start": 63.167,
+      "end": 63.347
+    },
+    {
+      "text": "copiar",
+      "start": 63.358,
+      "end": 63.739
+    },
+    {
+      "text": "os",
+      "start": 63.75,
+      "end": 63.835
+    },
+    {
+      "text": "babilônios",
+      "start": 63.845,
+      "end": 64.544
+    },
+    {
+      "text": "Devolve",
+      "start": 65.275,
+      "end": 65.741
+    },
+    {
+      "text": "aquele",
+      "start": 65.752,
+      "end": 66.028
+    },
+    {
+      "text": "livro",
+      "start": 66.038,
+      "end": 66.366
+    },
+    {
+      "text": "Paga",
+      "start": 67.097,
+      "end": 67.32
+    },
+    {
+      "text": "aquele",
+      "start": 67.331,
+      "end": 67.564
+    },
+    {
+      "text": "amigo",
+      "start": 67.574,
+      "end": 67.934
+    },
+    {
+      "text": "Pede",
+      "start": 68.665,
+      "end": 68.898
+    },
+    {
+      "text": "aquela",
+      "start": 68.909,
+      "end": 69.206
+    },
+    {
+      "text": "desculpa",
+      "start": 69.216,
+      "end": 69.725
+    },
+    {
+      "text": "Começar",
+      "start": 70.456,
+      "end": 70.922
+    },
+    {
+      "text": "o",
+      "start": 70.932,
+      "end": 71.028
+    },
+    {
+      "text": "ano",
+      "start": 71.038,
+      "end": 71.165
+    },
+    {
+      "text": "leve",
+      "start": 71.176,
+      "end": 71.483
+    },
+    {
+      "text": "já",
+      "start": 71.737,
+      "end": 71.886
+    },
+    {
+      "text": "é",
+      "start": 71.896,
+      "end": 71.981
+    },
+    {
+      "text": "um",
+      "start": 71.992,
+      "end": 72.108
+    },
+    {
+      "text": "bom",
+      "start": 72.119,
+      "end": 72.32
+    },
+    {
+      "text": "começo",
+      "start": 72.331,
+      "end": 72.765
+    },
+    {
+      "text": "Comenta",
+      "start": 73.496,
+      "end": 73.919
+    },
+    {
+      "text": "aqui",
+      "start": 73.93,
+      "end": 74.205
+    },
+    {
+      "text": "qual",
+      "start": 74.417,
+      "end": 74.619
+    },
+    {
+      "text": "é",
+      "start": 74.629,
+      "end": 74.735
+    },
+    {
+      "text": "a",
+      "start": 74.746,
+      "end": 74.778
+    },
+    {
+      "text": "sua",
+      "start": 74.788,
+      "end": 75.011
+    },
+    {
+      "text": "promessa",
+      "start": 75.021,
+      "end": 75.498
+    },
+    {
+      "text": "E",
+      "start": 76.229,
+      "end": 76.324
+    },
+    {
+      "text": "segue",
+      "start": 76.335,
+      "end": 76.695
+    },
+    {
+      "text": "porque",
+      "start": 76.907,
+      "end": 77.182
+    },
+    {
+      "text": "todo",
+      "start": 77.193,
+      "end": 77.447
+    },
+    {
+      "text": "dia",
+      "start": 77.458,
+      "end": 77.638
+    },
+    {
+      "text": "tem",
+      "start": 77.648,
+      "end": 77.754
+    },
+    {
+      "text": "uma",
+      "start": 77.765,
+      "end": 77.85
+    },
+    {
+      "text": "história",
+      "start": 77.86,
+      "end": 78.157
+    },
+    {
+      "text": "escondida",
+      "start": 78.167,
+      "end": 78.612
+    },
+    {
+      "text": "no",
+      "start": 78.623,
+      "end": 78.697
+    },
+    {
+      "text": "calendário",
+      "start": 78.708,
+      "end": 79.237
+    }
+  ]
+}
