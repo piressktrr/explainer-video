@@ -1,0 +1,2192 @@
+{
+  "engine": "edge-tts",
+  "voice": "pt-BR-AntonioNeural",
+  "duration": 76.944,
+  "cues": [
+    {
+      "start": 0.092,
+      "end": 3.005,
+      "text": "Em 1582 quem foi dormir em Portugal no",
+      "words": [
+        {
+          "text": "Em 1582",
+          "start": 0.092,
+          "end": 1.565
+        },
+        {
+          "text": "quem",
+          "start": 1.745,
+          "end": 1.914
+        },
+        {
+          "text": "foi",
+          "start": 1.925,
+          "end": 2.063
+        },
+        {
+          "text": "dormir",
+          "start": 2.073,
+          "end": 2.38
+        },
+        {
+          "text": "em",
+          "start": 2.391,
+          "end": 2.455
+        },
+        {
+          "text": "Portugal",
+          "start": 2.465,
+          "end": 2.889
+        },
+        {
+          "text": "no",
+          "start": 2.9,
+          "end": 3.005
+        }
+      ]
+    },
+    {
+      "start": 3.016,
+      "end": 6.314,
+      "text": "dia 4 de outubro acordou no dia 15 Dez",
+      "words": [
+        {
+          "text": "dia",
+          "start": 3.016,
+          "end": 3.186
+        },
+        {
+          "text": "4 de outubro",
+          "start": 3.196,
+          "end": 4.044
+        },
+        {
+          "text": "acordou",
+          "start": 4.181,
+          "end": 4.563
+        },
+        {
+          "text": "no",
+          "start": 4.573,
+          "end": 4.669
+        },
+        {
+          "text": "dia",
+          "start": 4.679,
+          "end": 4.859
+        },
+        {
+          "text": "15",
+          "start": 4.87,
+          "end": 5.294
+        },
+        {
+          "text": "Dez",
+          "start": 6.017,
+          "end": 6.314
+        }
+      ]
+    },
+    {
+      "start": 6.324,
+      "end": 8.602,
+      "text": "dias sumiram E isso tem tudo a",
+      "words": [
+        {
+          "text": "dias",
+          "start": 6.324,
+          "end": 6.61
+        },
+        {
+          "text": "sumiram",
+          "start": 6.621,
+          "end": 7.023
+        },
+        {
+          "text": "E",
+          "start": 7.754,
+          "end": 7.903
+        },
+        {
+          "text": "isso",
+          "start": 7.913,
+          "end": 8.125
+        },
+        {
+          "text": "tem",
+          "start": 8.136,
+          "end": 8.294
+        },
+        {
+          "text": "tudo",
+          "start": 8.305,
+          "end": 8.538
+        },
+        {
+          "text": "a",
+          "start": 8.549,
+          "end": 8.602
+        }
+      ]
+    },
+    {
+      "start": 8.612,
+      "end": 10.625,
+      "text": "ver com o seu Ano Novo Na",
+      "words": [
+        {
+          "text": "ver",
+          "start": 8.612,
+          "end": 8.814
+        },
+        {
+          "text": "com",
+          "start": 8.824,
+          "end": 8.962
+        },
+        {
+          "text": "o",
+          "start": 8.972,
+          "end": 9.004
+        },
+        {
+          "text": "seu",
+          "start": 9.015,
+          "end": 9.248
+        },
+        {
+          "text": "Ano",
+          "start": 9.258,
+          "end": 9.417
+        },
+        {
+          "text": "Novo",
+          "start": 9.428,
+          "end": 9.725
+        },
+        {
+          "text": "Na",
+          "start": 10.456,
+          "end": 10.625
+        }
+      ]
+    },
+    {
+      "start": 10.636,
+      "end": 12.511,
+      "text": "Roma antiga o ano nem começava em",
+      "words": [
+        {
+          "text": "Roma",
+          "start": 10.636,
+          "end": 10.805
+        },
+        {
+          "text": "antiga",
+          "start": 10.816,
+          "end": 11.239
+        },
+        {
+          "text": "o",
+          "start": 11.441,
+          "end": 11.547
+        },
+        {
+          "text": "ano",
+          "start": 11.557,
+          "end": 11.769
+        },
+        {
+          "text": "nem",
+          "start": 11.78,
+          "end": 11.97
+        },
+        {
+          "text": "começava",
+          "start": 11.981,
+          "end": 12.458
+        },
+        {
+          "text": "em",
+          "start": 12.468,
+          "end": 12.511
+        }
+      ]
+    },
+    {
+      "start": 12.521,
+      "end": 16.356,
+      "text": "janeiro Começava em março Repara nos nomes",
+      "words": [
+        {
+          "text": "janeiro",
+          "start": 12.521,
+          "end": 12.892
+        },
+        {
+          "text": "Começava",
+          "start": 13.623,
+          "end": 14.163
+        },
+        {
+          "text": "em",
+          "start": 14.174,
+          "end": 14.269
+        },
+        {
+          "text": "março",
+          "start": 14.28,
+          "end": 14.64
+        },
+        {
+          "text": "Repara",
+          "start": 15.371,
+          "end": 15.763
+        },
+        {
+          "text": "nos",
+          "start": 15.773,
+          "end": 15.953
+        },
+        {
+          "text": "nomes",
+          "start": 15.964,
+          "end": 16.356
+        }
+      ]
+    },
+    {
+      "start": 16.61,
+      "end": 18.782,
+      "text": "setembro vem de sete outubro de oito",
+      "words": [
+        {
+          "text": "setembro",
+          "start": 16.61,
+          "end": 17.108
+        },
+        {
+          "text": "vem",
+          "start": 17.119,
+          "end": 17.267
+        },
+        {
+          "text": "de",
+          "start": 17.278,
+          "end": 17.383
+        },
+        {
+          "text": "sete",
+          "start": 17.394,
+          "end": 17.775
+        },
+        {
+          "text": "outubro",
+          "start": 17.987,
+          "end": 18.4
+        },
+        {
+          "text": "de",
+          "start": 18.411,
+          "end": 18.517
+        },
+        {
+          "text": "oito",
+          "start": 18.528,
+          "end": 18.782
+        }
+      ]
+    },
+    {
+      "start": 18.994,
+      "end": 21.006,
+      "text": "novembro de nove dezembro de dez.",
+      "words": [
+        {
+          "text": "novembro",
+          "start": 18.994,
+          "end": 19.449
+        },
+        {
+          "text": "de",
+          "start": 19.46,
+          "end": 19.544
+        },
+        {
+          "text": "nove",
+          "start": 19.555,
+          "end": 19.873
+        },
+        {
+          "text": "dezembro",
+          "start": 20.053,
+          "end": 20.53
+        },
+        {
+          "text": "de",
+          "start": 20.54,
+          "end": 20.636
+        },
+        {
+          "text": "dez.",
+          "start": 20.646,
+          "end": 21.006
+        }
+      ]
+    },
+    {
+      "start": 21.737,
+      "end": 24.544,
+      "text": "A conta mudou os nomes ficaram Já",
+      "words": [
+        {
+          "text": "A",
+          "start": 21.737,
+          "end": 21.843
+        },
+        {
+          "text": "conta",
+          "start": 21.854,
+          "end": 22.15
+        },
+        {
+          "text": "mudou",
+          "start": 22.161,
+          "end": 22.5
+        },
+        {
+          "text": "os",
+          "start": 22.733,
+          "end": 22.871
+        },
+        {
+          "text": "nomes",
+          "start": 22.881,
+          "end": 23.189
+        },
+        {
+          "text": "ficaram",
+          "start": 23.199,
+          "end": 23.623
+        },
+        {
+          "text": "Já",
+          "start": 24.354,
+          "end": 24.544
+        }
+      ]
+    },
+    {
+      "start": 24.555,
+      "end": 26.176,
+      "text": "janeiro vem de Jano o deus das",
+      "words": [
+        {
+          "text": "janeiro",
+          "start": 24.555,
+          "end": 24.883
+        },
+        {
+          "text": "vem",
+          "start": 24.894,
+          "end": 25.011
+        },
+        {
+          "text": "de",
+          "start": 25.021,
+          "end": 25.106
+        },
+        {
+          "text": "Jano",
+          "start": 25.117,
+          "end": 25.466
+        },
+        {
+          "text": "o",
+          "start": 25.657,
+          "end": 25.742
+        },
+        {
+          "text": "deus",
+          "start": 25.752,
+          "end": 26.006
+        },
+        {
+          "text": "das",
+          "start": 26.017,
+          "end": 26.176
+        }
+      ]
+    },
+    {
+      "start": 26.186,
+      "end": 29.322,
+      "text": "portas Ele tinha dois rostos um olhava",
+      "words": [
+        {
+          "text": "portas",
+          "start": 26.186,
+          "end": 26.663
+        },
+        {
+          "text": "Ele",
+          "start": 27.394,
+          "end": 27.595
+        },
+        {
+          "text": "tinha",
+          "start": 27.606,
+          "end": 27.828
+        },
+        {
+          "text": "dois",
+          "start": 27.839,
+          "end": 28.093
+        },
+        {
+          "text": "rostos",
+          "start": 28.104,
+          "end": 28.549
+        },
+        {
+          "text": "um",
+          "start": 28.845,
+          "end": 28.941
+        },
+        {
+          "text": "olhava",
+          "start": 28.951,
+          "end": 29.322
+        }
+      ]
+    },
+    {
+      "start": 29.333,
+      "end": 30.858,
+      "text": "para o passado o outro para o",
+      "words": [
+        {
+          "text": "para",
+          "start": 29.333,
+          "end": 29.439
+        },
+        {
+          "text": "o",
+          "start": 29.449,
+          "end": 29.47
+        },
+        {
+          "text": "passado",
+          "start": 29.481,
+          "end": 29.947
+        },
+        {
+          "text": "o",
+          "start": 30.117,
+          "end": 30.201
+        },
+        {
+          "text": "outro",
+          "start": 30.212,
+          "end": 30.53
+        },
+        {
+          "text": "para",
+          "start": 30.667,
+          "end": 30.837
+        },
+        {
+          "text": "o",
+          "start": 30.847,
+          "end": 30.858
+        }
+      ]
+    },
+    {
+      "start": 30.869,
+      "end": 34.174,
+      "text": "futuro Aí Júlio César arrumou o calendário",
+      "words": [
+        {
+          "text": "futuro",
+          "start": 30.869,
+          "end": 31.261
+        },
+        {
+          "text": "Aí",
+          "start": 31.992,
+          "end": 32.309
+        },
+        {
+          "text": "Júlio",
+          "start": 32.574,
+          "end": 32.881
+        },
+        {
+          "text": "César",
+          "start": 32.892,
+          "end": 33.252
+        },
+        {
+          "text": "arrumou",
+          "start": 33.263,
+          "end": 33.58
+        },
+        {
+          "text": "o",
+          "start": 33.591,
+          "end": 33.623
+        },
+        {
+          "text": "calendário",
+          "start": 33.633,
+          "end": 34.174
+        }
+      ]
+    },
+    {
+      "start": 34.396,
+      "end": 37.15,
+      "text": "365 dias e um dia extra a cada",
+      "words": [
+        {
+          "text": "365 dias",
+          "start": 34.396,
+          "end": 35.922
+        },
+        {
+          "text": "e",
+          "start": 36.123,
+          "end": 36.176
+        },
+        {
+          "text": "um",
+          "start": 36.186,
+          "end": 36.292
+        },
+        {
+          "text": "dia",
+          "start": 36.303,
+          "end": 36.557
+        },
+        {
+          "text": "extra",
+          "start": 36.568,
+          "end": 36.875
+        },
+        {
+          "text": "a",
+          "start": 36.886,
+          "end": 36.917
+        },
+        {
+          "text": "cada",
+          "start": 36.928,
+          "end": 37.15
+        }
+      ]
+    },
+    {
+      "start": 37.161,
+      "end": 40.318,
+      "text": "quatro anos Só que sobravam 11 minutos por",
+      "words": [
+        {
+          "text": "quatro",
+          "start": 37.161,
+          "end": 37.532
+        },
+        {
+          "text": "anos",
+          "start": 37.542,
+          "end": 37.881
+        },
+        {
+          "text": "Só",
+          "start": 38.612,
+          "end": 38.856
+        },
+        {
+          "text": "que",
+          "start": 38.867,
+          "end": 38.962
+        },
+        {
+          "text": "sobravam",
+          "start": 38.972,
+          "end": 39.492
+        },
+        {
+          "text": "11 minutos",
+          "start": 39.502,
+          "end": 40.159
+        },
+        {
+          "text": "por",
+          "start": 40.169,
+          "end": 40.318
+        }
+      ]
+    },
+    {
+      "start": 40.328,
+      "end": 44.047,
+      "text": "ano Parece pouco Com os séculos viraram",
+      "words": [
+        {
+          "text": "ano",
+          "start": 40.328,
+          "end": 40.572
+        },
+        {
+          "text": "Parece",
+          "start": 41.303,
+          "end": 41.705
+        },
+        {
+          "text": "pouco",
+          "start": 41.716,
+          "end": 42.066
+        },
+        {
+          "text": "Com",
+          "start": 42.797,
+          "end": 42.966
+        },
+        {
+          "text": "os",
+          "start": 42.977,
+          "end": 43.072
+        },
+        {
+          "text": "séculos",
+          "start": 43.083,
+          "end": 43.528
+        },
+        {
+          "text": "viraram",
+          "start": 43.697,
+          "end": 44.047
+        }
+      ]
+    },
+    {
+      "start": 44.057,
+      "end": 46.43,
+      "text": "dez dias de erro Então o papa",
+      "words": [
+        {
+          "text": "dez",
+          "start": 44.057,
+          "end": 44.375
+        },
+        {
+          "text": "dias",
+          "start": 44.386,
+          "end": 44.65
+        },
+        {
+          "text": "de",
+          "start": 44.661,
+          "end": 44.767
+        },
+        {
+          "text": "erro",
+          "start": 44.778,
+          "end": 45.042
+        },
+        {
+          "text": "Então",
+          "start": 45.773,
+          "end": 46.133
+        },
+        {
+          "text": "o",
+          "start": 46.144,
+          "end": 46.176
+        },
+        {
+          "text": "papa",
+          "start": 46.186,
+          "end": 46.43
+        }
+      ]
+    },
+    {
+      "start": 46.441,
+      "end": 48.072,
+      "text": "Gregório cortou os dez dias de uma",
+      "words": [
+        {
+          "text": "Gregório",
+          "start": 46.441,
+          "end": 46.833
+        },
+        {
+          "text": "cortou",
+          "start": 46.843,
+          "end": 47.14
+        },
+        {
+          "text": "os",
+          "start": 47.15,
+          "end": 47.256
+        },
+        {
+          "text": "dez",
+          "start": 47.267,
+          "end": 47.564
+        },
+        {
+          "text": "dias",
+          "start": 47.574,
+          "end": 47.818
+        },
+        {
+          "text": "de",
+          "start": 47.828,
+          "end": 47.903
+        },
+        {
+          "text": "uma",
+          "start": 47.913,
+          "end": 48.072
+        }
+      ]
+    },
+    {
+      "start": 48.083,
+      "end": 51.017,
+      "text": "vez E é esse calendário o gregoriano",
+      "words": [
+        {
+          "text": "vez",
+          "start": 48.083,
+          "end": 48.422
+        },
+        {
+          "text": "E",
+          "start": 49.153,
+          "end": 49.258
+        },
+        {
+          "text": "é",
+          "start": 49.269,
+          "end": 49.375
+        },
+        {
+          "text": "esse",
+          "start": 49.386,
+          "end": 49.619
+        },
+        {
+          "text": "calendário",
+          "start": 49.629,
+          "end": 50.159
+        },
+        {
+          "text": "o",
+          "start": 50.392,
+          "end": 50.434
+        },
+        {
+          "text": "gregoriano",
+          "start": 50.445,
+          "end": 51.017
+        }
+      ]
+    },
+    {
+      "start": 51.186,
+      "end": 53.453,
+      "text": "que está no seu celular Mas nem",
+      "words": [
+        {
+          "text": "que",
+          "start": 51.186,
+          "end": 51.282
+        },
+        {
+          "text": "está",
+          "start": 51.292,
+          "end": 51.525
+        },
+        {
+          "text": "no",
+          "start": 51.536,
+          "end": 51.631
+        },
+        {
+          "text": "seu",
+          "start": 51.642,
+          "end": 51.833
+        },
+        {
+          "text": "celular",
+          "start": 51.843,
+          "end": 52.288
+        },
+        {
+          "text": "Mas",
+          "start": 53.019,
+          "end": 53.263
+        },
+        {
+          "text": "nem",
+          "start": 53.273,
+          "end": 53.453
+        }
+      ]
+    },
+    {
+      "start": 53.464,
+      "end": 56.494,
+      "text": "todo mundo mudou junto Na Inglaterra até",
+      "words": [
+        {
+          "text": "todo",
+          "start": 53.464,
+          "end": 53.729
+        },
+        {
+          "text": "mundo",
+          "start": 53.739,
+          "end": 54.015
+        },
+        {
+          "text": "mudou",
+          "start": 54.025,
+          "end": 54.333
+        },
+        {
+          "text": "junto",
+          "start": 54.343,
+          "end": 54.693
+        },
+        {
+          "text": "Na",
+          "start": 55.424,
+          "end": 55.54
+        },
+        {
+          "text": "Inglaterra",
+          "start": 55.551,
+          "end": 56.102
+        },
+        {
+          "text": "até",
+          "start": 56.282,
+          "end": 56.494
+        }
+      ]
+    },
+    {
+      "start": 56.504,
+      "end": 61.239,
+      "text": "1751 o ano começava em 25 de março Então",
+      "words": [
+        {
+          "text": "1751",
+          "start": 56.504,
+          "end": 57.86
+        },
+        {
+          "text": "o",
+          "start": 58.136,
+          "end": 58.241
+        },
+        {
+          "text": "ano",
+          "start": 58.252,
+          "end": 58.453
+        },
+        {
+          "text": "começava",
+          "start": 58.464,
+          "end": 58.951
+        },
+        {
+          "text": "em",
+          "start": 58.962,
+          "end": 59.036
+        },
+        {
+          "text": "25 de março",
+          "start": 59.047,
+          "end": 60.064
+        },
+        {
+          "text": "Então",
+          "start": 60.794,
+          "end": 61.239
+        }
+      ]
+    },
+    {
+      "start": 61.441,
+      "end": 63.623,
+      "text": "quando der meia-noite lembra a data foi",
+      "words": [
+        {
+          "text": "quando",
+          "start": 61.441,
+          "end": 61.642
+        },
+        {
+          "text": "der",
+          "start": 61.653,
+          "end": 61.833
+        },
+        {
+          "text": "meia-noite",
+          "start": 61.843,
+          "end": 62.341
+        },
+        {
+          "text": "lembra",
+          "start": 62.564,
+          "end": 62.892
+        },
+        {
+          "text": "a",
+          "start": 63.083,
+          "end": 63.167
+        },
+        {
+          "text": "data",
+          "start": 63.178,
+          "end": 63.475
+        },
+        {
+          "text": "foi",
+          "start": 63.485,
+          "end": 63.623
+        }
+      ]
+    },
+    {
+      "start": 63.633,
+      "end": 65.455,
+      "text": "a gente que inventou mas o recomeço",
+      "words": [
+        {
+          "text": "a",
+          "start": 63.633,
+          "end": 63.686
+        },
+        {
+          "text": "gente",
+          "start": 63.697,
+          "end": 63.951
+        },
+        {
+          "text": "que",
+          "start": 63.962,
+          "end": 64.025
+        },
+        {
+          "text": "inventou",
+          "start": 64.036,
+          "end": 64.46
+        },
+        {
+          "text": "mas",
+          "start": 64.725,
+          "end": 64.82
+        },
+        {
+          "text": "o",
+          "start": 64.831,
+          "end": 64.926
+        },
+        {
+          "text": "recomeço",
+          "start": 64.936,
+          "end": 65.455
+        }
+      ]
+    },
+    {
+      "start": 65.466,
+      "end": 67.839,
+      "text": "é de verdade Abraça quem está do",
+      "words": [
+        {
+          "text": "é",
+          "start": 65.466,
+          "end": 65.519
+        },
+        {
+          "text": "de",
+          "start": 65.53,
+          "end": 65.604
+        },
+        {
+          "text": "verdade",
+          "start": 65.614,
+          "end": 66.102
+        },
+        {
+          "text": "Abraça",
+          "start": 66.833,
+          "end": 67.341
+        },
+        {
+          "text": "quem",
+          "start": 67.352,
+          "end": 67.511
+        },
+        {
+          "text": "está",
+          "start": 67.521,
+          "end": 67.744
+        },
+        {
+          "text": "do",
+          "start": 67.754,
+          "end": 67.839
+        }
+      ]
+    },
+    {
+      "start": 67.85,
+      "end": 69.841,
+      "text": "seu lado E por que a gente",
+      "words": [
+        {
+          "text": "seu",
+          "start": 67.85,
+          "end": 68.008
+        },
+        {
+          "text": "lado",
+          "start": 68.019,
+          "end": 68.305
+        },
+        {
+          "text": "E",
+          "start": 69.036,
+          "end": 69.142
+        },
+        {
+          "text": "por",
+          "start": 69.153,
+          "end": 69.322
+        },
+        {
+          "text": "que",
+          "start": 69.333,
+          "end": 69.47
+        },
+        {
+          "text": "a",
+          "start": 69.481,
+          "end": 69.566
+        },
+        {
+          "text": "gente",
+          "start": 69.576,
+          "end": 69.841
+        }
+      ]
+    },
+    {
+      "start": 69.852,
+      "end": 72.5,
+      "text": "veste branco e pula sete ondas Essa",
+      "words": [
+        {
+          "text": "veste",
+          "start": 69.852,
+          "end": 70.148
+        },
+        {
+          "text": "branco",
+          "start": 70.159,
+          "end": 70.498
+        },
+        {
+          "text": "e",
+          "start": 70.508,
+          "end": 70.572
+        },
+        {
+          "text": "pula",
+          "start": 70.583,
+          "end": 70.816
+        },
+        {
+          "text": "sete",
+          "start": 70.826,
+          "end": 71.123
+        },
+        {
+          "text": "ondas",
+          "start": 71.133,
+          "end": 71.536
+        },
+        {
+          "text": "Essa",
+          "start": 72.267,
+          "end": 72.5
+        }
+      ]
+    },
+    {
+      "start": 72.511,
+      "end": 75.392,
+      "text": "história atravessou um oceano Segue que é",
+      "words": [
+        {
+          "text": "história",
+          "start": 72.511,
+          "end": 72.86
+        },
+        {
+          "text": "atravessou",
+          "start": 72.871,
+          "end": 73.273
+        },
+        {
+          "text": "um",
+          "start": 73.284,
+          "end": 73.379
+        },
+        {
+          "text": "oceano",
+          "start": 73.39,
+          "end": 73.845
+        },
+        {
+          "text": "Segue",
+          "start": 74.576,
+          "end": 75.053
+        },
+        {
+          "text": "que",
+          "start": 75.222,
+          "end": 75.318
+        },
+        {
+          "text": "é",
+          "start": 75.328,
+          "end": 75.392
+        }
+      ]
+    },
+    {
+      "start": 75.403,
+      "end": 76.208,
+      "text": "o próximo vídeo",
+      "words": [
+        {
+          "text": "o",
+          "start": 75.403,
+          "end": 75.466
+        },
+        {
+          "text": "próximo",
+          "start": 75.477,
+          "end": 75.89
+        },
+        {
+          "text": "vídeo",
+          "start": 75.9,
+          "end": 76.208
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Em 1582",
+      "start": 0.092,
+      "end": 1.565
+    },
+    {
+      "text": "quem",
+      "start": 1.745,
+      "end": 1.914
+    },
+    {
+      "text": "foi",
+      "start": 1.925,
+      "end": 2.063
+    },
+    {
+      "text": "dormir",
+      "start": 2.073,
+      "end": 2.38
+    },
+    {
+      "text": "em",
+      "start": 2.391,
+      "end": 2.455
+    },
+    {
+      "text": "Portugal",
+      "start": 2.465,
+      "end": 2.889
+    },
+    {
+      "text": "no",
+      "start": 2.9,
+      "end": 3.005
+    },
+    {
+      "text": "dia",
+      "start": 3.016,
+      "end": 3.186
+    },
+    {
+      "text": "4 de outubro",
+      "start": 3.196,
+      "end": 4.044
+    },
+    {
+      "text": "acordou",
+      "start": 4.181,
+      "end": 4.563
+    },
+    {
+      "text": "no",
+      "start": 4.573,
+      "end": 4.669
+    },
+    {
+      "text": "dia",
+      "start": 4.679,
+      "end": 4.859
+    },
+    {
+      "text": "15",
+      "start": 4.87,
+      "end": 5.294
+    },
+    {
+      "text": "Dez",
+      "start": 6.017,
+      "end": 6.314
+    },
+    {
+      "text": "dias",
+      "start": 6.324,
+      "end": 6.61
+    },
+    {
+      "text": "sumiram",
+      "start": 6.621,
+      "end": 7.023
+    },
+    {
+      "text": "E",
+      "start": 7.754,
+      "end": 7.903
+    },
+    {
+      "text": "isso",
+      "start": 7.913,
+      "end": 8.125
+    },
+    {
+      "text": "tem",
+      "start": 8.136,
+      "end": 8.294
+    },
+    {
+      "text": "tudo",
+      "start": 8.305,
+      "end": 8.538
+    },
+    {
+      "text": "a",
+      "start": 8.549,
+      "end": 8.602
+    },
+    {
+      "text": "ver",
+      "start": 8.612,
+      "end": 8.814
+    },
+    {
+      "text": "com",
+      "start": 8.824,
+      "end": 8.962
+    },
+    {
+      "text": "o",
+      "start": 8.972,
+      "end": 9.004
+    },
+    {
+      "text": "seu",
+      "start": 9.015,
+      "end": 9.248
+    },
+    {
+      "text": "Ano",
+      "start": 9.258,
+      "end": 9.417
+    },
+    {
+      "text": "Novo",
+      "start": 9.428,
+      "end": 9.725
+    },
+    {
+      "text": "Na",
+      "start": 10.456,
+      "end": 10.625
+    },
+    {
+      "text": "Roma",
+      "start": 10.636,
+      "end": 10.805
+    },
+    {
+      "text": "antiga",
+      "start": 10.816,
+      "end": 11.239
+    },
+    {
+      "text": "o",
+      "start": 11.441,
+      "end": 11.547
+    },
+    {
+      "text": "ano",
+      "start": 11.557,
+      "end": 11.769
+    },
+    {
+      "text": "nem",
+      "start": 11.78,
+      "end": 11.97
+    },
+    {
+      "text": "começava",
+      "start": 11.981,
+      "end": 12.458
+    },
+    {
+      "text": "em",
+      "start": 12.468,
+      "end": 12.511
+    },
+    {
+      "text": "janeiro",
+      "start": 12.521,
+      "end": 12.892
+    },
+    {
+      "text": "Começava",
+      "start": 13.623,
+      "end": 14.163
+    },
+    {
+      "text": "em",
+      "start": 14.174,
+      "end": 14.269
+    },
+    {
+      "text": "março",
+      "start": 14.28,
+      "end": 14.64
+    },
+    {
+      "text": "Repara",
+      "start": 15.371,
+      "end": 15.763
+    },
+    {
+      "text": "nos",
+      "start": 15.773,
+      "end": 15.953
+    },
+    {
+      "text": "nomes",
+      "start": 15.964,
+      "end": 16.356
+    },
+    {
+      "text": "setembro",
+      "start": 16.61,
+      "end": 17.108
+    },
+    {
+      "text": "vem",
+      "start": 17.119,
+      "end": 17.267
+    },
+    {
+      "text": "de",
+      "start": 17.278,
+      "end": 17.383
+    },
+    {
+      "text": "sete",
+      "start": 17.394,
+      "end": 17.775
+    },
+    {
+      "text": "outubro",
+      "start": 17.987,
+      "end": 18.4
+    },
+    {
+      "text": "de",
+      "start": 18.411,
+      "end": 18.517
+    },
+    {
+      "text": "oito",
+      "start": 18.528,
+      "end": 18.782
+    },
+    {
+      "text": "novembro",
+      "start": 18.994,
+      "end": 19.449
+    },
+    {
+      "text": "de",
+      "start": 19.46,
+      "end": 19.544
+    },
+    {
+      "text": "nove",
+      "start": 19.555,
+      "end": 19.873
+    },
+    {
+      "text": "dezembro",
+      "start": 20.053,
+      "end": 20.53
+    },
+    {
+      "text": "de",
+      "start": 20.54,
+      "end": 20.636
+    },
+    {
+      "text": "dez.",
+      "start": 20.646,
+      "end": 21.006
+    },
+    {
+      "text": "A",
+      "start": 21.737,
+      "end": 21.843
+    },
+    {
+      "text": "conta",
+      "start": 21.854,
+      "end": 22.15
+    },
+    {
+      "text": "mudou",
+      "start": 22.161,
+      "end": 22.5
+    },
+    {
+      "text": "os",
+      "start": 22.733,
+      "end": 22.871
+    },
+    {
+      "text": "nomes",
+      "start": 22.881,
+      "end": 23.189
+    },
+    {
+      "text": "ficaram",
+      "start": 23.199,
+      "end": 23.623
+    },
+    {
+      "text": "Já",
+      "start": 24.354,
+      "end": 24.544
+    },
+    {
+      "text": "janeiro",
+      "start": 24.555,
+      "end": 24.883
+    },
+    {
+      "text": "vem",
+      "start": 24.894,
+      "end": 25.011
+    },
+    {
+      "text": "de",
+      "start": 25.021,
+      "end": 25.106
+    },
+    {
+      "text": "Jano",
+      "start": 25.117,
+      "end": 25.466
+    },
+    {
+      "text": "o",
+      "start": 25.657,
+      "end": 25.742
+    },
+    {
+      "text": "deus",
+      "start": 25.752,
+      "end": 26.006
+    },
+    {
+      "text": "das",
+      "start": 26.017,
+      "end": 26.176
+    },
+    {
+      "text": "portas",
+      "start": 26.186,
+      "end": 26.663
+    },
+    {
+      "text": "Ele",
+      "start": 27.394,
+      "end": 27.595
+    },
+    {
+      "text": "tinha",
+      "start": 27.606,
+      "end": 27.828
+    },
+    {
+      "text": "dois",
+      "start": 27.839,
+      "end": 28.093
+    },
+    {
+      "text": "rostos",
+      "start": 28.104,
+      "end": 28.549
+    },
+    {
+      "text": "um",
+      "start": 28.845,
+      "end": 28.941
+    },
+    {
+      "text": "olhava",
+      "start": 28.951,
+      "end": 29.322
+    },
+    {
+      "text": "para",
+      "start": 29.333,
+      "end": 29.439
+    },
+    {
+      "text": "o",
+      "start": 29.449,
+      "end": 29.47
+    },
+    {
+      "text": "passado",
+      "start": 29.481,
+      "end": 29.947
+    },
+    {
+      "text": "o",
+      "start": 30.117,
+      "end": 30.201
+    },
+    {
+      "text": "outro",
+      "start": 30.212,
+      "end": 30.53
+    },
+    {
+      "text": "para",
+      "start": 30.667,
+      "end": 30.837
+    },
+    {
+      "text": "o",
+      "start": 30.847,
+      "end": 30.858
+    },
+    {
+      "text": "futuro",
+      "start": 30.869,
+      "end": 31.261
+    },
+    {
+      "text": "Aí",
+      "start": 31.992,
+      "end": 32.309
+    },
+    {
+      "text": "Júlio",
+      "start": 32.574,
+      "end": 32.881
+    },
+    {
+      "text": "César",
+      "start": 32.892,
+      "end": 33.252
+    },
+    {
+      "text": "arrumou",
+      "start": 33.263,
+      "end": 33.58
+    },
+    {
+      "text": "o",
+      "start": 33.591,
+      "end": 33.623
+    },
+    {
+      "text": "calendário",
+      "start": 33.633,
+      "end": 34.174
+    },
+    {
+      "text": "365 dias",
+      "start": 34.396,
+      "end": 35.922
+    },
+    {
+      "text": "e",
+      "start": 36.123,
+      "end": 36.176
+    },
+    {
+      "text": "um",
+      "start": 36.186,
+      "end": 36.292
+    },
+    {
+      "text": "dia",
+      "start": 36.303,
+      "end": 36.557
+    },
+    {
+      "text": "extra",
+      "start": 36.568,
+      "end": 36.875
+    },
+    {
+      "text": "a",
+      "start": 36.886,
+      "end": 36.917
+    },
+    {
+      "text": "cada",
+      "start": 36.928,
+      "end": 37.15
+    },
+    {
+      "text": "quatro",
+      "start": 37.161,
+      "end": 37.532
+    },
+    {
+      "text": "anos",
+      "start": 37.542,
+      "end": 37.881
+    },
+    {
+      "text": "Só",
+      "start": 38.612,
+      "end": 38.856
+    },
+    {
+      "text": "que",
+      "start": 38.867,
+      "end": 38.962
+    },
+    {
+      "text": "sobravam",
+      "start": 38.972,
+      "end": 39.492
+    },
+    {
+      "text": "11 minutos",
+      "start": 39.502,
+      "end": 40.159
+    },
+    {
+      "text": "por",
+      "start": 40.169,
+      "end": 40.318
+    },
+    {
+      "text": "ano",
+      "start": 40.328,
+      "end": 40.572
+    },
+    {
+      "text": "Parece",
+      "start": 41.303,
+      "end": 41.705
+    },
+    {
+      "text": "pouco",
+      "start": 41.716,
+      "end": 42.066
+    },
+    {
+      "text": "Com",
+      "start": 42.797,
+      "end": 42.966
+    },
+    {
+      "text": "os",
+      "start": 42.977,
+      "end": 43.072
+    },
+    {
+      "text": "séculos",
+      "start": 43.083,
+      "end": 43.528
+    },
+    {
+      "text": "viraram",
+      "start": 43.697,
+      "end": 44.047
+    },
+    {
+      "text": "dez",
+      "start": 44.057,
+      "end": 44.375
+    },
+    {
+      "text": "dias",
+      "start": 44.386,
+      "end": 44.65
+    },
+    {
+      "text": "de",
+      "start": 44.661,
+      "end": 44.767
+    },
+    {
+      "text": "erro",
+      "start": 44.778,
+      "end": 45.042
+    },
+    {
+      "text": "Então",
+      "start": 45.773,
+      "end": 46.133
+    },
+    {
+      "text": "o",
+      "start": 46.144,
+      "end": 46.176
+    },
+    {
+      "text": "papa",
+      "start": 46.186,
+      "end": 46.43
+    },
+    {
+      "text": "Gregório",
+      "start": 46.441,
+      "end": 46.833
+    },
+    {
+      "text": "cortou",
+      "start": 46.843,
+      "end": 47.14
+    },
+    {
+      "text": "os",
+      "start": 47.15,
+      "end": 47.256
+    },
+    {
+      "text": "dez",
+      "start": 47.267,
+      "end": 47.564
+    },
+    {
+      "text": "dias",
+      "start": 47.574,
+      "end": 47.818
+    },
+    {
+      "text": "de",
+      "start": 47.828,
+      "end": 47.903
+    },
+    {
+      "text": "uma",
+      "start": 47.913,
+      "end": 48.072
+    },
+    {
+      "text": "vez",
+      "start": 48.083,
+      "end": 48.422
+    },
+    {
+      "text": "E",
+      "start": 49.153,
+      "end": 49.258
+    },
+    {
+      "text": "é",
+      "start": 49.269,
+      "end": 49.375
+    },
+    {
+      "text": "esse",
+      "start": 49.386,
+      "end": 49.619
+    },
+    {
+      "text": "calendário",
+      "start": 49.629,
+      "end": 50.159
+    },
+    {
+      "text": "o",
+      "start": 50.392,
+      "end": 50.434
+    },
+    {
+      "text": "gregoriano",
+      "start": 50.445,
+      "end": 51.017
+    },
+    {
+      "text": "que",
+      "start": 51.186,
+      "end": 51.282
+    },
+    {
+      "text": "está",
+      "start": 51.292,
+      "end": 51.525
+    },
+    {
+      "text": "no",
+      "start": 51.536,
+      "end": 51.631
+    },
+    {
+      "text": "seu",
+      "start": 51.642,
+      "end": 51.833
+    },
+    {
+      "text": "celular",
+      "start": 51.843,
+      "end": 52.288
+    },
+    {
+      "text": "Mas",
+      "start": 53.019,
+      "end": 53.263
+    },
+    {
+      "text": "nem",
+      "start": 53.273,
+      "end": 53.453
+    },
+    {
+      "text": "todo",
+      "start": 53.464,
+      "end": 53.729
+    },
+    {
+      "text": "mundo",
+      "start": 53.739,
+      "end": 54.015
+    },
+    {
+      "text": "mudou",
+      "start": 54.025,
+      "end": 54.333
+    },
+    {
+      "text": "junto",
+      "start": 54.343,
+      "end": 54.693
+    },
+    {
+      "text": "Na",
+      "start": 55.424,
+      "end": 55.54
+    },
+    {
+      "text": "Inglaterra",
+      "start": 55.551,
+      "end": 56.102
+    },
+    {
+      "text": "até",
+      "start": 56.282,
+      "end": 56.494
+    },
+    {
+      "text": "1751",
+      "start": 56.504,
+      "end": 57.86
+    },
+    {
+      "text": "o",
+      "start": 58.136,
+      "end": 58.241
+    },
+    {
+      "text": "ano",
+      "start": 58.252,
+      "end": 58.453
+    },
+    {
+      "text": "começava",
+      "start": 58.464,
+      "end": 58.951
+    },
+    {
+      "text": "em",
+      "start": 58.962,
+      "end": 59.036
+    },
+    {
+      "text": "25 de março",
+      "start": 59.047,
+      "end": 60.064
+    },
+    {
+      "text": "Então",
+      "start": 60.794,
+      "end": 61.239
+    },
+    {
+      "text": "quando",
+      "start": 61.441,
+      "end": 61.642
+    },
+    {
+      "text": "der",
+      "start": 61.653,
+      "end": 61.833
+    },
+    {
+      "text": "meia-noite",
+      "start": 61.843,
+      "end": 62.341
+    },
+    {
+      "text": "lembra",
+      "start": 62.564,
+      "end": 62.892
+    },
+    {
+      "text": "a",
+      "start": 63.083,
+      "end": 63.167
+    },
+    {
+      "text": "data",
+      "start": 63.178,
+      "end": 63.475
+    },
+    {
+      "text": "foi",
+      "start": 63.485,
+      "end": 63.623
+    },
+    {
+      "text": "a",
+      "start": 63.633,
+      "end": 63.686
+    },
+    {
+      "text": "gente",
+      "start": 63.697,
+      "end": 63.951
+    },
+    {
+      "text": "que",
+      "start": 63.962,
+      "end": 64.025
+    },
+    {
+      "text": "inventou",
+      "start": 64.036,
+      "end": 64.46
+    },
+    {
+      "text": "mas",
+      "start": 64.725,
+      "end": 64.82
+    },
+    {
+      "text": "o",
+      "start": 64.831,
+      "end": 64.926
+    },
+    {
+      "text": "recomeço",
+      "start": 64.936,
+      "end": 65.455
+    },
+    {
+      "text": "é",
+      "start": 65.466,
+      "end": 65.519
+    },
+    {
+      "text": "de",
+      "start": 65.53,
+      "end": 65.604
+    },
+    {
+      "text": "verdade",
+      "start": 65.614,
+      "end": 66.102
+    },
+    {
+      "text": "Abraça",
+      "start": 66.833,
+      "end": 67.341
+    },
+    {
+      "text": "quem",
+      "start": 67.352,
+      "end": 67.511
+    },
+    {
+      "text": "está",
+      "start": 67.521,
+      "end": 67.744
+    },
+    {
+      "text": "do",
+      "start": 67.754,
+      "end": 67.839
+    },
+    {
+      "text": "seu",
+      "start": 67.85,
+      "end": 68.008
+    },
+    {
+      "text": "lado",
+      "start": 68.019,
+      "end": 68.305
+    },
+    {
+      "text": "E",
+      "start": 69.036,
+      "end": 69.142
+    },
+    {
+      "text": "por",
+      "start": 69.153,
+      "end": 69.322
+    },
+    {
+      "text": "que",
+      "start": 69.333,
+      "end": 69.47
+    },
+    {
+      "text": "a",
+      "start": 69.481,
+      "end": 69.566
+    },
+    {
+      "text": "gente",
+      "start": 69.576,
+      "end": 69.841
+    },
+    {
+      "text": "veste",
+      "start": 69.852,
+      "end": 70.148
+    },
+    {
+      "text": "branco",
+      "start": 70.159,
+      "end": 70.498
+    },
+    {
+      "text": "e",
+      "start": 70.508,
+      "end": 70.572
+    },
+    {
+      "text": "pula",
+      "start": 70.583,
+      "end": 70.816
+    },
+    {
+      "text": "sete",
+      "start": 70.826,
+      "end": 71.123
+    },
+    {
+      "text": "ondas",
+      "start": 71.133,
+      "end": 71.536
+    },
+    {
+      "text": "Essa",
+      "start": 72.267,
+      "end": 72.5
+    },
+    {
+      "text": "história",
+      "start": 72.511,
+      "end": 72.86
+    },
+    {
+      "text": "atravessou",
+      "start": 72.871,
+      "end": 73.273
+    },
+    {
+      "text": "um",
+      "start": 73.284,
+      "end": 73.379
+    },
+    {
+      "text": "oceano",
+      "start": 73.39,
+      "end": 73.845
+    },
+    {
+      "text": "Segue",
+      "start": 74.576,
+      "end": 75.053
+    },
+    {
+      "text": "que",
+      "start": 75.222,
+      "end": 75.318
+    },
+    {
+      "text": "é",
+      "start": 75.328,
+      "end": 75.392
+    },
+    {
+      "text": "o",
+      "start": 75.403,
+      "end": 75.466
+    },
+    {
+      "text": "próximo",
+      "start": 75.477,
+      "end": 75.89
+    },
+    {
+      "text": "vídeo",
+      "start": 75.9,
+      "end": 76.208
+    }
+  ]
+}

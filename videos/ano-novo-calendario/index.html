@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<title>Os 10 dias que sumiram</title>
+<body>
+<script type="module">
+import { ExplainerStage } from "/core/runtime/stage.js";
+import { clamp, lerp, createRng, Easing, TAU, lerpColor } from "/core/runtime/motion.js";
+import { carregar, criarPapel } from "../comum/papel.js";
+
+const { words, at, duration } = await carregar();
+const T = {
+  q4: at("4 de outubro"), acordou: at("acordou"), d15: at("15"), sumiram: at("Dez dias"), tudo: at("E isso"),
+  roma: at("Na Roma"), jan: at("janeiro"), mar: at("março"), nomes: at("Repara"), set: at("setembro"), out: at("outubro"), nov: at("novembro"), dez: at("dezembro"), conta: at("A conta"),
+  jano: at("Já janeiro"), deus: at("o deus"), dois: at("dois rostos"), pas: at("passado"), fut: at("futuro"),
+  cesar: at("Aí Júlio"), d365: at("365 dias"), extra: at("um dia extra"), sobra: at("Só que"), min: at("11 minutos"), pouco: at("Parece pouco"), sec: at("Com os séculos"), erro: at("dez dias"),
+  papa: at("Então o papa"), corta: at("cortou"), vez: at("vez"), esse: at("E é esse"), cel: at("no seu celular"),
+  ing: at("Mas nem todo"), na: at("Na Inglaterra"), a1751: at("1751"), m25: at("25 de março"),
+  noite: at("Então quando"), meia: at("meia-noite"), inv: at("a gente que inventou"), rec: at("o recomeço"), abr: at("Abraça"),
+  praia: at("E por que"), branco: at("branco"), ondas: at("sete ondas"), oceano: at("um oceano"), segue: at("Segue"), prox: at("próximo"),
+};
+const CUTS = [T.roma, T.jano, T.cesar, T.sobra, T.papa, T.esse, T.ing, T.noite, T.praia].map((t) => t - 0.12);
+const ev = (t, sfx, gain = 0.55) => ({ t: Math.max(0, t), sfx, gain });
+const st = new ExplainerStage({
+  id: "ano-novo-calendario", title: "Os 10 dias que sumiram", duration, fps: 30, bg: "#172447", bgm: "docu_drone", lang: "pt",
+  events: [
+    ev(0.02, "stamp", 0.6), ...Array.from({ length: 6 }, (_, i) => ev(T.acordou + i * 0.12, "paper_flip", 0.5)), ev(T.d15, "sub_drop", 0.7), ev(T.sumiram, "stamp", 0.7),
+    ...CUTS.map((c) => ev(c - 0.2, "whoosh", 0.45)),
+    ev(T.jan, "pop"), ev(T.mar, "stamp", 0.6), ev(T.set, "pop"), ev(T.out, "pop"), ev(T.nov, "pop"), ev(T.dez, "pop"),
+    ev(T.pas, "whoosh", 0.3), ev(T.fut, "chime", 0.5), ev(T.d365, "stamp", 0.55), ev(T.extra, "pop"),
+    ev(T.min, "data_tick", 0.6), ev(T.sec, "riser", 0.5), ev(T.erro, "stamp", 0.7), ev(T.corta, "marker", 0.8), ev(T.vez, "sub_drop", 0.6),
+    ev(T.cel, "pop", 0.6), ev(T.m25, "stamp", 0.6), ev(T.meia, "chime", 0.7), ev(T.meia + 0.5, "pop", 0.4), ev(T.rec, "chime", 0.6), ev(T.abr, "pop"),
+    ev(T.ondas, "whoosh", 0.5), ev(T.prox, "stamp", 0.6),
+  ],
+});
+const { X, Y, A, ctx, C, rodar, pop, ease, paper, box, disc, poly, group, text, line, rays, hills, bg, snow, stars, sheet, stamp, man, sun, temple, church, art, tag } = criarPapel(st, words, CUTS);
+
+// 1 · dez dias somem do calendário
+function s1(t) {
+  bg("#25396B", "#101935"); stars(t, 60); rays(X, Y, 10, 1900, 18, t * 0.05, "rgba(242,180,60,.10)");
+  art(() => group(0, 105, 0.95, Math.sin(t * 1.1) * 0.018, () => {
+    paper(C.wood, disc(0, -520, 18), 6); line([[-190, -420], [0, -520], [190, -420]], C.cream2, 8);
+    const page = (n, deco = false) => // deco: folha coberta ou caindo, fora da checagem de texto
+      sheet(0, 0, 700, 830, "OUTUBRO", String(n), "1582", { ink: n === 15 ? C.red : C.ink, deco });
+    const start = T.acordou - 0.05, gap = (T.d15 - start) / 11; // folhas 4 a 14 caem até "15"
+    const gone = clamp((t - start) / gap, 0, 11), top = Math.floor(gone);
+    page(Math.min(15, 4 + top + (gone < 11 ? 1 : 0)), gone < 11);
+    if (gone < 11) page(4 + top);
+    for (let k = 0; k < 11; k++) { const p = (t - start - k * gap) / 0.75; if (p <= 0 || p >= 1) continue; const e = p * p, s = k % 2 ? -1 : 1;
+      ctx.save(); ctx.translate(s * 900 * e, -260 * Math.sin(p * Math.PI) + 900 * e); ctx.rotate(s * e * 1.5); page(4 + k, true); ctx.restore(); }
+  }), 1 + t * 0.008);
+  if (t < T.sumiram && st.isPortrait) { text("O DIA SEGUINTE", X, 215, 92, C.cream, { shadowBlur: 18, maxWidth: 930 }); text("SUMIU", X, 322, 104, C.gold, { shadowBlur: 18 }); }
+  if (t >= T.sumiram) { tag(t < T.tudo ? "10 DIAS SUMIRAM" : "E O ANO NOVO?", t, t < T.tudo ? T.sumiram : T.tudo, t < T.tudo ? C.red : C.gold2); }
+}
+// 2 · o ano romano começava em março
+function s2(t) {
+  bg("#E9A55A", "#C8653A"); const a = CUTS[0], g = pop(t, T.nomes, 110, 16);
+  art(() => sun(260, -430, 120, t)); hills(Y + 330 * A, 24, 2, "#8E4A33");
+  art(() => temple(0, 470, 1.15, "#EBCFA0", "#7C4632"), 1 + (t - a) * 0.006); hills(Y + 510 * A, 14, 6, "#4E2A24");
+  if (t < T.nomes + 0.7) art(() => {
+    const p = pop(t, T.jan), q = pop(t, T.mar), away = lerp(0, 1500, g);
+    group(-215, 110 + away, p, -0.07, () => { sheet(0, 0, 380, 460, "JANEIRO", "1", ""); if (t > T.mar - 0.4) { const z = clamp((t - T.mar + 0.4) / 0.2, 0, 1); line([[-150, -170], [lerp(-150, 150, z), lerp(-170, 180, z)]], C.red, 24); } });
+    group(215, 110 + away, q, 0.06, () => sheet(0, 0, 400, 480, "MARÇO", "1", "ANO NOVO", { head: C.pine2 }));
+  });
+  art(() => [["SETEMBRO", "7", T.set, -205, -190], ["OUTUBRO", "8", T.out, 205, -190], ["NOVEMBRO", "9", T.nov, -205, 245], ["DEZEMBRO", "10", T.dez, 205, 245]].forEach(([m, n, tt, x, y], i) => {
+    const hop = t > T.conta ? Math.abs(Math.sin((t - T.conta) * 7 + i)) * 14 * Math.exp(-(t - T.conta) * 1.2) : 0;
+    group(x, y - hop, pop(t, tt - 0.05), (i % 2 ? 1 : -1) * 0.035, () => sheet(0, 0, 375, 400, m, n, "", { head: [C.red, C.pine2, C.night2, C.gold2][i], k: 0.55 })); }));
+  tag(t < T.nomes ? "ROMA ANTIGA" : "7, 8, 9, 10...", t, t < T.nomes ? a + 0.3 : T.nomes, t < T.nomes ? C.red : C.ink);
+}
+// 3 · Jano, dois rostos
+function s3(t) {
+  bg("#3A2C4F", "#231A33"); const p = pop(t, T.pas), f = pop(t, T.fut), a = CUTS[1];
+  const gate = ease(t, T.deus, T.dois);
+  paper("#4F3E6B", box(-20, 0, X + 20, st.H, 0), 0); paper(lerpColor("#5E4A45", "#F2B43C", clamp(f, 0, 1)), box(X, 0, X + 20, st.H, 0), 0);
+  if (f > 0) rays(X + 190 * A, Y - 40 * A, 60, 1300 * f, 16, t * 0.08, "rgba(255,248,234,.22)");
+  art(() => { // portal
+    paper("#EBCFA0", (c) => { c.moveTo(-500, 620); c.lineTo(-500, -160); c.arc(0, -160, 500, Math.PI, 0); c.lineTo(500, 620); c.lineTo(405, 620); c.lineTo(405, -150); c.arc(0, -150, 405, 0, Math.PI, true); c.lineTo(-405, 620); c.closePath(); }, 24);
+    for (const k of [-1, 1]) { ctx.save(); ctx.translate(k * 405, 0); ctx.scale(lerp(1, 0.16, gate), 1); paper(C.wood2, box(k > 0 ? -405 : 0, -555, 405, 1180, 4), 14); for (let i = 0; i < 3; i++) paper(C.wood, box((k > 0 ? -405 : 0) + 60, -330 + i * 310, 285, 240, 8), 0); ctx.restore(); }
+  });
+  hills(Y + 470 * A, 10, 3, "#1d1529");
+  art(() => { const s = pop(t, a + 0.35, 120, 14); group(0, 90, s * 1.05, Math.sin(t * 1.3) * 0.02, () => {
+    paper(C.red, (c) => { c.moveTo(-300, 470); c.quadraticCurveTo(-270, 200, 0, 190); c.quadraticCurveTo(270, 200, 300, 470); c.closePath(); }, 18); paper(C.red2, (c) => { c.moveTo(0, 190); c.quadraticCurveTo(270, 200, 300, 470); c.lineTo(60, 470); c.closePath(); }, 0);
+    for (const k of [-1, 1]) { ctx.save(); ctx.scale(k, 1); const skin = k < 0 ? "#B98A6A" : "#E2AE84", hair = k < 0 ? "#D9D2C4" : "#3a241c";
+      paper(skin, (c) => { c.moveTo(-2, 230); c.lineTo(-2, -210); c.quadraticCurveTo(150, -215, 172, -80); c.lineTo(178, -40); c.lineTo(232, 28); c.quadraticCurveTo(226, 46, 184, 46); c.lineTo(188, 74); c.lineTo(176, 86); c.lineTo(182, 104); c.quadraticCurveTo(176, 170, 80, 168); c.lineTo(78, 230); c.closePath(); }, 12);
+      paper(hair, (c) => { c.moveTo(-2, -120); c.lineTo(-2, -255); c.quadraticCurveTo(150, -265, 180, -100); c.quadraticCurveTo(110, -150, 60, -120); c.quadraticCurveTo(70, -20, 40, 40); c.lineTo(-2, 60); c.closePath(); }, 6);
+      paper(hair, (c) => { c.moveTo(30, 30); c.quadraticCurveTo(80, 90, 172, 100); c.quadraticCurveTo(200, 190, 120, 262); c.quadraticCurveTo(40, 240, -2, 160); c.closePath(); }, 6);
+      const active = k < 0 ? (t > T.pas - 0.6 && t < T.fut - 0.5) : t > T.fut - 0.5;
+      paper("#fff", (c) => c.ellipse(128, -32, 24, (t * 0.8 + k) % 3 < 0.1 ? 3 : 19, 0, 0, TAU), 0); paper(C.ink, disc(active ? 141 : 130, -32, 10), 0); line([[96, active ? -82 : -72], [164, -70]], hair, 13); ctx.restore(); }
+    line([[0, -262], [0, 160]], "rgba(20,10,20,.35)", 6);
+    for (const k of [-1, 1]) for (let i = 0; i < 5; i++) { const an = -TAU / 4 + k * (0.18 + i * 0.27); group(Math.cos(an) * 190, -70 + Math.sin(an) * 195, 1, an + TAU / 4 * k + 0.4 * k, () => paper(C.gold, (c) => c.ellipse(0, 0, 40, 15, 0, 0, TAU), 4)); }
+  }); });
+  art(() => { if (p > 0) stamp(-290, 505, 58, "PASSADO", t, T.pas, -0.06, C.night2); if (f > 0) stamp(290, 505, 58, "FUTURO", t, T.fut, 0.06, C.gold2); });
+  tag("JANO = JANEIRO", t, a + 0.4, C.red);
+}
+// 4 · Júlio César
+function s4(t) {
+  bg("#C9473A", "#7E1D16"); rays(X, Y, 10, 1900, 20, t * 0.04, "rgba(246,231,200,.08)"); const a = CUTS[2];
+  art(() => { for (const k of [-400, 400]) { paper("#EBCFA0", box(k - 62, -560, 124, 1300, 4), 18); paper("#EBCFA0", box(k - 92, -590, 184, 50, 4), 8); } });
+  hills(Y + 440 * A, 10, 4, "#4E1712");
+  art(() => {
+    group(205, -230, pop(t, T.d365), 0.05, () => { paper(C.cream, box(-215, -150, 430, 290, 12), 18); text("365", 0, -25, 170, C.ink); text("DIAS", 0, 88, 62, C.red); });
+    const L = pop(t, a + 0.25, 120, 15); group(-95, lerp(900, 130, L), 1.22, 0, () => {
+      man(0, 0, 1, { t, robe: C.cream, robe2: C.red, skin: "#E2AE84", skin2: "#C88A5E", hair: "#6b5548", beard: 0, look: 1, mood: 0.8, raise: pop(t, T.d365 - 0.15), talk: t > T.cesar && t < T.extra + 1.6 });
+      for (const k of [-1, 1]) for (let i = 0; i < 5; i++) { const an = -TAU / 4 + k * (0.2 + i * 0.27); group(Math.cos(an) * 94, -140 + Math.sin(an) * 94, 1, an + k * 1.9, () => paper(C.gold, (c) => c.ellipse(0, 0, 27, 11, 0, 0, TAU), 3)); }
+    });
+    stamp(170, 60, 60, "+1 DIA", t, T.extra, -0.05, C.pine2); if (t > T.extra + 0.55) stamp(190, 165, 40, "A CADA 4 ANOS", t, T.extra + 0.55, 0.03, C.ink);
+  }, 1 + (t - a) * 0.006);
+  tag("JÚLIO CÉSAR", t, a + 0.3, C.ink);
+}
+// 5 · 11 minutos viram 10 dias
+function s5(t) {
+  bg("#1B4A47", "#0E2524"); rays(X, Y, 10, 1900, 24, t * 0.03, "rgba(246,231,200,.05)");
+  const k = ease(t, T.sec, T.erro + 0.1), r = 300, a = CUTS[3];
+  art(() => group(0, -90, pop(t, a + 0.15, 140, 15), t > T.erro ? Math.sin(t * 40) * 0.03 * Math.exp(-(t - T.erro) * 4) : 0, () => {
+    paper(C.wood, disc(0, 0, r + 36), 26); paper(C.cream, disc(0, 0, r), 0);
+    if (t > T.min - 0.1) { const an = lerp(11 / 60, 1, k) * TAU * clamp((t - T.min + 0.1) / 0.4, 0, 1); paper(lerpColor(C.gold, C.red, k), (c) => { c.moveTo(0, 0); c.arc(0, 0, r * 0.97, -TAU / 4, -TAU / 4 + an); c.closePath(); }, 0); }
+    for (let i = 0; i < 12; i++) { const an = (i / 12) * TAU; line([[Math.sin(an) * r * 0.85, -Math.cos(an) * r * 0.85], [Math.sin(an) * r * 0.94, -Math.cos(an) * r * 0.94]], C.ink, i % 3 ? 9 : 18); }
+    const m = lerp(11 / 60, 14, k) * TAU * (t > T.min - 0.1 ? clamp((t - T.min + 0.1) / 0.4, 0, 1) : 0); line([[0, 0], [Math.sin(m) * r * 0.76, -Math.cos(m) * r * 0.76]], C.ink, 18); line([[0, 0], [Math.sin(m / 12) * r * 0.48, -Math.cos(m / 12) * r * 0.48]], C.ink, 26); paper(C.ink, disc(0, 0, 26), 0);
+  }));
+  art(() => { // calendário deslizando
+    for (let i = 0; i < 10; i++) { const on = pop(t, T.sec + 0.1 + (i / 10) * (T.erro - T.sec)); if (on > 0) group(-405 + i * 90, 350, on, (i % 2 ? 1 : -1) * 0.05, () => { paper(C.cream, box(-37, -46, 74, 92, 6), 9); paper(C.red, box(-37, -46, 74, 24, 6), 0); text(String(i + 1), 0, 14, 44, C.ink, { decorative: true }); }); }
+    if (t > T.min - 0.05 && t < T.sec) stamp(0, 350, 74, "+11 MIN POR ANO", t, T.min - 0.05, -0.02, C.gold2);
+    if (t > T.erro) stamp(0, 475, 68, "= 10 DIAS DE ERRO", t, T.erro, 0.02, C.red);
+  });
+  tag(t < T.pouco ? "O DEFEITO" : "PARECE POUCO?", t, t < T.pouco ? a + 0.3 : T.pouco, C.ink);
+}
+// 6 · papa Gregório corta os dias
+function s6(t) {
+  bg("#F0D9A8", "#D9A85C"); const a = CUTS[4]; rays(X, Y - 60, 10, 1900, 20, t * 0.03, "rgba(216,64,43,.09)");
+  hills(Y + 470 * A, 10, 4, C.red2);
+  art(() => {
+    const cut = clamp((t - T.corta - 0.1) / 0.35, 0, 1), fall = clamp((t - T.vez + 0.35) / 0.8, 0, 1), join = ease(t, T.vez + 0.1, T.vez + 0.65);
+    group(0, 175, 1.2, 0, () => {
+      man(0, 0, 1, { t, robe: C.snow, robe2: C.red, skin: "#E2AE84", skin2: "#C88A5E", hair: C.cream2, beard: 1, look: 0, mood: cut > 0 && t < T.vez + 0.3 ? -1 : 0.8, smile: t > T.vez + 0.3, talk: t < T.corta });
+      paper(C.snow, (c) => { c.moveTo(-84, -190); c.quadraticCurveTo(-100, -300, 0, -385); c.quadraticCurveTo(100, -300, 84, -190); c.quadraticCurveTo(0, -222, -84, -190); }, 12); line([[0, -372], [0, -212]], C.gold, 16); line([[-70, -228], [0, -248], [70, -228]], C.gold, 14);
+    });
+    const pg = (d, x, y, rot, hi) => group(x, y, 1, rot, () => { paper(C.cream, box(-62, -80, 124, 160, 8), 12); paper(hi ? C.pine2 : C.red, box(-62, -80, 124, 40, 8), 0); text(String(d), 0, 20, 72, hi ? C.pine : C.ink, { decorative: !hi }); });
+    const y = 285, inn = pop(t, a + 0.3, 130, 16), R = createRng(6);
+    for (let i = 0; i < 5; i++) { const vx = (R() * 2 - 1) * 300, rot = (R() * 2 - 1) * 2; pg([5, 6, "...", 13, 14][i], lerp(1300, 0, inn) - 272 + i * 136 + vx * fall, y + 1100 * fall * fall - 120 * Math.sin(fall * Math.PI) , rot * fall, false); }
+    pg(4, lerp(1300, lerp(-410, -72, join), inn), y, 0, true); pg(15, lerp(1300, lerp(410, 72, join), inn), y, 0, true);
+    if (cut > 0 && fall < 0.6) { for (const k of [-341, 341]) line([[k, y - 130], [k, lerp(y - 130, y + 130, cut)]], C.red, 12); }
+    if (t > T.corta - 0.35 && fall < 0.25) { const o = 0.5 * Math.abs(Math.sin((t - T.corta) * 9)); for (const k of [-341, 341]) group(k, lerp(y - 210, y + 20, cut), 1, 0, () => { for (const s of [-1, 1]) group(0, 0, 1, s * (0.12 + o * 0.5), () => { paper("#C9D2DC", poly([-9, 0], [9, 0], [0, 130]), 8); ctx.save(); ctx.strokeStyle = C.ink; ctx.lineWidth = 15; ctx.beginPath(); ctx.arc(-s * 24, -48, 32, 0, TAU); ctx.stroke(); ctx.restore(); }); }); }
+  });
+  tag(t < T.vez ? "PAPA GREGÓRIO" : "MENOS 10 DIAS", t, t < T.vez ? a + 0.3 : T.vez, t < T.vez ? C.ink : C.red);
+}
+// 7 · o gregoriano no celular
+function s7(t) {
+  bg("#25396B", "#101935"); const a = CUTS[5]; rays(X, Y, 10, 1900, 20, t * 0.06, "rgba(242,180,60,.14)");
+  art(() => group(0, lerp(1500, 10, pop(t, a + 0.1, 110, 15)), 1, Math.sin(t * 2) * 0.02 - 0.03, () => {
+    paper(C.ink, box(-275, -480, 550, 960, 64), 30); paper(C.cream, box(-248, -452, 496, 904, 44), 0); paper(C.ink, box(-70, -436, 140, 26, 13), 0);
+    text("JANEIRO", 0, -335, 82, C.red); const W = ["D", "S", "T", "Q", "Q", "S", "S"]; W.forEach((d, i) => text(d, -204 + i * 68, -250, 34, C.wood2, { decorative: true }));
+    for (let d = 1; d <= 31; d++) { const c = d + 4, x = -204 + (c % 7) * 68, y = -180 + Math.floor(c / 7) * 84, on = pop(t, a + 0.3 + d * 0.03); if (on <= 0) continue; if (d === 1) paper(C.gold, disc(x, y, 38 * (t > T.cel ? 1 + 0.12 * Math.sin(t * 9) : 1)), 8); group(x, y, on, 0, () => text(String(d), 0, 0, 38, C.ink, { decorative: true })); }
+    if (t > T.cel) stamp(0, 345, 50, "1º DE JANEIRO", t, T.cel, -0.03, C.pine2);
+  }));
+  tag("GREGORIANO", t, a + 0.35, C.red);
+}
+// 8 · Inglaterra
+function s8(t) {
+  bg("#8FA6B8", "#DDE3DD"); const a = CUTS[6];
+  art(() => { paper("#F4F1E4", disc(250, -400, 105), 0); });
+  hills(Y + 220 * A, 34, 5, "#7C9A72"); hills(Y + 330 * A, 26, 2, "#5C8158");
+  art(() => { // igreja de pedra com bandeira de São Jorge
+    group(-190, 440, 1, 0, () => { const s = "#A9A698", d = "#8b8879"; paper(s, box(-40, -260, 330, 260, 2), 16); paper("#5d5a58", poly([-60, -250], [20, -360], [240, -360], [310, -250]), 12); paper(s, box(-190, -520, 190, 520, 2), 18); for (let i = 0; i < 4; i++) paper(s, box(-198 + i * 56, -560, 38, 52, 2), 4);
+      paper("#3d3a40", (c) => c.roundRect(-125, -430, 60, 110, [30, 30, 0, 0]), 0); paper("#3d3a40", (c) => c.roundRect(-140, -120, 90, 120, [45, 45, 0, 0]), 0); for (const x of [50, 130, 210]) paper("#3d3a40", (c) => c.roundRect(x - 18, -190, 40, 100, [20, 20, 0, 0]), 0); line([[-190, -250], [0, -250]], d, 6);
+      line([[-95, -560], [-95, -760]], C.wood, 10); ctx.save(); ctx.translate(-90, -755); ctx.transform(1, Math.sin(t * 3) * 0.06, 0, 1, 0, 0); paper(C.snow, box(0, 0, 190, 115, 2), 8); paper(C.red, box(80, 0, 26, 115, 0), 0); paper(C.red, box(0, 45, 190, 26, 0), 0); ctx.restore(); });
+  }, 1 + (t - a) * 0.01);
+  hills(Y + 430 * A, 20, 7, "#3F6446");
+  art(() => { const p = pop(t, T.m25 - 0.05); group(250, 190, p, 0.06 + Math.sin(t * 2) * 0.02, () => sheet(0, 0, 420, 500, "MARÇO", "25", "ANO NOVO", { head: C.night2 })); });
+  if (t < T.na) tag("NEM TODOS...", t, a + 0.3, C.ink); else tag(t < T.a1751 ? "INGLATERRA" : "ATÉ 1751", t, t < T.a1751 ? T.na : T.a1751, C.red);
+}
+// 9 · meia-noite, fogos e abraço
+function s9(t) {
+  bg("#172447", "#4A3B78"); stars(t, 80); const a = CUTS[7], un = pop(t, T.rec - 0.2, 90, 15);
+  if (t > T.meia) for (let i = 0; i < 16; i++) { const r = createRng(80 + i), t0 = T.meia + i * 0.46, k = (t - t0) / 1.35; const x = (0.1 + 0.8 * r()) * st.W, y = (0.08 + 0.36 * r()) * st.H, col = [C.gold, C.red, C.cream, "#5FB7A8"][i % 4]; if (k <= 0 || k >= 1) continue;
+    ctx.save(); ctx.globalAlpha = 1 - k * k; const R = 250 * A * Easing.easeOutCubic(k); for (let j = 0; j < 14; j++) { const an = (j / 14) * TAU; line([[x + Math.cos(an) * R * 0.55, y + Math.sin(an) * R * 0.55 + 60 * k * k], [x + Math.cos(an) * R, y + Math.sin(an) * R + 80 * k * k]], col, 11 * (1 - k * 0.6)); paper(col, disc(x + Math.cos(an) * R * 1.12, y + Math.sin(an) * R * 1.12 + 90 * k * k, 8), 0); } ctx.restore(); }
+  art(() => group(0, lerp(0, -178, un), lerp(1, 0.58, un), 0, () => { const r = 330, sh = t > T.meia ? Math.sin((t - T.meia) * 30) * 10 * Math.exp(-(t - T.meia) * 3) : 0;
+    group(sh, -130, 1, 0, () => { paper(C.wood, disc(0, 0, r + 34), 28); paper(C.cream, disc(0, 0, r), 0); for (let i = 0; i < 12; i++) { const an = (i / 12) * TAU; line([[Math.sin(an) * r * 0.84, -Math.cos(an) * r * 0.84], [Math.sin(an) * r * 0.94, -Math.cos(an) * r * 0.94]], C.ink, i % 3 ? 9 : 18); }
+      const m = lerp(-0.55, 0, ease(t, a, T.meia)) * TAU; line([[0, 0], [Math.sin(m / 12) * r * 0.5, -Math.cos(m / 12) * r * 0.5]], C.ink, 26); line([[0, 0], [Math.sin(m) * r * 0.76, -Math.cos(m) * r * 0.76]], C.red, 17); paper(C.ink, disc(0, 0, 26), 0); }); }));
+  hills(Y + 350 * A, 22, 2, "#2C2654");
+  if (un > 0) art(() => { const near = ease(t, T.abr, T.abr + 0.5), y = lerp(1300, 255, un), sw = Math.sin(t * 2.2) * 9, g = lerp(1.12, 0.93, near);
+    [[-335, 0.6, "#C98A5B", "#A9683F", C.ink, 1], [335, 0.6, "#E2AE84", "#C88A5E", C.cream, 1], [-172, 0.62, "#8B5434", "#6E3F25", "#2A1B18", 0], [172, 0.62, "#C98A5B", "#A9683F", C.wood, 0], [0, 0.5, "#E2AE84", "#C88A5E", C.wood2, 0]].forEach(([x, s, skin, skin2, hair, beard], i) => man(x * g + sw, y + (i === 4 ? 70 : 0), s, { t, robe: C.snow, robe2: "#E4DCCB", skin, skin2, hair, beard, look: x < 0 ? 1 : x > 0 ? -1 : 0, mood: 0.8, smile: 1 }));
+    const h = pop(t, T.abr + 0.2, 200, 10) * (1 + 0.06 * Math.sin(t * 6)); if (h > 0) group(0, 75, h, 0, () => paper(C.red, (c) => { c.moveTo(0, 48); c.bezierCurveTo(-85, -10, -52, -72, 0, -28); c.bezierCurveTo(52, -72, 85, -10, 0, 48); }, 12)); });
+  hills(Y + 480 * A, 18, 6, "#19163A");
+  if (t > T.rec) tag("RECOMEÇO", t, T.rec, C.red); 
+}
+// 10 · branco e sete ondas
+function s10(t) {
+  bg("#172447", "#3C5C96"); stars(t, 60); art(() => paper(C.cream, disc(230, -400, 120), 0));
+  const jump = t > T.ondas - 0.2 ? Math.abs(Math.sin((t - T.ondas + 0.2) * 4.2)) * 120 : Math.sin(t * 2) * 6, cols = ["#2E5C8A", "#2A7090", "#2F8496", "#3E9A9F", "#5FB0AC", "#8CC7BC", "#C4E2D6"];
+  const wave = (i) => { const y = Y + (40 + i * 66) * A, ph = t * (1.2 + i * 0.12) * (i % 2 ? 1 : -1);
+    const f = (x) => y + Math.sin(x * 0.011 + ph + i) * 17 * A; const p = (off, c) => paper(c, (q) => { q.moveTo(-40, st.H + 40); for (let x = -40; x <= st.W + 40; x += 20) q.lineTo(x, f(x) + off); q.lineTo(st.W + 40, st.H + 40); q.closePath(); }, off ? 0 : 14); p(0, C.snow); p(13 * A, cols[i]);
+    const on = pop(t, T.ondas + i * 0.13); if (on > 0) group(X + (i % 2 ? 400 : -400) * A, y + 40 * A, on * A, 0, () => text(String(i + 1), 0, 0, 78, C.gold, { decorative: true, strokeColor: C.ink, strokeWidth: 16 })); };
+  for (let i = 0; i < 4; i++) wave(i);
+  art(() => man(0, 60 - jump, 0.95, { t, robe: C.snow, robe2: "#E4DCCB", skin: "#8B5434", skin2: "#6E3F25", hair: "#2A1B18", beard: 0, look: 0, mood: 1, smile: 1, raise: t > T.branco ? pop(t, T.branco) : undefined }));
+  for (let i = 4; i < 7; i++) wave(i);
+  if (t < T.segue) tag("7 ONDAS?", t, T.ondas, C.red); else tag("PRÓXIMO VÍDEO", t, T.prox, C.gold2);
+}
+rodar([s1, s2, s3, s4, s5, s6, s7, s8, s9, s10]);
+</script>
