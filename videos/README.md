@@ -3,8 +3,12 @@
 - `CANAL.md`: nome, bios, calendário de posts e plano de receita
 - `FONTES.md`: de onde veio cada informação
 - `marca/`: logo, capa do YouTube e mascote (`node videos/marca/gerar.mjs`)
-- `comum/`: kit padrão. `desenho.js` (2D), `tresd.js` (3D com o mesmo traço), `video.js` (monta o vídeo)
+- `comum/`: kit padrão. `desenho.js` (2D), `tresd.js` (3D com o mesmo traço), `mundo.js` (cenários 3D: bonecos, casas, bichos, água, câmera), `video.js` (monta o vídeo)
 - `NN-tema/`: um vídeo. `roteiro.txt`, `voz.mp3`, `narracao.json` (tempo de cada palavra) e `cenas.js`
+
+## Vídeos do mundo (16 a 30)
+
+No `cenas.js`, `mundo: true` liga o kit 3D. A música vem de `core/audio/world_audio.py`: `bgm: "mundo_japao"`, `"mundo_mexico"`, `"mundo_irlanda"` e outros 12 temas em `WORLD_BGM`. Os efeitos (sapo, trompete, gongo, sino, fogos...) estão em `WORLD_SFX`. Tudo é gerado por código, sem gravação de terceiros.
 
 ## Gerar um vídeo
 

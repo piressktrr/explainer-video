@@ -1,0 +1,2520 @@
+{
+  "engine": "edge-tts",
+  "voice": "pt-BR-AntonioNeural",
+  "duration": 79.776,
+  "cues": [
+    {
+      "start": 0.092,
+      "end": 1.438,
+      "text": "Existe um dia em que milhões de",
+      "words": [
+        {
+          "text": "Existe",
+          "start": 0.092,
+          "end": 0.516
+        },
+        {
+          "text": "um",
+          "start": 0.527,
+          "end": 0.611
+        },
+        {
+          "text": "dia",
+          "start": 0.622,
+          "end": 0.834
+        },
+        {
+          "text": "em",
+          "start": 0.845,
+          "end": 0.897
+        },
+        {
+          "text": "que",
+          "start": 0.908,
+          "end": 1.003
+        },
+        {
+          "text": "milhões",
+          "start": 1.014,
+          "end": 1.364
+        },
+        {
+          "text": "de",
+          "start": 1.374,
+          "end": 1.438
+        }
+      ]
+    },
+    {
+      "start": 1.448,
+      "end": 4.534,
+      "text": "pessoas jogam tinta em desconhecidos E ninguém",
+      "words": [
+        {
+          "text": "pessoas",
+          "start": 1.448,
+          "end": 1.861
+        },
+        {
+          "text": "jogam",
+          "start": 1.872,
+          "end": 2.19
+        },
+        {
+          "text": "tinta",
+          "start": 2.2,
+          "end": 2.465
+        },
+        {
+          "text": "em",
+          "start": 2.476,
+          "end": 2.539
+        },
+        {
+          "text": "desconhecidos",
+          "start": 2.55,
+          "end": 3.366
+        },
+        {
+          "text": "E",
+          "start": 4.089,
+          "end": 4.184
+        },
+        {
+          "text": "ninguém",
+          "start": 4.195,
+          "end": 4.534
+        }
+      ]
+    },
+    {
+      "start": 4.545,
+      "end": 6.843,
+      "text": "briga É o Holi a festa das",
+      "words": [
+        {
+          "text": "briga",
+          "start": 4.545,
+          "end": 4.926
+        },
+        {
+          "text": "É",
+          "start": 5.657,
+          "end": 5.763
+        },
+        {
+          "text": "o",
+          "start": 5.773,
+          "end": 5.816
+        },
+        {
+          "text": "Holi",
+          "start": 5.826,
+          "end": 6.07
+        },
+        {
+          "text": "a",
+          "start": 6.261,
+          "end": 6.356
+        },
+        {
+          "text": "festa",
+          "start": 6.367,
+          "end": 6.674
+        },
+        {
+          "text": "das",
+          "start": 6.684,
+          "end": 6.843
+        }
+      ]
+    },
+    {
+      "start": 6.854,
+      "end": 9.947,
+      "text": "cores na Índia Acontece em março na",
+      "words": [
+        {
+          "text": "cores",
+          "start": 6.854,
+          "end": 7.267
+        },
+        {
+          "text": "na",
+          "start": 7.394,
+          "end": 7.574
+        },
+        {
+          "text": "Índia",
+          "start": 7.585,
+          "end": 7.913
+        },
+        {
+          "text": "Acontece",
+          "start": 8.644,
+          "end": 9.184
+        },
+        {
+          "text": "em",
+          "start": 9.195,
+          "end": 9.248
+        },
+        {
+          "text": "março",
+          "start": 9.258,
+          "end": 9.608
+        },
+        {
+          "text": "na",
+          "start": 9.831,
+          "end": 9.947
+        }
+      ]
+    },
+    {
+      "start": 9.958,
+      "end": 12.383,
+      "text": "lua cheia que anuncia a primavera A",
+      "words": [
+        {
+          "text": "lua",
+          "start": 9.958,
+          "end": 10.169
+        },
+        {
+          "text": "cheia",
+          "start": 10.18,
+          "end": 10.508
+        },
+        {
+          "text": "que",
+          "start": 10.519,
+          "end": 10.583
+        },
+        {
+          "text": "anuncia",
+          "start": 10.593,
+          "end": 10.953
+        },
+        {
+          "text": "a",
+          "start": 10.964,
+          "end": 10.996
+        },
+        {
+          "text": "primavera",
+          "start": 11.006,
+          "end": 11.557
+        },
+        {
+          "text": "A",
+          "start": 12.288,
+          "end": 12.383
+        }
+      ]
+    },
+    {
+      "start": 12.394,
+      "end": 15.0,
+      "text": "história começa com fogo Conta a lenda",
+      "words": [
+        {
+          "text": "história",
+          "start": 12.394,
+          "end": 12.754
+        },
+        {
+          "text": "começa",
+          "start": 12.765,
+          "end": 13.157
+        },
+        {
+          "text": "com",
+          "start": 13.167,
+          "end": 13.305
+        },
+        {
+          "text": "fogo",
+          "start": 13.316,
+          "end": 13.644
+        },
+        {
+          "text": "Conta",
+          "start": 14.375,
+          "end": 14.661
+        },
+        {
+          "text": "a",
+          "start": 14.672,
+          "end": 14.682
+        },
+        {
+          "text": "lenda",
+          "start": 14.693,
+          "end": 15.0
+        }
+      ]
+    },
+    {
+      "start": 15.011,
+      "end": 16.356,
+      "text": "que um rei se achava um deus",
+      "words": [
+        {
+          "text": "que",
+          "start": 15.011,
+          "end": 15.116
+        },
+        {
+          "text": "um",
+          "start": 15.127,
+          "end": 15.244
+        },
+        {
+          "text": "rei",
+          "start": 15.254,
+          "end": 15.456
+        },
+        {
+          "text": "se",
+          "start": 15.466,
+          "end": 15.561
+        },
+        {
+          "text": "achava",
+          "start": 15.572,
+          "end": 15.879
+        },
+        {
+          "text": "um",
+          "start": 15.89,
+          "end": 16.006
+        },
+        {
+          "text": "deus",
+          "start": 16.017,
+          "end": 16.356
+        }
+      ]
+    },
+    {
+      "start": 16.589,
+      "end": 18.856,
+      "text": "e queria que todos o adorassem O",
+      "words": [
+        {
+          "text": "e",
+          "start": 16.589,
+          "end": 16.631
+        },
+        {
+          "text": "queria",
+          "start": 16.642,
+          "end": 16.939
+        },
+        {
+          "text": "que",
+          "start": 16.949,
+          "end": 17.076
+        },
+        {
+          "text": "todos",
+          "start": 17.087,
+          "end": 17.383
+        },
+        {
+          "text": "o",
+          "start": 17.394,
+          "end": 17.489
+        },
+        {
+          "text": "adorassem",
+          "start": 17.5,
+          "end": 18.008
+        },
+        {
+          "text": "O",
+          "start": 18.739,
+          "end": 18.856
+        }
+      ]
+    },
+    {
+      "start": 18.867,
+      "end": 21.303,
+      "text": "próprio filho disse não O rei então",
+      "words": [
+        {
+          "text": "próprio",
+          "start": 18.867,
+          "end": 19.216
+        },
+        {
+          "text": "filho",
+          "start": 19.227,
+          "end": 19.47
+        },
+        {
+          "text": "disse",
+          "start": 19.481,
+          "end": 19.746
+        },
+        {
+          "text": "não",
+          "start": 19.756,
+          "end": 19.979
+        },
+        {
+          "text": "O",
+          "start": 20.71,
+          "end": 20.816
+        },
+        {
+          "text": "rei",
+          "start": 20.826,
+          "end": 21.006
+        },
+        {
+          "text": "então",
+          "start": 21.017,
+          "end": 21.303
+        }
+      ]
+    },
+    {
+      "start": 21.314,
+      "end": 23.199,
+      "text": "chamou a irmã Holika que o fogo",
+      "words": [
+        {
+          "text": "chamou",
+          "start": 21.314,
+          "end": 21.631
+        },
+        {
+          "text": "a",
+          "start": 21.642,
+          "end": 21.695
+        },
+        {
+          "text": "irmã",
+          "start": 21.706,
+          "end": 21.981
+        },
+        {
+          "text": "Holika",
+          "start": 22.214,
+          "end": 22.574
+        },
+        {
+          "text": "que",
+          "start": 22.744,
+          "end": 22.828
+        },
+        {
+          "text": "o",
+          "start": 22.839,
+          "end": 22.881
+        },
+        {
+          "text": "fogo",
+          "start": 22.892,
+          "end": 23.199
+        }
+      ]
+    },
+    {
+      "start": 23.21,
+      "end": 25.784,
+      "text": "não queimava Ela sentou na fogueira com",
+      "words": [
+        {
+          "text": "não",
+          "start": 23.21,
+          "end": 23.379
+        },
+        {
+          "text": "queimava",
+          "start": 23.39,
+          "end": 23.845
+        },
+        {
+          "text": "Ela",
+          "start": 24.576,
+          "end": 24.799
+        },
+        {
+          "text": "sentou",
+          "start": 24.809,
+          "end": 25.127
+        },
+        {
+          "text": "na",
+          "start": 25.138,
+          "end": 25.233
+        },
+        {
+          "text": "fogueira",
+          "start": 25.244,
+          "end": 25.636
+        },
+        {
+          "text": "com",
+          "start": 25.646,
+          "end": 25.784
+        }
+      ]
+    },
+    {
+      "start": 25.794,
+      "end": 27.839,
+      "text": "o menino no colo Só que deu",
+      "words": [
+        {
+          "text": "o",
+          "start": 25.794,
+          "end": 25.816
+        },
+        {
+          "text": "menino",
+          "start": 25.826,
+          "end": 26.133
+        },
+        {
+          "text": "no",
+          "start": 26.144,
+          "end": 26.25
+        },
+        {
+          "text": "colo",
+          "start": 26.261,
+          "end": 26.557
+        },
+        {
+          "text": "Só",
+          "start": 27.288,
+          "end": 27.553
+        },
+        {
+          "text": "que",
+          "start": 27.564,
+          "end": 27.659
+        },
+        {
+          "text": "deu",
+          "start": 27.669,
+          "end": 27.839
+        }
+      ]
+    },
+    {
+      "start": 27.85,
+      "end": 31.059,
+      "text": "tudo errado Quem queimou foi ela O",
+      "words": [
+        {
+          "text": "tudo",
+          "start": 27.85,
+          "end": 28.093
+        },
+        {
+          "text": "errado",
+          "start": 28.104,
+          "end": 28.464
+        },
+        {
+          "text": "Quem",
+          "start": 29.195,
+          "end": 29.396
+        },
+        {
+          "text": "queimou",
+          "start": 29.407,
+          "end": 29.767
+        },
+        {
+          "text": "foi",
+          "start": 29.778,
+          "end": 29.968
+        },
+        {
+          "text": "ela",
+          "start": 29.979,
+          "end": 30.254
+        },
+        {
+          "text": "O",
+          "start": 30.985,
+          "end": 31.059
+        }
+      ]
+    },
+    {
+      "start": 31.07,
+      "end": 33.686,
+      "text": "menino saiu sem um arranhão Por isso",
+      "words": [
+        {
+          "text": "menino",
+          "start": 31.07,
+          "end": 31.409
+        },
+        {
+          "text": "saiu",
+          "start": 31.419,
+          "end": 31.737
+        },
+        {
+          "text": "sem",
+          "start": 31.748,
+          "end": 31.981
+        },
+        {
+          "text": "um",
+          "start": 31.992,
+          "end": 32.076
+        },
+        {
+          "text": "arranhão",
+          "start": 32.087,
+          "end": 32.511
+        },
+        {
+          "text": "Por",
+          "start": 33.242,
+          "end": 33.4
+        },
+        {
+          "text": "isso",
+          "start": 33.411,
+          "end": 33.686
+        }
+      ]
+    },
+    {
+      "start": 33.877,
+      "end": 35.869,
+      "text": "na véspera tem fogueira em todo lugar",
+      "words": [
+        {
+          "text": "na",
+          "start": 33.877,
+          "end": 34.015
+        },
+        {
+          "text": "véspera",
+          "start": 34.025,
+          "end": 34.491
+        },
+        {
+          "text": "tem",
+          "start": 34.682,
+          "end": 34.799
+        },
+        {
+          "text": "fogueira",
+          "start": 34.809,
+          "end": 35.18
+        },
+        {
+          "text": "em",
+          "start": 35.191,
+          "end": 35.275
+        },
+        {
+          "text": "todo",
+          "start": 35.286,
+          "end": 35.551
+        },
+        {
+          "text": "lugar",
+          "start": 35.561,
+          "end": 35.869
+        }
+      ]
+    },
+    {
+      "start": 36.6,
+      "end": 37.744,
+      "text": "É o bem vencendo o mal.",
+      "words": [
+        {
+          "text": "É",
+          "start": 36.6,
+          "end": 36.716
+        },
+        {
+          "text": "o",
+          "start": 36.727,
+          "end": 36.78
+        },
+        {
+          "text": "bem",
+          "start": 36.79,
+          "end": 37.023
+        },
+        {
+          "text": "vencendo",
+          "start": 37.034,
+          "end": 37.447
+        },
+        {
+          "text": "o",
+          "start": 37.458,
+          "end": 37.479
+        },
+        {
+          "text": "mal.",
+          "start": 37.489,
+          "end": 37.744
+        }
+      ]
+    },
+    {
+      "start": 38.475,
+      "end": 40.932,
+      "text": "E as cores Vêm de outra história",
+      "words": [
+        {
+          "text": "E",
+          "start": 38.475,
+          "end": 38.58
+        },
+        {
+          "text": "as",
+          "start": 38.591,
+          "end": 38.739
+        },
+        {
+          "text": "cores",
+          "start": 38.75,
+          "end": 39.195
+        },
+        {
+          "text": "Vêm",
+          "start": 39.926,
+          "end": 40.159
+        },
+        {
+          "text": "de",
+          "start": 40.169,
+          "end": 40.297
+        },
+        {
+          "text": "outra",
+          "start": 40.307,
+          "end": 40.519
+        },
+        {
+          "text": "história",
+          "start": 40.53,
+          "end": 40.932
+        }
+      ]
+    },
+    {
+      "start": 41.144,
+      "end": 43.347,
+      "text": "essa de amor Krishna tinha a pele",
+      "words": [
+        {
+          "text": "essa",
+          "start": 41.144,
+          "end": 41.398
+        },
+        {
+          "text": "de",
+          "start": 41.409,
+          "end": 41.494
+        },
+        {
+          "text": "amor",
+          "start": 41.504,
+          "end": 41.78
+        },
+        {
+          "text": "Krishna",
+          "start": 42.511,
+          "end": 42.892
+        },
+        {
+          "text": "tinha",
+          "start": 42.903,
+          "end": 43.093
+        },
+        {
+          "text": "a",
+          "start": 43.104,
+          "end": 43.136
+        },
+        {
+          "text": "pele",
+          "start": 43.146,
+          "end": 43.347
+        }
+      ]
+    },
+    {
+      "start": 43.358,
+      "end": 45.275,
+      "text": "azul e morria de vergonha perto de",
+      "words": [
+        {
+          "text": "azul",
+          "start": 43.358,
+          "end": 43.697
+        },
+        {
+          "text": "e",
+          "start": 43.972,
+          "end": 44.047
+        },
+        {
+          "text": "morria",
+          "start": 44.057,
+          "end": 44.396
+        },
+        {
+          "text": "de",
+          "start": 44.407,
+          "end": 44.47
+        },
+        {
+          "text": "vergonha",
+          "start": 44.481,
+          "end": 44.926
+        },
+        {
+          "text": "perto",
+          "start": 44.936,
+          "end": 45.191
+        },
+        {
+          "text": "de",
+          "start": 45.201,
+          "end": 45.275
+        }
+      ]
+    },
+    {
+      "start": 45.286,
+      "end": 47.754,
+      "text": "Radha A mãe deu uma ideia pinta",
+      "words": [
+        {
+          "text": "Radha",
+          "start": 45.286,
+          "end": 45.604
+        },
+        {
+          "text": "A",
+          "start": 46.335,
+          "end": 46.43
+        },
+        {
+          "text": "mãe",
+          "start": 46.441,
+          "end": 46.663
+        },
+        {
+          "text": "deu",
+          "start": 46.674,
+          "end": 46.833
+        },
+        {
+          "text": "uma",
+          "start": 46.843,
+          "end": 46.928
+        },
+        {
+          "text": "ideia",
+          "start": 46.939,
+          "end": 47.288
+        },
+        {
+          "text": "pinta",
+          "start": 47.5,
+          "end": 47.754
+        }
+      ]
+    },
+    {
+      "start": 47.765,
+      "end": 49.089,
+      "text": "o rosto dela da cor que você",
+      "words": [
+        {
+          "text": "o",
+          "start": 47.765,
+          "end": 47.797
+        },
+        {
+          "text": "rosto",
+          "start": 47.807,
+          "end": 48.136
+        },
+        {
+          "text": "dela",
+          "start": 48.146,
+          "end": 48.379
+        },
+        {
+          "text": "da",
+          "start": 48.39,
+          "end": 48.506
+        },
+        {
+          "text": "cor",
+          "start": 48.517,
+          "end": 48.729
+        },
+        {
+          "text": "que",
+          "start": 48.739,
+          "end": 48.824
+        },
+        {
+          "text": "você",
+          "start": 48.835,
+          "end": 49.089
+        }
+      ]
+    },
+    {
+      "start": 49.1,
+      "end": 52.691,
+      "text": "quiser Ele pintou E a brincadeira nunca",
+      "words": [
+        {
+          "text": "quiser",
+          "start": 49.1,
+          "end": 49.449
+        },
+        {
+          "text": "Ele",
+          "start": 50.18,
+          "end": 50.424
+        },
+        {
+          "text": "pintou",
+          "start": 50.434,
+          "end": 50.879
+        },
+        {
+          "text": "E",
+          "start": 51.61,
+          "end": 51.705
+        },
+        {
+          "text": "a",
+          "start": 51.716,
+          "end": 51.769
+        },
+        {
+          "text": "brincadeira",
+          "start": 51.78,
+          "end": 52.309
+        },
+        {
+          "text": "nunca",
+          "start": 52.32,
+          "end": 52.691
+        }
+      ]
+    },
+    {
+      "start": 52.701,
+      "end": 55.72,
+      "text": "mais parou Hoje tem pó colorido balão",
+      "words": [
+        {
+          "text": "mais",
+          "start": 52.701,
+          "end": 52.924
+        },
+        {
+          "text": "parou",
+          "start": 52.934,
+          "end": 53.252
+        },
+        {
+          "text": "Hoje",
+          "start": 53.983,
+          "end": 54.322
+        },
+        {
+          "text": "tem",
+          "start": 54.502,
+          "end": 54.661
+        },
+        {
+          "text": "pó",
+          "start": 54.672,
+          "end": 54.809
+        },
+        {
+          "text": "colorido",
+          "start": 54.82,
+          "end": 55.244
+        },
+        {
+          "text": "balão",
+          "start": 55.424,
+          "end": 55.72
+        }
+      ]
+    },
+    {
+      "start": 55.731,
+      "end": 57.606,
+      "text": "de água tambor e doce na rua",
+      "words": [
+        {
+          "text": "de",
+          "start": 55.731,
+          "end": 55.837
+        },
+        {
+          "text": "água",
+          "start": 55.847,
+          "end": 56.155
+        },
+        {
+          "text": "tambor",
+          "start": 56.377,
+          "end": 56.769
+        },
+        {
+          "text": "e",
+          "start": 56.78,
+          "end": 56.833
+        },
+        {
+          "text": "doce",
+          "start": 56.843,
+          "end": 57.15
+        },
+        {
+          "text": "na",
+          "start": 57.161,
+          "end": 57.267
+        },
+        {
+          "text": "rua",
+          "start": 57.278,
+          "end": 57.606
+        }
+      ]
+    },
+    {
+      "start": 58.337,
+      "end": 60.074,
+      "text": "E debaixo de tanta cor não dá",
+      "words": [
+        {
+          "text": "E",
+          "start": 58.337,
+          "end": 58.422
+        },
+        {
+          "text": "debaixo",
+          "start": 58.432,
+          "end": 58.845
+        },
+        {
+          "text": "de",
+          "start": 58.856,
+          "end": 58.983
+        },
+        {
+          "text": "tanta",
+          "start": 58.994,
+          "end": 59.227
+        },
+        {
+          "text": "cor",
+          "start": 59.237,
+          "end": 59.492
+        },
+        {
+          "text": "não",
+          "start": 59.756,
+          "end": 59.958
+        },
+        {
+          "text": "dá",
+          "start": 59.968,
+          "end": 60.074
+        }
+      ]
+    },
+    {
+      "start": 60.085,
+      "end": 61.6,
+      "text": "para saber quem é rico quem é",
+      "words": [
+        {
+          "text": "para",
+          "start": 60.085,
+          "end": 60.244
+        },
+        {
+          "text": "saber",
+          "start": 60.254,
+          "end": 60.561
+        },
+        {
+          "text": "quem",
+          "start": 60.572,
+          "end": 60.773
+        },
+        {
+          "text": "é",
+          "start": 60.784,
+          "end": 60.826
+        },
+        {
+          "text": "rico",
+          "start": 60.837,
+          "end": 61.165
+        },
+        {
+          "text": "quem",
+          "start": 61.345,
+          "end": 61.536
+        },
+        {
+          "text": "é",
+          "start": 61.547,
+          "end": 61.6
+        }
+      ]
+    },
+    {
+      "start": 61.61,
+      "end": 64.269,
+      "text": "pobre quem é chefe Todo mundo fica",
+      "words": [
+        {
+          "text": "pobre",
+          "start": 61.61,
+          "end": 61.97
+        },
+        {
+          "text": "quem",
+          "start": 62.119,
+          "end": 62.299
+        },
+        {
+          "text": "é",
+          "start": 62.309,
+          "end": 62.341
+        },
+        {
+          "text": "chefe",
+          "start": 62.352,
+          "end": 62.786
+        },
+        {
+          "text": "Todo",
+          "start": 63.517,
+          "end": 63.761
+        },
+        {
+          "text": "mundo",
+          "start": 63.771,
+          "end": 64.047
+        },
+        {
+          "text": "fica",
+          "start": 64.057,
+          "end": 64.269
+        }
+      ]
+    },
+    {
+      "start": 64.28,
+      "end": 66.737,
+      "text": "da mesma cor todas É dia de",
+      "words": [
+        {
+          "text": "da",
+          "start": 64.28,
+          "end": 64.364
+        },
+        {
+          "text": "mesma",
+          "start": 64.375,
+          "end": 64.693
+        },
+        {
+          "text": "cor",
+          "start": 64.703,
+          "end": 64.947
+        },
+        {
+          "text": "todas",
+          "start": 65.148,
+          "end": 65.572
+        },
+        {
+          "text": "É",
+          "start": 66.303,
+          "end": 66.43
+        },
+        {
+          "text": "dia",
+          "start": 66.441,
+          "end": 66.642
+        },
+        {
+          "text": "de",
+          "start": 66.653,
+          "end": 66.737
+        }
+      ]
+    },
+    {
+      "start": 66.748,
+      "end": 68.761,
+      "text": "perdoar de fazer as pazes e de",
+      "words": [
+        {
+          "text": "perdoar",
+          "start": 66.748,
+          "end": 67.172
+        },
+        {
+          "text": "de",
+          "start": 67.415,
+          "end": 67.521
+        },
+        {
+          "text": "fazer",
+          "start": 67.532,
+          "end": 67.797
+        },
+        {
+          "text": "as",
+          "start": 67.807,
+          "end": 67.924
+        },
+        {
+          "text": "pazes",
+          "start": 67.934,
+          "end": 68.347
+        },
+        {
+          "text": "e",
+          "start": 68.591,
+          "end": 68.655
+        },
+        {
+          "text": "de",
+          "start": 68.665,
+          "end": 68.761
+        }
+      ]
+    },
+    {
+      "start": 68.771,
+      "end": 72.617,
+      "text": "recomeçar Depois é só tomar banho Uns",
+      "words": [
+        {
+          "text": "recomeçar",
+          "start": 68.771,
+          "end": 69.322
+        },
+        {
+          "text": "Depois",
+          "start": 70.053,
+          "end": 70.572
+        },
+        {
+          "text": "é",
+          "start": 70.773,
+          "end": 70.826
+        },
+        {
+          "text": "só",
+          "start": 70.837,
+          "end": 71.017
+        },
+        {
+          "text": "tomar",
+          "start": 71.028,
+          "end": 71.356
+        },
+        {
+          "text": "banho",
+          "start": 71.367,
+          "end": 71.684
+        },
+        {
+          "text": "Uns",
+          "start": 72.415,
+          "end": 72.617
+        }
+      ]
+    },
+    {
+      "start": 72.627,
+      "end": 75.106,
+      "text": "três E enquanto a Índia joga tinta",
+      "words": [
+        {
+          "text": "três",
+          "start": 72.627,
+          "end": 73.03
+        },
+        {
+          "text": "E",
+          "start": 73.761,
+          "end": 73.835
+        },
+        {
+          "text": "enquanto",
+          "start": 73.845,
+          "end": 74.227
+        },
+        {
+          "text": "a",
+          "start": 74.237,
+          "end": 74.28
+        },
+        {
+          "text": "Índia",
+          "start": 74.29,
+          "end": 74.502
+        },
+        {
+          "text": "joga",
+          "start": 74.513,
+          "end": 74.746
+        },
+        {
+          "text": "tinta",
+          "start": 74.756,
+          "end": 75.106
+        }
+      ]
+    },
+    {
+      "start": 75.286,
+      "end": 76.949,
+      "text": "tem um bicho pintando ovo por aí",
+      "words": [
+        {
+          "text": "tem",
+          "start": 75.286,
+          "end": 75.403
+        },
+        {
+          "text": "um",
+          "start": 75.413,
+          "end": 75.519
+        },
+        {
+          "text": "bicho",
+          "start": 75.53,
+          "end": 75.826
+        },
+        {
+          "text": "pintando",
+          "start": 75.837,
+          "end": 76.282
+        },
+        {
+          "text": "ovo",
+          "start": 76.292,
+          "end": 76.568
+        },
+        {
+          "text": "por",
+          "start": 76.578,
+          "end": 76.706
+        },
+        {
+          "text": "aí",
+          "start": 76.716,
+          "end": 76.949
+        }
+      ]
+    },
+    {
+      "start": 77.68,
+      "end": 79.047,
+      "text": "Segue que é o próximo",
+      "words": [
+        {
+          "text": "Segue",
+          "start": 77.68,
+          "end": 78.178
+        },
+        {
+          "text": "que",
+          "start": 78.337,
+          "end": 78.432
+        },
+        {
+          "text": "é",
+          "start": 78.443,
+          "end": 78.506
+        },
+        {
+          "text": "o",
+          "start": 78.517,
+          "end": 78.57
+        },
+        {
+          "text": "próximo",
+          "start": 78.581,
+          "end": 79.047
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Existe",
+      "start": 0.092,
+      "end": 0.516
+    },
+    {
+      "text": "um",
+      "start": 0.527,
+      "end": 0.611
+    },
+    {
+      "text": "dia",
+      "start": 0.622,
+      "end": 0.834
+    },
+    {
+      "text": "em",
+      "start": 0.845,
+      "end": 0.897
+    },
+    {
+      "text": "que",
+      "start": 0.908,
+      "end": 1.003
+    },
+    {
+      "text": "milhões",
+      "start": 1.014,
+      "end": 1.364
+    },
+    {
+      "text": "de",
+      "start": 1.374,
+      "end": 1.438
+    },
+    {
+      "text": "pessoas",
+      "start": 1.448,
+      "end": 1.861
+    },
+    {
+      "text": "jogam",
+      "start": 1.872,
+      "end": 2.19
+    },
+    {
+      "text": "tinta",
+      "start": 2.2,
+      "end": 2.465
+    },
+    {
+      "text": "em",
+      "start": 2.476,
+      "end": 2.539
+    },
+    {
+      "text": "desconhecidos",
+      "start": 2.55,
+      "end": 3.366
+    },
+    {
+      "text": "E",
+      "start": 4.089,
+      "end": 4.184
+    },
+    {
+      "text": "ninguém",
+      "start": 4.195,
+      "end": 4.534
+    },
+    {
+      "text": "briga",
+      "start": 4.545,
+      "end": 4.926
+    },
+    {
+      "text": "É",
+      "start": 5.657,
+      "end": 5.763
+    },
+    {
+      "text": "o",
+      "start": 5.773,
+      "end": 5.816
+    },
+    {
+      "text": "Holi",
+      "start": 5.826,
+      "end": 6.07
+    },
+    {
+      "text": "a",
+      "start": 6.261,
+      "end": 6.356
+    },
+    {
+      "text": "festa",
+      "start": 6.367,
+      "end": 6.674
+    },
+    {
+      "text": "das",
+      "start": 6.684,
+      "end": 6.843
+    },
+    {
+      "text": "cores",
+      "start": 6.854,
+      "end": 7.267
+    },
+    {
+      "text": "na",
+      "start": 7.394,
+      "end": 7.574
+    },
+    {
+      "text": "Índia",
+      "start": 7.585,
+      "end": 7.913
+    },
+    {
+      "text": "Acontece",
+      "start": 8.644,
+      "end": 9.184
+    },
+    {
+      "text": "em",
+      "start": 9.195,
+      "end": 9.248
+    },
+    {
+      "text": "março",
+      "start": 9.258,
+      "end": 9.608
+    },
+    {
+      "text": "na",
+      "start": 9.831,
+      "end": 9.947
+    },
+    {
+      "text": "lua",
+      "start": 9.958,
+      "end": 10.169
+    },
+    {
+      "text": "cheia",
+      "start": 10.18,
+      "end": 10.508
+    },
+    {
+      "text": "que",
+      "start": 10.519,
+      "end": 10.583
+    },
+    {
+      "text": "anuncia",
+      "start": 10.593,
+      "end": 10.953
+    },
+    {
+      "text": "a",
+      "start": 10.964,
+      "end": 10.996
+    },
+    {
+      "text": "primavera",
+      "start": 11.006,
+      "end": 11.557
+    },
+    {
+      "text": "A",
+      "start": 12.288,
+      "end": 12.383
+    },
+    {
+      "text": "história",
+      "start": 12.394,
+      "end": 12.754
+    },
+    {
+      "text": "começa",
+      "start": 12.765,
+      "end": 13.157
+    },
+    {
+      "text": "com",
+      "start": 13.167,
+      "end": 13.305
+    },
+    {
+      "text": "fogo",
+      "start": 13.316,
+      "end": 13.644
+    },
+    {
+      "text": "Conta",
+      "start": 14.375,
+      "end": 14.661
+    },
+    {
+      "text": "a",
+      "start": 14.672,
+      "end": 14.682
+    },
+    {
+      "text": "lenda",
+      "start": 14.693,
+      "end": 15.0
+    },
+    {
+      "text": "que",
+      "start": 15.011,
+      "end": 15.116
+    },
+    {
+      "text": "um",
+      "start": 15.127,
+      "end": 15.244
+    },
+    {
+      "text": "rei",
+      "start": 15.254,
+      "end": 15.456
+    },
+    {
+      "text": "se",
+      "start": 15.466,
+      "end": 15.561
+    },
+    {
+      "text": "achava",
+      "start": 15.572,
+      "end": 15.879
+    },
+    {
+      "text": "um",
+      "start": 15.89,
+      "end": 16.006
+    },
+    {
+      "text": "deus",
+      "start": 16.017,
+      "end": 16.356
+    },
+    {
+      "text": "e",
+      "start": 16.589,
+      "end": 16.631
+    },
+    {
+      "text": "queria",
+      "start": 16.642,
+      "end": 16.939
+    },
+    {
+      "text": "que",
+      "start": 16.949,
+      "end": 17.076
+    },
+    {
+      "text": "todos",
+      "start": 17.087,
+      "end": 17.383
+    },
+    {
+      "text": "o",
+      "start": 17.394,
+      "end": 17.489
+    },
+    {
+      "text": "adorassem",
+      "start": 17.5,
+      "end": 18.008
+    },
+    {
+      "text": "O",
+      "start": 18.739,
+      "end": 18.856
+    },
+    {
+      "text": "próprio",
+      "start": 18.867,
+      "end": 19.216
+    },
+    {
+      "text": "filho",
+      "start": 19.227,
+      "end": 19.47
+    },
+    {
+      "text": "disse",
+      "start": 19.481,
+      "end": 19.746
+    },
+    {
+      "text": "não",
+      "start": 19.756,
+      "end": 19.979
+    },
+    {
+      "text": "O",
+      "start": 20.71,
+      "end": 20.816
+    },
+    {
+      "text": "rei",
+      "start": 20.826,
+      "end": 21.006
+    },
+    {
+      "text": "então",
+      "start": 21.017,
+      "end": 21.303
+    },
+    {
+      "text": "chamou",
+      "start": 21.314,
+      "end": 21.631
+    },
+    {
+      "text": "a",
+      "start": 21.642,
+      "end": 21.695
+    },
+    {
+      "text": "irmã",
+      "start": 21.706,
+      "end": 21.981
+    },
+    {
+      "text": "Holika",
+      "start": 22.214,
+      "end": 22.574
+    },
+    {
+      "text": "que",
+      "start": 22.744,
+      "end": 22.828
+    },
+    {
+      "text": "o",
+      "start": 22.839,
+      "end": 22.881
+    },
+    {
+      "text": "fogo",
+      "start": 22.892,
+      "end": 23.199
+    },
+    {
+      "text": "não",
+      "start": 23.21,
+      "end": 23.379
+    },
+    {
+      "text": "queimava",
+      "start": 23.39,
+      "end": 23.845
+    },
+    {
+      "text": "Ela",
+      "start": 24.576,
+      "end": 24.799
+    },
+    {
+      "text": "sentou",
+      "start": 24.809,
+      "end": 25.127
+    },
+    {
+      "text": "na",
+      "start": 25.138,
+      "end": 25.233
+    },
+    {
+      "text": "fogueira",
+      "start": 25.244,
+      "end": 25.636
+    },
+    {
+      "text": "com",
+      "start": 25.646,
+      "end": 25.784
+    },
+    {
+      "text": "o",
+      "start": 25.794,
+      "end": 25.816
+    },
+    {
+      "text": "menino",
+      "start": 25.826,
+      "end": 26.133
+    },
+    {
+      "text": "no",
+      "start": 26.144,
+      "end": 26.25
+    },
+    {
+      "text": "colo",
+      "start": 26.261,
+      "end": 26.557
+    },
+    {
+      "text": "Só",
+      "start": 27.288,
+      "end": 27.553
+    },
+    {
+      "text": "que",
+      "start": 27.564,
+      "end": 27.659
+    },
+    {
+      "text": "deu",
+      "start": 27.669,
+      "end": 27.839
+    },
+    {
+      "text": "tudo",
+      "start": 27.85,
+      "end": 28.093
+    },
+    {
+      "text": "errado",
+      "start": 28.104,
+      "end": 28.464
+    },
+    {
+      "text": "Quem",
+      "start": 29.195,
+      "end": 29.396
+    },
+    {
+      "text": "queimou",
+      "start": 29.407,
+      "end": 29.767
+    },
+    {
+      "text": "foi",
+      "start": 29.778,
+      "end": 29.968
+    },
+    {
+      "text": "ela",
+      "start": 29.979,
+      "end": 30.254
+    },
+    {
+      "text": "O",
+      "start": 30.985,
+      "end": 31.059
+    },
+    {
+      "text": "menino",
+      "start": 31.07,
+      "end": 31.409
+    },
+    {
+      "text": "saiu",
+      "start": 31.419,
+      "end": 31.737
+    },
+    {
+      "text": "sem",
+      "start": 31.748,
+      "end": 31.981
+    },
+    {
+      "text": "um",
+      "start": 31.992,
+      "end": 32.076
+    },
+    {
+      "text": "arranhão",
+      "start": 32.087,
+      "end": 32.511
+    },
+    {
+      "text": "Por",
+      "start": 33.242,
+      "end": 33.4
+    },
+    {
+      "text": "isso",
+      "start": 33.411,
+      "end": 33.686
+    },
+    {
+      "text": "na",
+      "start": 33.877,
+      "end": 34.015
+    },
+    {
+      "text": "véspera",
+      "start": 34.025,
+      "end": 34.491
+    },
+    {
+      "text": "tem",
+      "start": 34.682,
+      "end": 34.799
+    },
+    {
+      "text": "fogueira",
+      "start": 34.809,
+      "end": 35.18
+    },
+    {
+      "text": "em",
+      "start": 35.191,
+      "end": 35.275
+    },
+    {
+      "text": "todo",
+      "start": 35.286,
+      "end": 35.551
+    },
+    {
+      "text": "lugar",
+      "start": 35.561,
+      "end": 35.869
+    },
+    {
+      "text": "É",
+      "start": 36.6,
+      "end": 36.716
+    },
+    {
+      "text": "o",
+      "start": 36.727,
+      "end": 36.78
+    },
+    {
+      "text": "bem",
+      "start": 36.79,
+      "end": 37.023
+    },
+    {
+      "text": "vencendo",
+      "start": 37.034,
+      "end": 37.447
+    },
+    {
+      "text": "o",
+      "start": 37.458,
+      "end": 37.479
+    },
+    {
+      "text": "mal.",
+      "start": 37.489,
+      "end": 37.744
+    },
+    {
+      "text": "E",
+      "start": 38.475,
+      "end": 38.58
+    },
+    {
+      "text": "as",
+      "start": 38.591,
+      "end": 38.739
+    },
+    {
+      "text": "cores",
+      "start": 38.75,
+      "end": 39.195
+    },
+    {
+      "text": "Vêm",
+      "start": 39.926,
+      "end": 40.159
+    },
+    {
+      "text": "de",
+      "start": 40.169,
+      "end": 40.297
+    },
+    {
+      "text": "outra",
+      "start": 40.307,
+      "end": 40.519
+    },
+    {
+      "text": "história",
+      "start": 40.53,
+      "end": 40.932
+    },
+    {
+      "text": "essa",
+      "start": 41.144,
+      "end": 41.398
+    },
+    {
+      "text": "de",
+      "start": 41.409,
+      "end": 41.494
+    },
+    {
+      "text": "amor",
+      "start": 41.504,
+      "end": 41.78
+    },
+    {
+      "text": "Krishna",
+      "start": 42.511,
+      "end": 42.892
+    },
+    {
+      "text": "tinha",
+      "start": 42.903,
+      "end": 43.093
+    },
+    {
+      "text": "a",
+      "start": 43.104,
+      "end": 43.136
+    },
+    {
+      "text": "pele",
+      "start": 43.146,
+      "end": 43.347
+    },
+    {
+      "text": "azul",
+      "start": 43.358,
+      "end": 43.697
+    },
+    {
+      "text": "e",
+      "start": 43.972,
+      "end": 44.047
+    },
+    {
+      "text": "morria",
+      "start": 44.057,
+      "end": 44.396
+    },
+    {
+      "text": "de",
+      "start": 44.407,
+      "end": 44.47
+    },
+    {
+      "text": "vergonha",
+      "start": 44.481,
+      "end": 44.926
+    },
+    {
+      "text": "perto",
+      "start": 44.936,
+      "end": 45.191
+    },
+    {
+      "text": "de",
+      "start": 45.201,
+      "end": 45.275
+    },
+    {
+      "text": "Radha",
+      "start": 45.286,
+      "end": 45.604
+    },
+    {
+      "text": "A",
+      "start": 46.335,
+      "end": 46.43
+    },
+    {
+      "text": "mãe",
+      "start": 46.441,
+      "end": 46.663
+    },
+    {
+      "text": "deu",
+      "start": 46.674,
+      "end": 46.833
+    },
+    {
+      "text": "uma",
+      "start": 46.843,
+      "end": 46.928
+    },
+    {
+      "text": "ideia",
+      "start": 46.939,
+      "end": 47.288
+    },
+    {
+      "text": "pinta",
+      "start": 47.5,
+      "end": 47.754
+    },
+    {
+      "text": "o",
+      "start": 47.765,
+      "end": 47.797
+    },
+    {
+      "text": "rosto",
+      "start": 47.807,
+      "end": 48.136
+    },
+    {
+      "text": "dela",
+      "start": 48.146,
+      "end": 48.379
+    },
+    {
+      "text": "da",
+      "start": 48.39,
+      "end": 48.506
+    },
+    {
+      "text": "cor",
+      "start": 48.517,
+      "end": 48.729
+    },
+    {
+      "text": "que",
+      "start": 48.739,
+      "end": 48.824
+    },
+    {
+      "text": "você",
+      "start": 48.835,
+      "end": 49.089
+    },
+    {
+      "text": "quiser",
+      "start": 49.1,
+      "end": 49.449
+    },
+    {
+      "text": "Ele",
+      "start": 50.18,
+      "end": 50.424
+    },
+    {
+      "text": "pintou",
+      "start": 50.434,
+      "end": 50.879
+    },
+    {
+      "text": "E",
+      "start": 51.61,
+      "end": 51.705
+    },
+    {
+      "text": "a",
+      "start": 51.716,
+      "end": 51.769
+    },
+    {
+      "text": "brincadeira",
+      "start": 51.78,
+      "end": 52.309
+    },
+    {
+      "text": "nunca",
+      "start": 52.32,
+      "end": 52.691
+    },
+    {
+      "text": "mais",
+      "start": 52.701,
+      "end": 52.924
+    },
+    {
+      "text": "parou",
+      "start": 52.934,
+      "end": 53.252
+    },
+    {
+      "text": "Hoje",
+      "start": 53.983,
+      "end": 54.322
+    },
+    {
+      "text": "tem",
+      "start": 54.502,
+      "end": 54.661
+    },
+    {
+      "text": "pó",
+      "start": 54.672,
+      "end": 54.809
+    },
+    {
+      "text": "colorido",
+      "start": 54.82,
+      "end": 55.244
+    },
+    {
+      "text": "balão",
+      "start": 55.424,
+      "end": 55.72
+    },
+    {
+      "text": "de",
+      "start": 55.731,
+      "end": 55.837
+    },
+    {
+      "text": "água",
+      "start": 55.847,
+      "end": 56.155
+    },
+    {
+      "text": "tambor",
+      "start": 56.377,
+      "end": 56.769
+    },
+    {
+      "text": "e",
+      "start": 56.78,
+      "end": 56.833
+    },
+    {
+      "text": "doce",
+      "start": 56.843,
+      "end": 57.15
+    },
+    {
+      "text": "na",
+      "start": 57.161,
+      "end": 57.267
+    },
+    {
+      "text": "rua",
+      "start": 57.278,
+      "end": 57.606
+    },
+    {
+      "text": "E",
+      "start": 58.337,
+      "end": 58.422
+    },
+    {
+      "text": "debaixo",
+      "start": 58.432,
+      "end": 58.845
+    },
+    {
+      "text": "de",
+      "start": 58.856,
+      "end": 58.983
+    },
+    {
+      "text": "tanta",
+      "start": 58.994,
+      "end": 59.227
+    },
+    {
+      "text": "cor",
+      "start": 59.237,
+      "end": 59.492
+    },
+    {
+      "text": "não",
+      "start": 59.756,
+      "end": 59.958
+    },
+    {
+      "text": "dá",
+      "start": 59.968,
+      "end": 60.074
+    },
+    {
+      "text": "para",
+      "start": 60.085,
+      "end": 60.244
+    },
+    {
+      "text": "saber",
+      "start": 60.254,
+      "end": 60.561
+    },
+    {
+      "text": "quem",
+      "start": 60.572,
+      "end": 60.773
+    },
+    {
+      "text": "é",
+      "start": 60.784,
+      "end": 60.826
+    },
+    {
+      "text": "rico",
+      "start": 60.837,
+      "end": 61.165
+    },
+    {
+      "text": "quem",
+      "start": 61.345,
+      "end": 61.536
+    },
+    {
+      "text": "é",
+      "start": 61.547,
+      "end": 61.6
+    },
+    {
+      "text": "pobre",
+      "start": 61.61,
+      "end": 61.97
+    },
+    {
+      "text": "quem",
+      "start": 62.119,
+      "end": 62.299
+    },
+    {
+      "text": "é",
+      "start": 62.309,
+      "end": 62.341
+    },
+    {
+      "text": "chefe",
+      "start": 62.352,
+      "end": 62.786
+    },
+    {
+      "text": "Todo",
+      "start": 63.517,
+      "end": 63.761
+    },
+    {
+      "text": "mundo",
+      "start": 63.771,
+      "end": 64.047
+    },
+    {
+      "text": "fica",
+      "start": 64.057,
+      "end": 64.269
+    },
+    {
+      "text": "da",
+      "start": 64.28,
+      "end": 64.364
+    },
+    {
+      "text": "mesma",
+      "start": 64.375,
+      "end": 64.693
+    },
+    {
+      "text": "cor",
+      "start": 64.703,
+      "end": 64.947
+    },
+    {
+      "text": "todas",
+      "start": 65.148,
+      "end": 65.572
+    },
+    {
+      "text": "É",
+      "start": 66.303,
+      "end": 66.43
+    },
+    {
+      "text": "dia",
+      "start": 66.441,
+      "end": 66.642
+    },
+    {
+      "text": "de",
+      "start": 66.653,
+      "end": 66.737
+    },
+    {
+      "text": "perdoar",
+      "start": 66.748,
+      "end": 67.172
+    },
+    {
+      "text": "de",
+      "start": 67.415,
+      "end": 67.521
+    },
+    {
+      "text": "fazer",
+      "start": 67.532,
+      "end": 67.797
+    },
+    {
+      "text": "as",
+      "start": 67.807,
+      "end": 67.924
+    },
+    {
+      "text": "pazes",
+      "start": 67.934,
+      "end": 68.347
+    },
+    {
+      "text": "e",
+      "start": 68.591,
+      "end": 68.655
+    },
+    {
+      "text": "de",
+      "start": 68.665,
+      "end": 68.761
+    },
+    {
+      "text": "recomeçar",
+      "start": 68.771,
+      "end": 69.322
+    },
+    {
+      "text": "Depois",
+      "start": 70.053,
+      "end": 70.572
+    },
+    {
+      "text": "é",
+      "start": 70.773,
+      "end": 70.826
+    },
+    {
+      "text": "só",
+      "start": 70.837,
+      "end": 71.017
+    },
+    {
+      "text": "tomar",
+      "start": 71.028,
+      "end": 71.356
+    },
+    {
+      "text": "banho",
+      "start": 71.367,
+      "end": 71.684
+    },
+    {
+      "text": "Uns",
+      "start": 72.415,
+      "end": 72.617
+    },
+    {
+      "text": "três",
+      "start": 72.627,
+      "end": 73.03
+    },
+    {
+      "text": "E",
+      "start": 73.761,
+      "end": 73.835
+    },
+    {
+      "text": "enquanto",
+      "start": 73.845,
+      "end": 74.227
+    },
+    {
+      "text": "a",
+      "start": 74.237,
+      "end": 74.28
+    },
+    {
+      "text": "Índia",
+      "start": 74.29,
+      "end": 74.502
+    },
+    {
+      "text": "joga",
+      "start": 74.513,
+      "end": 74.746
+    },
+    {
+      "text": "tinta",
+      "start": 74.756,
+      "end": 75.106
+    },
+    {
+      "text": "tem",
+      "start": 75.286,
+      "end": 75.403
+    },
+    {
+      "text": "um",
+      "start": 75.413,
+      "end": 75.519
+    },
+    {
+      "text": "bicho",
+      "start": 75.53,
+      "end": 75.826
+    },
+    {
+      "text": "pintando",
+      "start": 75.837,
+      "end": 76.282
+    },
+    {
+      "text": "ovo",
+      "start": 76.292,
+      "end": 76.568
+    },
+    {
+      "text": "por",
+      "start": 76.578,
+      "end": 76.706
+    },
+    {
+      "text": "aí",
+      "start": 76.716,
+      "end": 76.949
+    },
+    {
+      "text": "Segue",
+      "start": 77.68,
+      "end": 78.178
+    },
+    {
+      "text": "que",
+      "start": 78.337,
+      "end": 78.432
+    },
+    {
+      "text": "é",
+      "start": 78.443,
+      "end": 78.506
+    },
+    {
+      "text": "o",
+      "start": 78.517,
+      "end": 78.57
+    },
+    {
+      "text": "próximo",
+      "start": 78.581,
+      "end": 79.047
+    }
+  ]
+}

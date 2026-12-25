@@ -29,3 +29,36 @@
 **14 Dia dos Namorados:** [BBC via O Povo](https://www.opovo.com.br/agencia/bbc/2025/02/13/por-que-o-dia-dos-namorados-e-em-fevereiro-no-resto-do-mundo-e-no-brasil-e-em-junho.html), [Brasil de Fato](https://www.brasildefato.com.br/2017/06/12/dia-dos-namorados-foi-criado-em-1949-por-joao-doria-pai-do-prefeito-de-sao-paulo). As fontes divergem entre 1948 e 1949, por isso "fim dos anos quarenta". Loja extinta: conhecimento geral.
 
 **15 Páscoa:** [Biblioteca do Congresso](https://blogs.loc.gov/folklife/2016/03/easter-bunny/), [Christianity Today](https://www.christianitytoday.com/2010/02/how-fast-of-lent-gave-us-easter-eggs/), [Easter egg](https://en.wikipedia.org/wiki/Easter_egg)
+
+
+## Segunda leva: datas do mundo
+
+**16 Dia da Marmota:** [NPR](https://www.npr.org/2023/02/02/1153728064), [History](https://www.history.com/articles/groundhog-day-history-and-facts), [Time](https://time.com/3685895), CBS News (acertos). A taxa de acerto varia de 35% a 40% conforme a fonte.
+
+**17 São Patrício:** [History](https://www.history.com/articles/st-patricks-day-facts), [NPR](https://www.npr.org/2022/03/16/1086988193) (rio de Chicago), Euronews (17/03/2025), Smithsonian. Cobras e anos cuidando de ovelhas: conhecimento geral.
+
+**18 Holi:** [National Geographic](https://www.nationalgeographic.com/history/article/facts-hindu-holi-festival), [Holi](https://en.wikipedia.org/wiki/Holi), [History](https://www.history.com/articles/holi), Office Holidays (data de 2027)
+
+**19 Dia da Mentira:** [NPR](https://www.npr.org/2022/04/01/1089947257), [Biblioteca do Congresso](https://blogs.loc.gov/folklife/2016/03/april-fools/) (poema de 1508), National Geographic
+
+**20 Midsommar:** [Skansen](https://skansen.se), [Visit Sweden](https://visitsweden.com), [Time Out](https://www.timeout.com/sweden), Mental Floss. Véspera em 25/06/2027: cálculo próprio (sexta entre 19 e 25 de junho).
+
+**21 Inti Raymi:** [Inti Raymi](https://en.wikipedia.org/wiki/Inti_Raymi), Lonely Planet, [Andina](https://andina.pe)
+
+**22 Quatro de julho:** [Arquivo Nacional dos EUA](https://prologue.blogs.archives.gov/2013/07/02/), PBS (carta de John Adams), Deseret News (04/07/2014)
+
+**23 Tanabata:** [Tanabata](https://en.wikipedia.org/wiki/Tanabata), [Nippon.com](https://www.nippon.com), [Kyoto Travel](https://kyoto.travel)
+
+**24 Tomatina:** [La Tomatina](https://en.wikipedia.org/wiki/La_Tomatina), Smithsonian, History. Regra de amassar o tomate: conhecimento geral.
+
+**25 Oktoberfest:** [History](https://www.history.com/articles/oktoberfest-origins), [Munique](https://www.muenchen.de), [Oktoberfest](https://www.oktoberfest.de). Blumenau: [NSC Total](https://www.nsctotal.com.br/?p=2412632), revista da UFSC (a festa já estava planejada antes da enchente).
+
+**26 Halloween:** [History](https://www.history.com/articles/history-of-the-jack-o-lantern-irish-origins), [World History](https://www.worldhistory.org/article/2830/), Smithsonian. A história de Jack é lenda, e o vídeo diz isso.
+
+**27 Dia dos Mortos:** PBS NewsHour (desfile e o filme Spectre), [Quartz](https://qz.com/823043), National Geographic, History
+
+**28 Noite das Fogueiras:** [Arquivo Nacional britânico](https://www.nationalarchives.gov.uk) (carta a Monteagle), Royal Museums Greenwich, [Etymonline](https://www.etymonline.com/word/Guy), Smithsonian. Máscara de V: conhecimento geral.
+
+**29 Lanternas:** [The Thaiger](https://thethaiger.com), [Thailand Foundation](https://thailandfoundation.or.th/?p=2333), Time Out, UME Travel (data de 2027). A ligação com Enrolados é provável, não confirmada: o vídeo diz "muita gente aposta".
+
+**30 Ação de Graças:** [History](https://www.history.com/articles/history-of-thanksgiving), [World History](https://www.worldhistory.org/article/1646/), National Geographic. "Quase metade morreu", cardápio e luto indígena: conhecimento geral.

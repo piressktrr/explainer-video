@@ -1,0 +1,2336 @@
+{
+  "engine": "edge-tts",
+  "voice": "pt-BR-AntonioNeural",
+  "duration": 87.024,
+  "cues": [
+    {
+      "start": 0.092,
+      "end": 2.86,
+      "text": "Mais de cem toneladas de tomate Vinte",
+      "words": [
+        {
+          "text": "Mais",
+          "start": 0.092,
+          "end": 0.389
+        },
+        {
+          "text": "de",
+          "start": 0.4,
+          "end": 0.495
+        },
+        {
+          "text": "cem",
+          "start": 0.505,
+          "end": 0.739
+        },
+        {
+          "text": "toneladas",
+          "start": 0.749,
+          "end": 1.258
+        },
+        {
+          "text": "de",
+          "start": 1.268,
+          "end": 1.364
+        },
+        {
+          "text": "tomate",
+          "start": 1.374,
+          "end": 1.808
+        },
+        {
+          "text": "Vinte",
+          "start": 2.532,
+          "end": 2.86
+        }
+      ]
+    },
+    {
+      "start": 2.871,
+      "end": 6.472,
+      "text": "mil pessoas Uma hora E tudo começou",
+      "words": [
+        {
+          "text": "mil",
+          "start": 2.871,
+          "end": 3.008
+        },
+        {
+          "text": "pessoas",
+          "start": 3.019,
+          "end": 3.612
+        },
+        {
+          "text": "Uma",
+          "start": 4.343,
+          "end": 4.608
+        },
+        {
+          "text": "hora",
+          "start": 4.619,
+          "end": 4.915
+        },
+        {
+          "text": "E",
+          "start": 5.646,
+          "end": 5.773
+        },
+        {
+          "text": "tudo",
+          "start": 5.784,
+          "end": 6.049
+        },
+        {
+          "text": "começou",
+          "start": 6.059,
+          "end": 6.472
+        }
+      ]
+    },
+    {
+      "start": 6.483,
+      "end": 9.439,
+      "text": "com uma briga Buñol na Espanha agosto",
+      "words": [
+        {
+          "text": "com",
+          "start": 6.483,
+          "end": 6.631
+        },
+        {
+          "text": "uma",
+          "start": 6.642,
+          "end": 6.769
+        },
+        {
+          "text": "briga",
+          "start": 6.78,
+          "end": 7.108
+        },
+        {
+          "text": "Buñol",
+          "start": 7.839,
+          "end": 8.22
+        },
+        {
+          "text": "na",
+          "start": 8.411,
+          "end": 8.485
+        },
+        {
+          "text": "Espanha",
+          "start": 8.496,
+          "end": 8.877
+        },
+        {
+          "text": "agosto",
+          "start": 9.047,
+          "end": 9.439
+        }
+      ]
+    },
+    {
+      "start": 9.449,
+      "end": 13.04,
+      "text": "de 1945 Passava um desfile na praça",
+      "words": [
+        {
+          "text": "de",
+          "start": 9.449,
+          "end": 9.534
+        },
+        {
+          "text": "1945",
+          "start": 9.544,
+          "end": 10.9
+        },
+        {
+          "text": "Passava",
+          "start": 11.631,
+          "end": 12.045
+        },
+        {
+          "text": "um",
+          "start": 12.055,
+          "end": 12.119
+        },
+        {
+          "text": "desfile",
+          "start": 12.129,
+          "end": 12.511
+        },
+        {
+          "text": "na",
+          "start": 12.521,
+          "end": 12.638
+        },
+        {
+          "text": "praça",
+          "start": 12.648,
+          "end": 13.04
+        }
+      ]
+    },
+    {
+      "start": 13.771,
+      "end": 16.398,
+      "text": "Uns jovens queriam entrar deu empurra-empurra e",
+      "words": [
+        {
+          "text": "Uns",
+          "start": 13.771,
+          "end": 13.941
+        },
+        {
+          "text": "jovens",
+          "start": 13.951,
+          "end": 14.343
+        },
+        {
+          "text": "queriam",
+          "start": 14.354,
+          "end": 14.661
+        },
+        {
+          "text": "entrar",
+          "start": 14.672,
+          "end": 14.989
+        },
+        {
+          "text": "deu",
+          "start": 15.18,
+          "end": 15.35
+        },
+        {
+          "text": "empurra-empurra",
+          "start": 15.36,
+          "end": 16.123
+        },
+        {
+          "text": "e",
+          "start": 16.324,
+          "end": 16.398
+        }
+      ]
+    },
+    {
+      "start": 16.409,
+      "end": 19.131,
+      "text": "alguém caiu Do lado tinha uma banca",
+      "words": [
+        {
+          "text": "alguém",
+          "start": 16.409,
+          "end": 16.684
+        },
+        {
+          "text": "caiu",
+          "start": 16.695,
+          "end": 17.044
+        },
+        {
+          "text": "Do",
+          "start": 17.775,
+          "end": 17.934
+        },
+        {
+          "text": "lado",
+          "start": 17.945,
+          "end": 18.263
+        },
+        {
+          "text": "tinha",
+          "start": 18.475,
+          "end": 18.644
+        },
+        {
+          "text": "uma",
+          "start": 18.655,
+          "end": 18.782
+        },
+        {
+          "text": "banca",
+          "start": 18.792,
+          "end": 19.131
+        }
+      ]
+    },
+    {
+      "start": 19.142,
+      "end": 21.483,
+      "text": "de verduras Você já sabe o que",
+      "words": [
+        {
+          "text": "de",
+          "start": 19.142,
+          "end": 19.216
+        },
+        {
+          "text": "verduras",
+          "start": 19.227,
+          "end": 19.809
+        },
+        {
+          "text": "Você",
+          "start": 20.54,
+          "end": 20.858
+        },
+        {
+          "text": "já",
+          "start": 20.869,
+          "end": 21.017
+        },
+        {
+          "text": "sabe",
+          "start": 21.028,
+          "end": 21.324
+        },
+        {
+          "text": "o",
+          "start": 21.335,
+          "end": 21.367
+        },
+        {
+          "text": "que",
+          "start": 21.377,
+          "end": 21.483
+        }
+      ]
+    },
+    {
+      "start": 21.494,
+      "end": 24.015,
+      "text": "voou A polícia acabou com a bagunça",
+      "words": [
+        {
+          "text": "voou",
+          "start": 21.494,
+          "end": 21.822
+        },
+        {
+          "text": "A",
+          "start": 22.553,
+          "end": 22.648
+        },
+        {
+          "text": "polícia",
+          "start": 22.659,
+          "end": 23.04
+        },
+        {
+          "text": "acabou",
+          "start": 23.051,
+          "end": 23.358
+        },
+        {
+          "text": "com",
+          "start": 23.369,
+          "end": 23.506
+        },
+        {
+          "text": "a",
+          "start": 23.517,
+          "end": 23.538
+        },
+        {
+          "text": "bagunça",
+          "start": 23.549,
+          "end": 24.015
+        }
+      ]
+    },
+    {
+      "start": 24.746,
+      "end": 26.674,
+      "text": "Só que no ano seguinte eles voltaram",
+      "words": [
+        {
+          "text": "Só",
+          "start": 24.746,
+          "end": 24.979
+        },
+        {
+          "text": "que",
+          "start": 24.989,
+          "end": 25.095
+        },
+        {
+          "text": "no",
+          "start": 25.106,
+          "end": 25.212
+        },
+        {
+          "text": "ano",
+          "start": 25.222,
+          "end": 25.371
+        },
+        {
+          "text": "seguinte",
+          "start": 25.381,
+          "end": 25.826
+        },
+        {
+          "text": "eles",
+          "start": 25.996,
+          "end": 26.186
+        },
+        {
+          "text": "voltaram",
+          "start": 26.197,
+          "end": 26.674
+        }
+      ]
+    },
+    {
+      "start": 27.405,
+      "end": 29.227,
+      "text": "E dessa vez trouxeram o tomate de",
+      "words": [
+        {
+          "text": "E",
+          "start": 27.405,
+          "end": 27.479
+        },
+        {
+          "text": "dessa",
+          "start": 27.489,
+          "end": 27.754
+        },
+        {
+          "text": "vez",
+          "start": 27.765,
+          "end": 28.072
+        },
+        {
+          "text": "trouxeram",
+          "start": 28.242,
+          "end": 28.697
+        },
+        {
+          "text": "o",
+          "start": 28.708,
+          "end": 28.739
+        },
+        {
+          "text": "tomate",
+          "start": 28.75,
+          "end": 29.121
+        },
+        {
+          "text": "de",
+          "start": 29.131,
+          "end": 29.227
+        }
+      ]
+    },
+    {
+      "start": 29.237,
+      "end": 33.845,
+      "text": "casa Proibiram Eles fizeram de novo Proibiram",
+      "words": [
+        {
+          "text": "casa",
+          "start": 29.237,
+          "end": 29.555
+        },
+        {
+          "text": "Proibiram",
+          "start": 30.286,
+          "end": 30.837
+        },
+        {
+          "text": "Eles",
+          "start": 31.568,
+          "end": 31.769
+        },
+        {
+          "text": "fizeram",
+          "start": 31.78,
+          "end": 32.161
+        },
+        {
+          "text": "de",
+          "start": 32.172,
+          "end": 32.267
+        },
+        {
+          "text": "novo",
+          "start": 32.278,
+          "end": 32.595
+        },
+        {
+          "text": "Proibiram",
+          "start": 33.326,
+          "end": 33.845
+        }
+      ]
+    },
+    {
+      "start": 33.856,
+      "end": 38.083,
+      "text": "outra vez Aí em 1957 o povo fez",
+      "words": [
+        {
+          "text": "outra",
+          "start": 33.856,
+          "end": 34.131
+        },
+        {
+          "text": "vez",
+          "start": 34.142,
+          "end": 34.492
+        },
+        {
+          "text": "Aí",
+          "start": 35.222,
+          "end": 35.53
+        },
+        {
+          "text": "em 1957",
+          "start": 35.72,
+          "end": 37.278
+        },
+        {
+          "text": "o",
+          "start": 37.521,
+          "end": 37.616
+        },
+        {
+          "text": "povo",
+          "start": 37.627,
+          "end": 37.934
+        },
+        {
+          "text": "fez",
+          "start": 37.945,
+          "end": 38.083
+        }
+      ]
+    },
+    {
+      "start": 38.093,
+      "end": 41.144,
+      "text": "um protesto genial um enterro Com caixão",
+      "words": [
+        {
+          "text": "um",
+          "start": 38.093,
+          "end": 38.199
+        },
+        {
+          "text": "protesto",
+          "start": 38.21,
+          "end": 38.623
+        },
+        {
+          "text": "genial",
+          "start": 38.633,
+          "end": 39.036
+        },
+        {
+          "text": "um",
+          "start": 39.216,
+          "end": 39.375
+        },
+        {
+          "text": "enterro",
+          "start": 39.386,
+          "end": 39.788
+        },
+        {
+          "text": "Com",
+          "start": 40.519,
+          "end": 40.678
+        },
+        {
+          "text": "caixão",
+          "start": 40.689,
+          "end": 41.144
+        }
+      ]
+    },
+    {
+      "start": 41.356,
+      "end": 43.739,
+      "text": "banda marcha fúnebre e dentro do caixão",
+      "words": [
+        {
+          "text": "banda",
+          "start": 41.356,
+          "end": 41.684
+        },
+        {
+          "text": "marcha",
+          "start": 41.886,
+          "end": 42.193
+        },
+        {
+          "text": "fúnebre",
+          "start": 42.203,
+          "end": 42.617
+        },
+        {
+          "text": "e",
+          "start": 42.818,
+          "end": 42.892
+        },
+        {
+          "text": "dentro",
+          "start": 42.903,
+          "end": 43.21
+        },
+        {
+          "text": "do",
+          "start": 43.22,
+          "end": 43.294
+        },
+        {
+          "text": "caixão",
+          "start": 43.305,
+          "end": 43.739
+        }
+      ]
+    },
+    {
+      "start": 43.983,
+      "end": 47.998,
+      "text": "um tomate gigante Funcionou A festa voltou",
+      "words": [
+        {
+          "text": "um",
+          "start": 43.983,
+          "end": 44.11
+        },
+        {
+          "text": "tomate",
+          "start": 44.121,
+          "end": 44.492
+        },
+        {
+          "text": "gigante",
+          "start": 44.502,
+          "end": 44.979
+        },
+        {
+          "text": "Funcionou",
+          "start": 45.71,
+          "end": 46.377
+        },
+        {
+          "text": "A",
+          "start": 47.108,
+          "end": 47.214
+        },
+        {
+          "text": "festa",
+          "start": 47.225,
+          "end": 47.574
+        },
+        {
+          "text": "voltou",
+          "start": 47.585,
+          "end": 47.998
+        }
+      ]
+    },
+    {
+      "start": 48.178,
+      "end": 50.9,
+      "text": "e nunca mais parou Hoje na última",
+      "words": [
+        {
+          "text": "e",
+          "start": 48.178,
+          "end": 48.241
+        },
+        {
+          "text": "nunca",
+          "start": 48.252,
+          "end": 48.602
+        },
+        {
+          "text": "mais",
+          "start": 48.612,
+          "end": 48.835
+        },
+        {
+          "text": "parou",
+          "start": 48.845,
+          "end": 49.153
+        },
+        {
+          "text": "Hoje",
+          "start": 49.883,
+          "end": 50.201
+        },
+        {
+          "text": "na",
+          "start": 50.424,
+          "end": 50.551
+        },
+        {
+          "text": "última",
+          "start": 50.561,
+          "end": 50.9
+        }
+      ]
+    },
+    {
+      "start": 50.911,
+      "end": 53.125,
+      "text": "quarta-feira de agosto os caminhões entram na",
+      "words": [
+        {
+          "text": "quarta-feira",
+          "start": 50.911,
+          "end": 51.494
+        },
+        {
+          "text": "de",
+          "start": 51.504,
+          "end": 51.568
+        },
+        {
+          "text": "agosto",
+          "start": 51.578,
+          "end": 51.992
+        },
+        {
+          "text": "os",
+          "start": 52.225,
+          "end": 52.33
+        },
+        {
+          "text": "caminhões",
+          "start": 52.341,
+          "end": 52.733
+        },
+        {
+          "text": "entram",
+          "start": 52.744,
+          "end": 53.04
+        },
+        {
+          "text": "na",
+          "start": 53.051,
+          "end": 53.125
+        }
+      ]
+    },
+    {
+      "start": 53.136,
+      "end": 55.169,
+      "text": "cidade vem o sinal e vale tudo",
+      "words": [
+        {
+          "text": "cidade",
+          "start": 53.136,
+          "end": 53.549
+        },
+        {
+          "text": "vem",
+          "start": 53.792,
+          "end": 53.951
+        },
+        {
+          "text": "o",
+          "start": 53.962,
+          "end": 53.994
+        },
+        {
+          "text": "sinal",
+          "start": 54.004,
+          "end": 54.375
+        },
+        {
+          "text": "e",
+          "start": 54.555,
+          "end": 54.629
+        },
+        {
+          "text": "vale",
+          "start": 54.64,
+          "end": 54.894
+        },
+        {
+          "text": "tudo",
+          "start": 54.905,
+          "end": 55.169
+        }
+      ]
+    },
+    {
+      "start": 55.9,
+      "end": 58.676,
+      "text": "Quer dizer quase tudo Tem que amassar",
+      "words": [
+        {
+          "text": "Quer",
+          "start": 55.9,
+          "end": 56.102
+        },
+        {
+          "text": "dizer",
+          "start": 56.112,
+          "end": 56.451
+        },
+        {
+          "text": "quase",
+          "start": 56.695,
+          "end": 57.044
+        },
+        {
+          "text": "tudo",
+          "start": 57.055,
+          "end": 57.373
+        },
+        {
+          "text": "Tem",
+          "start": 58.104,
+          "end": 58.263
+        },
+        {
+          "text": "que",
+          "start": 58.273,
+          "end": 58.326
+        },
+        {
+          "text": "amassar",
+          "start": 58.337,
+          "end": 58.676
+        }
+      ]
+    },
+    {
+      "start": 58.686,
+      "end": 60.36,
+      "text": "o tomate antes de jogar para não",
+      "words": [
+        {
+          "text": "o",
+          "start": 58.686,
+          "end": 58.718
+        },
+        {
+          "text": "tomate",
+          "start": 58.729,
+          "end": 59.121
+        },
+        {
+          "text": "antes",
+          "start": 59.131,
+          "end": 59.364
+        },
+        {
+          "text": "de",
+          "start": 59.375,
+          "end": 59.449
+        },
+        {
+          "text": "jogar",
+          "start": 59.46,
+          "end": 59.862
+        },
+        {
+          "text": "para",
+          "start": 60.042,
+          "end": 60.201
+        },
+        {
+          "text": "não",
+          "start": 60.212,
+          "end": 60.36
+        }
+      ]
+    },
+    {
+      "start": 60.371,
+      "end": 63.559,
+      "text": "machucar ninguém Uma hora depois outro sinal",
+      "words": [
+        {
+          "text": "machucar",
+          "start": 60.371,
+          "end": 60.773
+        },
+        {
+          "text": "ninguém",
+          "start": 60.784,
+          "end": 61.144
+        },
+        {
+          "text": "Uma",
+          "start": 61.875,
+          "end": 62.087
+        },
+        {
+          "text": "hora",
+          "start": 62.097,
+          "end": 62.32
+        },
+        {
+          "text": "depois",
+          "start": 62.331,
+          "end": 62.722
+        },
+        {
+          "text": "outro",
+          "start": 62.913,
+          "end": 63.178
+        },
+        {
+          "text": "sinal",
+          "start": 63.189,
+          "end": 63.559
+        }
+      ]
+    },
+    {
+      "start": 64.29,
+      "end": 66.896,
+      "text": "Acabou Vem a água lava a rua",
+      "words": [
+        {
+          "text": "Acabou",
+          "start": 64.29,
+          "end": 64.799
+        },
+        {
+          "text": "Vem",
+          "start": 65.53,
+          "end": 65.773
+        },
+        {
+          "text": "a",
+          "start": 65.784,
+          "end": 65.837
+        },
+        {
+          "text": "água",
+          "start": 65.847,
+          "end": 66.155
+        },
+        {
+          "text": "lava",
+          "start": 66.419,
+          "end": 66.621
+        },
+        {
+          "text": "a",
+          "start": 66.631,
+          "end": 66.652
+        },
+        {
+          "text": "rua",
+          "start": 66.663,
+          "end": 66.896
+        }
+      ]
+    },
+    {
+      "start": 67.161,
+      "end": 68.994,
+      "text": "lava as pessoas e a cidade volta",
+      "words": [
+        {
+          "text": "lava",
+          "start": 67.161,
+          "end": 67.373
+        },
+        {
+          "text": "as",
+          "start": 67.383,
+          "end": 67.468
+        },
+        {
+          "text": "pessoas",
+          "start": 67.479,
+          "end": 67.955
+        },
+        {
+          "text": "e",
+          "start": 68.189,
+          "end": 68.241
+        },
+        {
+          "text": "a",
+          "start": 68.252,
+          "end": 68.295
+        },
+        {
+          "text": "cidade",
+          "start": 68.305,
+          "end": 68.686
+        },
+        {
+          "text": "volta",
+          "start": 68.697,
+          "end": 68.994
+        }
+      ]
+    },
+    {
+      "start": 69.004,
+      "end": 70.646,
+      "text": "a ser uma cidade pequena e tranquila",
+      "words": [
+        {
+          "text": "a",
+          "start": 69.004,
+          "end": 69.025
+        },
+        {
+          "text": "ser",
+          "start": 69.036,
+          "end": 69.184
+        },
+        {
+          "text": "uma",
+          "start": 69.195,
+          "end": 69.311
+        },
+        {
+          "text": "cidade",
+          "start": 69.322,
+          "end": 69.714
+        },
+        {
+          "text": "pequena",
+          "start": 69.725,
+          "end": 70.095
+        },
+        {
+          "text": "e",
+          "start": 70.106,
+          "end": 70.148
+        },
+        {
+          "text": "tranquila",
+          "start": 70.159,
+          "end": 70.646
+        }
+      ]
+    },
+    {
+      "start": 71.377,
+      "end": 72.373,
+      "text": "É a prova de que dá para",
+      "words": [
+        {
+          "text": "É",
+          "start": 71.377,
+          "end": 71.483
+        },
+        {
+          "text": "a",
+          "start": 71.494,
+          "end": 71.557
+        },
+        {
+          "text": "prova",
+          "start": 71.568,
+          "end": 71.896
+        },
+        {
+          "text": "de",
+          "start": 71.907,
+          "end": 71.992
+        },
+        {
+          "text": "que",
+          "start": 72.002,
+          "end": 72.097
+        },
+        {
+          "text": "dá",
+          "start": 72.108,
+          "end": 72.193
+        },
+        {
+          "text": "para",
+          "start": 72.203,
+          "end": 72.373
+        }
+      ]
+    },
+    {
+      "start": 72.383,
+      "end": 75.106,
+      "text": "transformar briga em brincadeira É só todo",
+      "words": [
+        {
+          "text": "transformar",
+          "start": 72.383,
+          "end": 72.86
+        },
+        {
+          "text": "briga",
+          "start": 72.871,
+          "end": 73.125
+        },
+        {
+          "text": "em",
+          "start": 73.136,
+          "end": 73.189
+        },
+        {
+          "text": "brincadeira",
+          "start": 73.199,
+          "end": 73.782
+        },
+        {
+          "text": "É",
+          "start": 74.513,
+          "end": 74.629
+        },
+        {
+          "text": "só",
+          "start": 74.64,
+          "end": 74.799
+        },
+        {
+          "text": "todo",
+          "start": 74.809,
+          "end": 75.106
+        }
+      ]
+    },
+    {
+      "start": 75.117,
+      "end": 77.67,
+      "text": "mundo sair sujo igual Quem jogou o",
+      "words": [
+        {
+          "text": "mundo",
+          "start": 75.117,
+          "end": 75.392
+        },
+        {
+          "text": "sair",
+          "start": 75.403,
+          "end": 75.731
+        },
+        {
+          "text": "sujo",
+          "start": 75.742,
+          "end": 76.017
+        },
+        {
+          "text": "igual",
+          "start": 76.028,
+          "end": 76.335
+        },
+        {
+          "text": "Quem",
+          "start": 77.066,
+          "end": 77.267
+        },
+        {
+          "text": "jogou",
+          "start": 77.278,
+          "end": 77.617
+        },
+        {
+          "text": "o",
+          "start": 77.627,
+          "end": 77.67
+        }
+      ]
+    },
+    {
+      "start": 77.68,
+      "end": 80.71,
+      "text": "primeiro tomate Isso ninguém sabe ao certo",
+      "words": [
+        {
+          "text": "primeiro",
+          "start": 77.68,
+          "end": 77.998
+        },
+        {
+          "text": "tomate",
+          "start": 78.008,
+          "end": 78.422
+        },
+        {
+          "text": "Isso",
+          "start": 79.153,
+          "end": 79.46
+        },
+        {
+          "text": "ninguém",
+          "start": 79.65,
+          "end": 79.947
+        },
+        {
+          "text": "sabe",
+          "start": 79.958,
+          "end": 80.233
+        },
+        {
+          "text": "ao",
+          "start": 80.244,
+          "end": 80.318
+        },
+        {
+          "text": "certo",
+          "start": 80.328,
+          "end": 80.71
+        }
+      ]
+    },
+    {
+      "start": 81.441,
+      "end": 83.125,
+      "text": "E na Alemanha a festa de outubro",
+      "words": [
+        {
+          "text": "E",
+          "start": 81.441,
+          "end": 81.525
+        },
+        {
+          "text": "na",
+          "start": 81.536,
+          "end": 81.642
+        },
+        {
+          "text": "Alemanha",
+          "start": 81.653,
+          "end": 82.097
+        },
+        {
+          "text": "a",
+          "start": 82.309,
+          "end": 82.383
+        },
+        {
+          "text": "festa",
+          "start": 82.394,
+          "end": 82.733
+        },
+        {
+          "text": "de",
+          "start": 82.744,
+          "end": 82.818
+        },
+        {
+          "text": "outubro",
+          "start": 82.828,
+          "end": 83.125
+        }
+      ]
+    },
+    {
+      "start": 83.136,
+      "end": 85.837,
+      "text": "acontece em setembro Segue que é o",
+      "words": [
+        {
+          "text": "acontece",
+          "start": 83.136,
+          "end": 83.633
+        },
+        {
+          "text": "em",
+          "start": 83.644,
+          "end": 83.697
+        },
+        {
+          "text": "setembro",
+          "start": 83.708,
+          "end": 84.216
+        },
+        {
+          "text": "Segue",
+          "start": 84.947,
+          "end": 85.445
+        },
+        {
+          "text": "que",
+          "start": 85.604,
+          "end": 85.699
+        },
+        {
+          "text": "é",
+          "start": 85.71,
+          "end": 85.773
+        },
+        {
+          "text": "o",
+          "start": 85.784,
+          "end": 85.837
+        }
+      ]
+    },
+    {
+      "start": 85.847,
+      "end": 86.314,
+      "text": "próximo",
+      "words": [
+        {
+          "text": "próximo",
+          "start": 85.847,
+          "end": 86.314
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Mais",
+      "start": 0.092,
+      "end": 0.389
+    },
+    {
+      "text": "de",
+      "start": 0.4,
+      "end": 0.495
+    },
+    {
+      "text": "cem",
+      "start": 0.505,
+      "end": 0.739
+    },
+    {
+      "text": "toneladas",
+      "start": 0.749,
+      "end": 1.258
+    },
+    {
+      "text": "de",
+      "start": 1.268,
+      "end": 1.364
+    },
+    {
+      "text": "tomate",
+      "start": 1.374,
+      "end": 1.808
+    },
+    {
+      "text": "Vinte",
+      "start": 2.532,
+      "end": 2.86
+    },
+    {
+      "text": "mil",
+      "start": 2.871,
+      "end": 3.008
+    },
+    {
+      "text": "pessoas",
+      "start": 3.019,
+      "end": 3.612
+    },
+    {
+      "text": "Uma",
+      "start": 4.343,
+      "end": 4.608
+    },
+    {
+      "text": "hora",
+      "start": 4.619,
+      "end": 4.915
+    },
+    {
+      "text": "E",
+      "start": 5.646,
+      "end": 5.773
+    },
+    {
+      "text": "tudo",
+      "start": 5.784,
+      "end": 6.049
+    },
+    {
+      "text": "começou",
+      "start": 6.059,
+      "end": 6.472
+    },
+    {
+      "text": "com",
+      "start": 6.483,
+      "end": 6.631
+    },
+    {
+      "text": "uma",
+      "start": 6.642,
+      "end": 6.769
+    },
+    {
+      "text": "briga",
+      "start": 6.78,
+      "end": 7.108
+    },
+    {
+      "text": "Buñol",
+      "start": 7.839,
+      "end": 8.22
+    },
+    {
+      "text": "na",
+      "start": 8.411,
+      "end": 8.485
+    },
+    {
+      "text": "Espanha",
+      "start": 8.496,
+      "end": 8.877
+    },
+    {
+      "text": "agosto",
+      "start": 9.047,
+      "end": 9.439
+    },
+    {
+      "text": "de",
+      "start": 9.449,
+      "end": 9.534
+    },
+    {
+      "text": "1945",
+      "start": 9.544,
+      "end": 10.9
+    },
+    {
+      "text": "Passava",
+      "start": 11.631,
+      "end": 12.045
+    },
+    {
+      "text": "um",
+      "start": 12.055,
+      "end": 12.119
+    },
+    {
+      "text": "desfile",
+      "start": 12.129,
+      "end": 12.511
+    },
+    {
+      "text": "na",
+      "start": 12.521,
+      "end": 12.638
+    },
+    {
+      "text": "praça",
+      "start": 12.648,
+      "end": 13.04
+    },
+    {
+      "text": "Uns",
+      "start": 13.771,
+      "end": 13.941
+    },
+    {
+      "text": "jovens",
+      "start": 13.951,
+      "end": 14.343
+    },
+    {
+      "text": "queriam",
+      "start": 14.354,
+      "end": 14.661
+    },
+    {
+      "text": "entrar",
+      "start": 14.672,
+      "end": 14.989
+    },
+    {
+      "text": "deu",
+      "start": 15.18,
+      "end": 15.35
+    },
+    {
+      "text": "empurra-empurra",
+      "start": 15.36,
+      "end": 16.123
+    },
+    {
+      "text": "e",
+      "start": 16.324,
+      "end": 16.398
+    },
+    {
+      "text": "alguém",
+      "start": 16.409,
+      "end": 16.684
+    },
+    {
+      "text": "caiu",
+      "start": 16.695,
+      "end": 17.044
+    },
+    {
+      "text": "Do",
+      "start": 17.775,
+      "end": 17.934
+    },
+    {
+      "text": "lado",
+      "start": 17.945,
+      "end": 18.263
+    },
+    {
+      "text": "tinha",
+      "start": 18.475,
+      "end": 18.644
+    },
+    {
+      "text": "uma",
+      "start": 18.655,
+      "end": 18.782
+    },
+    {
+      "text": "banca",
+      "start": 18.792,
+      "end": 19.131
+    },
+    {
+      "text": "de",
+      "start": 19.142,
+      "end": 19.216
+    },
+    {
+      "text": "verduras",
+      "start": 19.227,
+      "end": 19.809
+    },
+    {
+      "text": "Você",
+      "start": 20.54,
+      "end": 20.858
+    },
+    {
+      "text": "já",
+      "start": 20.869,
+      "end": 21.017
+    },
+    {
+      "text": "sabe",
+      "start": 21.028,
+      "end": 21.324
+    },
+    {
+      "text": "o",
+      "start": 21.335,
+      "end": 21.367
+    },
+    {
+      "text": "que",
+      "start": 21.377,
+      "end": 21.483
+    },
+    {
+      "text": "voou",
+      "start": 21.494,
+      "end": 21.822
+    },
+    {
+      "text": "A",
+      "start": 22.553,
+      "end": 22.648
+    },
+    {
+      "text": "polícia",
+      "start": 22.659,
+      "end": 23.04
+    },
+    {
+      "text": "acabou",
+      "start": 23.051,
+      "end": 23.358
+    },
+    {
+      "text": "com",
+      "start": 23.369,
+      "end": 23.506
+    },
+    {
+      "text": "a",
+      "start": 23.517,
+      "end": 23.538
+    },
+    {
+      "text": "bagunça",
+      "start": 23.549,
+      "end": 24.015
+    },
+    {
+      "text": "Só",
+      "start": 24.746,
+      "end": 24.979
+    },
+    {
+      "text": "que",
+      "start": 24.989,
+      "end": 25.095
+    },
+    {
+      "text": "no",
+      "start": 25.106,
+      "end": 25.212
+    },
+    {
+      "text": "ano",
+      "start": 25.222,
+      "end": 25.371
+    },
+    {
+      "text": "seguinte",
+      "start": 25.381,
+      "end": 25.826
+    },
+    {
+      "text": "eles",
+      "start": 25.996,
+      "end": 26.186
+    },
+    {
+      "text": "voltaram",
+      "start": 26.197,
+      "end": 26.674
+    },
+    {
+      "text": "E",
+      "start": 27.405,
+      "end": 27.479
+    },
+    {
+      "text": "dessa",
+      "start": 27.489,
+      "end": 27.754
+    },
+    {
+      "text": "vez",
+      "start": 27.765,
+      "end": 28.072
+    },
+    {
+      "text": "trouxeram",
+      "start": 28.242,
+      "end": 28.697
+    },
+    {
+      "text": "o",
+      "start": 28.708,
+      "end": 28.739
+    },
+    {
+      "text": "tomate",
+      "start": 28.75,
+      "end": 29.121
+    },
+    {
+      "text": "de",
+      "start": 29.131,
+      "end": 29.227
+    },
+    {
+      "text": "casa",
+      "start": 29.237,
+      "end": 29.555
+    },
+    {
+      "text": "Proibiram",
+      "start": 30.286,
+      "end": 30.837
+    },
+    {
+      "text": "Eles",
+      "start": 31.568,
+      "end": 31.769
+    },
+    {
+      "text": "fizeram",
+      "start": 31.78,
+      "end": 32.161
+    },
+    {
+      "text": "de",
+      "start": 32.172,
+      "end": 32.267
+    },
+    {
+      "text": "novo",
+      "start": 32.278,
+      "end": 32.595
+    },
+    {
+      "text": "Proibiram",
+      "start": 33.326,
+      "end": 33.845
+    },
+    {
+      "text": "outra",
+      "start": 33.856,
+      "end": 34.131
+    },
+    {
+      "text": "vez",
+      "start": 34.142,
+      "end": 34.492
+    },
+    {
+      "text": "Aí",
+      "start": 35.222,
+      "end": 35.53
+    },
+    {
+      "text": "em 1957",
+      "start": 35.72,
+      "end": 37.278
+    },
+    {
+      "text": "o",
+      "start": 37.521,
+      "end": 37.616
+    },
+    {
+      "text": "povo",
+      "start": 37.627,
+      "end": 37.934
+    },
+    {
+      "text": "fez",
+      "start": 37.945,
+      "end": 38.083
+    },
+    {
+      "text": "um",
+      "start": 38.093,
+      "end": 38.199
+    },
+    {
+      "text": "protesto",
+      "start": 38.21,
+      "end": 38.623
+    },
+    {
+      "text": "genial",
+      "start": 38.633,
+      "end": 39.036
+    },
+    {
+      "text": "um",
+      "start": 39.216,
+      "end": 39.375
+    },
+    {
+      "text": "enterro",
+      "start": 39.386,
+      "end": 39.788
+    },
+    {
+      "text": "Com",
+      "start": 40.519,
+      "end": 40.678
+    },
+    {
+      "text": "caixão",
+      "start": 40.689,
+      "end": 41.144
+    },
+    {
+      "text": "banda",
+      "start": 41.356,
+      "end": 41.684
+    },
+    {
+      "text": "marcha",
+      "start": 41.886,
+      "end": 42.193
+    },
+    {
+      "text": "fúnebre",
+      "start": 42.203,
+      "end": 42.617
+    },
+    {
+      "text": "e",
+      "start": 42.818,
+      "end": 42.892
+    },
+    {
+      "text": "dentro",
+      "start": 42.903,
+      "end": 43.21
+    },
+    {
+      "text": "do",
+      "start": 43.22,
+      "end": 43.294
+    },
+    {
+      "text": "caixão",
+      "start": 43.305,
+      "end": 43.739
+    },
+    {
+      "text": "um",
+      "start": 43.983,
+      "end": 44.11
+    },
+    {
+      "text": "tomate",
+      "start": 44.121,
+      "end": 44.492
+    },
+    {
+      "text": "gigante",
+      "start": 44.502,
+      "end": 44.979
+    },
+    {
+      "text": "Funcionou",
+      "start": 45.71,
+      "end": 46.377
+    },
+    {
+      "text": "A",
+      "start": 47.108,
+      "end": 47.214
+    },
+    {
+      "text": "festa",
+      "start": 47.225,
+      "end": 47.574
+    },
+    {
+      "text": "voltou",
+      "start": 47.585,
+      "end": 47.998
+    },
+    {
+      "text": "e",
+      "start": 48.178,
+      "end": 48.241
+    },
+    {
+      "text": "nunca",
+      "start": 48.252,
+      "end": 48.602
+    },
+    {
+      "text": "mais",
+      "start": 48.612,
+      "end": 48.835
+    },
+    {
+      "text": "parou",
+      "start": 48.845,
+      "end": 49.153
+    },
+    {
+      "text": "Hoje",
+      "start": 49.883,
+      "end": 50.201
+    },
+    {
+      "text": "na",
+      "start": 50.424,
+      "end": 50.551
+    },
+    {
+      "text": "última",
+      "start": 50.561,
+      "end": 50.9
+    },
+    {
+      "text": "quarta-feira",
+      "start": 50.911,
+      "end": 51.494
+    },
+    {
+      "text": "de",
+      "start": 51.504,
+      "end": 51.568
+    },
+    {
+      "text": "agosto",
+      "start": 51.578,
+      "end": 51.992
+    },
+    {
+      "text": "os",
+      "start": 52.225,
+      "end": 52.33
+    },
+    {
+      "text": "caminhões",
+      "start": 52.341,
+      "end": 52.733
+    },
+    {
+      "text": "entram",
+      "start": 52.744,
+      "end": 53.04
+    },
+    {
+      "text": "na",
+      "start": 53.051,
+      "end": 53.125
+    },
+    {
+      "text": "cidade",
+      "start": 53.136,
+      "end": 53.549
+    },
+    {
+      "text": "vem",
+      "start": 53.792,
+      "end": 53.951
+    },
+    {
+      "text": "o",
+      "start": 53.962,
+      "end": 53.994
+    },
+    {
+      "text": "sinal",
+      "start": 54.004,
+      "end": 54.375
+    },
+    {
+      "text": "e",
+      "start": 54.555,
+      "end": 54.629
+    },
+    {
+      "text": "vale",
+      "start": 54.64,
+      "end": 54.894
+    },
+    {
+      "text": "tudo",
+      "start": 54.905,
+      "end": 55.169
+    },
+    {
+      "text": "Quer",
+      "start": 55.9,
+      "end": 56.102
+    },
+    {
+      "text": "dizer",
+      "start": 56.112,
+      "end": 56.451
+    },
+    {
+      "text": "quase",
+      "start": 56.695,
+      "end": 57.044
+    },
+    {
+      "text": "tudo",
+      "start": 57.055,
+      "end": 57.373
+    },
+    {
+      "text": "Tem",
+      "start": 58.104,
+      "end": 58.263
+    },
+    {
+      "text": "que",
+      "start": 58.273,
+      "end": 58.326
+    },
+    {
+      "text": "amassar",
+      "start": 58.337,
+      "end": 58.676
+    },
+    {
+      "text": "o",
+      "start": 58.686,
+      "end": 58.718
+    },
+    {
+      "text": "tomate",
+      "start": 58.729,
+      "end": 59.121
+    },
+    {
+      "text": "antes",
+      "start": 59.131,
+      "end": 59.364
+    },
+    {
+      "text": "de",
+      "start": 59.375,
+      "end": 59.449
+    },
+    {
+      "text": "jogar",
+      "start": 59.46,
+      "end": 59.862
+    },
+    {
+      "text": "para",
+      "start": 60.042,
+      "end": 60.201
+    },
+    {
+      "text": "não",
+      "start": 60.212,
+      "end": 60.36
+    },
+    {
+      "text": "machucar",
+      "start": 60.371,
+      "end": 60.773
+    },
+    {
+      "text": "ninguém",
+      "start": 60.784,
+      "end": 61.144
+    },
+    {
+      "text": "Uma",
+      "start": 61.875,
+      "end": 62.087
+    },
+    {
+      "text": "hora",
+      "start": 62.097,
+      "end": 62.32
+    },
+    {
+      "text": "depois",
+      "start": 62.331,
+      "end": 62.722
+    },
+    {
+      "text": "outro",
+      "start": 62.913,
+      "end": 63.178
+    },
+    {
+      "text": "sinal",
+      "start": 63.189,
+      "end": 63.559
+    },
+    {
+      "text": "Acabou",
+      "start": 64.29,
+      "end": 64.799
+    },
+    {
+      "text": "Vem",
+      "start": 65.53,
+      "end": 65.773
+    },
+    {
+      "text": "a",
+      "start": 65.784,
+      "end": 65.837
+    },
+    {
+      "text": "água",
+      "start": 65.847,
+      "end": 66.155
+    },
+    {
+      "text": "lava",
+      "start": 66.419,
+      "end": 66.621
+    },
+    {
+      "text": "a",
+      "start": 66.631,
+      "end": 66.652
+    },
+    {
+      "text": "rua",
+      "start": 66.663,
+      "end": 66.896
+    },
+    {
+      "text": "lava",
+      "start": 67.161,
+      "end": 67.373
+    },
+    {
+      "text": "as",
+      "start": 67.383,
+      "end": 67.468
+    },
+    {
+      "text": "pessoas",
+      "start": 67.479,
+      "end": 67.955
+    },
+    {
+      "text": "e",
+      "start": 68.189,
+      "end": 68.241
+    },
+    {
+      "text": "a",
+      "start": 68.252,
+      "end": 68.295
+    },
+    {
+      "text": "cidade",
+      "start": 68.305,
+      "end": 68.686
+    },
+    {
+      "text": "volta",
+      "start": 68.697,
+      "end": 68.994
+    },
+    {
+      "text": "a",
+      "start": 69.004,
+      "end": 69.025
+    },
+    {
+      "text": "ser",
+      "start": 69.036,
+      "end": 69.184
+    },
+    {
+      "text": "uma",
+      "start": 69.195,
+      "end": 69.311
+    },
+    {
+      "text": "cidade",
+      "start": 69.322,
+      "end": 69.714
+    },
+    {
+      "text": "pequena",
+      "start": 69.725,
+      "end": 70.095
+    },
+    {
+      "text": "e",
+      "start": 70.106,
+      "end": 70.148
+    },
+    {
+      "text": "tranquila",
+      "start": 70.159,
+      "end": 70.646
+    },
+    {
+      "text": "É",
+      "start": 71.377,
+      "end": 71.483
+    },
+    {
+      "text": "a",
+      "start": 71.494,
+      "end": 71.557
+    },
+    {
+      "text": "prova",
+      "start": 71.568,
+      "end": 71.896
+    },
+    {
+      "text": "de",
+      "start": 71.907,
+      "end": 71.992
+    },
+    {
+      "text": "que",
+      "start": 72.002,
+      "end": 72.097
+    },
+    {
+      "text": "dá",
+      "start": 72.108,
+      "end": 72.193
+    },
+    {
+      "text": "para",
+      "start": 72.203,
+      "end": 72.373
+    },
+    {
+      "text": "transformar",
+      "start": 72.383,
+      "end": 72.86
+    },
+    {
+      "text": "briga",
+      "start": 72.871,
+      "end": 73.125
+    },
+    {
+      "text": "em",
+      "start": 73.136,
+      "end": 73.189
+    },
+    {
+      "text": "brincadeira",
+      "start": 73.199,
+      "end": 73.782
+    },
+    {
+      "text": "É",
+      "start": 74.513,
+      "end": 74.629
+    },
+    {
+      "text": "só",
+      "start": 74.64,
+      "end": 74.799
+    },
+    {
+      "text": "todo",
+      "start": 74.809,
+      "end": 75.106
+    },
+    {
+      "text": "mundo",
+      "start": 75.117,
+      "end": 75.392
+    },
+    {
+      "text": "sair",
+      "start": 75.403,
+      "end": 75.731
+    },
+    {
+      "text": "sujo",
+      "start": 75.742,
+      "end": 76.017
+    },
+    {
+      "text": "igual",
+      "start": 76.028,
+      "end": 76.335
+    },
+    {
+      "text": "Quem",
+      "start": 77.066,
+      "end": 77.267
+    },
+    {
+      "text": "jogou",
+      "start": 77.278,
+      "end": 77.617
+    },
+    {
+      "text": "o",
+      "start": 77.627,
+      "end": 77.67
+    },
+    {
+      "text": "primeiro",
+      "start": 77.68,
+      "end": 77.998
+    },
+    {
+      "text": "tomate",
+      "start": 78.008,
+      "end": 78.422
+    },
+    {
+      "text": "Isso",
+      "start": 79.153,
+      "end": 79.46
+    },
+    {
+      "text": "ninguém",
+      "start": 79.65,
+      "end": 79.947
+    },
+    {
+      "text": "sabe",
+      "start": 79.958,
+      "end": 80.233
+    },
+    {
+      "text": "ao",
+      "start": 80.244,
+      "end": 80.318
+    },
+    {
+      "text": "certo",
+      "start": 80.328,
+      "end": 80.71
+    },
+    {
+      "text": "E",
+      "start": 81.441,
+      "end": 81.525
+    },
+    {
+      "text": "na",
+      "start": 81.536,
+      "end": 81.642
+    },
+    {
+      "text": "Alemanha",
+      "start": 81.653,
+      "end": 82.097
+    },
+    {
+      "text": "a",
+      "start": 82.309,
+      "end": 82.383
+    },
+    {
+      "text": "festa",
+      "start": 82.394,
+      "end": 82.733
+    },
+    {
+      "text": "de",
+      "start": 82.744,
+      "end": 82.818
+    },
+    {
+      "text": "outubro",
+      "start": 82.828,
+      "end": 83.125
+    },
+    {
+      "text": "acontece",
+      "start": 83.136,
+      "end": 83.633
+    },
+    {
+      "text": "em",
+      "start": 83.644,
+      "end": 83.697
+    },
+    {
+      "text": "setembro",
+      "start": 83.708,
+      "end": 84.216
+    },
+    {
+      "text": "Segue",
+      "start": 84.947,
+      "end": 85.445
+    },
+    {
+      "text": "que",
+      "start": 85.604,
+      "end": 85.699
+    },
+    {
+      "text": "é",
+      "start": 85.71,
+      "end": 85.773
+    },
+    {
+      "text": "o",
+      "start": 85.784,
+      "end": 85.837
+    },
+    {
+      "text": "próximo",
+      "start": 85.847,
+      "end": 86.314
+    }
+  ]
+}

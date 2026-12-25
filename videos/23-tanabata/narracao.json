@@ -1,0 +1,2490 @@
+{
+  "engine": "edge-tts",
+  "voice": "pt-BR-AntonioNeural",
+  "duration": 78.36,
+  "cues": [
+    {
+      "start": 0.092,
+      "end": 1.448,
+      "text": "Um casal só pode se ver uma",
+      "words": [
+        {
+          "text": "Um",
+          "start": 0.092,
+          "end": 0.219
+        },
+        {
+          "text": "casal",
+          "start": 0.23,
+          "end": 0.601
+        },
+        {
+          "text": "só",
+          "start": 0.611,
+          "end": 0.739
+        },
+        {
+          "text": "pode",
+          "start": 0.749,
+          "end": 0.982
+        },
+        {
+          "text": "se",
+          "start": 0.993,
+          "end": 1.109
+        },
+        {
+          "text": "ver",
+          "start": 1.12,
+          "end": 1.279
+        },
+        {
+          "text": "uma",
+          "start": 1.289,
+          "end": 1.448
+        }
+      ]
+    },
+    {
+      "start": 1.459,
+      "end": 3.877,
+      "text": "vez por ano E se chover nem",
+      "words": [
+        {
+          "text": "vez",
+          "start": 1.459,
+          "end": 1.66
+        },
+        {
+          "text": "por",
+          "start": 1.671,
+          "end": 1.819
+        },
+        {
+          "text": "ano",
+          "start": 1.83,
+          "end": 2.073
+        },
+        {
+          "text": "E",
+          "start": 2.797,
+          "end": 2.892
+        },
+        {
+          "text": "se",
+          "start": 2.903,
+          "end": 3.008
+        },
+        {
+          "text": "chover",
+          "start": 3.019,
+          "end": 3.39
+        },
+        {
+          "text": "nem",
+          "start": 3.602,
+          "end": 3.877
+        }
+      ]
+    },
+    {
+      "start": 3.888,
+      "end": 6.589,
+      "text": "isso No Japão essa história tem data",
+      "words": [
+        {
+          "text": "isso",
+          "start": 3.888,
+          "end": 4.163
+        },
+        {
+          "text": "No",
+          "start": 4.894,
+          "end": 5.021
+        },
+        {
+          "text": "Japão",
+          "start": 5.032,
+          "end": 5.424
+        },
+        {
+          "text": "essa",
+          "start": 5.636,
+          "end": 5.773
+        },
+        {
+          "text": "história",
+          "start": 5.784,
+          "end": 6.091
+        },
+        {
+          "text": "tem",
+          "start": 6.102,
+          "end": 6.25
+        },
+        {
+          "text": "data",
+          "start": 6.261,
+          "end": 6.589
+        }
+      ]
+    },
+    {
+      "start": 6.79,
+      "end": 9.65,
+      "text": "7 do 7 É o Tanabata a festa",
+      "words": [
+        {
+          "text": "7 do",
+          "start": 6.79,
+          "end": 7.235
+        },
+        {
+          "text": "7",
+          "start": 7.246,
+          "end": 7.638
+        },
+        {
+          "text": "É",
+          "start": 8.369,
+          "end": 8.485
+        },
+        {
+          "text": "o",
+          "start": 8.496,
+          "end": 8.549
+        },
+        {
+          "text": "Tanabata",
+          "start": 8.559,
+          "end": 9.068
+        },
+        {
+          "text": "a",
+          "start": 9.237,
+          "end": 9.311
+        },
+        {
+          "text": "festa",
+          "start": 9.322,
+          "end": 9.65
+        }
+      ]
+    },
+    {
+      "start": 9.661,
+      "end": 12.415,
+      "text": "das estrelas Orihime era uma princesa que",
+      "words": [
+        {
+          "text": "das",
+          "start": 9.661,
+          "end": 9.756
+        },
+        {
+          "text": "estrelas",
+          "start": 9.767,
+          "end": 10.413
+        },
+        {
+          "text": "Orihime",
+          "start": 11.144,
+          "end": 11.578
+        },
+        {
+          "text": "era",
+          "start": 11.589,
+          "end": 11.684
+        },
+        {
+          "text": "uma",
+          "start": 11.695,
+          "end": 11.822
+        },
+        {
+          "text": "princesa",
+          "start": 11.833,
+          "end": 12.32
+        },
+        {
+          "text": "que",
+          "start": 12.331,
+          "end": 12.415
+        }
+      ]
+    },
+    {
+      "start": 12.426,
+      "end": 14.333,
+      "text": "fazia os tecidos mais bonitos do céu",
+      "words": [
+        {
+          "text": "fazia",
+          "start": 12.426,
+          "end": 12.712
+        },
+        {
+          "text": "os",
+          "start": 12.722,
+          "end": 12.807
+        },
+        {
+          "text": "tecidos",
+          "start": 12.818,
+          "end": 13.241
+        },
+        {
+          "text": "mais",
+          "start": 13.252,
+          "end": 13.464
+        },
+        {
+          "text": "bonitos",
+          "start": 13.475,
+          "end": 13.888
+        },
+        {
+          "text": "do",
+          "start": 13.898,
+          "end": 13.994
+        },
+        {
+          "text": "céu",
+          "start": 14.004,
+          "end": 14.333
+        }
+      ]
+    },
+    {
+      "start": 15.064,
+      "end": 17.468,
+      "text": "Hikoboshi cuidava das vacas do outro lado",
+      "words": [
+        {
+          "text": "Hikoboshi",
+          "start": 15.064,
+          "end": 15.657
+        },
+        {
+          "text": "cuidava",
+          "start": 15.667,
+          "end": 16.049
+        },
+        {
+          "text": "das",
+          "start": 16.059,
+          "end": 16.239
+        },
+        {
+          "text": "vacas",
+          "start": 16.25,
+          "end": 16.621
+        },
+        {
+          "text": "do",
+          "start": 16.801,
+          "end": 16.928
+        },
+        {
+          "text": "outro",
+          "start": 16.939,
+          "end": 17.193
+        },
+        {
+          "text": "lado",
+          "start": 17.203,
+          "end": 17.468
+        }
+      ]
+    },
+    {
+      "start": 17.479,
+      "end": 20.434,
+      "text": "da Via Láctea Eles se conheceram casaram",
+      "words": [
+        {
+          "text": "da",
+          "start": 17.479,
+          "end": 17.585
+        },
+        {
+          "text": "Via",
+          "start": 17.595,
+          "end": 17.775
+        },
+        {
+          "text": "Láctea",
+          "start": 17.786,
+          "end": 18.189
+        },
+        {
+          "text": "Eles",
+          "start": 18.919,
+          "end": 19.131
+        },
+        {
+          "text": "se",
+          "start": 19.142,
+          "end": 19.227
+        },
+        {
+          "text": "conheceram",
+          "start": 19.237,
+          "end": 19.767
+        },
+        {
+          "text": "casaram",
+          "start": 19.968,
+          "end": 20.434
+        }
+      ]
+    },
+    {
+      "start": 20.689,
+      "end": 22.394,
+      "text": "e se amaram tanto que esqueceram de",
+      "words": [
+        {
+          "text": "e",
+          "start": 20.689,
+          "end": 20.741
+        },
+        {
+          "text": "se",
+          "start": 20.752,
+          "end": 20.869
+        },
+        {
+          "text": "amaram",
+          "start": 20.879,
+          "end": 21.229
+        },
+        {
+          "text": "tanto",
+          "start": 21.239,
+          "end": 21.557
+        },
+        {
+          "text": "que",
+          "start": 21.716,
+          "end": 21.801
+        },
+        {
+          "text": "esqueceram",
+          "start": 21.811,
+          "end": 22.288
+        },
+        {
+          "text": "de",
+          "start": 22.299,
+          "end": 22.394
+        }
+      ]
+    },
+    {
+      "start": 22.405,
+      "end": 25.583,
+      "text": "trabalhar O tear parou As vacas se",
+      "words": [
+        {
+          "text": "trabalhar",
+          "start": 22.405,
+          "end": 22.828
+        },
+        {
+          "text": "O",
+          "start": 23.559,
+          "end": 23.665
+        },
+        {
+          "text": "tear",
+          "start": 23.676,
+          "end": 23.888
+        },
+        {
+          "text": "parou",
+          "start": 23.898,
+          "end": 24.227
+        },
+        {
+          "text": "As",
+          "start": 24.958,
+          "end": 25.169
+        },
+        {
+          "text": "vacas",
+          "start": 25.18,
+          "end": 25.508
+        },
+        {
+          "text": "se",
+          "start": 25.519,
+          "end": 25.583
+        }
+      ]
+    },
+    {
+      "start": 25.593,
+      "end": 28.072,
+      "text": "espalharam pelo céu O pai dela ficou",
+      "words": [
+        {
+          "text": "espalharam",
+          "start": 25.593,
+          "end": 25.985
+        },
+        {
+          "text": "pelo",
+          "start": 25.996,
+          "end": 26.186
+        },
+        {
+          "text": "céu",
+          "start": 26.197,
+          "end": 26.525
+        },
+        {
+          "text": "O",
+          "start": 27.256,
+          "end": 27.373
+        },
+        {
+          "text": "pai",
+          "start": 27.383,
+          "end": 27.606
+        },
+        {
+          "text": "dela",
+          "start": 27.617,
+          "end": 27.818
+        },
+        {
+          "text": "ficou",
+          "start": 27.828,
+          "end": 28.072
+        }
+      ]
+    },
+    {
+      "start": 28.083,
+      "end": 29.894,
+      "text": "furioso e pôs um rio de estrelas",
+      "words": [
+        {
+          "text": "furioso",
+          "start": 28.083,
+          "end": 28.581
+        },
+        {
+          "text": "e",
+          "start": 28.814,
+          "end": 28.888
+        },
+        {
+          "text": "pôs",
+          "start": 28.898,
+          "end": 29.089
+        },
+        {
+          "text": "um",
+          "start": 29.1,
+          "end": 29.237
+        },
+        {
+          "text": "rio",
+          "start": 29.248,
+          "end": 29.428
+        },
+        {
+          "text": "de",
+          "start": 29.439,
+          "end": 29.513
+        },
+        {
+          "text": "estrelas",
+          "start": 29.523,
+          "end": 29.894
+        }
+      ]
+    },
+    {
+      "start": 29.905,
+      "end": 32.426,
+      "text": "entre os dois Ela chorou tanto que",
+      "words": [
+        {
+          "text": "entre",
+          "start": 29.905,
+          "end": 30.138
+        },
+        {
+          "text": "os",
+          "start": 30.148,
+          "end": 30.201
+        },
+        {
+          "text": "dois",
+          "start": 30.212,
+          "end": 30.583
+        },
+        {
+          "text": "Ela",
+          "start": 31.314,
+          "end": 31.515
+        },
+        {
+          "text": "chorou",
+          "start": 31.525,
+          "end": 31.811
+        },
+        {
+          "text": "tanto",
+          "start": 31.822,
+          "end": 32.15
+        },
+        {
+          "text": "que",
+          "start": 32.352,
+          "end": 32.426
+        }
+      ]
+    },
+    {
+      "start": 32.436,
+      "end": 34.184,
+      "text": "ele cedeu um pouquinho uma noite por",
+      "words": [
+        {
+          "text": "ele",
+          "start": 32.436,
+          "end": 32.564
+        },
+        {
+          "text": "cedeu",
+          "start": 32.574,
+          "end": 32.828
+        },
+        {
+          "text": "um",
+          "start": 32.839,
+          "end": 32.903
+        },
+        {
+          "text": "pouquinho",
+          "start": 32.913,
+          "end": 33.337
+        },
+        {
+          "text": "uma",
+          "start": 33.57,
+          "end": 33.729
+        },
+        {
+          "text": "noite",
+          "start": 33.739,
+          "end": 34.036
+        },
+        {
+          "text": "por",
+          "start": 34.047,
+          "end": 34.184
+        }
+      ]
+    },
+    {
+      "start": 34.195,
+      "end": 36.854,
+      "text": "ano Nessa noite um bando de pássaros",
+      "words": [
+        {
+          "text": "ano",
+          "start": 34.195,
+          "end": 34.439
+        },
+        {
+          "text": "Nessa",
+          "start": 35.169,
+          "end": 35.487
+        },
+        {
+          "text": "noite",
+          "start": 35.498,
+          "end": 35.816
+        },
+        {
+          "text": "um",
+          "start": 35.943,
+          "end": 36.07
+        },
+        {
+          "text": "bando",
+          "start": 36.081,
+          "end": 36.367
+        },
+        {
+          "text": "de",
+          "start": 36.377,
+          "end": 36.472
+        },
+        {
+          "text": "pássaros",
+          "start": 36.483,
+          "end": 36.854
+        }
+      ]
+    },
+    {
+      "start": 36.864,
+      "end": 38.538,
+      "text": "faz uma ponte com as asas para",
+      "words": [
+        {
+          "text": "faz",
+          "start": 36.864,
+          "end": 37.023
+        },
+        {
+          "text": "uma",
+          "start": 37.034,
+          "end": 37.246
+        },
+        {
+          "text": "ponte",
+          "start": 37.256,
+          "end": 37.564
+        },
+        {
+          "text": "com",
+          "start": 37.574,
+          "end": 37.701
+        },
+        {
+          "text": "as",
+          "start": 37.712,
+          "end": 37.754
+        },
+        {
+          "text": "asas",
+          "start": 37.765,
+          "end": 38.178
+        },
+        {
+          "text": "para",
+          "start": 38.358,
+          "end": 38.538
+        }
+      ]
+    },
+    {
+      "start": 38.549,
+      "end": 40.72,
+      "text": "ela atravessar E dá para ver no",
+      "words": [
+        {
+          "text": "ela",
+          "start": 38.549,
+          "end": 38.708
+        },
+        {
+          "text": "atravessar",
+          "start": 38.718,
+          "end": 39.216
+        },
+        {
+          "text": "E",
+          "start": 39.947,
+          "end": 40.042
+        },
+        {
+          "text": "dá",
+          "start": 40.053,
+          "end": 40.191
+        },
+        {
+          "text": "para",
+          "start": 40.201,
+          "end": 40.403
+        },
+        {
+          "text": "ver",
+          "start": 40.413,
+          "end": 40.614
+        },
+        {
+          "text": "no",
+          "start": 40.625,
+          "end": 40.72
+        }
+      ]
+    },
+    {
+      "start": 40.731,
+      "end": 43.835,
+      "text": "céu Ela é a estrela Vega Ele",
+      "words": [
+        {
+          "text": "céu",
+          "start": 40.731,
+          "end": 41.049
+        },
+        {
+          "text": "Ela",
+          "start": 41.78,
+          "end": 42.034
+        },
+        {
+          "text": "é",
+          "start": 42.044,
+          "end": 42.129
+        },
+        {
+          "text": "a",
+          "start": 42.14,
+          "end": 42.172
+        },
+        {
+          "text": "estrela",
+          "start": 42.182,
+          "end": 42.564
+        },
+        {
+          "text": "Vega",
+          "start": 42.574,
+          "end": 42.913
+        },
+        {
+          "text": "Ele",
+          "start": 43.644,
+          "end": 43.835
+        }
+      ]
+    },
+    {
+      "start": 43.845,
+      "end": 45.784,
+      "text": "é a estrela Altair E a Via",
+      "words": [
+        {
+          "text": "é",
+          "start": 43.845,
+          "end": 43.898
+        },
+        {
+          "text": "a",
+          "start": 43.909,
+          "end": 43.941
+        },
+        {
+          "text": "estrela",
+          "start": 43.951,
+          "end": 44.29
+        },
+        {
+          "text": "Altair",
+          "start": 44.301,
+          "end": 44.672
+        },
+        {
+          "text": "E",
+          "start": 45.403,
+          "end": 45.508
+        },
+        {
+          "text": "a",
+          "start": 45.519,
+          "end": 45.604
+        },
+        {
+          "text": "Via",
+          "start": 45.614,
+          "end": 45.784
+        }
+      ]
+    },
+    {
+      "start": 45.794,
+      "end": 48.136,
+      "text": "Láctea passa bem no meio A lenda",
+      "words": [
+        {
+          "text": "Láctea",
+          "start": 45.794,
+          "end": 46.155
+        },
+        {
+          "text": "passa",
+          "start": 46.165,
+          "end": 46.441
+        },
+        {
+          "text": "bem",
+          "start": 46.451,
+          "end": 46.653
+        },
+        {
+          "text": "no",
+          "start": 46.663,
+          "end": 46.737
+        },
+        {
+          "text": "meio",
+          "start": 46.748,
+          "end": 47.034
+        },
+        {
+          "text": "A",
+          "start": 47.765,
+          "end": 47.85
+        },
+        {
+          "text": "lenda",
+          "start": 47.86,
+          "end": 48.136
+        }
+      ]
+    },
+    {
+      "start": 48.146,
+      "end": 50.169,
+      "text": "veio da China há muitos séculos e",
+      "words": [
+        {
+          "text": "veio",
+          "start": 48.146,
+          "end": 48.358
+        },
+        {
+          "text": "da",
+          "start": 48.369,
+          "end": 48.464
+        },
+        {
+          "text": "China",
+          "start": 48.475,
+          "end": 48.835
+        },
+        {
+          "text": "há",
+          "start": 49.036,
+          "end": 49.089
+        },
+        {
+          "text": "muitos",
+          "start": 49.1,
+          "end": 49.481
+        },
+        {
+          "text": "séculos",
+          "start": 49.492,
+          "end": 49.883
+        },
+        {
+          "text": "e",
+          "start": 50.117,
+          "end": 50.169
+        }
+      ]
+    },
+    {
+      "start": 50.18,
+      "end": 53.369,
+      "text": "virou festa japonesa Hoje as pessoas escrevem",
+      "words": [
+        {
+          "text": "virou",
+          "start": 50.18,
+          "end": 50.381
+        },
+        {
+          "text": "festa",
+          "start": 50.392,
+          "end": 50.72
+        },
+        {
+          "text": "japonesa",
+          "start": 50.731,
+          "end": 51.229
+        },
+        {
+          "text": "Hoje",
+          "start": 51.96,
+          "end": 52.299
+        },
+        {
+          "text": "as",
+          "start": 52.436,
+          "end": 52.564
+        },
+        {
+          "text": "pessoas",
+          "start": 52.574,
+          "end": 52.892
+        },
+        {
+          "text": "escrevem",
+          "start": 52.903,
+          "end": 53.369
+        }
+      ]
+    },
+    {
+      "start": 53.379,
+      "end": 55.032,
+      "text": "um pedido numa tira de papel colorido",
+      "words": [
+        {
+          "text": "um",
+          "start": 53.379,
+          "end": 53.443
+        },
+        {
+          "text": "pedido",
+          "start": 53.453,
+          "end": 53.771
+        },
+        {
+          "text": "numa",
+          "start": 53.782,
+          "end": 53.962
+        },
+        {
+          "text": "tira",
+          "start": 53.972,
+          "end": 54.174
+        },
+        {
+          "text": "de",
+          "start": 54.184,
+          "end": 54.269
+        },
+        {
+          "text": "papel",
+          "start": 54.28,
+          "end": 54.555
+        },
+        {
+          "text": "colorido",
+          "start": 54.566,
+          "end": 55.032
+        }
+      ]
+    },
+    {
+      "start": 55.254,
+      "end": 57.722,
+      "text": "e penduram no bambu Se você gosta",
+      "words": [
+        {
+          "text": "e",
+          "start": 55.254,
+          "end": 55.328
+        },
+        {
+          "text": "penduram",
+          "start": 55.339,
+          "end": 55.763
+        },
+        {
+          "text": "no",
+          "start": 55.773,
+          "end": 55.869
+        },
+        {
+          "text": "bambu",
+          "start": 55.879,
+          "end": 56.261
+        },
+        {
+          "text": "Se",
+          "start": 56.992,
+          "end": 57.15
+        },
+        {
+          "text": "você",
+          "start": 57.161,
+          "end": 57.394
+        },
+        {
+          "text": "gosta",
+          "start": 57.405,
+          "end": 57.722
+        }
+      ]
+    },
+    {
+      "start": 57.733,
+      "end": 60.275,
+      "text": "de anime já viu essa cena Tem",
+      "words": [
+        {
+          "text": "de",
+          "start": 57.733,
+          "end": 57.807
+        },
+        {
+          "text": "anime",
+          "start": 57.818,
+          "end": 58.167
+        },
+        {
+          "text": "já",
+          "start": 58.432,
+          "end": 58.591
+        },
+        {
+          "text": "viu",
+          "start": 58.602,
+          "end": 58.803
+        },
+        {
+          "text": "essa",
+          "start": 58.814,
+          "end": 59.015
+        },
+        {
+          "text": "cena",
+          "start": 59.025,
+          "end": 59.396
+        },
+        {
+          "text": "Tem",
+          "start": 60.127,
+          "end": 60.275
+        }
+      ]
+    },
+    {
+      "start": 60.286,
+      "end": 62.15,
+      "text": "pedido de amor de prova na escola",
+      "words": [
+        {
+          "text": "pedido",
+          "start": 60.286,
+          "end": 60.583
+        },
+        {
+          "text": "de",
+          "start": 60.593,
+          "end": 60.678
+        },
+        {
+          "text": "amor",
+          "start": 60.689,
+          "end": 60.985
+        },
+        {
+          "text": "de",
+          "start": 61.208,
+          "end": 61.335
+        },
+        {
+          "text": "prova",
+          "start": 61.345,
+          "end": 61.653
+        },
+        {
+          "text": "na",
+          "start": 61.663,
+          "end": 61.737
+        },
+        {
+          "text": "escola",
+          "start": 61.748,
+          "end": 62.15
+        }
+      ]
+    },
+    {
+      "start": 62.341,
+      "end": 64.29,
+      "text": "de saúde para a avó E os",
+      "words": [
+        {
+          "text": "de",
+          "start": 62.341,
+          "end": 62.447
+        },
+        {
+          "text": "saúde",
+          "start": 62.458,
+          "end": 62.903
+        },
+        {
+          "text": "para",
+          "start": 62.913,
+          "end": 63.051
+        },
+        {
+          "text": "a",
+          "start": 63.061,
+          "end": 63.072
+        },
+        {
+          "text": "avó",
+          "start": 63.083,
+          "end": 63.337
+        },
+        {
+          "text": "E",
+          "start": 64.068,
+          "end": 64.174
+        },
+        {
+          "text": "os",
+          "start": 64.184,
+          "end": 64.29
+        }
+      ]
+    },
+    {
+      "start": 64.301,
+      "end": 66.504,
+      "text": "sonhos de todo mundo ficam ali balançando",
+      "words": [
+        {
+          "text": "sonhos",
+          "start": 64.301,
+          "end": 64.608
+        },
+        {
+          "text": "de",
+          "start": 64.619,
+          "end": 64.714
+        },
+        {
+          "text": "todo",
+          "start": 64.725,
+          "end": 64.947
+        },
+        {
+          "text": "mundo",
+          "start": 64.958,
+          "end": 65.201
+        },
+        {
+          "text": "ficam",
+          "start": 65.212,
+          "end": 65.509
+        },
+        {
+          "text": "ali",
+          "start": 65.519,
+          "end": 65.71
+        },
+        {
+          "text": "balançando",
+          "start": 65.975,
+          "end": 66.504
+        }
+      ]
+    },
+    {
+      "start": 66.515,
+      "end": 68.877,
+      "text": "no mesmo vento Qual seria o seu",
+      "words": [
+        {
+          "text": "no",
+          "start": 66.515,
+          "end": 66.589
+        },
+        {
+          "text": "mesmo",
+          "start": 66.6,
+          "end": 66.917
+        },
+        {
+          "text": "vento",
+          "start": 66.928,
+          "end": 67.246
+        },
+        {
+          "text": "Qual",
+          "start": 67.977,
+          "end": 68.189
+        },
+        {
+          "text": "seria",
+          "start": 68.199,
+          "end": 68.538
+        },
+        {
+          "text": "o",
+          "start": 68.549,
+          "end": 68.58
+        },
+        {
+          "text": "seu",
+          "start": 68.591,
+          "end": 68.877
+        }
+      ]
+    },
+    {
+      "start": 69.608,
+      "end": 72.203,
+      "text": "Escreve aqui E na Espanha tem uma",
+      "words": [
+        {
+          "text": "Escreve",
+          "start": 69.608,
+          "end": 70.064
+        },
+        {
+          "text": "aqui",
+          "start": 70.074,
+          "end": 70.392
+        },
+        {
+          "text": "E",
+          "start": 71.123,
+          "end": 71.208
+        },
+        {
+          "text": "na",
+          "start": 71.218,
+          "end": 71.303
+        },
+        {
+          "text": "Espanha",
+          "start": 71.314,
+          "end": 71.769
+        },
+        {
+          "text": "tem",
+          "start": 71.939,
+          "end": 72.044
+        },
+        {
+          "text": "uma",
+          "start": 72.055,
+          "end": 72.203
+        }
+      ]
+    },
+    {
+      "start": 72.214,
+      "end": 74.682,
+      "text": "festa em que ninguém faz pedido Faz",
+      "words": [
+        {
+          "text": "festa",
+          "start": 72.214,
+          "end": 72.542
+        },
+        {
+          "text": "em",
+          "start": 72.553,
+          "end": 72.595
+        },
+        {
+          "text": "que",
+          "start": 72.606,
+          "end": 72.68
+        },
+        {
+          "text": "ninguém",
+          "start": 72.691,
+          "end": 72.998
+        },
+        {
+          "text": "faz",
+          "start": 73.008,
+          "end": 73.231
+        },
+        {
+          "text": "pedido",
+          "start": 73.242,
+          "end": 73.665
+        },
+        {
+          "text": "Faz",
+          "start": 74.396,
+          "end": 74.682
+        }
+      ]
+    },
+    {
+      "start": 74.693,
+      "end": 77.15,
+      "text": "guerra de tomate Segue que é o",
+      "words": [
+        {
+          "text": "guerra",
+          "start": 74.693,
+          "end": 74.989
+        },
+        {
+          "text": "de",
+          "start": 75.0,
+          "end": 75.085
+        },
+        {
+          "text": "tomate",
+          "start": 75.095,
+          "end": 75.53
+        },
+        {
+          "text": "Segue",
+          "start": 76.261,
+          "end": 76.758
+        },
+        {
+          "text": "que",
+          "start": 76.917,
+          "end": 77.013
+        },
+        {
+          "text": "é",
+          "start": 77.023,
+          "end": 77.087
+        },
+        {
+          "text": "o",
+          "start": 77.097,
+          "end": 77.15
+        }
+      ]
+    },
+    {
+      "start": 77.161,
+      "end": 77.627,
+      "text": "próximo",
+      "words": [
+        {
+          "text": "próximo",
+          "start": 77.161,
+          "end": 77.627
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Um",
+      "start": 0.092,
+      "end": 0.219
+    },
+    {
+      "text": "casal",
+      "start": 0.23,
+      "end": 0.601
+    },
+    {
+      "text": "só",
+      "start": 0.611,
+      "end": 0.739
+    },
+    {
+      "text": "pode",
+      "start": 0.749,
+      "end": 0.982
+    },
+    {
+      "text": "se",
+      "start": 0.993,
+      "end": 1.109
+    },
+    {
+      "text": "ver",
+      "start": 1.12,
+      "end": 1.279
+    },
+    {
+      "text": "uma",
+      "start": 1.289,
+      "end": 1.448
+    },
+    {
+      "text": "vez",
+      "start": 1.459,
+      "end": 1.66
+    },
+    {
+      "text": "por",
+      "start": 1.671,
+      "end": 1.819
+    },
+    {
+      "text": "ano",
+      "start": 1.83,
+      "end": 2.073
+    },
+    {
+      "text": "E",
+      "start": 2.797,
+      "end": 2.892
+    },
+    {
+      "text": "se",
+      "start": 2.903,
+      "end": 3.008
+    },
+    {
+      "text": "chover",
+      "start": 3.019,
+      "end": 3.39
+    },
+    {
+      "text": "nem",
+      "start": 3.602,
+      "end": 3.877
+    },
+    {
+      "text": "isso",
+      "start": 3.888,
+      "end": 4.163
+    },
+    {
+      "text": "No",
+      "start": 4.894,
+      "end": 5.021
+    },
+    {
+      "text": "Japão",
+      "start": 5.032,
+      "end": 5.424
+    },
+    {
+      "text": "essa",
+      "start": 5.636,
+      "end": 5.773
+    },
+    {
+      "text": "história",
+      "start": 5.784,
+      "end": 6.091
+    },
+    {
+      "text": "tem",
+      "start": 6.102,
+      "end": 6.25
+    },
+    {
+      "text": "data",
+      "start": 6.261,
+      "end": 6.589
+    },
+    {
+      "text": "7 do",
+      "start": 6.79,
+      "end": 7.235
+    },
+    {
+      "text": "7",
+      "start": 7.246,
+      "end": 7.638
+    },
+    {
+      "text": "É",
+      "start": 8.369,
+      "end": 8.485
+    },
+    {
+      "text": "o",
+      "start": 8.496,
+      "end": 8.549
+    },
+    {
+      "text": "Tanabata",
+      "start": 8.559,
+      "end": 9.068
+    },
+    {
+      "text": "a",
+      "start": 9.237,
+      "end": 9.311
+    },
+    {
+      "text": "festa",
+      "start": 9.322,
+      "end": 9.65
+    },
+    {
+      "text": "das",
+      "start": 9.661,
+      "end": 9.756
+    },
+    {
+      "text": "estrelas",
+      "start": 9.767,
+      "end": 10.413
+    },
+    {
+      "text": "Orihime",
+      "start": 11.144,
+      "end": 11.578
+    },
+    {
+      "text": "era",
+      "start": 11.589,
+      "end": 11.684
+    },
+    {
+      "text": "uma",
+      "start": 11.695,
+      "end": 11.822
+    },
+    {
+      "text": "princesa",
+      "start": 11.833,
+      "end": 12.32
+    },
+    {
+      "text": "que",
+      "start": 12.331,
+      "end": 12.415
+    },
+    {
+      "text": "fazia",
+      "start": 12.426,
+      "end": 12.712
+    },
+    {
+      "text": "os",
+      "start": 12.722,
+      "end": 12.807
+    },
+    {
+      "text": "tecidos",
+      "start": 12.818,
+      "end": 13.241
+    },
+    {
+      "text": "mais",
+      "start": 13.252,
+      "end": 13.464
+    },
+    {
+      "text": "bonitos",
+      "start": 13.475,
+      "end": 13.888
+    },
+    {
+      "text": "do",
+      "start": 13.898,
+      "end": 13.994
+    },
+    {
+      "text": "céu",
+      "start": 14.004,
+      "end": 14.333
+    },
+    {
+      "text": "Hikoboshi",
+      "start": 15.064,
+      "end": 15.657
+    },
+    {
+      "text": "cuidava",
+      "start": 15.667,
+      "end": 16.049
+    },
+    {
+      "text": "das",
+      "start": 16.059,
+      "end": 16.239
+    },
+    {
+      "text": "vacas",
+      "start": 16.25,
+      "end": 16.621
+    },
+    {
+      "text": "do",
+      "start": 16.801,
+      "end": 16.928
+    },
+    {
+      "text": "outro",
+      "start": 16.939,
+      "end": 17.193
+    },
+    {
+      "text": "lado",
+      "start": 17.203,
+      "end": 17.468
+    },
+    {
+      "text": "da",
+      "start": 17.479,
+      "end": 17.585
+    },
+    {
+      "text": "Via",
+      "start": 17.595,
+      "end": 17.775
+    },
+    {
+      "text": "Láctea",
+      "start": 17.786,
+      "end": 18.189
+    },
+    {
+      "text": "Eles",
+      "start": 18.919,
+      "end": 19.131
+    },
+    {
+      "text": "se",
+      "start": 19.142,
+      "end": 19.227
+    },
+    {
+      "text": "conheceram",
+      "start": 19.237,
+      "end": 19.767
+    },
+    {
+      "text": "casaram",
+      "start": 19.968,
+      "end": 20.434
+    },
+    {
+      "text": "e",
+      "start": 20.689,
+      "end": 20.741
+    },
+    {
+      "text": "se",
+      "start": 20.752,
+      "end": 20.869
+    },
+    {
+      "text": "amaram",
+      "start": 20.879,
+      "end": 21.229
+    },
+    {
+      "text": "tanto",
+      "start": 21.239,
+      "end": 21.557
+    },
+    {
+      "text": "que",
+      "start": 21.716,
+      "end": 21.801
+    },
+    {
+      "text": "esqueceram",
+      "start": 21.811,
+      "end": 22.288
+    },
+    {
+      "text": "de",
+      "start": 22.299,
+      "end": 22.394
+    },
+    {
+      "text": "trabalhar",
+      "start": 22.405,
+      "end": 22.828
+    },
+    {
+      "text": "O",
+      "start": 23.559,
+      "end": 23.665
+    },
+    {
+      "text": "tear",
+      "start": 23.676,
+      "end": 23.888
+    },
+    {
+      "text": "parou",
+      "start": 23.898,
+      "end": 24.227
+    },
+    {
+      "text": "As",
+      "start": 24.958,
+      "end": 25.169
+    },
+    {
+      "text": "vacas",
+      "start": 25.18,
+      "end": 25.508
+    },
+    {
+      "text": "se",
+      "start": 25.519,
+      "end": 25.583
+    },
+    {
+      "text": "espalharam",
+      "start": 25.593,
+      "end": 25.985
+    },
+    {
+      "text": "pelo",
+      "start": 25.996,
+      "end": 26.186
+    },
+    {
+      "text": "céu",
+      "start": 26.197,
+      "end": 26.525
+    },
+    {
+      "text": "O",
+      "start": 27.256,
+      "end": 27.373
+    },
+    {
+      "text": "pai",
+      "start": 27.383,
+      "end": 27.606
+    },
+    {
+      "text": "dela",
+      "start": 27.617,
+      "end": 27.818
+    },
+    {
+      "text": "ficou",
+      "start": 27.828,
+      "end": 28.072
+    },
+    {
+      "text": "furioso",
+      "start": 28.083,
+      "end": 28.581
+    },
+    {
+      "text": "e",
+      "start": 28.814,
+      "end": 28.888
+    },
+    {
+      "text": "pôs",
+      "start": 28.898,
+      "end": 29.089
+    },
+    {
+      "text": "um",
+      "start": 29.1,
+      "end": 29.237
+    },
+    {
+      "text": "rio",
+      "start": 29.248,
+      "end": 29.428
+    },
+    {
+      "text": "de",
+      "start": 29.439,
+      "end": 29.513
+    },
+    {
+      "text": "estrelas",
+      "start": 29.523,
+      "end": 29.894
+    },
+    {
+      "text": "entre",
+      "start": 29.905,
+      "end": 30.138
+    },
+    {
+      "text": "os",
+      "start": 30.148,
+      "end": 30.201
+    },
+    {
+      "text": "dois",
+      "start": 30.212,
+      "end": 30.583
+    },
+    {
+      "text": "Ela",
+      "start": 31.314,
+      "end": 31.515
+    },
+    {
+      "text": "chorou",
+      "start": 31.525,
+      "end": 31.811
+    },
+    {
+      "text": "tanto",
+      "start": 31.822,
+      "end": 32.15
+    },
+    {
+      "text": "que",
+      "start": 32.352,
+      "end": 32.426
+    },
+    {
+      "text": "ele",
+      "start": 32.436,
+      "end": 32.564
+    },
+    {
+      "text": "cedeu",
+      "start": 32.574,
+      "end": 32.828
+    },
+    {
+      "text": "um",
+      "start": 32.839,
+      "end": 32.903
+    },
+    {
+      "text": "pouquinho",
+      "start": 32.913,
+      "end": 33.337
+    },
+    {
+      "text": "uma",
+      "start": 33.57,
+      "end": 33.729
+    },
+    {
+      "text": "noite",
+      "start": 33.739,
+      "end": 34.036
+    },
+    {
+      "text": "por",
+      "start": 34.047,
+      "end": 34.184
+    },
+    {
+      "text": "ano",
+      "start": 34.195,
+      "end": 34.439
+    },
+    {
+      "text": "Nessa",
+      "start": 35.169,
+      "end": 35.487
+    },
+    {
+      "text": "noite",
+      "start": 35.498,
+      "end": 35.816
+    },
+    {
+      "text": "um",
+      "start": 35.943,
+      "end": 36.07
+    },
+    {
+      "text": "bando",
+      "start": 36.081,
+      "end": 36.367
+    },
+    {
+      "text": "de",
+      "start": 36.377,
+      "end": 36.472
+    },
+    {
+      "text": "pássaros",
+      "start": 36.483,
+      "end": 36.854
+    },
+    {
+      "text": "faz",
+      "start": 36.864,
+      "end": 37.023
+    },
+    {
+      "text": "uma",
+      "start": 37.034,
+      "end": 37.246
+    },
+    {
+      "text": "ponte",
+      "start": 37.256,
+      "end": 37.564
+    },
+    {
+      "text": "com",
+      "start": 37.574,
+      "end": 37.701
+    },
+    {
+      "text": "as",
+      "start": 37.712,
+      "end": 37.754
+    },
+    {
+      "text": "asas",
+      "start": 37.765,
+      "end": 38.178
+    },
+    {
+      "text": "para",
+      "start": 38.358,
+      "end": 38.538
+    },
+    {
+      "text": "ela",
+      "start": 38.549,
+      "end": 38.708
+    },
+    {
+      "text": "atravessar",
+      "start": 38.718,
+      "end": 39.216
+    },
+    {
+      "text": "E",
+      "start": 39.947,
+      "end": 40.042
+    },
+    {
+      "text": "dá",
+      "start": 40.053,
+      "end": 40.191
+    },
+    {
+      "text": "para",
+      "start": 40.201,
+      "end": 40.403
+    },
+    {
+      "text": "ver",
+      "start": 40.413,
+      "end": 40.614
+    },
+    {
+      "text": "no",
+      "start": 40.625,
+      "end": 40.72
+    },
+    {
+      "text": "céu",
+      "start": 40.731,
+      "end": 41.049
+    },
+    {
+      "text": "Ela",
+      "start": 41.78,
+      "end": 42.034
+    },
+    {
+      "text": "é",
+      "start": 42.044,
+      "end": 42.129
+    },
+    {
+      "text": "a",
+      "start": 42.14,
+      "end": 42.172
+    },
+    {
+      "text": "estrela",
+      "start": 42.182,
+      "end": 42.564
+    },
+    {
+      "text": "Vega",
+      "start": 42.574,
+      "end": 42.913
+    },
+    {
+      "text": "Ele",
+      "start": 43.644,
+      "end": 43.835
+    },
+    {
+      "text": "é",
+      "start": 43.845,
+      "end": 43.898
+    },
+    {
+      "text": "a",
+      "start": 43.909,
+      "end": 43.941
+    },
+    {
+      "text": "estrela",
+      "start": 43.951,
+      "end": 44.29
+    },
+    {
+      "text": "Altair",
+      "start": 44.301,
+      "end": 44.672
+    },
+    {
+      "text": "E",
+      "start": 45.403,
+      "end": 45.508
+    },
+    {
+      "text": "a",
+      "start": 45.519,
+      "end": 45.604
+    },
+    {
+      "text": "Via",
+      "start": 45.614,
+      "end": 45.784
+    },
+    {
+      "text": "Láctea",
+      "start": 45.794,
+      "end": 46.155
+    },
+    {
+      "text": "passa",
+      "start": 46.165,
+      "end": 46.441
+    },
+    {
+      "text": "bem",
+      "start": 46.451,
+      "end": 46.653
+    },
+    {
+      "text": "no",
+      "start": 46.663,
+      "end": 46.737
+    },
+    {
+      "text": "meio",
+      "start": 46.748,
+      "end": 47.034
+    },
+    {
+      "text": "A",
+      "start": 47.765,
+      "end": 47.85
+    },
+    {
+      "text": "lenda",
+      "start": 47.86,
+      "end": 48.136
+    },
+    {
+      "text": "veio",
+      "start": 48.146,
+      "end": 48.358
+    },
+    {
+      "text": "da",
+      "start": 48.369,
+      "end": 48.464
+    },
+    {
+      "text": "China",
+      "start": 48.475,
+      "end": 48.835
+    },
+    {
+      "text": "há",
+      "start": 49.036,
+      "end": 49.089
+    },
+    {
+      "text": "muitos",
+      "start": 49.1,
+      "end": 49.481
+    },
+    {
+      "text": "séculos",
+      "start": 49.492,
+      "end": 49.883
+    },
+    {
+      "text": "e",
+      "start": 50.117,
+      "end": 50.169
+    },
+    {
+      "text": "virou",
+      "start": 50.18,
+      "end": 50.381
+    },
+    {
+      "text": "festa",
+      "start": 50.392,
+      "end": 50.72
+    },
+    {
+      "text": "japonesa",
+      "start": 50.731,
+      "end": 51.229
+    },
+    {
+      "text": "Hoje",
+      "start": 51.96,
+      "end": 52.299
+    },
+    {
+      "text": "as",
+      "start": 52.436,
+      "end": 52.564
+    },
+    {
+      "text": "pessoas",
+      "start": 52.574,
+      "end": 52.892
+    },
+    {
+      "text": "escrevem",
+      "start": 52.903,
+      "end": 53.369
+    },
+    {
+      "text": "um",
+      "start": 53.379,
+      "end": 53.443
+    },
+    {
+      "text": "pedido",
+      "start": 53.453,
+      "end": 53.771
+    },
+    {
+      "text": "numa",
+      "start": 53.782,
+      "end": 53.962
+    },
+    {
+      "text": "tira",
+      "start": 53.972,
+      "end": 54.174
+    },
+    {
+      "text": "de",
+      "start": 54.184,
+      "end": 54.269
+    },
+    {
+      "text": "papel",
+      "start": 54.28,
+      "end": 54.555
+    },
+    {
+      "text": "colorido",
+      "start": 54.566,
+      "end": 55.032
+    },
+    {
+      "text": "e",
+      "start": 55.254,
+      "end": 55.328
+    },
+    {
+      "text": "penduram",
+      "start": 55.339,
+      "end": 55.763
+    },
+    {
+      "text": "no",
+      "start": 55.773,
+      "end": 55.869
+    },
+    {
+      "text": "bambu",
+      "start": 55.879,
+      "end": 56.261
+    },
+    {
+      "text": "Se",
+      "start": 56.992,
+      "end": 57.15
+    },
+    {
+      "text": "você",
+      "start": 57.161,
+      "end": 57.394
+    },
+    {
+      "text": "gosta",
+      "start": 57.405,
+      "end": 57.722
+    },
+    {
+      "text": "de",
+      "start": 57.733,
+      "end": 57.807
+    },
+    {
+      "text": "anime",
+      "start": 57.818,
+      "end": 58.167
+    },
+    {
+      "text": "já",
+      "start": 58.432,
+      "end": 58.591
+    },
+    {
+      "text": "viu",
+      "start": 58.602,
+      "end": 58.803
+    },
+    {
+      "text": "essa",
+      "start": 58.814,
+      "end": 59.015
+    },
+    {
+      "text": "cena",
+      "start": 59.025,
+      "end": 59.396
+    },
+    {
+      "text": "Tem",
+      "start": 60.127,
+      "end": 60.275
+    },
+    {
+      "text": "pedido",
+      "start": 60.286,
+      "end": 60.583
+    },
+    {
+      "text": "de",
+      "start": 60.593,
+      "end": 60.678
+    },
+    {
+      "text": "amor",
+      "start": 60.689,
+      "end": 60.985
+    },
+    {
+      "text": "de",
+      "start": 61.208,
+      "end": 61.335
+    },
+    {
+      "text": "prova",
+      "start": 61.345,
+      "end": 61.653
+    },
+    {
+      "text": "na",
+      "start": 61.663,
+      "end": 61.737
+    },
+    {
+      "text": "escola",
+      "start": 61.748,
+      "end": 62.15
+    },
+    {
+      "text": "de",
+      "start": 62.341,
+      "end": 62.447
+    },
+    {
+      "text": "saúde",
+      "start": 62.458,
+      "end": 62.903
+    },
+    {
+      "text": "para",
+      "start": 62.913,
+      "end": 63.051
+    },
+    {
+      "text": "a",
+      "start": 63.061,
+      "end": 63.072
+    },
+    {
+      "text": "avó",
+      "start": 63.083,
+      "end": 63.337
+    },
+    {
+      "text": "E",
+      "start": 64.068,
+      "end": 64.174
+    },
+    {
+      "text": "os",
+      "start": 64.184,
+      "end": 64.29
+    },
+    {
+      "text": "sonhos",
+      "start": 64.301,
+      "end": 64.608
+    },
+    {
+      "text": "de",
+      "start": 64.619,
+      "end": 64.714
+    },
+    {
+      "text": "todo",
+      "start": 64.725,
+      "end": 64.947
+    },
+    {
+      "text": "mundo",
+      "start": 64.958,
+      "end": 65.201
+    },
+    {
+      "text": "ficam",
+      "start": 65.212,
+      "end": 65.509
+    },
+    {
+      "text": "ali",
+      "start": 65.519,
+      "end": 65.71
+    },
+    {
+      "text": "balançando",
+      "start": 65.975,
+      "end": 66.504
+    },
+    {
+      "text": "no",
+      "start": 66.515,
+      "end": 66.589
+    },
+    {
+      "text": "mesmo",
+      "start": 66.6,
+      "end": 66.917
+    },
+    {
+      "text": "vento",
+      "start": 66.928,
+      "end": 67.246
+    },
+    {
+      "text": "Qual",
+      "start": 67.977,
+      "end": 68.189
+    },
+    {
+      "text": "seria",
+      "start": 68.199,
+      "end": 68.538
+    },
+    {
+      "text": "o",
+      "start": 68.549,
+      "end": 68.58
+    },
+    {
+      "text": "seu",
+      "start": 68.591,
+      "end": 68.877
+    },
+    {
+      "text": "Escreve",
+      "start": 69.608,
+      "end": 70.064
+    },
+    {
+      "text": "aqui",
+      "start": 70.074,
+      "end": 70.392
+    },
+    {
+      "text": "E",
+      "start": 71.123,
+      "end": 71.208
+    },
+    {
+      "text": "na",
+      "start": 71.218,
+      "end": 71.303
+    },
+    {
+      "text": "Espanha",
+      "start": 71.314,
+      "end": 71.769
+    },
+    {
+      "text": "tem",
+      "start": 71.939,
+      "end": 72.044
+    },
+    {
+      "text": "uma",
+      "start": 72.055,
+      "end": 72.203
+    },
+    {
+      "text": "festa",
+      "start": 72.214,
+      "end": 72.542
+    },
+    {
+      "text": "em",
+      "start": 72.553,
+      "end": 72.595
+    },
+    {
+      "text": "que",
+      "start": 72.606,
+      "end": 72.68
+    },
+    {
+      "text": "ninguém",
+      "start": 72.691,
+      "end": 72.998
+    },
+    {
+      "text": "faz",
+      "start": 73.008,
+      "end": 73.231
+    },
+    {
+      "text": "pedido",
+      "start": 73.242,
+      "end": 73.665
+    },
+    {
+      "text": "Faz",
+      "start": 74.396,
+      "end": 74.682
+    },
+    {
+      "text": "guerra",
+      "start": 74.693,
+      "end": 74.989
+    },
+    {
+      "text": "de",
+      "start": 75.0,
+      "end": 75.085
+    },
+    {
+      "text": "tomate",
+      "start": 75.095,
+      "end": 75.53
+    },
+    {
+      "text": "Segue",
+      "start": 76.261,
+      "end": 76.758
+    },
+    {
+      "text": "que",
+      "start": 76.917,
+      "end": 77.013
+    },
+    {
+      "text": "é",
+      "start": 77.023,
+      "end": 77.087
+    },
+    {
+      "text": "o",
+      "start": 77.097,
+      "end": 77.15
+    },
+    {
+      "text": "próximo",
+      "start": 77.161,
+      "end": 77.627
+    }
+  ]
+}

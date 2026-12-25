@@ -26,7 +26,7 @@ export function criar3D(ctx) {
     if (o.w !== 0) { let h = geo.clone(); for (const k of Object.keys(h.attributes)) if (k !== "position") h.deleteAttribute(k); h = mergeVertices(h, 1e-3); h.computeVertexNormals(); g.add(new THREE.Mesh(h, contorno(o.w || 0.045))); }
     if (o.p) g.position.set(...o.p); if (o.r) g.rotation.set(...o.r); if (o.s) g.scale.setScalar(o.s); return g;
   }
-  const grupo = (...f) => { const g = new THREE.Group(); f.flat().forEach((x) => g.add(x)); return g; };
+  const grupo = (...f) => { const g = new THREE.Group(); f.flat(Infinity).forEach((x) => g.add(x)); return g; };
   function textura(w, h, fn) { const c = document.createElement("canvas"); c.width = w; c.height = h; fn(c.getContext("2d"), w, h); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; return t; }
   const geo = { caixa: (w, h, d, r = 0.08) => new RoundedBoxGeometry(w, h, d, 3, r), esfera: (r) => new THREE.SphereGeometry(r, 40, 26), cil: (a, b, h, n = 28) => new THREE.CylinderGeometry(a, b, h, n), cone: (r, h, n = 28) => new THREE.ConeGeometry(r, h, n), anel: (r, q, arc = TAU) => new THREE.TorusGeometry(r, q, 14, 44, arc) };
   const cache = {}, obj = {
@@ -67,5 +67,5 @@ export function criar3D(ctx) {
     const sc = new THREE.Scene(); const w = new THREE.Group(); w.add(g); w.rotation.set(o.rx || 0, o.ry || 0, o.rz || 0); if (o.mexe) o.mexe(g); sc.add(w, key, amb); uSeed.value = Math.floor(t * 8) % 5; renderer.render(sc, cam);
     ctx.drawImage(renderer.domElement, x - size / 2, y - size / 2, size, size);
   }
-  return { mostrar, malha, grupo, geo, obj, toon };
+  return { mostrar, malha, grupo, geo, obj, toon, textura, contorno, uSeed };
 }

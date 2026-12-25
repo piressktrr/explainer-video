@@ -1,0 +1,2413 @@
+{
+  "engine": "edge-tts",
+  "voice": "pt-BR-AntonioNeural",
+  "duration": 77.664,
+  "cues": [
+    {
+      "start": 0.092,
+      "end": 1.734,
+      "text": "A primeira abóbora de Halloween não era",
+      "words": [
+        {
+          "text": "A",
+          "start": 0.092,
+          "end": 0.188
+        },
+        {
+          "text": "primeira",
+          "start": 0.198,
+          "end": 0.453
+        },
+        {
+          "text": "abóbora",
+          "start": 0.463,
+          "end": 0.855
+        },
+        {
+          "text": "de",
+          "start": 0.866,
+          "end": 0.95
+        },
+        {
+          "text": "Halloween",
+          "start": 0.961,
+          "end": 1.385
+        },
+        {
+          "text": "não",
+          "start": 1.395,
+          "end": 1.575
+        },
+        {
+          "text": "era",
+          "start": 1.586,
+          "end": 1.734
+        }
+      ]
+    },
+    {
+      "start": 1.745,
+      "end": 4.587,
+      "text": "uma abóbora Era um nabo E era",
+      "words": [
+        {
+          "text": "uma",
+          "start": 1.745,
+          "end": 1.83
+        },
+        {
+          "text": "abóbora",
+          "start": 1.84,
+          "end": 2.275
+        },
+        {
+          "text": "Era",
+          "start": 2.998,
+          "end": 3.199
+        },
+        {
+          "text": "um",
+          "start": 3.21,
+          "end": 3.295
+        },
+        {
+          "text": "nabo",
+          "start": 3.305,
+          "end": 3.602
+        },
+        {
+          "text": "E",
+          "start": 4.333,
+          "end": 4.407
+        },
+        {
+          "text": "era",
+          "start": 4.417,
+          "end": 4.587
+        }
+      ]
+    },
+    {
+      "start": 4.597,
+      "end": 6.875,
+      "text": "muito mais feia Há uns dois mil",
+      "words": [
+        {
+          "text": "muito",
+          "start": 4.597,
+          "end": 4.947
+        },
+        {
+          "text": "mais",
+          "start": 4.958,
+          "end": 5.17
+        },
+        {
+          "text": "feia",
+          "start": 5.18,
+          "end": 5.498
+        },
+        {
+          "text": "Há",
+          "start": 6.229,
+          "end": 6.335
+        },
+        {
+          "text": "uns",
+          "start": 6.345,
+          "end": 6.472
+        },
+        {
+          "text": "dois",
+          "start": 6.483,
+          "end": 6.653
+        },
+        {
+          "text": "mil",
+          "start": 6.663,
+          "end": 6.875
+        }
+      ]
+    },
+    {
+      "start": 6.886,
+      "end": 8.941,
+      "text": "anos na região da Irlanda os celtas",
+      "words": [
+        {
+          "text": "anos",
+          "start": 6.886,
+          "end": 7.203
+        },
+        {
+          "text": "na",
+          "start": 7.362,
+          "end": 7.447
+        },
+        {
+          "text": "região",
+          "start": 7.458,
+          "end": 7.775
+        },
+        {
+          "text": "da",
+          "start": 7.786,
+          "end": 7.871
+        },
+        {
+          "text": "Irlanda",
+          "start": 7.881,
+          "end": 8.252
+        },
+        {
+          "text": "os",
+          "start": 8.496,
+          "end": 8.612
+        },
+        {
+          "text": "celtas",
+          "start": 8.623,
+          "end": 8.941
+        }
+      ]
+    },
+    {
+      "start": 8.951,
+      "end": 10.72,
+      "text": "festejavam o fim da colheita e o",
+      "words": [
+        {
+          "text": "festejavam",
+          "start": 8.951,
+          "end": 9.534
+        },
+        {
+          "text": "o",
+          "start": 9.544,
+          "end": 9.566
+        },
+        {
+          "text": "fim",
+          "start": 9.576,
+          "end": 9.756
+        },
+        {
+          "text": "da",
+          "start": 9.767,
+          "end": 9.873
+        },
+        {
+          "text": "colheita",
+          "start": 9.883,
+          "end": 10.297
+        },
+        {
+          "text": "e",
+          "start": 10.583,
+          "end": 10.667
+        },
+        {
+          "text": "o",
+          "start": 10.678,
+          "end": 10.72
+        }
+      ]
+    },
+    {
+      "start": 10.731,
+      "end": 13.792,
+      "text": "começo do escuro Eles acreditavam que nessa",
+      "words": [
+        {
+          "text": "começo",
+          "start": 10.731,
+          "end": 11.133
+        },
+        {
+          "text": "do",
+          "start": 11.144,
+          "end": 11.25
+        },
+        {
+          "text": "escuro",
+          "start": 11.261,
+          "end": 11.621
+        },
+        {
+          "text": "Eles",
+          "start": 12.352,
+          "end": 12.521
+        },
+        {
+          "text": "acreditavam",
+          "start": 12.532,
+          "end": 13.178
+        },
+        {
+          "text": "que",
+          "start": 13.189,
+          "end": 13.39
+        },
+        {
+          "text": "nessa",
+          "start": 13.538,
+          "end": 13.792
+        }
+      ]
+    },
+    {
+      "start": 13.803,
+      "end": 15.307,
+      "text": "noite a porta entre os vivos e",
+      "words": [
+        {
+          "text": "noite",
+          "start": 13.803,
+          "end": 14.153
+        },
+        {
+          "text": "a",
+          "start": 14.322,
+          "end": 14.417
+        },
+        {
+          "text": "porta",
+          "start": 14.428,
+          "end": 14.703
+        },
+        {
+          "text": "entre",
+          "start": 14.714,
+          "end": 14.862
+        },
+        {
+          "text": "os",
+          "start": 14.873,
+          "end": 14.958
+        },
+        {
+          "text": "vivos",
+          "start": 14.968,
+          "end": 15.222
+        },
+        {
+          "text": "e",
+          "start": 15.233,
+          "end": 15.307
+        }
+      ]
+    },
+    {
+      "start": 15.318,
+      "end": 18.824,
+      "text": "os mortos ficava aberta Então acendiam fogueiras",
+      "words": [
+        {
+          "text": "os",
+          "start": 15.318,
+          "end": 15.413
+        },
+        {
+          "text": "mortos",
+          "start": 15.424,
+          "end": 15.784
+        },
+        {
+          "text": "ficava",
+          "start": 15.794,
+          "end": 16.112
+        },
+        {
+          "text": "aberta",
+          "start": 16.123,
+          "end": 16.536
+        },
+        {
+          "text": "Então",
+          "start": 17.267,
+          "end": 17.669
+        },
+        {
+          "text": "acendiam",
+          "start": 17.913,
+          "end": 18.337
+        },
+        {
+          "text": "fogueiras",
+          "start": 18.347,
+          "end": 18.824
+        }
+      ]
+    },
+    {
+      "start": 19.068,
+      "end": 21.102,
+      "text": "e usavam máscaras para enganar os espíritos",
+      "words": [
+        {
+          "text": "e",
+          "start": 19.068,
+          "end": 19.121
+        },
+        {
+          "text": "usavam",
+          "start": 19.131,
+          "end": 19.492
+        },
+        {
+          "text": "máscaras",
+          "start": 19.502,
+          "end": 19.915
+        },
+        {
+          "text": "para",
+          "start": 19.926,
+          "end": 20.042
+        },
+        {
+          "text": "enganar",
+          "start": 20.053,
+          "end": 20.424
+        },
+        {
+          "text": "os",
+          "start": 20.434,
+          "end": 20.466
+        },
+        {
+          "text": "espíritos",
+          "start": 20.477,
+          "end": 21.102
+        }
+      ]
+    },
+    {
+      "start": 21.833,
+      "end": 23.835,
+      "text": "E o nabo Conta a lenda que",
+      "words": [
+        {
+          "text": "E",
+          "start": 21.833,
+          "end": 21.96
+        },
+        {
+          "text": "o",
+          "start": 21.97,
+          "end": 22.002
+        },
+        {
+          "text": "nabo",
+          "start": 22.013,
+          "end": 22.352
+        },
+        {
+          "text": "Conta",
+          "start": 23.083,
+          "end": 23.379
+        },
+        {
+          "text": "a",
+          "start": 23.39,
+          "end": 23.4
+        },
+        {
+          "text": "lenda",
+          "start": 23.411,
+          "end": 23.718
+        },
+        {
+          "text": "que",
+          "start": 23.729,
+          "end": 23.835
+        }
+      ]
+    },
+    {
+      "start": 23.845,
+      "end": 25.816,
+      "text": "um trapaceiro chamado Jack enganou o diabo",
+      "words": [
+        {
+          "text": "um",
+          "start": 23.845,
+          "end": 23.919
+        },
+        {
+          "text": "trapaceiro",
+          "start": 23.93,
+          "end": 24.375
+        },
+        {
+          "text": "chamado",
+          "start": 24.386,
+          "end": 24.788
+        },
+        {
+          "text": "Jack",
+          "start": 24.799,
+          "end": 25.053
+        },
+        {
+          "text": "enganou",
+          "start": 25.064,
+          "end": 25.381
+        },
+        {
+          "text": "o",
+          "start": 25.392,
+          "end": 25.434
+        },
+        {
+          "text": "diabo",
+          "start": 25.445,
+          "end": 25.816
+        }
+      ]
+    },
+    {
+      "start": 26.547,
+      "end": 28.485,
+      "text": "Quando ele morreu o céu não quis",
+      "words": [
+        {
+          "text": "Quando",
+          "start": 26.547,
+          "end": 26.833
+        },
+        {
+          "text": "ele",
+          "start": 26.843,
+          "end": 27.002
+        },
+        {
+          "text": "morreu",
+          "start": 27.013,
+          "end": 27.352
+        },
+        {
+          "text": "o",
+          "start": 27.564,
+          "end": 27.638
+        },
+        {
+          "text": "céu",
+          "start": 27.648,
+          "end": 27.934
+        },
+        {
+          "text": "não",
+          "start": 27.945,
+          "end": 28.114
+        },
+        {
+          "text": "quis",
+          "start": 28.125,
+          "end": 28.485
+        }
+      ]
+    },
+    {
+      "start": 29.216,
+      "end": 31.917,
+      "text": "E o inferno também não Jack ficou",
+      "words": [
+        {
+          "text": "E",
+          "start": 29.216,
+          "end": 29.311
+        },
+        {
+          "text": "o",
+          "start": 29.322,
+          "end": 29.364
+        },
+        {
+          "text": "inferno",
+          "start": 29.375,
+          "end": 29.841
+        },
+        {
+          "text": "também",
+          "start": 30.032,
+          "end": 30.381
+        },
+        {
+          "text": "não",
+          "start": 30.392,
+          "end": 30.636
+        },
+        {
+          "text": "Jack",
+          "start": 31.367,
+          "end": 31.663
+        },
+        {
+          "text": "ficou",
+          "start": 31.674,
+          "end": 31.917
+        }
+      ]
+    },
+    {
+      "start": 31.928,
+      "end": 33.792,
+      "text": "vagando no escuro só com uma brasa",
+      "words": [
+        {
+          "text": "vagando",
+          "start": 31.928,
+          "end": 32.256
+        },
+        {
+          "text": "no",
+          "start": 32.267,
+          "end": 32.33
+        },
+        {
+          "text": "escuro",
+          "start": 32.341,
+          "end": 32.68
+        },
+        {
+          "text": "só",
+          "start": 32.945,
+          "end": 33.157
+        },
+        {
+          "text": "com",
+          "start": 33.167,
+          "end": 33.284
+        },
+        {
+          "text": "uma",
+          "start": 33.294,
+          "end": 33.432
+        },
+        {
+          "text": "brasa",
+          "start": 33.443,
+          "end": 33.792
+        }
+      ]
+    },
+    {
+      "start": 34.004,
+      "end": 36.515,
+      "text": "dentro de um nabo Os irlandeses faziam",
+      "words": [
+        {
+          "text": "dentro",
+          "start": 34.004,
+          "end": 34.301
+        },
+        {
+          "text": "de",
+          "start": 34.311,
+          "end": 34.375
+        },
+        {
+          "text": "um",
+          "start": 34.386,
+          "end": 34.47
+        },
+        {
+          "text": "nabo",
+          "start": 34.481,
+          "end": 34.767
+        },
+        {
+          "text": "Os",
+          "start": 35.498,
+          "end": 35.593
+        },
+        {
+          "text": "irlandeses",
+          "start": 35.604,
+          "end": 36.197
+        },
+        {
+          "text": "faziam",
+          "start": 36.208,
+          "end": 36.515
+        }
+      ]
+    },
+    {
+      "start": 36.525,
+      "end": 38.686,
+      "text": "caretas em nabos para espantar coisa ruim",
+      "words": [
+        {
+          "text": "caretas",
+          "start": 36.525,
+          "end": 36.854
+        },
+        {
+          "text": "em",
+          "start": 36.864,
+          "end": 36.981
+        },
+        {
+          "text": "nabos",
+          "start": 36.992,
+          "end": 37.352
+        },
+        {
+          "text": "para",
+          "start": 37.521,
+          "end": 37.638
+        },
+        {
+          "text": "espantar",
+          "start": 37.648,
+          "end": 38.072
+        },
+        {
+          "text": "coisa",
+          "start": 38.083,
+          "end": 38.4
+        },
+        {
+          "text": "ruim",
+          "start": 38.411,
+          "end": 38.686
+        }
+      ]
+    },
+    {
+      "start": 39.417,
+      "end": 41.43,
+      "text": "Quando foram para os Estados Unidos acharam",
+      "words": [
+        {
+          "text": "Quando",
+          "start": 39.417,
+          "end": 39.661
+        },
+        {
+          "text": "foram",
+          "start": 39.672,
+          "end": 39.883
+        },
+        {
+          "text": "para",
+          "start": 39.894,
+          "end": 40.021
+        },
+        {
+          "text": "os",
+          "start": 40.032,
+          "end": 40.053
+        },
+        {
+          "text": "Estados",
+          "start": 40.064,
+          "end": 40.445
+        },
+        {
+          "text": "Unidos",
+          "start": 40.456,
+          "end": 40.9
+        },
+        {
+          "text": "acharam",
+          "start": 41.133,
+          "end": 41.43
+        }
+      ]
+    },
+    {
+      "start": 41.441,
+      "end": 43.432,
+      "text": "uma coisa maior mais fácil de cortar",
+      "words": [
+        {
+          "text": "uma",
+          "start": 41.441,
+          "end": 41.568
+        },
+        {
+          "text": "coisa",
+          "start": 41.578,
+          "end": 41.833
+        },
+        {
+          "text": "maior",
+          "start": 41.843,
+          "end": 42.172
+        },
+        {
+          "text": "mais",
+          "start": 42.373,
+          "end": 42.574
+        },
+        {
+          "text": "fácil",
+          "start": 42.585,
+          "end": 42.903
+        },
+        {
+          "text": "de",
+          "start": 42.913,
+          "end": 42.998
+        },
+        {
+          "text": "cortar",
+          "start": 43.008,
+          "end": 43.432
+        }
+      ]
+    },
+    {
+      "start": 43.623,
+      "end": 47.182,
+      "text": "e laranja Adeus nabo E o doces",
+      "words": [
+        {
+          "text": "e",
+          "start": 43.623,
+          "end": 43.665
+        },
+        {
+          "text": "laranja",
+          "start": 43.676,
+          "end": 44.131
+        },
+        {
+          "text": "Adeus",
+          "start": 44.862,
+          "end": 45.403
+        },
+        {
+          "text": "nabo",
+          "start": 45.572,
+          "end": 45.932
+        },
+        {
+          "text": "E",
+          "start": 46.663,
+          "end": 46.769
+        },
+        {
+          "text": "o",
+          "start": 46.78,
+          "end": 46.843
+        },
+        {
+          "text": "doces",
+          "start": 46.854,
+          "end": 47.182
+        }
+      ]
+    },
+    {
+      "start": 47.193,
+      "end": 50.551,
+      "text": "ou travessuras Séculos atrás os pobres iam",
+      "words": [
+        {
+          "text": "ou",
+          "start": 47.193,
+          "end": 47.33
+        },
+        {
+          "text": "travessuras",
+          "start": 47.341,
+          "end": 48.019
+        },
+        {
+          "text": "Séculos",
+          "start": 48.75,
+          "end": 49.184
+        },
+        {
+          "text": "atrás",
+          "start": 49.195,
+          "end": 49.64
+        },
+        {
+          "text": "os",
+          "start": 49.873,
+          "end": 49.989
+        },
+        {
+          "text": "pobres",
+          "start": 50.0,
+          "end": 50.297
+        },
+        {
+          "text": "iam",
+          "start": 50.307,
+          "end": 50.551
+        }
+      ]
+    },
+    {
+      "start": 50.561,
+      "end": 52.097,
+      "text": "de porta em porta e ganhavam um",
+      "words": [
+        {
+          "text": "de",
+          "start": 50.561,
+          "end": 50.657
+        },
+        {
+          "text": "porta",
+          "start": 50.667,
+          "end": 50.9
+        },
+        {
+          "text": "em",
+          "start": 50.911,
+          "end": 50.985
+        },
+        {
+          "text": "porta",
+          "start": 50.996,
+          "end": 51.335
+        },
+        {
+          "text": "e",
+          "start": 51.547,
+          "end": 51.61
+        },
+        {
+          "text": "ganhavam",
+          "start": 51.621,
+          "end": 52.034
+        },
+        {
+          "text": "um",
+          "start": 52.044,
+          "end": 52.097
+        }
+      ]
+    },
+    {
+      "start": 52.108,
+      "end": 54.566,
+      "text": "bolinho em troca de uma oração Até",
+      "words": [
+        {
+          "text": "bolinho",
+          "start": 52.108,
+          "end": 52.479
+        },
+        {
+          "text": "em",
+          "start": 52.489,
+          "end": 52.564
+        },
+        {
+          "text": "troca",
+          "start": 52.574,
+          "end": 52.892
+        },
+        {
+          "text": "de",
+          "start": 52.903,
+          "end": 52.998
+        },
+        {
+          "text": "uma",
+          "start": 53.008,
+          "end": 53.125
+        },
+        {
+          "text": "oração",
+          "start": 53.136,
+          "end": 53.549
+        },
+        {
+          "text": "Até",
+          "start": 54.28,
+          "end": 54.566
+        }
+      ]
+    },
+    {
+      "start": 54.576,
+      "end": 56.991,
+      "text": "o nome é antigo Halloween vem de",
+      "words": [
+        {
+          "text": "o",
+          "start": 54.576,
+          "end": 54.629
+        },
+        {
+          "text": "nome",
+          "start": 54.64,
+          "end": 54.915
+        },
+        {
+          "text": "é",
+          "start": 54.926,
+          "end": 54.989
+        },
+        {
+          "text": "antigo",
+          "start": 55.0,
+          "end": 55.466
+        },
+        {
+          "text": "Halloween",
+          "start": 56.197,
+          "end": 56.705
+        },
+        {
+          "text": "vem",
+          "start": 56.716,
+          "end": 56.886
+        },
+        {
+          "text": "de",
+          "start": 56.896,
+          "end": 56.991
+        }
+      ]
+    },
+    {
+      "start": 57.002,
+      "end": 59.121,
+      "text": "véspera de todos os santos em inglês",
+      "words": [
+        {
+          "text": "véspera",
+          "start": 57.002,
+          "end": 57.394
+        },
+        {
+          "text": "de",
+          "start": 57.405,
+          "end": 57.532
+        },
+        {
+          "text": "todos",
+          "start": 57.542,
+          "end": 57.818
+        },
+        {
+          "text": "os",
+          "start": 57.828,
+          "end": 57.987
+        },
+        {
+          "text": "santos",
+          "start": 57.998,
+          "end": 58.39
+        },
+        {
+          "text": "em",
+          "start": 58.57,
+          "end": 58.655
+        },
+        {
+          "text": "inglês",
+          "start": 58.665,
+          "end": 59.121
+        }
+      ]
+    },
+    {
+      "start": 59.852,
+      "end": 61.653,
+      "text": "O cinema só colocou a trilha sonora",
+      "words": [
+        {
+          "text": "O",
+          "start": 59.852,
+          "end": 59.936
+        },
+        {
+          "text": "cinema",
+          "start": 59.947,
+          "end": 60.328
+        },
+        {
+          "text": "só",
+          "start": 60.339,
+          "end": 60.53
+        },
+        {
+          "text": "colocou",
+          "start": 60.54,
+          "end": 60.879
+        },
+        {
+          "text": "a",
+          "start": 60.89,
+          "end": 60.943
+        },
+        {
+          "text": "trilha",
+          "start": 60.953,
+          "end": 61.229
+        },
+        {
+          "text": "sonora",
+          "start": 61.239,
+          "end": 61.653
+        }
+      ]
+    },
+    {
+      "start": 62.383,
+      "end": 63.665,
+      "text": "No fundo é a noite em que",
+      "words": [
+        {
+          "text": "No",
+          "start": 62.383,
+          "end": 62.542
+        },
+        {
+          "text": "fundo",
+          "start": 62.553,
+          "end": 62.945
+        },
+        {
+          "text": "é",
+          "start": 63.083,
+          "end": 63.167
+        },
+        {
+          "text": "a",
+          "start": 63.178,
+          "end": 63.22
+        },
+        {
+          "text": "noite",
+          "start": 63.231,
+          "end": 63.559
+        },
+        {
+          "text": "em",
+          "start": 63.57,
+          "end": 63.602
+        },
+        {
+          "text": "que",
+          "start": 63.612,
+          "end": 63.665
+        }
+      ]
+    },
+    {
+      "start": 63.676,
+      "end": 64.926,
+      "text": "a gente brinca com aquilo que dá",
+      "words": [
+        {
+          "text": "a",
+          "start": 63.676,
+          "end": 63.718
+        },
+        {
+          "text": "gente",
+          "start": 63.729,
+          "end": 63.951
+        },
+        {
+          "text": "brinca",
+          "start": 63.962,
+          "end": 64.269
+        },
+        {
+          "text": "com",
+          "start": 64.28,
+          "end": 64.407
+        },
+        {
+          "text": "aquilo",
+          "start": 64.417,
+          "end": 64.714
+        },
+        {
+          "text": "que",
+          "start": 64.725,
+          "end": 64.809
+        },
+        {
+          "text": "dá",
+          "start": 64.82,
+          "end": 64.926
+        }
+      ]
+    },
+    {
+      "start": 64.936,
+      "end": 67.722,
+      "text": "medo E medo dividido com os amigos",
+      "words": [
+        {
+          "text": "medo",
+          "start": 64.936,
+          "end": 65.244
+        },
+        {
+          "text": "E",
+          "start": 65.975,
+          "end": 66.07
+        },
+        {
+          "text": "medo",
+          "start": 66.081,
+          "end": 66.388
+        },
+        {
+          "text": "dividido",
+          "start": 66.631,
+          "end": 67.066
+        },
+        {
+          "text": "com",
+          "start": 67.076,
+          "end": 67.193
+        },
+        {
+          "text": "os",
+          "start": 67.203,
+          "end": 67.235
+        },
+        {
+          "text": "amigos",
+          "start": 67.246,
+          "end": 67.722
+        }
+      ]
+    },
+    {
+      "start": 67.881,
+      "end": 70.858,
+      "text": "vira risada E no México logo depois",
+      "words": [
+        {
+          "text": "vira",
+          "start": 67.881,
+          "end": 68.157
+        },
+        {
+          "text": "risada",
+          "start": 68.167,
+          "end": 68.612
+        },
+        {
+          "text": "E",
+          "start": 69.343,
+          "end": 69.428
+        },
+        {
+          "text": "no",
+          "start": 69.439,
+          "end": 69.513
+        },
+        {
+          "text": "México",
+          "start": 69.523,
+          "end": 69.936
+        },
+        {
+          "text": "logo",
+          "start": 70.18,
+          "end": 70.434
+        },
+        {
+          "text": "depois",
+          "start": 70.445,
+          "end": 70.858
+        }
+      ]
+    },
+    {
+      "start": 71.133,
+      "end": 73.729,
+      "text": "os mortos não assustam ninguém Eles são",
+      "words": [
+        {
+          "text": "os",
+          "start": 71.133,
+          "end": 71.271
+        },
+        {
+          "text": "mortos",
+          "start": 71.282,
+          "end": 71.684
+        },
+        {
+          "text": "não",
+          "start": 71.695,
+          "end": 71.843
+        },
+        {
+          "text": "assustam",
+          "start": 71.854,
+          "end": 72.267
+        },
+        {
+          "text": "ninguém",
+          "start": 72.278,
+          "end": 72.648
+        },
+        {
+          "text": "Eles",
+          "start": 73.379,
+          "end": 73.602
+        },
+        {
+          "text": "são",
+          "start": 73.612,
+          "end": 73.729
+        }
+      ]
+    },
+    {
+      "start": 73.739,
+      "end": 76.462,
+      "text": "convidados para jantar Segue que é o",
+      "words": [
+        {
+          "text": "convidados",
+          "start": 73.739,
+          "end": 74.28
+        },
+        {
+          "text": "para",
+          "start": 74.29,
+          "end": 74.46
+        },
+        {
+          "text": "jantar",
+          "start": 74.47,
+          "end": 74.841
+        },
+        {
+          "text": "Segue",
+          "start": 75.572,
+          "end": 76.07
+        },
+        {
+          "text": "que",
+          "start": 76.229,
+          "end": 76.324
+        },
+        {
+          "text": "é",
+          "start": 76.335,
+          "end": 76.398
+        },
+        {
+          "text": "o",
+          "start": 76.409,
+          "end": 76.462
+        }
+      ]
+    },
+    {
+      "start": 76.472,
+      "end": 76.939,
+      "text": "próximo",
+      "words": [
+        {
+          "text": "próximo",
+          "start": 76.472,
+          "end": 76.939
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "A",
+      "start": 0.092,
+      "end": 0.188
+    },
+    {
+      "text": "primeira",
+      "start": 0.198,
+      "end": 0.453
+    },
+    {
+      "text": "abóbora",
+      "start": 0.463,
+      "end": 0.855
+    },
+    {
+      "text": "de",
+      "start": 0.866,
+      "end": 0.95
+    },
+    {
+      "text": "Halloween",
+      "start": 0.961,
+      "end": 1.385
+    },
+    {
+      "text": "não",
+      "start": 1.395,
+      "end": 1.575
+    },
+    {
+      "text": "era",
+      "start": 1.586,
+      "end": 1.734
+    },
+    {
+      "text": "uma",
+      "start": 1.745,
+      "end": 1.83
+    },
+    {
+      "text": "abóbora",
+      "start": 1.84,
+      "end": 2.275
+    },
+    {
+      "text": "Era",
+      "start": 2.998,
+      "end": 3.199
+    },
+    {
+      "text": "um",
+      "start": 3.21,
+      "end": 3.295
+    },
+    {
+      "text": "nabo",
+      "start": 3.305,
+      "end": 3.602
+    },
+    {
+      "text": "E",
+      "start": 4.333,
+      "end": 4.407
+    },
+    {
+      "text": "era",
+      "start": 4.417,
+      "end": 4.587
+    },
+    {
+      "text": "muito",
+      "start": 4.597,
+      "end": 4.947
+    },
+    {
+      "text": "mais",
+      "start": 4.958,
+      "end": 5.17
+    },
+    {
+      "text": "feia",
+      "start": 5.18,
+      "end": 5.498
+    },
+    {
+      "text": "Há",
+      "start": 6.229,
+      "end": 6.335
+    },
+    {
+      "text": "uns",
+      "start": 6.345,
+      "end": 6.472
+    },
+    {
+      "text": "dois",
+      "start": 6.483,
+      "end": 6.653
+    },
+    {
+      "text": "mil",
+      "start": 6.663,
+      "end": 6.875
+    },
+    {
+      "text": "anos",
+      "start": 6.886,
+      "end": 7.203
+    },
+    {
+      "text": "na",
+      "start": 7.362,
+      "end": 7.447
+    },
+    {
+      "text": "região",
+      "start": 7.458,
+      "end": 7.775
+    },
+    {
+      "text": "da",
+      "start": 7.786,
+      "end": 7.871
+    },
+    {
+      "text": "Irlanda",
+      "start": 7.881,
+      "end": 8.252
+    },
+    {
+      "text": "os",
+      "start": 8.496,
+      "end": 8.612
+    },
+    {
+      "text": "celtas",
+      "start": 8.623,
+      "end": 8.941
+    },
+    {
+      "text": "festejavam",
+      "start": 8.951,
+      "end": 9.534
+    },
+    {
+      "text": "o",
+      "start": 9.544,
+      "end": 9.566
+    },
+    {
+      "text": "fim",
+      "start": 9.576,
+      "end": 9.756
+    },
+    {
+      "text": "da",
+      "start": 9.767,
+      "end": 9.873
+    },
+    {
+      "text": "colheita",
+      "start": 9.883,
+      "end": 10.297
+    },
+    {
+      "text": "e",
+      "start": 10.583,
+      "end": 10.667
+    },
+    {
+      "text": "o",
+      "start": 10.678,
+      "end": 10.72
+    },
+    {
+      "text": "começo",
+      "start": 10.731,
+      "end": 11.133
+    },
+    {
+      "text": "do",
+      "start": 11.144,
+      "end": 11.25
+    },
+    {
+      "text": "escuro",
+      "start": 11.261,
+      "end": 11.621
+    },
+    {
+      "text": "Eles",
+      "start": 12.352,
+      "end": 12.521
+    },
+    {
+      "text": "acreditavam",
+      "start": 12.532,
+      "end": 13.178
+    },
+    {
+      "text": "que",
+      "start": 13.189,
+      "end": 13.39
+    },
+    {
+      "text": "nessa",
+      "start": 13.538,
+      "end": 13.792
+    },
+    {
+      "text": "noite",
+      "start": 13.803,
+      "end": 14.153
+    },
+    {
+      "text": "a",
+      "start": 14.322,
+      "end": 14.417
+    },
+    {
+      "text": "porta",
+      "start": 14.428,
+      "end": 14.703
+    },
+    {
+      "text": "entre",
+      "start": 14.714,
+      "end": 14.862
+    },
+    {
+      "text": "os",
+      "start": 14.873,
+      "end": 14.958
+    },
+    {
+      "text": "vivos",
+      "start": 14.968,
+      "end": 15.222
+    },
+    {
+      "text": "e",
+      "start": 15.233,
+      "end": 15.307
+    },
+    {
+      "text": "os",
+      "start": 15.318,
+      "end": 15.413
+    },
+    {
+      "text": "mortos",
+      "start": 15.424,
+      "end": 15.784
+    },
+    {
+      "text": "ficava",
+      "start": 15.794,
+      "end": 16.112
+    },
+    {
+      "text": "aberta",
+      "start": 16.123,
+      "end": 16.536
+    },
+    {
+      "text": "Então",
+      "start": 17.267,
+      "end": 17.669
+    },
+    {
+      "text": "acendiam",
+      "start": 17.913,
+      "end": 18.337
+    },
+    {
+      "text": "fogueiras",
+      "start": 18.347,
+      "end": 18.824
+    },
+    {
+      "text": "e",
+      "start": 19.068,
+      "end": 19.121
+    },
+    {
+      "text": "usavam",
+      "start": 19.131,
+      "end": 19.492
+    },
+    {
+      "text": "máscaras",
+      "start": 19.502,
+      "end": 19.915
+    },
+    {
+      "text": "para",
+      "start": 19.926,
+      "end": 20.042
+    },
+    {
+      "text": "enganar",
+      "start": 20.053,
+      "end": 20.424
+    },
+    {
+      "text": "os",
+      "start": 20.434,
+      "end": 20.466
+    },
+    {
+      "text": "espíritos",
+      "start": 20.477,
+      "end": 21.102
+    },
+    {
+      "text": "E",
+      "start": 21.833,
+      "end": 21.96
+    },
+    {
+      "text": "o",
+      "start": 21.97,
+      "end": 22.002
+    },
+    {
+      "text": "nabo",
+      "start": 22.013,
+      "end": 22.352
+    },
+    {
+      "text": "Conta",
+      "start": 23.083,
+      "end": 23.379
+    },
+    {
+      "text": "a",
+      "start": 23.39,
+      "end": 23.4
+    },
+    {
+      "text": "lenda",
+      "start": 23.411,
+      "end": 23.718
+    },
+    {
+      "text": "que",
+      "start": 23.729,
+      "end": 23.835
+    },
+    {
+      "text": "um",
+      "start": 23.845,
+      "end": 23.919
+    },
+    {
+      "text": "trapaceiro",
+      "start": 23.93,
+      "end": 24.375
+    },
+    {
+      "text": "chamado",
+      "start": 24.386,
+      "end": 24.788
+    },
+    {
+      "text": "Jack",
+      "start": 24.799,
+      "end": 25.053
+    },
+    {
+      "text": "enganou",
+      "start": 25.064,
+      "end": 25.381
+    },
+    {
+      "text": "o",
+      "start": 25.392,
+      "end": 25.434
+    },
+    {
+      "text": "diabo",
+      "start": 25.445,
+      "end": 25.816
+    },
+    {
+      "text": "Quando",
+      "start": 26.547,
+      "end": 26.833
+    },
+    {
+      "text": "ele",
+      "start": 26.843,
+      "end": 27.002
+    },
+    {
+      "text": "morreu",
+      "start": 27.013,
+      "end": 27.352
+    },
+    {
+      "text": "o",
+      "start": 27.564,
+      "end": 27.638
+    },
+    {
+      "text": "céu",
+      "start": 27.648,
+      "end": 27.934
+    },
+    {
+      "text": "não",
+      "start": 27.945,
+      "end": 28.114
+    },
+    {
+      "text": "quis",
+      "start": 28.125,
+      "end": 28.485
+    },
+    {
+      "text": "E",
+      "start": 29.216,
+      "end": 29.311
+    },
+    {
+      "text": "o",
+      "start": 29.322,
+      "end": 29.364
+    },
+    {
+      "text": "inferno",
+      "start": 29.375,
+      "end": 29.841
+    },
+    {
+      "text": "também",
+      "start": 30.032,
+      "end": 30.381
+    },
+    {
+      "text": "não",
+      "start": 30.392,
+      "end": 30.636
+    },
+    {
+      "text": "Jack",
+      "start": 31.367,
+      "end": 31.663
+    },
+    {
+      "text": "ficou",
+      "start": 31.674,
+      "end": 31.917
+    },
+    {
+      "text": "vagando",
+      "start": 31.928,
+      "end": 32.256
+    },
+    {
+      "text": "no",
+      "start": 32.267,
+      "end": 32.33
+    },
+    {
+      "text": "escuro",
+      "start": 32.341,
+      "end": 32.68
+    },
+    {
+      "text": "só",
+      "start": 32.945,
+      "end": 33.157
+    },
+    {
+      "text": "com",
+      "start": 33.167,
+      "end": 33.284
+    },
+    {
+      "text": "uma",
+      "start": 33.294,
+      "end": 33.432
+    },
+    {
+      "text": "brasa",
+      "start": 33.443,
+      "end": 33.792
+    },
+    {
+      "text": "dentro",
+      "start": 34.004,
+      "end": 34.301
+    },
+    {
+      "text": "de",
+      "start": 34.311,
+      "end": 34.375
+    },
+    {
+      "text": "um",
+      "start": 34.386,
+      "end": 34.47
+    },
+    {
+      "text": "nabo",
+      "start": 34.481,
+      "end": 34.767
+    },
+    {
+      "text": "Os",
+      "start": 35.498,
+      "end": 35.593
+    },
+    {
+      "text": "irlandeses",
+      "start": 35.604,
+      "end": 36.197
+    },
+    {
+      "text": "faziam",
+      "start": 36.208,
+      "end": 36.515
+    },
+    {
+      "text": "caretas",
+      "start": 36.525,
+      "end": 36.854
+    },
+    {
+      "text": "em",
+      "start": 36.864,
+      "end": 36.981
+    },
+    {
+      "text": "nabos",
+      "start": 36.992,
+      "end": 37.352
+    },
+    {
+      "text": "para",
+      "start": 37.521,
+      "end": 37.638
+    },
+    {
+      "text": "espantar",
+      "start": 37.648,
+      "end": 38.072
+    },
+    {
+      "text": "coisa",
+      "start": 38.083,
+      "end": 38.4
+    },
+    {
+      "text": "ruim",
+      "start": 38.411,
+      "end": 38.686
+    },
+    {
+      "text": "Quando",
+      "start": 39.417,
+      "end": 39.661
+    },
+    {
+      "text": "foram",
+      "start": 39.672,
+      "end": 39.883
+    },
+    {
+      "text": "para",
+      "start": 39.894,
+      "end": 40.021
+    },
+    {
+      "text": "os",
+      "start": 40.032,
+      "end": 40.053
+    },
+    {
+      "text": "Estados",
+      "start": 40.064,
+      "end": 40.445
+    },
+    {
+      "text": "Unidos",
+      "start": 40.456,
+      "end": 40.9
+    },
+    {
+      "text": "acharam",
+      "start": 41.133,
+      "end": 41.43
+    },
+    {
+      "text": "uma",
+      "start": 41.441,
+      "end": 41.568
+    },
+    {
+      "text": "coisa",
+      "start": 41.578,
+      "end": 41.833
+    },
+    {
+      "text": "maior",
+      "start": 41.843,
+      "end": 42.172
+    },
+    {
+      "text": "mais",
+      "start": 42.373,
+      "end": 42.574
+    },
+    {
+      "text": "fácil",
+      "start": 42.585,
+      "end": 42.903
+    },
+    {
+      "text": "de",
+      "start": 42.913,
+      "end": 42.998
+    },
+    {
+      "text": "cortar",
+      "start": 43.008,
+      "end": 43.432
+    },
+    {
+      "text": "e",
+      "start": 43.623,
+      "end": 43.665
+    },
+    {
+      "text": "laranja",
+      "start": 43.676,
+      "end": 44.131
+    },
+    {
+      "text": "Adeus",
+      "start": 44.862,
+      "end": 45.403
+    },
+    {
+      "text": "nabo",
+      "start": 45.572,
+      "end": 45.932
+    },
+    {
+      "text": "E",
+      "start": 46.663,
+      "end": 46.769
+    },
+    {
+      "text": "o",
+      "start": 46.78,
+      "end": 46.843
+    },
+    {
+      "text": "doces",
+      "start": 46.854,
+      "end": 47.182
+    },
+    {
+      "text": "ou",
+      "start": 47.193,
+      "end": 47.33
+    },
+    {
+      "text": "travessuras",
+      "start": 47.341,
+      "end": 48.019
+    },
+    {
+      "text": "Séculos",
+      "start": 48.75,
+      "end": 49.184
+    },
+    {
+      "text": "atrás",
+      "start": 49.195,
+      "end": 49.64
+    },
+    {
+      "text": "os",
+      "start": 49.873,
+      "end": 49.989
+    },
+    {
+      "text": "pobres",
+      "start": 50.0,
+      "end": 50.297
+    },
+    {
+      "text": "iam",
+      "start": 50.307,
+      "end": 50.551
+    },
+    {
+      "text": "de",
+      "start": 50.561,
+      "end": 50.657
+    },
+    {
+      "text": "porta",
+      "start": 50.667,
+      "end": 50.9
+    },
+    {
+      "text": "em",
+      "start": 50.911,
+      "end": 50.985
+    },
+    {
+      "text": "porta",
+      "start": 50.996,
+      "end": 51.335
+    },
+    {
+      "text": "e",
+      "start": 51.547,
+      "end": 51.61
+    },
+    {
+      "text": "ganhavam",
+      "start": 51.621,
+      "end": 52.034
+    },
+    {
+      "text": "um",
+      "start": 52.044,
+      "end": 52.097
+    },
+    {
+      "text": "bolinho",
+      "start": 52.108,
+      "end": 52.479
+    },
+    {
+      "text": "em",
+      "start": 52.489,
+      "end": 52.564
+    },
+    {
+      "text": "troca",
+      "start": 52.574,
+      "end": 52.892
+    },
+    {
+      "text": "de",
+      "start": 52.903,
+      "end": 52.998
+    },
+    {
+      "text": "uma",
+      "start": 53.008,
+      "end": 53.125
+    },
+    {
+      "text": "oração",
+      "start": 53.136,
+      "end": 53.549
+    },
+    {
+      "text": "Até",
+      "start": 54.28,
+      "end": 54.566
+    },
+    {
+      "text": "o",
+      "start": 54.576,
+      "end": 54.629
+    },
+    {
+      "text": "nome",
+      "start": 54.64,
+      "end": 54.915
+    },
+    {
+      "text": "é",
+      "start": 54.926,
+      "end": 54.989
+    },
+    {
+      "text": "antigo",
+      "start": 55.0,
+      "end": 55.466
+    },
+    {
+      "text": "Halloween",
+      "start": 56.197,
+      "end": 56.705
+    },
+    {
+      "text": "vem",
+      "start": 56.716,
+      "end": 56.886
+    },
+    {
+      "text": "de",
+      "start": 56.896,
+      "end": 56.991
+    },
+    {
+      "text": "véspera",
+      "start": 57.002,
+      "end": 57.394
+    },
+    {
+      "text": "de",
+      "start": 57.405,
+      "end": 57.532
+    },
+    {
+      "text": "todos",
+      "start": 57.542,
+      "end": 57.818
+    },
+    {
+      "text": "os",
+      "start": 57.828,
+      "end": 57.987
+    },
+    {
+      "text": "santos",
+      "start": 57.998,
+      "end": 58.39
+    },
+    {
+      "text": "em",
+      "start": 58.57,
+      "end": 58.655
+    },
+    {
+      "text": "inglês",
+      "start": 58.665,
+      "end": 59.121
+    },
+    {
+      "text": "O",
+      "start": 59.852,
+      "end": 59.936
+    },
+    {
+      "text": "cinema",
+      "start": 59.947,
+      "end": 60.328
+    },
+    {
+      "text": "só",
+      "start": 60.339,
+      "end": 60.53
+    },
+    {
+      "text": "colocou",
+      "start": 60.54,
+      "end": 60.879
+    },
+    {
+      "text": "a",
+      "start": 60.89,
+      "end": 60.943
+    },
+    {
+      "text": "trilha",
+      "start": 60.953,
+      "end": 61.229
+    },
+    {
+      "text": "sonora",
+      "start": 61.239,
+      "end": 61.653
+    },
+    {
+      "text": "No",
+      "start": 62.383,
+      "end": 62.542
+    },
+    {
+      "text": "fundo",
+      "start": 62.553,
+      "end": 62.945
+    },
+    {
+      "text": "é",
+      "start": 63.083,
+      "end": 63.167
+    },
+    {
+      "text": "a",
+      "start": 63.178,
+      "end": 63.22
+    },
+    {
+      "text": "noite",
+      "start": 63.231,
+      "end": 63.559
+    },
+    {
+      "text": "em",
+      "start": 63.57,
+      "end": 63.602
+    },
+    {
+      "text": "que",
+      "start": 63.612,
+      "end": 63.665
+    },
+    {
+      "text": "a",
+      "start": 63.676,
+      "end": 63.718
+    },
+    {
+      "text": "gente",
+      "start": 63.729,
+      "end": 63.951
+    },
+    {
+      "text": "brinca",
+      "start": 63.962,
+      "end": 64.269
+    },
+    {
+      "text": "com",
+      "start": 64.28,
+      "end": 64.407
+    },
+    {
+      "text": "aquilo",
+      "start": 64.417,
+      "end": 64.714
+    },
+    {
+      "text": "que",
+      "start": 64.725,
+      "end": 64.809
+    },
+    {
+      "text": "dá",
+      "start": 64.82,
+      "end": 64.926
+    },
+    {
+      "text": "medo",
+      "start": 64.936,
+      "end": 65.244
+    },
+    {
+      "text": "E",
+      "start": 65.975,
+      "end": 66.07
+    },
+    {
+      "text": "medo",
+      "start": 66.081,
+      "end": 66.388
+    },
+    {
+      "text": "dividido",
+      "start": 66.631,
+      "end": 67.066
+    },
+    {
+      "text": "com",
+      "start": 67.076,
+      "end": 67.193
+    },
+    {
+      "text": "os",
+      "start": 67.203,
+      "end": 67.235
+    },
+    {
+      "text": "amigos",
+      "start": 67.246,
+      "end": 67.722
+    },
+    {
+      "text": "vira",
+      "start": 67.881,
+      "end": 68.157
+    },
+    {
+      "text": "risada",
+      "start": 68.167,
+      "end": 68.612
+    },
+    {
+      "text": "E",
+      "start": 69.343,
+      "end": 69.428
+    },
+    {
+      "text": "no",
+      "start": 69.439,
+      "end": 69.513
+    },
+    {
+      "text": "México",
+      "start": 69.523,
+      "end": 69.936
+    },
+    {
+      "text": "logo",
+      "start": 70.18,
+      "end": 70.434
+    },
+    {
+      "text": "depois",
+      "start": 70.445,
+      "end": 70.858
+    },
+    {
+      "text": "os",
+      "start": 71.133,
+      "end": 71.271
+    },
+    {
+      "text": "mortos",
+      "start": 71.282,
+      "end": 71.684
+    },
+    {
+      "text": "não",
+      "start": 71.695,
+      "end": 71.843
+    },
+    {
+      "text": "assustam",
+      "start": 71.854,
+      "end": 72.267
+    },
+    {
+      "text": "ninguém",
+      "start": 72.278,
+      "end": 72.648
+    },
+    {
+      "text": "Eles",
+      "start": 73.379,
+      "end": 73.602
+    },
+    {
+      "text": "são",
+      "start": 73.612,
+      "end": 73.729
+    },
+    {
+      "text": "convidados",
+      "start": 73.739,
+      "end": 74.28
+    },
+    {
+      "text": "para",
+      "start": 74.29,
+      "end": 74.46
+    },
+    {
+      "text": "jantar",
+      "start": 74.47,
+      "end": 74.841
+    },
+    {
+      "text": "Segue",
+      "start": 75.572,
+      "end": 76.07
+    },
+    {
+      "text": "que",
+      "start": 76.229,
+      "end": 76.324
+    },
+    {
+      "text": "é",
+      "start": 76.335,
+      "end": 76.398
+    },
+    {
+      "text": "o",
+      "start": 76.409,
+      "end": 76.462
+    },
+    {
+      "text": "próximo",
+      "start": 76.472,
+      "end": 76.939
+    }
+  ]
+}

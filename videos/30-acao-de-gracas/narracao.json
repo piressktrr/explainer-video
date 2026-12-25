@@ -1,0 +1,2396 @@
+{
+  "engine": "edge-tts",
+  "voice": "pt-BR-AntonioNeural",
+  "duration": 81.864,
+  "cues": [
+    {
+      "start": 0.092,
+      "end": 2.158,
+      "text": "O jantar mais famoso dos Estados Unidos",
+      "words": [
+        {
+          "text": "O",
+          "start": 0.092,
+          "end": 0.177
+        },
+        {
+          "text": "jantar",
+          "start": 0.188,
+          "end": 0.569
+        },
+        {
+          "text": "mais",
+          "start": 0.58,
+          "end": 0.802
+        },
+        {
+          "text": "famoso",
+          "start": 0.813,
+          "end": 1.247
+        },
+        {
+          "text": "dos",
+          "start": 1.258,
+          "end": 1.353
+        },
+        {
+          "text": "Estados",
+          "start": 1.364,
+          "end": 1.766
+        },
+        {
+          "text": "Unidos",
+          "start": 1.777,
+          "end": 2.158
+        }
+      ]
+    },
+    {
+      "start": 2.169,
+      "end": 4.756,
+      "text": "talvez nem tivesse peru E quem salvou",
+      "words": [
+        {
+          "text": "talvez",
+          "start": 2.169,
+          "end": 2.539
+        },
+        {
+          "text": "nem",
+          "start": 2.55,
+          "end": 2.73
+        },
+        {
+          "text": "tivesse",
+          "start": 2.741,
+          "end": 3.09
+        },
+        {
+          "text": "peru",
+          "start": 3.101,
+          "end": 3.397
+        },
+        {
+          "text": "E",
+          "start": 4.121,
+          "end": 4.227
+        },
+        {
+          "text": "quem",
+          "start": 4.237,
+          "end": 4.386
+        },
+        {
+          "text": "salvou",
+          "start": 4.396,
+          "end": 4.756
+        }
+      ]
+    },
+    {
+      "start": 4.767,
+      "end": 5.932,
+      "text": "a data foi a autora de uma",
+      "words": [
+        {
+          "text": "a",
+          "start": 4.767,
+          "end": 4.83
+        },
+        {
+          "text": "data",
+          "start": 4.841,
+          "end": 5.148
+        },
+        {
+          "text": "foi",
+          "start": 5.159,
+          "end": 5.286
+        },
+        {
+          "text": "a",
+          "start": 5.297,
+          "end": 5.318
+        },
+        {
+          "text": "autora",
+          "start": 5.328,
+          "end": 5.71
+        },
+        {
+          "text": "de",
+          "start": 5.72,
+          "end": 5.784
+        },
+        {
+          "text": "uma",
+          "start": 5.795,
+          "end": 5.932
+        }
+      ]
+    },
+    {
+      "start": 5.943,
+      "end": 8.792,
+      "text": "música de criança Toda série americana tem",
+      "words": [
+        {
+          "text": "música",
+          "start": 5.943,
+          "end": 6.324
+        },
+        {
+          "text": "de",
+          "start": 6.335,
+          "end": 6.419
+        },
+        {
+          "text": "criança",
+          "start": 6.43,
+          "end": 6.854
+        },
+        {
+          "text": "Toda",
+          "start": 7.585,
+          "end": 7.818
+        },
+        {
+          "text": "série",
+          "start": 7.828,
+          "end": 8.083
+        },
+        {
+          "text": "americana",
+          "start": 8.093,
+          "end": 8.602
+        },
+        {
+          "text": "tem",
+          "start": 8.612,
+          "end": 8.792
+        }
+      ]
+    },
+    {
+      "start": 8.803,
+      "end": 12.225,
+      "text": "esse episódio Família reunida peru gigante e",
+      "words": [
+        {
+          "text": "esse",
+          "start": 8.803,
+          "end": 8.93
+        },
+        {
+          "text": "episódio",
+          "start": 8.941,
+          "end": 9.407
+        },
+        {
+          "text": "Família",
+          "start": 10.138,
+          "end": 10.561
+        },
+        {
+          "text": "reunida",
+          "start": 10.572,
+          "end": 11.017
+        },
+        {
+          "text": "peru",
+          "start": 11.218,
+          "end": 11.43
+        },
+        {
+          "text": "gigante",
+          "start": 11.441,
+          "end": 11.949
+        },
+        {
+          "text": "e",
+          "start": 12.15,
+          "end": 12.225
+        }
+      ]
+    },
+    {
+      "start": 12.235,
+      "end": 14.449,
+      "text": "alguém brigando na mesa É o dia",
+      "words": [
+        {
+          "text": "alguém",
+          "start": 12.235,
+          "end": 12.468
+        },
+        {
+          "text": "brigando",
+          "start": 12.479,
+          "end": 12.871
+        },
+        {
+          "text": "na",
+          "start": 12.881,
+          "end": 12.966
+        },
+        {
+          "text": "mesa",
+          "start": 12.977,
+          "end": 13.294
+        },
+        {
+          "text": "É",
+          "start": 14.025,
+          "end": 14.142
+        },
+        {
+          "text": "o",
+          "start": 14.153,
+          "end": 14.216
+        },
+        {
+          "text": "dia",
+          "start": 14.227,
+          "end": 14.449
+        }
+      ]
+    },
+    {
+      "start": 14.46,
+      "end": 17.076,
+      "text": "de Ação de Graças A história começa",
+      "words": [
+        {
+          "text": "de",
+          "start": 14.46,
+          "end": 14.534
+        },
+        {
+          "text": "Ação",
+          "start": 14.544,
+          "end": 14.82
+        },
+        {
+          "text": "de",
+          "start": 14.831,
+          "end": 14.915
+        },
+        {
+          "text": "Graças",
+          "start": 14.926,
+          "end": 15.477
+        },
+        {
+          "text": "A",
+          "start": 16.208,
+          "end": 16.292
+        },
+        {
+          "text": "história",
+          "start": 16.303,
+          "end": 16.663
+        },
+        {
+          "text": "começa",
+          "start": 16.674,
+          "end": 17.076
+        }
+      ]
+    },
+    {
+      "start": 17.087,
+      "end": 20.879,
+      "text": "em 1621 Os colonos ingleses tinham passado um",
+      "words": [
+        {
+          "text": "em 1621",
+          "start": 17.087,
+          "end": 18.432
+        },
+        {
+          "text": "Os",
+          "start": 19.163,
+          "end": 19.311
+        },
+        {
+          "text": "colonos",
+          "start": 19.322,
+          "end": 19.693
+        },
+        {
+          "text": "ingleses",
+          "start": 19.703,
+          "end": 20.212
+        },
+        {
+          "text": "tinham",
+          "start": 20.222,
+          "end": 20.392
+        },
+        {
+          "text": "passado",
+          "start": 20.403,
+          "end": 20.794
+        },
+        {
+          "text": "um",
+          "start": 20.805,
+          "end": 20.879
+        }
+      ]
+    },
+    {
+      "start": 20.89,
+      "end": 23.983,
+      "text": "inverno terrível e quase metade morreu Quem",
+      "words": [
+        {
+          "text": "inverno",
+          "start": 20.89,
+          "end": 21.239
+        },
+        {
+          "text": "terrível",
+          "start": 21.25,
+          "end": 21.674
+        },
+        {
+          "text": "e",
+          "start": 21.917,
+          "end": 22.013
+        },
+        {
+          "text": "quase",
+          "start": 22.023,
+          "end": 22.32
+        },
+        {
+          "text": "metade",
+          "start": 22.331,
+          "end": 22.722
+        },
+        {
+          "text": "morreu",
+          "start": 22.733,
+          "end": 23.072
+        },
+        {
+          "text": "Quem",
+          "start": 23.803,
+          "end": 23.983
+        }
+      ]
+    },
+    {
+      "start": 23.994,
+      "end": 25.741,
+      "text": "ensinou a plantar milho e a sobreviver",
+      "words": [
+        {
+          "text": "ensinou",
+          "start": 23.994,
+          "end": 24.322
+        },
+        {
+          "text": "a",
+          "start": 24.333,
+          "end": 24.386
+        },
+        {
+          "text": "plantar",
+          "start": 24.396,
+          "end": 24.735
+        },
+        {
+          "text": "milho",
+          "start": 24.746,
+          "end": 25.053
+        },
+        {
+          "text": "e",
+          "start": 25.064,
+          "end": 25.116
+        },
+        {
+          "text": "a",
+          "start": 25.127,
+          "end": 25.18
+        },
+        {
+          "text": "sobreviver",
+          "start": 25.191,
+          "end": 25.741
+        }
+      ]
+    },
+    {
+      "start": 25.752,
+      "end": 28.867,
+      "text": "foram os indígenas Na colheita teve três",
+      "words": [
+        {
+          "text": "foram",
+          "start": 25.752,
+          "end": 25.985
+        },
+        {
+          "text": "os",
+          "start": 25.996,
+          "end": 26.028
+        },
+        {
+          "text": "indígenas",
+          "start": 26.038,
+          "end": 26.748
+        },
+        {
+          "text": "Na",
+          "start": 27.479,
+          "end": 27.627
+        },
+        {
+          "text": "colheita",
+          "start": 27.638,
+          "end": 28.072
+        },
+        {
+          "text": "teve",
+          "start": 28.294,
+          "end": 28.549
+        },
+        {
+          "text": "três",
+          "start": 28.559,
+          "end": 28.867
+        }
+      ]
+    },
+    {
+      "start": 28.877,
+      "end": 31.674,
+      "text": "dias de festa Eram uns noventa indígenas",
+      "words": [
+        {
+          "text": "dias",
+          "start": 28.877,
+          "end": 29.153
+        },
+        {
+          "text": "de",
+          "start": 29.163,
+          "end": 29.258
+        },
+        {
+          "text": "festa",
+          "start": 29.269,
+          "end": 29.65
+        },
+        {
+          "text": "Eram",
+          "start": 30.381,
+          "end": 30.625
+        },
+        {
+          "text": "uns",
+          "start": 30.636,
+          "end": 30.71
+        },
+        {
+          "text": "noventa",
+          "start": 30.72,
+          "end": 31.07
+        },
+        {
+          "text": "indígenas",
+          "start": 31.081,
+          "end": 31.674
+        }
+      ]
+    },
+    {
+      "start": 31.875,
+      "end": 33.538,
+      "text": "mais gente do que os próprios colonos",
+      "words": [
+        {
+          "text": "mais",
+          "start": 31.875,
+          "end": 32.087
+        },
+        {
+          "text": "gente",
+          "start": 32.097,
+          "end": 32.415
+        },
+        {
+          "text": "do",
+          "start": 32.426,
+          "end": 32.5
+        },
+        {
+          "text": "que",
+          "start": 32.511,
+          "end": 32.574
+        },
+        {
+          "text": "os",
+          "start": 32.585,
+          "end": 32.68
+        },
+        {
+          "text": "próprios",
+          "start": 32.691,
+          "end": 33.04
+        },
+        {
+          "text": "colonos",
+          "start": 33.051,
+          "end": 33.538
+        }
+      ]
+    },
+    {
+      "start": 34.269,
+      "end": 38.422,
+      "text": "E no cardápio Peru ninguém garante Depois",
+      "words": [
+        {
+          "text": "E",
+          "start": 34.269,
+          "end": 34.364
+        },
+        {
+          "text": "no",
+          "start": 34.375,
+          "end": 34.47
+        },
+        {
+          "text": "cardápio",
+          "start": 34.481,
+          "end": 35.032
+        },
+        {
+          "text": "Peru",
+          "start": 35.763,
+          "end": 36.133
+        },
+        {
+          "text": "ninguém",
+          "start": 36.388,
+          "end": 36.737
+        },
+        {
+          "text": "garante",
+          "start": 36.748,
+          "end": 37.182
+        },
+        {
+          "text": "Depois",
+          "start": 37.913,
+          "end": 38.422
+        }
+      ]
+    },
+    {
+      "start": 38.602,
+      "end": 41.345,
+      "text": "a história ficou triste Vieram doenças e",
+      "words": [
+        {
+          "text": "a",
+          "start": 38.602,
+          "end": 38.655
+        },
+        {
+          "text": "história",
+          "start": 38.665,
+          "end": 39.004
+        },
+        {
+          "text": "ficou",
+          "start": 39.015,
+          "end": 39.301
+        },
+        {
+          "text": "triste",
+          "start": 39.311,
+          "end": 39.725
+        },
+        {
+          "text": "Vieram",
+          "start": 40.456,
+          "end": 40.826
+        },
+        {
+          "text": "doenças",
+          "start": 40.837,
+          "end": 41.239
+        },
+        {
+          "text": "e",
+          "start": 41.25,
+          "end": 41.345
+        }
+      ]
+    },
+    {
+      "start": 41.356,
+      "end": 43.655,
+      "text": "guerras e os povos indígenas perderam quase",
+      "words": [
+        {
+          "text": "guerras",
+          "start": 41.356,
+          "end": 41.737
+        },
+        {
+          "text": "e",
+          "start": 41.949,
+          "end": 41.981
+        },
+        {
+          "text": "os",
+          "start": 41.992,
+          "end": 42.097
+        },
+        {
+          "text": "povos",
+          "start": 42.108,
+          "end": 42.352
+        },
+        {
+          "text": "indígenas",
+          "start": 42.362,
+          "end": 42.871
+        },
+        {
+          "text": "perderam",
+          "start": 42.881,
+          "end": 43.284
+        },
+        {
+          "text": "quase",
+          "start": 43.294,
+          "end": 43.655
+        }
+      ]
+    },
+    {
+      "start": 43.665,
+      "end": 46.451,
+      "text": "tudo Por isso muitos deles passam essa",
+      "words": [
+        {
+          "text": "tudo",
+          "start": 43.665,
+          "end": 43.941
+        },
+        {
+          "text": "Por",
+          "start": 44.672,
+          "end": 44.831
+        },
+        {
+          "text": "isso",
+          "start": 44.841,
+          "end": 45.106
+        },
+        {
+          "text": "muitos",
+          "start": 45.318,
+          "end": 45.657
+        },
+        {
+          "text": "deles",
+          "start": 45.667,
+          "end": 45.932
+        },
+        {
+          "text": "passam",
+          "start": 45.943,
+          "end": 46.261
+        },
+        {
+          "text": "essa",
+          "start": 46.271,
+          "end": 46.451
+        }
+      ]
+    },
+    {
+      "start": 46.462,
+      "end": 49.449,
+      "text": "data em luto E o feriado Só",
+      "words": [
+        {
+          "text": "data",
+          "start": 46.462,
+          "end": 46.674
+        },
+        {
+          "text": "em",
+          "start": 46.684,
+          "end": 46.78
+        },
+        {
+          "text": "luto",
+          "start": 46.79,
+          "end": 47.066
+        },
+        {
+          "text": "E",
+          "start": 47.797,
+          "end": 47.913
+        },
+        {
+          "text": "o",
+          "start": 47.924,
+          "end": 47.966
+        },
+        {
+          "text": "feriado",
+          "start": 47.977,
+          "end": 48.506
+        },
+        {
+          "text": "Só",
+          "start": 49.237,
+          "end": 49.449
+        }
+      ]
+    },
+    {
+      "start": 49.46,
+      "end": 51.155,
+      "text": "virou nacional por causa de Sarah Hale",
+      "words": [
+        {
+          "text": "virou",
+          "start": 49.46,
+          "end": 49.672
+        },
+        {
+          "text": "nacional",
+          "start": 49.682,
+          "end": 50.095
+        },
+        {
+          "text": "por",
+          "start": 50.106,
+          "end": 50.233
+        },
+        {
+          "text": "causa",
+          "start": 50.244,
+          "end": 50.54
+        },
+        {
+          "text": "de",
+          "start": 50.551,
+          "end": 50.646
+        },
+        {
+          "text": "Sarah",
+          "start": 50.657,
+          "end": 50.9
+        },
+        {
+          "text": "Hale",
+          "start": 50.911,
+          "end": 51.155
+        }
+      ]
+    },
+    {
+      "start": 51.356,
+      "end": 54.756,
+      "text": "uma escritora Ela mandou cartas durante 17 anos",
+      "words": [
+        {
+          "text": "uma",
+          "start": 51.356,
+          "end": 51.504
+        },
+        {
+          "text": "escritora",
+          "start": 51.515,
+          "end": 51.981
+        },
+        {
+          "text": "Ela",
+          "start": 52.712,
+          "end": 52.903
+        },
+        {
+          "text": "mandou",
+          "start": 52.913,
+          "end": 53.231
+        },
+        {
+          "text": "cartas",
+          "start": 53.242,
+          "end": 53.581
+        },
+        {
+          "text": "durante",
+          "start": 53.591,
+          "end": 53.909
+        },
+        {
+          "text": "17 anos",
+          "start": 53.919,
+          "end": 54.756
+        }
+      ]
+    },
+    {
+      "start": 54.852,
+      "end": 57.076,
+      "text": "até um presidente aceitar É dela a",
+      "words": [
+        {
+          "text": "até",
+          "start": 54.852,
+          "end": 55.042
+        },
+        {
+          "text": "um",
+          "start": 55.053,
+          "end": 55.138
+        },
+        {
+          "text": "presidente",
+          "start": 55.148,
+          "end": 55.583
+        },
+        {
+          "text": "aceitar",
+          "start": 55.593,
+          "end": 55.975
+        },
+        {
+          "text": "É",
+          "start": 56.706,
+          "end": 56.822
+        },
+        {
+          "text": "dela",
+          "start": 56.833,
+          "end": 57.044
+        },
+        {
+          "text": "a",
+          "start": 57.055,
+          "end": 57.076
+        }
+      ]
+    },
+    {
+      "start": 57.087,
+      "end": 61.038,
+      "text": "música do carneirinho da Mary Em 1863 no",
+      "words": [
+        {
+          "text": "música",
+          "start": 57.087,
+          "end": 57.458
+        },
+        {
+          "text": "do",
+          "start": 57.468,
+          "end": 57.553
+        },
+        {
+          "text": "carneirinho",
+          "start": 57.564,
+          "end": 58.072
+        },
+        {
+          "text": "da",
+          "start": 58.083,
+          "end": 58.178
+        },
+        {
+          "text": "Mary",
+          "start": 58.189,
+          "end": 58.485
+        },
+        {
+          "text": "Em 1863",
+          "start": 59.216,
+          "end": 60.752
+        },
+        {
+          "text": "no",
+          "start": 60.932,
+          "end": 61.038
+        }
+      ]
+    },
+    {
+      "start": 61.049,
+      "end": 62.881,
+      "text": "meio de uma guerra Abraham Lincoln disse",
+      "words": [
+        {
+          "text": "meio",
+          "start": 61.049,
+          "end": 61.292
+        },
+        {
+          "text": "de",
+          "start": 61.303,
+          "end": 61.366
+        },
+        {
+          "text": "uma",
+          "start": 61.377,
+          "end": 61.525
+        },
+        {
+          "text": "guerra",
+          "start": 61.536,
+          "end": 61.822
+        },
+        {
+          "text": "Abraham",
+          "start": 61.992,
+          "end": 62.267
+        },
+        {
+          "text": "Lincoln",
+          "start": 62.278,
+          "end": 62.606
+        },
+        {
+          "text": "disse",
+          "start": 62.617,
+          "end": 62.881
+        }
+      ]
+    },
+    {
+      "start": 62.892,
+      "end": 65.307,
+      "text": "sim Dá para lembrar da história inteira",
+      "words": [
+        {
+          "text": "sim",
+          "start": 62.892,
+          "end": 63.146
+        },
+        {
+          "text": "Dá",
+          "start": 63.877,
+          "end": 64.025
+        },
+        {
+          "text": "para",
+          "start": 64.036,
+          "end": 64.195
+        },
+        {
+          "text": "lembrar",
+          "start": 64.206,
+          "end": 64.523
+        },
+        {
+          "text": "da",
+          "start": 64.534,
+          "end": 64.619
+        },
+        {
+          "text": "história",
+          "start": 64.629,
+          "end": 64.926
+        },
+        {
+          "text": "inteira",
+          "start": 64.936,
+          "end": 65.307
+        }
+      ]
+    },
+    {
+      "start": 65.487,
+      "end": 67.034,
+      "text": "a parte boa e a parte triste",
+      "words": [
+        {
+          "text": "a",
+          "start": 65.487,
+          "end": 65.572
+        },
+        {
+          "text": "parte",
+          "start": 65.583,
+          "end": 65.869
+        },
+        {
+          "text": "boa",
+          "start": 65.879,
+          "end": 66.165
+        },
+        {
+          "text": "e",
+          "start": 66.176,
+          "end": 66.25
+        },
+        {
+          "text": "a",
+          "start": 66.261,
+          "end": 66.345
+        },
+        {
+          "text": "parte",
+          "start": 66.356,
+          "end": 66.663
+        },
+        {
+          "text": "triste",
+          "start": 66.674,
+          "end": 67.034
+        }
+      ]
+    },
+    {
+      "start": 67.309,
+      "end": 68.962,
+      "text": "e ainda fazer a pergunta que importa",
+      "words": [
+        {
+          "text": "e",
+          "start": 67.309,
+          "end": 67.383
+        },
+        {
+          "text": "ainda",
+          "start": 67.394,
+          "end": 67.659
+        },
+        {
+          "text": "fazer",
+          "start": 67.669,
+          "end": 67.924
+        },
+        {
+          "text": "a",
+          "start": 67.934,
+          "end": 67.987
+        },
+        {
+          "text": "pergunta",
+          "start": 67.998,
+          "end": 68.422
+        },
+        {
+          "text": "que",
+          "start": 68.432,
+          "end": 68.496
+        },
+        {
+          "text": "importa",
+          "start": 68.506,
+          "end": 68.962
+        }
+      ]
+    },
+    {
+      "start": 69.174,
+      "end": 71.886,
+      "text": "a quem você precisa agradecer Manda este",
+      "words": [
+        {
+          "text": "a",
+          "start": 69.174,
+          "end": 69.248
+        },
+        {
+          "text": "quem",
+          "start": 69.258,
+          "end": 69.417
+        },
+        {
+          "text": "você",
+          "start": 69.428,
+          "end": 69.65
+        },
+        {
+          "text": "precisa",
+          "start": 69.661,
+          "end": 70.0
+        },
+        {
+          "text": "agradecer",
+          "start": 70.011,
+          "end": 70.487
+        },
+        {
+          "text": "Manda",
+          "start": 71.218,
+          "end": 71.578
+        },
+        {
+          "text": "este",
+          "start": 71.589,
+          "end": 71.886
+        }
+      ]
+    },
+    {
+      "start": 71.896,
+      "end": 74.386,
+      "text": "vídeo para essa pessoa E em dezembro",
+      "words": [
+        {
+          "text": "vídeo",
+          "start": 71.896,
+          "end": 72.172
+        },
+        {
+          "text": "para",
+          "start": 72.182,
+          "end": 72.341
+        },
+        {
+          "text": "essa",
+          "start": 72.352,
+          "end": 72.564
+        },
+        {
+          "text": "pessoa",
+          "start": 72.574,
+          "end": 73.019
+        },
+        {
+          "text": "E",
+          "start": 73.75,
+          "end": 73.835
+        },
+        {
+          "text": "em",
+          "start": 73.845,
+          "end": 73.941
+        },
+        {
+          "text": "dezembro",
+          "start": 73.951,
+          "end": 74.386
+        }
+      ]
+    },
+    {
+      "start": 74.629,
+      "end": 76.345,
+      "text": "chega a data mais famosa de todas",
+      "words": [
+        {
+          "text": "chega",
+          "start": 74.629,
+          "end": 74.841
+        },
+        {
+          "text": "a",
+          "start": 74.852,
+          "end": 74.894
+        },
+        {
+          "text": "data",
+          "start": 74.905,
+          "end": 75.138
+        },
+        {
+          "text": "mais",
+          "start": 75.148,
+          "end": 75.35
+        },
+        {
+          "text": "famosa",
+          "start": 75.36,
+          "end": 75.773
+        },
+        {
+          "text": "de",
+          "start": 75.784,
+          "end": 75.911
+        },
+        {
+          "text": "todas",
+          "start": 75.922,
+          "end": 76.345
+        }
+      ]
+    },
+    {
+      "start": 77.076,
+      "end": 78.432,
+      "text": "Só que ninguém sabe se o dia",
+      "words": [
+        {
+          "text": "Só",
+          "start": 77.076,
+          "end": 77.32
+        },
+        {
+          "text": "que",
+          "start": 77.331,
+          "end": 77.415
+        },
+        {
+          "text": "ninguém",
+          "start": 77.426,
+          "end": 77.765
+        },
+        {
+          "text": "sabe",
+          "start": 77.775,
+          "end": 78.083
+        },
+        {
+          "text": "se",
+          "start": 78.093,
+          "end": 78.199
+        },
+        {
+          "text": "o",
+          "start": 78.21,
+          "end": 78.252
+        },
+        {
+          "text": "dia",
+          "start": 78.263,
+          "end": 78.432
+        }
+      ]
+    },
+    {
+      "start": 78.443,
+      "end": 81.144,
+      "text": "está certo Segue que é o próximo",
+      "words": [
+        {
+          "text": "está",
+          "start": 78.443,
+          "end": 78.623
+        },
+        {
+          "text": "certo",
+          "start": 78.633,
+          "end": 79.047
+        },
+        {
+          "text": "Segue",
+          "start": 79.778,
+          "end": 80.275
+        },
+        {
+          "text": "que",
+          "start": 80.434,
+          "end": 80.53
+        },
+        {
+          "text": "é",
+          "start": 80.54,
+          "end": 80.604
+        },
+        {
+          "text": "o",
+          "start": 80.614,
+          "end": 80.667
+        },
+        {
+          "text": "próximo",
+          "start": 80.678,
+          "end": 81.144
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "O",
+      "start": 0.092,
+      "end": 0.177
+    },
+    {
+      "text": "jantar",
+      "start": 0.188,
+      "end": 0.569
+    },
+    {
+      "text": "mais",
+      "start": 0.58,
+      "end": 0.802
+    },
+    {
+      "text": "famoso",
+      "start": 0.813,
+      "end": 1.247
+    },
+    {
+      "text": "dos",
+      "start": 1.258,
+      "end": 1.353
+    },
+    {
+      "text": "Estados",
+      "start": 1.364,
+      "end": 1.766
+    },
+    {
+      "text": "Unidos",
+      "start": 1.777,
+      "end": 2.158
+    },
+    {
+      "text": "talvez",
+      "start": 2.169,
+      "end": 2.539
+    },
+    {
+      "text": "nem",
+      "start": 2.55,
+      "end": 2.73
+    },
+    {
+      "text": "tivesse",
+      "start": 2.741,
+      "end": 3.09
+    },
+    {
+      "text": "peru",
+      "start": 3.101,
+      "end": 3.397
+    },
+    {
+      "text": "E",
+      "start": 4.121,
+      "end": 4.227
+    },
+    {
+      "text": "quem",
+      "start": 4.237,
+      "end": 4.386
+    },
+    {
+      "text": "salvou",
+      "start": 4.396,
+      "end": 4.756
+    },
+    {
+      "text": "a",
+      "start": 4.767,
+      "end": 4.83
+    },
+    {
+      "text": "data",
+      "start": 4.841,
+      "end": 5.148
+    },
+    {
+      "text": "foi",
+      "start": 5.159,
+      "end": 5.286
+    },
+    {
+      "text": "a",
+      "start": 5.297,
+      "end": 5.318
+    },
+    {
+      "text": "autora",
+      "start": 5.328,
+      "end": 5.71
+    },
+    {
+      "text": "de",
+      "start": 5.72,
+      "end": 5.784
+    },
+    {
+      "text": "uma",
+      "start": 5.795,
+      "end": 5.932
+    },
+    {
+      "text": "música",
+      "start": 5.943,
+      "end": 6.324
+    },
+    {
+      "text": "de",
+      "start": 6.335,
+      "end": 6.419
+    },
+    {
+      "text": "criança",
+      "start": 6.43,
+      "end": 6.854
+    },
+    {
+      "text": "Toda",
+      "start": 7.585,
+      "end": 7.818
+    },
+    {
+      "text": "série",
+      "start": 7.828,
+      "end": 8.083
+    },
+    {
+      "text": "americana",
+      "start": 8.093,
+      "end": 8.602
+    },
+    {
+      "text": "tem",
+      "start": 8.612,
+      "end": 8.792
+    },
+    {
+      "text": "esse",
+      "start": 8.803,
+      "end": 8.93
+    },
+    {
+      "text": "episódio",
+      "start": 8.941,
+      "end": 9.407
+    },
+    {
+      "text": "Família",
+      "start": 10.138,
+      "end": 10.561
+    },
+    {
+      "text": "reunida",
+      "start": 10.572,
+      "end": 11.017
+    },
+    {
+      "text": "peru",
+      "start": 11.218,
+      "end": 11.43
+    },
+    {
+      "text": "gigante",
+      "start": 11.441,
+      "end": 11.949
+    },
+    {
+      "text": "e",
+      "start": 12.15,
+      "end": 12.225
+    },
+    {
+      "text": "alguém",
+      "start": 12.235,
+      "end": 12.468
+    },
+    {
+      "text": "brigando",
+      "start": 12.479,
+      "end": 12.871
+    },
+    {
+      "text": "na",
+      "start": 12.881,
+      "end": 12.966
+    },
+    {
+      "text": "mesa",
+      "start": 12.977,
+      "end": 13.294
+    },
+    {
+      "text": "É",
+      "start": 14.025,
+      "end": 14.142
+    },
+    {
+      "text": "o",
+      "start": 14.153,
+      "end": 14.216
+    },
+    {
+      "text": "dia",
+      "start": 14.227,
+      "end": 14.449
+    },
+    {
+      "text": "de",
+      "start": 14.46,
+      "end": 14.534
+    },
+    {
+      "text": "Ação",
+      "start": 14.544,
+      "end": 14.82
+    },
+    {
+      "text": "de",
+      "start": 14.831,
+      "end": 14.915
+    },
+    {
+      "text": "Graças",
+      "start": 14.926,
+      "end": 15.477
+    },
+    {
+      "text": "A",
+      "start": 16.208,
+      "end": 16.292
+    },
+    {
+      "text": "história",
+      "start": 16.303,
+      "end": 16.663
+    },
+    {
+      "text": "começa",
+      "start": 16.674,
+      "end": 17.076
+    },
+    {
+      "text": "em 1621",
+      "start": 17.087,
+      "end": 18.432
+    },
+    {
+      "text": "Os",
+      "start": 19.163,
+      "end": 19.311
+    },
+    {
+      "text": "colonos",
+      "start": 19.322,
+      "end": 19.693
+    },
+    {
+      "text": "ingleses",
+      "start": 19.703,
+      "end": 20.212
+    },
+    {
+      "text": "tinham",
+      "start": 20.222,
+      "end": 20.392
+    },
+    {
+      "text": "passado",
+      "start": 20.403,
+      "end": 20.794
+    },
+    {
+      "text": "um",
+      "start": 20.805,
+      "end": 20.879
+    },
+    {
+      "text": "inverno",
+      "start": 20.89,
+      "end": 21.239
+    },
+    {
+      "text": "terrível",
+      "start": 21.25,
+      "end": 21.674
+    },
+    {
+      "text": "e",
+      "start": 21.917,
+      "end": 22.013
+    },
+    {
+      "text": "quase",
+      "start": 22.023,
+      "end": 22.32
+    },
+    {
+      "text": "metade",
+      "start": 22.331,
+      "end": 22.722
+    },
+    {
+      "text": "morreu",
+      "start": 22.733,
+      "end": 23.072
+    },
+    {
+      "text": "Quem",
+      "start": 23.803,
+      "end": 23.983
+    },
+    {
+      "text": "ensinou",
+      "start": 23.994,
+      "end": 24.322
+    },
+    {
+      "text": "a",
+      "start": 24.333,
+      "end": 24.386
+    },
+    {
+      "text": "plantar",
+      "start": 24.396,
+      "end": 24.735
+    },
+    {
+      "text": "milho",
+      "start": 24.746,
+      "end": 25.053
+    },
+    {
+      "text": "e",
+      "start": 25.064,
+      "end": 25.116
+    },
+    {
+      "text": "a",
+      "start": 25.127,
+      "end": 25.18
+    },
+    {
+      "text": "sobreviver",
+      "start": 25.191,
+      "end": 25.741
+    },
+    {
+      "text": "foram",
+      "start": 25.752,
+      "end": 25.985
+    },
+    {
+      "text": "os",
+      "start": 25.996,
+      "end": 26.028
+    },
+    {
+      "text": "indígenas",
+      "start": 26.038,
+      "end": 26.748
+    },
+    {
+      "text": "Na",
+      "start": 27.479,
+      "end": 27.627
+    },
+    {
+      "text": "colheita",
+      "start": 27.638,
+      "end": 28.072
+    },
+    {
+      "text": "teve",
+      "start": 28.294,
+      "end": 28.549
+    },
+    {
+      "text": "três",
+      "start": 28.559,
+      "end": 28.867
+    },
+    {
+      "text": "dias",
+      "start": 28.877,
+      "end": 29.153
+    },
+    {
+      "text": "de",
+      "start": 29.163,
+      "end": 29.258
+    },
+    {
+      "text": "festa",
+      "start": 29.269,
+      "end": 29.65
+    },
+    {
+      "text": "Eram",
+      "start": 30.381,
+      "end": 30.625
+    },
+    {
+      "text": "uns",
+      "start": 30.636,
+      "end": 30.71
+    },
+    {
+      "text": "noventa",
+      "start": 30.72,
+      "end": 31.07
+    },
+    {
+      "text": "indígenas",
+      "start": 31.081,
+      "end": 31.674
+    },
+    {
+      "text": "mais",
+      "start": 31.875,
+      "end": 32.087
+    },
+    {
+      "text": "gente",
+      "start": 32.097,
+      "end": 32.415
+    },
+    {
+      "text": "do",
+      "start": 32.426,
+      "end": 32.5
+    },
+    {
+      "text": "que",
+      "start": 32.511,
+      "end": 32.574
+    },
+    {
+      "text": "os",
+      "start": 32.585,
+      "end": 32.68
+    },
+    {
+      "text": "próprios",
+      "start": 32.691,
+      "end": 33.04
+    },
+    {
+      "text": "colonos",
+      "start": 33.051,
+      "end": 33.538
+    },
+    {
+      "text": "E",
+      "start": 34.269,
+      "end": 34.364
+    },
+    {
+      "text": "no",
+      "start": 34.375,
+      "end": 34.47
+    },
+    {
+      "text": "cardápio",
+      "start": 34.481,
+      "end": 35.032
+    },
+    {
+      "text": "Peru",
+      "start": 35.763,
+      "end": 36.133
+    },
+    {
+      "text": "ninguém",
+      "start": 36.388,
+      "end": 36.737
+    },
+    {
+      "text": "garante",
+      "start": 36.748,
+      "end": 37.182
+    },
+    {
+      "text": "Depois",
+      "start": 37.913,
+      "end": 38.422
+    },
+    {
+      "text": "a",
+      "start": 38.602,
+      "end": 38.655
+    },
+    {
+      "text": "história",
+      "start": 38.665,
+      "end": 39.004
+    },
+    {
+      "text": "ficou",
+      "start": 39.015,
+      "end": 39.301
+    },
+    {
+      "text": "triste",
+      "start": 39.311,
+      "end": 39.725
+    },
+    {
+      "text": "Vieram",
+      "start": 40.456,
+      "end": 40.826
+    },
+    {
+      "text": "doenças",
+      "start": 40.837,
+      "end": 41.239
+    },
+    {
+      "text": "e",
+      "start": 41.25,
+      "end": 41.345
+    },
+    {
+      "text": "guerras",
+      "start": 41.356,
+      "end": 41.737
+    },
+    {
+      "text": "e",
+      "start": 41.949,
+      "end": 41.981
+    },
+    {
+      "text": "os",
+      "start": 41.992,
+      "end": 42.097
+    },
+    {
+      "text": "povos",
+      "start": 42.108,
+      "end": 42.352
+    },
+    {
+      "text": "indígenas",
+      "start": 42.362,
+      "end": 42.871
+    },
+    {
+      "text": "perderam",
+      "start": 42.881,
+      "end": 43.284
+    },
+    {
+      "text": "quase",
+      "start": 43.294,
+      "end": 43.655
+    },
+    {
+      "text": "tudo",
+      "start": 43.665,
+      "end": 43.941
+    },
+    {
+      "text": "Por",
+      "start": 44.672,
+      "end": 44.831
+    },
+    {
+      "text": "isso",
+      "start": 44.841,
+      "end": 45.106
+    },
+    {
+      "text": "muitos",
+      "start": 45.318,
+      "end": 45.657
+    },
+    {
+      "text": "deles",
+      "start": 45.667,
+      "end": 45.932
+    },
+    {
+      "text": "passam",
+      "start": 45.943,
+      "end": 46.261
+    },
+    {
+      "text": "essa",
+      "start": 46.271,
+      "end": 46.451
+    },
+    {
+      "text": "data",
+      "start": 46.462,
+      "end": 46.674
+    },
+    {
+      "text": "em",
+      "start": 46.684,
+      "end": 46.78
+    },
+    {
+      "text": "luto",
+      "start": 46.79,
+      "end": 47.066
+    },
+    {
+      "text": "E",
+      "start": 47.797,
+      "end": 47.913
+    },
+    {
+      "text": "o",
+      "start": 47.924,
+      "end": 47.966
+    },
+    {
+      "text": "feriado",
+      "start": 47.977,
+      "end": 48.506
+    },
+    {
+      "text": "Só",
+      "start": 49.237,
+      "end": 49.449
+    },
+    {
+      "text": "virou",
+      "start": 49.46,
+      "end": 49.672
+    },
+    {
+      "text": "nacional",
+      "start": 49.682,
+      "end": 50.095
+    },
+    {
+      "text": "por",
+      "start": 50.106,
+      "end": 50.233
+    },
+    {
+      "text": "causa",
+      "start": 50.244,
+      "end": 50.54
+    },
+    {
+      "text": "de",
+      "start": 50.551,
+      "end": 50.646
+    },
+    {
+      "text": "Sarah",
+      "start": 50.657,
+      "end": 50.9
+    },
+    {
+      "text": "Hale",
+      "start": 50.911,
+      "end": 51.155
+    },
+    {
+      "text": "uma",
+      "start": 51.356,
+      "end": 51.504
+    },
+    {
+      "text": "escritora",
+      "start": 51.515,
+      "end": 51.981
+    },
+    {
+      "text": "Ela",
+      "start": 52.712,
+      "end": 52.903
+    },
+    {
+      "text": "mandou",
+      "start": 52.913,
+      "end": 53.231
+    },
+    {
+      "text": "cartas",
+      "start": 53.242,
+      "end": 53.581
+    },
+    {
+      "text": "durante",
+      "start": 53.591,
+      "end": 53.909
+    },
+    {
+      "text": "17 anos",
+      "start": 53.919,
+      "end": 54.756
+    },
+    {
+      "text": "até",
+      "start": 54.852,
+      "end": 55.042
+    },
+    {
+      "text": "um",
+      "start": 55.053,
+      "end": 55.138
+    },
+    {
+      "text": "presidente",
+      "start": 55.148,
+      "end": 55.583
+    },
+    {
+      "text": "aceitar",
+      "start": 55.593,
+      "end": 55.975
+    },
+    {
+      "text": "É",
+      "start": 56.706,
+      "end": 56.822
+    },
+    {
+      "text": "dela",
+      "start": 56.833,
+      "end": 57.044
+    },
+    {
+      "text": "a",
+      "start": 57.055,
+      "end": 57.076
+    },
+    {
+      "text": "música",
+      "start": 57.087,
+      "end": 57.458
+    },
+    {
+      "text": "do",
+      "start": 57.468,
+      "end": 57.553
+    },
+    {
+      "text": "carneirinho",
+      "start": 57.564,
+      "end": 58.072
+    },
+    {
+      "text": "da",
+      "start": 58.083,
+      "end": 58.178
+    },
+    {
+      "text": "Mary",
+      "start": 58.189,
+      "end": 58.485
+    },
+    {
+      "text": "Em 1863",
+      "start": 59.216,
+      "end": 60.752
+    },
+    {
+      "text": "no",
+      "start": 60.932,
+      "end": 61.038
+    },
+    {
+      "text": "meio",
+      "start": 61.049,
+      "end": 61.292
+    },
+    {
+      "text": "de",
+      "start": 61.303,
+      "end": 61.366
+    },
+    {
+      "text": "uma",
+      "start": 61.377,
+      "end": 61.525
+    },
+    {
+      "text": "guerra",
+      "start": 61.536,
+      "end": 61.822
+    },
+    {
+      "text": "Abraham",
+      "start": 61.992,
+      "end": 62.267
+    },
+    {
+      "text": "Lincoln",
+      "start": 62.278,
+      "end": 62.606
+    },
+    {
+      "text": "disse",
+      "start": 62.617,
+      "end": 62.881
+    },
+    {
+      "text": "sim",
+      "start": 62.892,
+      "end": 63.146
+    },
+    {
+      "text": "Dá",
+      "start": 63.877,
+      "end": 64.025
+    },
+    {
+      "text": "para",
+      "start": 64.036,
+      "end": 64.195
+    },
+    {
+      "text": "lembrar",
+      "start": 64.206,
+      "end": 64.523
+    },
+    {
+      "text": "da",
+      "start": 64.534,
+      "end": 64.619
+    },
+    {
+      "text": "história",
+      "start": 64.629,
+      "end": 64.926
+    },
+    {
+      "text": "inteira",
+      "start": 64.936,
+      "end": 65.307
+    },
+    {
+      "text": "a",
+      "start": 65.487,
+      "end": 65.572
+    },
+    {
+      "text": "parte",
+      "start": 65.583,
+      "end": 65.869
+    },
+    {
+      "text": "boa",
+      "start": 65.879,
+      "end": 66.165
+    },
+    {
+      "text": "e",
+      "start": 66.176,
+      "end": 66.25
+    },
+    {
+      "text": "a",
+      "start": 66.261,
+      "end": 66.345
+    },
+    {
+      "text": "parte",
+      "start": 66.356,
+      "end": 66.663
+    },
+    {
+      "text": "triste",
+      "start": 66.674,
+      "end": 67.034
+    },
+    {
+      "text": "e",
+      "start": 67.309,
+      "end": 67.383
+    },
+    {
+      "text": "ainda",
+      "start": 67.394,
+      "end": 67.659
+    },
+    {
+      "text": "fazer",
+      "start": 67.669,
+      "end": 67.924
+    },
+    {
+      "text": "a",
+      "start": 67.934,
+      "end": 67.987
+    },
+    {
+      "text": "pergunta",
+      "start": 67.998,
+      "end": 68.422
+    },
+    {
+      "text": "que",
+      "start": 68.432,
+      "end": 68.496
+    },
+    {
+      "text": "importa",
+      "start": 68.506,
+      "end": 68.962
+    },
+    {
+      "text": "a",
+      "start": 69.174,
+      "end": 69.248
+    },
+    {
+      "text": "quem",
+      "start": 69.258,
+      "end": 69.417
+    },
+    {
+      "text": "você",
+      "start": 69.428,
+      "end": 69.65
+    },
+    {
+      "text": "precisa",
+      "start": 69.661,
+      "end": 70.0
+    },
+    {
+      "text": "agradecer",
+      "start": 70.011,
+      "end": 70.487
+    },
+    {
+      "text": "Manda",
+      "start": 71.218,
+      "end": 71.578
+    },
+    {
+      "text": "este",
+      "start": 71.589,
+      "end": 71.886
+    },
+    {
+      "text": "vídeo",
+      "start": 71.896,
+      "end": 72.172
+    },
+    {
+      "text": "para",
+      "start": 72.182,
+      "end": 72.341
+    },
+    {
+      "text": "essa",
+      "start": 72.352,
+      "end": 72.564
+    },
+    {
+      "text": "pessoa",
+      "start": 72.574,
+      "end": 73.019
+    },
+    {
+      "text": "E",
+      "start": 73.75,
+      "end": 73.835
+    },
+    {
+      "text": "em",
+      "start": 73.845,
+      "end": 73.941
+    },
+    {
+      "text": "dezembro",
+      "start": 73.951,
+      "end": 74.386
+    },
+    {
+      "text": "chega",
+      "start": 74.629,
+      "end": 74.841
+    },
+    {
+      "text": "a",
+      "start": 74.852,
+      "end": 74.894
+    },
+    {
+      "text": "data",
+      "start": 74.905,
+      "end": 75.138
+    },
+    {
+      "text": "mais",
+      "start": 75.148,
+      "end": 75.35
+    },
+    {
+      "text": "famosa",
+      "start": 75.36,
+      "end": 75.773
+    },
+    {
+      "text": "de",
+      "start": 75.784,
+      "end": 75.911
+    },
+    {
+      "text": "todas",
+      "start": 75.922,
+      "end": 76.345
+    },
+    {
+      "text": "Só",
+      "start": 77.076,
+      "end": 77.32
+    },
+    {
+      "text": "que",
+      "start": 77.331,
+      "end": 77.415
+    },
+    {
+      "text": "ninguém",
+      "start": 77.426,
+      "end": 77.765
+    },
+    {
+      "text": "sabe",
+      "start": 77.775,
+      "end": 78.083
+    },
+    {
+      "text": "se",
+      "start": 78.093,
+      "end": 78.199
+    },
+    {
+      "text": "o",
+      "start": 78.21,
+      "end": 78.252
+    },
+    {
+      "text": "dia",
+      "start": 78.263,
+      "end": 78.432
+    },
+    {
+      "text": "está",
+      "start": 78.443,
+      "end": 78.623
+    },
+    {
+      "text": "certo",
+      "start": 78.633,
+      "end": 79.047
+    },
+    {
+      "text": "Segue",
+      "start": 79.778,
+      "end": 80.275
+    },
+    {
+      "text": "que",
+      "start": 80.434,
+      "end": 80.53
+    },
+    {
+      "text": "é",
+      "start": 80.54,
+      "end": 80.604
+    },
+    {
+      "text": "o",
+      "start": 80.614,
+      "end": 80.667
+    },
+    {
+      "text": "próximo",
+      "start": 80.678,
+      "end": 81.144
+    }
+  ]
+}

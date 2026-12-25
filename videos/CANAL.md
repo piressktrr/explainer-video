@@ -42,11 +42,11 @@ Imagens em `videos/marca/`: `logo.png` (foto de perfil), `banner-youtube.png` (c
 1. Vertical 9:16, entre 1min10 e 1min30 (passa de 1 minuto por causa da regra do TikTok).
 2. Frase grande na tela desde o primeiro segundo. Ela também serve de capa.
 3. Pergunta, história, virada, mensagem que aproxima as pessoas, e só então o gancho do próximo.
-4. Desenho à mão com contorno grosso. Metade dos temas em 2D, metade com objetos 3D no mesmo traço.
+4. Desenho à mão com contorno grosso. Do 1 ao 15, metade em 2D e metade com objetos 3D; do 16 em diante, cenário 3D completo no mesmo traço.
 5. Quando a história é lenda ou tem dúvida, o vídeo diz.
 6. Tela final igual em todos: Folhinha e a placa "Próximo vídeo".
 
-## Calendário dos 15 posts
+## Calendário dos 15 primeiros posts
 
 Mesmo vídeo nas três redes, no mesmo dia. Horário inicial: 19h; depois de 2 semanas, use o horário que as estatísticas mostrarem.
 
@@ -72,7 +72,32 @@ O vídeo 7 pode voltar nos stories em 05/02, véspera do ano novo chinês.
 Entre 18/01 e 22/03 sobra espaço: use os temas mais pedidos nos comentários.
 Hashtags (3 a 5): `#curiosidades #historia #voceSabia` + a data do vídeo.
 
-Próximos temas: Dia da Mulher, Dia da Mentira, Tiradentes, Dia das Mães, festa junina, sexta-feira 13, Halloween, Finados, Black Friday, Natal (pronto, em `natal-25-dezembro`).
+## Segunda leva: 15 datas do mundo
+
+Todos em 3D, cada um com música e efeitos do lugar. Poste na véspera (o 20 vai uma semana antes, para o gancho dele levar ao 21). Entre uma data e outra há buracos longos: preencha com temas brasileiros e pedidos dos comentários.
+
+| # | Postar em 2027 | Vídeo | Lugar | Dia da festa | Legenda |
+|---|---|---|---|---|---|
+| 16 | seg 01/02 | Dia da Marmota | EUA | 02/02 | Uma marmota decide o inverno. E ela erra muito. |
+| 17 | ter 16/03 | São Patrício | Irlanda | 17/03 | O santo mais irlandês do mundo não era irlandês. |
+| 18 | sáb 20/03 | Holi, a guerra de tinta | Índia | 22/03 | A lenda por trás da guerra de tinta: um menino que saiu do fogo sem um arranhão. |
+| 19 | qua 31/03 | Dia da Mentira | França | 01/04 | O dia da mentira tem origem mentirosa. Manda para quem cai em todas. |
+| 20 | sex 18/06 | Midsommar | Suécia | 25/06 | No filme é pesadelo. Na vida real, eles dançam imitando sapo. |
+| 21 | qua 23/06 | Inti Raymi, a festa do Sol | Peru | 24/06 | A festa que passou séculos proibida e voltou. |
+| 22 | sáb 03/07 | 4 de julho | EUA | 04/07 | Eles comemoram no dia errado? |
+| 23 | ter 06/07 | Tanabata | Japão | 07/07 | O casal que só se vê uma vez por ano. Marca o seu. |
+| 24 | ter 24/08 | Tomatina | Espanha | 25/08 | A maior guerra de tomate do mundo começou com uma briga. |
+| 25 | sex 17/09 | Oktoberfest | Alemanha | 18/09 | Festa de outubro em setembro? E ela não nasceu por causa da cerveja. |
+| 26 | sáb 30/10 | Halloween | Irlanda | 31/10 | A primeira abóbora de Halloween era um nabo. |
+| 27 | seg 01/11 | Dia dos Mortos | México | 02/11 | O desfile mais famoso do México nasceu num filme. |
+| 28 | qui 04/11 | Noite das Fogueiras | Inglaterra | 05/11 | Todo mundo conhece essa máscara. Quase ninguém conhece o homem. |
+| 29 | sex 12/11 | Festival das Lanternas | Tailândia | por volta de 14/11 | A cena de Enrolados existe. O que você soltaria? |
+| 30 | qua 24/11 | Ação de Graças | EUA | 25/11 | O jantar do peru talvez não tivesse peru. |
+
+Depois do 30, o gancho é o Natal: poste `natal-25-dezembro` por volta de 20/12.
+Confira antes de postar as datas que mudam todo ano: Holi (a lua cheia é 22/03, mas o feriado oficial pode cair em 23/03), Tomatina, Oktoberfest e lanternas (uma fonte diz 13/11).
+
+Próximos temas: Dia da Mulher, Tiradentes, Dia das Mães, festa junina, sexta-feira 13, Black Friday, Ramadã, Hanukkah, Diwali e festas da África, que ainda não apareceram.
 
 ## Como o canal dá dinheiro
 
