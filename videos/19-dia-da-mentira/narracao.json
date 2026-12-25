@@ -1,0 +1,2319 @@
+{
+  "engine": "edge-tts",
+  "voice": "pt-BR-AntonioNeural",
+  "duration": 79.848,
+  "cues": [
+    {
+      "start": 0.092,
+      "end": 3.588,
+      "text": "Em 1957 a televisão inglesa mostrou uma família",
+      "words": [
+        {
+          "text": "Em 1957",
+          "start": 0.092,
+          "end": 1.734
+        },
+        {
+          "text": "a",
+          "start": 1.925,
+          "end": 1.989
+        },
+        {
+          "text": "televisão",
+          "start": 1.999,
+          "end": 2.444
+        },
+        {
+          "text": "inglesa",
+          "start": 2.455,
+          "end": 2.783
+        },
+        {
+          "text": "mostrou",
+          "start": 2.794,
+          "end": 3.111
+        },
+        {
+          "text": "uma",
+          "start": 3.122,
+          "end": 3.239
+        },
+        {
+          "text": "família",
+          "start": 3.249,
+          "end": 3.588
+        }
+      ]
+    },
+    {
+      "start": 3.599,
+      "end": 6.165,
+      "text": "colhendo macarrão na árvore E o telefone",
+      "words": [
+        {
+          "text": "colhendo",
+          "start": 3.599,
+          "end": 3.948
+        },
+        {
+          "text": "macarrão",
+          "start": 3.959,
+          "end": 4.33
+        },
+        {
+          "text": "na",
+          "start": 4.34,
+          "end": 4.436
+        },
+        {
+          "text": "árvore",
+          "start": 4.446,
+          "end": 4.828
+        },
+        {
+          "text": "E",
+          "start": 5.551,
+          "end": 5.646
+        },
+        {
+          "text": "o",
+          "start": 5.657,
+          "end": 5.699
+        },
+        {
+          "text": "telefone",
+          "start": 5.71,
+          "end": 6.165
+        }
+      ]
+    },
+    {
+      "start": 6.176,
+      "end": 8.051,
+      "text": "não parou de tocar tinha gente querendo",
+      "words": [
+        {
+          "text": "não",
+          "start": 6.176,
+          "end": 6.345
+        },
+        {
+          "text": "parou",
+          "start": 6.356,
+          "end": 6.6
+        },
+        {
+          "text": "de",
+          "start": 6.61,
+          "end": 6.705
+        },
+        {
+          "text": "tocar",
+          "start": 6.716,
+          "end": 7.044
+        },
+        {
+          "text": "tinha",
+          "start": 7.246,
+          "end": 7.479
+        },
+        {
+          "text": "gente",
+          "start": 7.489,
+          "end": 7.744
+        },
+        {
+          "text": "querendo",
+          "start": 7.754,
+          "end": 8.051
+        }
+      ]
+    },
+    {
+      "start": 8.061,
+      "end": 10.943,
+      "text": "saber como plantar Era 1º de abril o",
+      "words": [
+        {
+          "text": "saber",
+          "start": 8.061,
+          "end": 8.358
+        },
+        {
+          "text": "como",
+          "start": 8.369,
+          "end": 8.591
+        },
+        {
+          "text": "plantar",
+          "start": 8.602,
+          "end": 9.004
+        },
+        {
+          "text": "Era",
+          "start": 9.735,
+          "end": 9.936
+        },
+        {
+          "text": "1º de",
+          "start": 9.947,
+          "end": 10.36
+        },
+        {
+          "text": "abril",
+          "start": 10.371,
+          "end": 10.678
+        },
+        {
+          "text": "o",
+          "start": 10.869,
+          "end": 10.943
+        }
+      ]
+    },
+    {
+      "start": 10.953,
+      "end": 13.602,
+      "text": "dia da mentira Mas quem inventou isso",
+      "words": [
+        {
+          "text": "dia",
+          "start": 10.953,
+          "end": 11.133
+        },
+        {
+          "text": "da",
+          "start": 11.144,
+          "end": 11.218
+        },
+        {
+          "text": "mentira",
+          "start": 11.229,
+          "end": 11.695
+        },
+        {
+          "text": "Mas",
+          "start": 12.426,
+          "end": 12.68
+        },
+        {
+          "text": "quem",
+          "start": 12.691,
+          "end": 12.881
+        },
+        {
+          "text": "inventou",
+          "start": 12.892,
+          "end": 13.316
+        },
+        {
+          "text": "isso",
+          "start": 13.326,
+          "end": 13.602
+        }
+      ]
+    },
+    {
+      "start": 14.333,
+      "end": 16.123,
+      "text": "A história mais contada vem da França",
+      "words": [
+        {
+          "text": "A",
+          "start": 14.333,
+          "end": 14.417
+        },
+        {
+          "text": "história",
+          "start": 14.428,
+          "end": 14.746
+        },
+        {
+          "text": "mais",
+          "start": 14.756,
+          "end": 14.936
+        },
+        {
+          "text": "contada",
+          "start": 14.947,
+          "end": 15.381
+        },
+        {
+          "text": "vem",
+          "start": 15.392,
+          "end": 15.551
+        },
+        {
+          "text": "da",
+          "start": 15.561,
+          "end": 15.678
+        },
+        {
+          "text": "França",
+          "start": 15.689,
+          "end": 16.123
+        }
+      ]
+    },
+    {
+      "start": 16.854,
+      "end": 19.396,
+      "text": "Antigamente em muitos lugares o ano novo",
+      "words": [
+        {
+          "text": "Antigamente",
+          "start": 16.854,
+          "end": 17.542
+        },
+        {
+          "text": "em",
+          "start": 17.68,
+          "end": 17.775
+        },
+        {
+          "text": "muitos",
+          "start": 17.786,
+          "end": 18.104
+        },
+        {
+          "text": "lugares",
+          "start": 18.114,
+          "end": 18.559
+        },
+        {
+          "text": "o",
+          "start": 18.792,
+          "end": 18.909
+        },
+        {
+          "text": "ano",
+          "start": 18.919,
+          "end": 19.1
+        },
+        {
+          "text": "novo",
+          "start": 19.11,
+          "end": 19.396
+        }
+      ]
+    },
+    {
+      "start": 19.407,
+      "end": 23.591,
+      "text": "era festejado na chegada da primavera Em 1564",
+      "words": [
+        {
+          "text": "era",
+          "start": 19.407,
+          "end": 19.534
+        },
+        {
+          "text": "festejado",
+          "start": 19.544,
+          "end": 20.095
+        },
+        {
+          "text": "na",
+          "start": 20.106,
+          "end": 20.18
+        },
+        {
+          "text": "chegada",
+          "start": 20.191,
+          "end": 20.572
+        },
+        {
+          "text": "da",
+          "start": 20.583,
+          "end": 20.678
+        },
+        {
+          "text": "primavera",
+          "start": 20.689,
+          "end": 21.229
+        },
+        {
+          "text": "Em 1564",
+          "start": 21.96,
+          "end": 23.591
+        }
+      ]
+    },
+    {
+      "start": 23.814,
+      "end": 25.996,
+      "text": "o rei mandou agora o ano começa",
+      "words": [
+        {
+          "text": "o",
+          "start": 23.814,
+          "end": 23.877
+        },
+        {
+          "text": "rei",
+          "start": 23.888,
+          "end": 24.047
+        },
+        {
+          "text": "mandou",
+          "start": 24.057,
+          "end": 24.417
+        },
+        {
+          "text": "agora",
+          "start": 24.693,
+          "end": 25.095
+        },
+        {
+          "text": "o",
+          "start": 25.297,
+          "end": 25.403
+        },
+        {
+          "text": "ano",
+          "start": 25.413,
+          "end": 25.614
+        },
+        {
+          "text": "começa",
+          "start": 25.625,
+          "end": 25.996
+        }
+      ]
+    },
+    {
+      "start": 26.006,
+      "end": 28.305,
+      "text": "em janeiro Só que não tinha jornal",
+      "words": [
+        {
+          "text": "em",
+          "start": 26.006,
+          "end": 26.049
+        },
+        {
+          "text": "janeiro",
+          "start": 26.059,
+          "end": 26.441
+        },
+        {
+          "text": "Só",
+          "start": 27.172,
+          "end": 27.415
+        },
+        {
+          "text": "que",
+          "start": 27.426,
+          "end": 27.521
+        },
+        {
+          "text": "não",
+          "start": 27.532,
+          "end": 27.68
+        },
+        {
+          "text": "tinha",
+          "start": 27.691,
+          "end": 27.913
+        },
+        {
+          "text": "jornal",
+          "start": 27.924,
+          "end": 28.305
+        }
+      ]
+    },
+    {
+      "start": 28.496,
+      "end": 30.54,
+      "text": "não tinha internet e a notícia demorou",
+      "words": [
+        {
+          "text": "não",
+          "start": 28.496,
+          "end": 28.665
+        },
+        {
+          "text": "tinha",
+          "start": 28.676,
+          "end": 28.856
+        },
+        {
+          "text": "internet",
+          "start": 28.867,
+          "end": 29.417
+        },
+        {
+          "text": "e",
+          "start": 29.629,
+          "end": 29.682
+        },
+        {
+          "text": "a",
+          "start": 29.693,
+          "end": 29.735
+        },
+        {
+          "text": "notícia",
+          "start": 29.746,
+          "end": 30.127
+        },
+        {
+          "text": "demorou",
+          "start": 30.138,
+          "end": 30.54
+        }
+      ]
+    },
+    {
+      "start": 31.271,
+      "end": 33.761,
+      "text": "Quem continuou festejando em abril virou piada",
+      "words": [
+        {
+          "text": "Quem",
+          "start": 31.271,
+          "end": 31.462
+        },
+        {
+          "text": "continuou",
+          "start": 31.472,
+          "end": 31.896
+        },
+        {
+          "text": "festejando",
+          "start": 31.907,
+          "end": 32.436
+        },
+        {
+          "text": "em",
+          "start": 32.447,
+          "end": 32.511
+        },
+        {
+          "text": "abril",
+          "start": 32.521,
+          "end": 32.839
+        },
+        {
+          "text": "virou",
+          "start": 33.083,
+          "end": 33.347
+        },
+        {
+          "text": "piada",
+          "start": 33.358,
+          "end": 33.761
+        }
+      ]
+    },
+    {
+      "start": 34.492,
+      "end": 36.621,
+      "text": "Ganhava convite para festa que não existia",
+      "words": [
+        {
+          "text": "Ganhava",
+          "start": 34.492,
+          "end": 34.894
+        },
+        {
+          "text": "convite",
+          "start": 34.905,
+          "end": 35.307
+        },
+        {
+          "text": "para",
+          "start": 35.318,
+          "end": 35.477
+        },
+        {
+          "text": "festa",
+          "start": 35.487,
+          "end": 35.826
+        },
+        {
+          "text": "que",
+          "start": 35.837,
+          "end": 35.922
+        },
+        {
+          "text": "não",
+          "start": 35.932,
+          "end": 36.123
+        },
+        {
+          "text": "existia",
+          "start": 36.133,
+          "end": 36.621
+        }
+      ]
+    },
+    {
+      "start": 37.352,
+      "end": 38.771,
+      "text": "E ganhava um peixe de papel nas",
+      "words": [
+        {
+          "text": "E",
+          "start": 37.352,
+          "end": 37.447
+        },
+        {
+          "text": "ganhava",
+          "start": 37.458,
+          "end": 37.807
+        },
+        {
+          "text": "um",
+          "start": 37.818,
+          "end": 37.892
+        },
+        {
+          "text": "peixe",
+          "start": 37.903,
+          "end": 38.199
+        },
+        {
+          "text": "de",
+          "start": 38.21,
+          "end": 38.294
+        },
+        {
+          "text": "papel",
+          "start": 38.305,
+          "end": 38.58
+        },
+        {
+          "text": "nas",
+          "start": 38.591,
+          "end": 38.771
+        }
+      ]
+    },
+    {
+      "start": 38.782,
+      "end": 42.14,
+      "text": "costas Até hoje na França a brincadeira",
+      "words": [
+        {
+          "text": "costas",
+          "start": 38.782,
+          "end": 39.28
+        },
+        {
+          "text": "Até",
+          "start": 40.011,
+          "end": 40.275
+        },
+        {
+          "text": "hoje",
+          "start": 40.286,
+          "end": 40.614
+        },
+        {
+          "text": "na",
+          "start": 40.826,
+          "end": 40.975
+        },
+        {
+          "text": "França",
+          "start": 40.985,
+          "end": 41.419
+        },
+        {
+          "text": "a",
+          "start": 41.578,
+          "end": 41.631
+        },
+        {
+          "text": "brincadeira",
+          "start": 41.642,
+          "end": 42.14
+        }
+      ]
+    },
+    {
+      "start": 42.15,
+      "end": 44.841,
+      "text": "se chama peixe de abril História perfeita",
+      "words": [
+        {
+          "text": "se",
+          "start": 42.15,
+          "end": 42.256
+        },
+        {
+          "text": "chama",
+          "start": 42.267,
+          "end": 42.564
+        },
+        {
+          "text": "peixe",
+          "start": 42.574,
+          "end": 42.839
+        },
+        {
+          "text": "de",
+          "start": 42.85,
+          "end": 42.913
+        },
+        {
+          "text": "abril",
+          "start": 42.924,
+          "end": 43.231
+        },
+        {
+          "text": "História",
+          "start": 43.962,
+          "end": 44.343
+        },
+        {
+          "text": "perfeita",
+          "start": 44.354,
+          "end": 44.841
+        }
+      ]
+    },
+    {
+      "start": 45.053,
+      "end": 48.761,
+      "text": "né Perfeita demais Um poeta francês já",
+      "words": [
+        {
+          "text": "né",
+          "start": 45.053,
+          "end": 45.307
+        },
+        {
+          "text": "Perfeita",
+          "start": 46.038,
+          "end": 46.525
+        },
+        {
+          "text": "demais",
+          "start": 46.536,
+          "end": 47.013
+        },
+        {
+          "text": "Um",
+          "start": 47.744,
+          "end": 47.881
+        },
+        {
+          "text": "poeta",
+          "start": 47.892,
+          "end": 48.252
+        },
+        {
+          "text": "francês",
+          "start": 48.263,
+          "end": 48.665
+        },
+        {
+          "text": "já",
+          "start": 48.676,
+          "end": 48.761
+        }
+      ]
+    },
+    {
+      "start": 48.771,
+      "end": 52.087,
+      "text": "falava em peixe de abril em 1508 Mais",
+      "words": [
+        {
+          "text": "falava",
+          "start": 48.771,
+          "end": 49.131
+        },
+        {
+          "text": "em",
+          "start": 49.142,
+          "end": 49.227
+        },
+        {
+          "text": "peixe",
+          "start": 49.237,
+          "end": 49.513
+        },
+        {
+          "text": "de",
+          "start": 49.523,
+          "end": 49.587
+        },
+        {
+          "text": "abril",
+          "start": 49.597,
+          "end": 49.873
+        },
+        {
+          "text": "em 1508",
+          "start": 49.883,
+          "end": 51.08
+        },
+        {
+          "text": "Mais",
+          "start": 51.811,
+          "end": 52.087
+        }
+      ]
+    },
+    {
+      "start": 52.097,
+      "end": 53.655,
+      "text": "de cinquenta anos antes da lei do",
+      "words": [
+        {
+          "text": "de",
+          "start": 52.097,
+          "end": 52.182
+        },
+        {
+          "text": "cinquenta",
+          "start": 52.193,
+          "end": 52.627
+        },
+        {
+          "text": "anos",
+          "start": 52.638,
+          "end": 52.903
+        },
+        {
+          "text": "antes",
+          "start": 52.913,
+          "end": 53.242
+        },
+        {
+          "text": "da",
+          "start": 53.252,
+          "end": 53.347
+        },
+        {
+          "text": "lei",
+          "start": 53.358,
+          "end": 53.538
+        },
+        {
+          "text": "do",
+          "start": 53.549,
+          "end": 53.655
+        }
+      ]
+    },
+    {
+      "start": 53.665,
+      "end": 56.398,
+      "text": "rei Ou seja a explicação do dia",
+      "words": [
+        {
+          "text": "rei",
+          "start": 53.665,
+          "end": 53.909
+        },
+        {
+          "text": "Ou",
+          "start": 54.64,
+          "end": 54.788
+        },
+        {
+          "text": "seja",
+          "start": 54.799,
+          "end": 55.191
+        },
+        {
+          "text": "a",
+          "start": 55.434,
+          "end": 55.508
+        },
+        {
+          "text": "explicação",
+          "start": 55.519,
+          "end": 56.081
+        },
+        {
+          "text": "do",
+          "start": 56.091,
+          "end": 56.197
+        },
+        {
+          "text": "dia",
+          "start": 56.208,
+          "end": 56.398
+        }
+      ]
+    },
+    {
+      "start": 56.409,
+      "end": 58.909,
+      "text": "da mentira pode ser mentira Mas ela",
+      "words": [
+        {
+          "text": "da",
+          "start": 56.409,
+          "end": 56.483
+        },
+        {
+          "text": "mentira",
+          "start": 56.494,
+          "end": 56.875
+        },
+        {
+          "text": "pode",
+          "start": 56.886,
+          "end": 57.097
+        },
+        {
+          "text": "ser",
+          "start": 57.108,
+          "end": 57.278
+        },
+        {
+          "text": "mentira",
+          "start": 57.288,
+          "end": 57.744
+        },
+        {
+          "text": "Mas",
+          "start": 58.475,
+          "end": 58.633
+        },
+        {
+          "text": "ela",
+          "start": 58.644,
+          "end": 58.909
+        }
+      ]
+    },
+    {
+      "start": 58.919,
+      "end": 61.78,
+      "text": "funciona porque junta todo mundo É um",
+      "words": [
+        {
+          "text": "funciona",
+          "start": 58.919,
+          "end": 59.449
+        },
+        {
+          "text": "porque",
+          "start": 59.64,
+          "end": 59.905
+        },
+        {
+          "text": "junta",
+          "start": 59.915,
+          "end": 60.244
+        },
+        {
+          "text": "todo",
+          "start": 60.254,
+          "end": 60.53
+        },
+        {
+          "text": "mundo",
+          "start": 60.54,
+          "end": 60.847
+        },
+        {
+          "text": "É",
+          "start": 61.578,
+          "end": 61.674
+        },
+        {
+          "text": "um",
+          "start": 61.684,
+          "end": 61.78
+        }
+      ]
+    },
+    {
+      "start": 61.79,
+      "end": 63.083,
+      "text": "dia no ano para o mundo inteiro",
+      "words": [
+        {
+          "text": "dia",
+          "start": 61.79,
+          "end": 62.002
+        },
+        {
+          "text": "no",
+          "start": 62.013,
+          "end": 62.14
+        },
+        {
+          "text": "ano",
+          "start": 62.15,
+          "end": 62.362
+        },
+        {
+          "text": "para",
+          "start": 62.373,
+          "end": 62.521
+        },
+        {
+          "text": "o",
+          "start": 62.532,
+          "end": 62.553
+        },
+        {
+          "text": "mundo",
+          "start": 62.564,
+          "end": 62.775
+        },
+        {
+          "text": "inteiro",
+          "start": 62.786,
+          "end": 63.083
+        }
+      ]
+    },
+    {
+      "start": 63.093,
+      "end": 65.328,
+      "text": "rir ao mesmo tempo E a regra",
+      "words": [
+        {
+          "text": "rir",
+          "start": 63.093,
+          "end": 63.305
+        },
+        {
+          "text": "ao",
+          "start": 63.316,
+          "end": 63.4
+        },
+        {
+          "text": "mesmo",
+          "start": 63.411,
+          "end": 63.771
+        },
+        {
+          "text": "tempo",
+          "start": 63.782,
+          "end": 64.1
+        },
+        {
+          "text": "E",
+          "start": 64.831,
+          "end": 64.936
+        },
+        {
+          "text": "a",
+          "start": 64.947,
+          "end": 65.021
+        },
+        {
+          "text": "regra",
+          "start": 65.032,
+          "end": 65.328
+        }
+      ]
+    },
+    {
+      "start": 65.339,
+      "end": 66.981,
+      "text": "é boa piada de verdade é aquela",
+      "words": [
+        {
+          "text": "é",
+          "start": 65.339,
+          "end": 65.371
+        },
+        {
+          "text": "boa",
+          "start": 65.381,
+          "end": 65.657
+        },
+        {
+          "text": "piada",
+          "start": 65.837,
+          "end": 66.165
+        },
+        {
+          "text": "de",
+          "start": 66.176,
+          "end": 66.25
+        },
+        {
+          "text": "verdade",
+          "start": 66.261,
+          "end": 66.663
+        },
+        {
+          "text": "é",
+          "start": 66.674,
+          "end": 66.716
+        },
+        {
+          "text": "aquela",
+          "start": 66.727,
+          "end": 66.981
+        }
+      ]
+    },
+    {
+      "start": 66.992,
+      "end": 68.888,
+      "text": "em que os dois riem Quem fez",
+      "words": [
+        {
+          "text": "em",
+          "start": 66.992,
+          "end": 67.034
+        },
+        {
+          "text": "que",
+          "start": 67.044,
+          "end": 67.14
+        },
+        {
+          "text": "os",
+          "start": 67.15,
+          "end": 67.225
+        },
+        {
+          "text": "dois",
+          "start": 67.235,
+          "end": 67.468
+        },
+        {
+          "text": "riem",
+          "start": 67.479,
+          "end": 67.754
+        },
+        {
+          "text": "Quem",
+          "start": 68.485,
+          "end": 68.697
+        },
+        {
+          "text": "fez",
+          "start": 68.708,
+          "end": 68.888
+        }
+      ]
+    },
+    {
+      "start": 68.898,
+      "end": 71.706,
+      "text": "a primeira Isso ninguém sabe ao certo",
+      "words": [
+        {
+          "text": "a",
+          "start": 68.898,
+          "end": 69.004
+        },
+        {
+          "text": "primeira",
+          "start": 69.015,
+          "end": 69.417
+        },
+        {
+          "text": "Isso",
+          "start": 70.148,
+          "end": 70.455
+        },
+        {
+          "text": "ninguém",
+          "start": 70.646,
+          "end": 70.943
+        },
+        {
+          "text": "sabe",
+          "start": 70.953,
+          "end": 71.229
+        },
+        {
+          "text": "ao",
+          "start": 71.239,
+          "end": 71.314
+        },
+        {
+          "text": "certo",
+          "start": 71.324,
+          "end": 71.706
+        }
+      ]
+    },
+    {
+      "start": 72.436,
+      "end": 74.195,
+      "text": "E na Suécia tem uma festa linda",
+      "words": [
+        {
+          "text": "E",
+          "start": 72.436,
+          "end": 72.521
+        },
+        {
+          "text": "na",
+          "start": 72.532,
+          "end": 72.627
+        },
+        {
+          "text": "Suécia",
+          "start": 72.638,
+          "end": 73.114
+        },
+        {
+          "text": "tem",
+          "start": 73.294,
+          "end": 73.411
+        },
+        {
+          "text": "uma",
+          "start": 73.422,
+          "end": 73.57
+        },
+        {
+          "text": "festa",
+          "start": 73.581,
+          "end": 73.898
+        },
+        {
+          "text": "linda",
+          "start": 73.909,
+          "end": 74.195
+        }
+      ]
+    },
+    {
+      "start": 74.46,
+      "end": 76.409,
+      "text": "cheia de flores que o cinema transformou",
+      "words": [
+        {
+          "text": "cheia",
+          "start": 74.46,
+          "end": 74.725
+        },
+        {
+          "text": "de",
+          "start": 74.735,
+          "end": 74.83
+        },
+        {
+          "text": "flores",
+          "start": 74.841,
+          "end": 75.265
+        },
+        {
+          "text": "que",
+          "start": 75.434,
+          "end": 75.519
+        },
+        {
+          "text": "o",
+          "start": 75.53,
+          "end": 75.561
+        },
+        {
+          "text": "cinema",
+          "start": 75.572,
+          "end": 75.932
+        },
+        {
+          "text": "transformou",
+          "start": 75.943,
+          "end": 76.409
+        }
+      ]
+    },
+    {
+      "start": 76.419,
+      "end": 79.121,
+      "text": "em pesadelo Segue que é o próximo",
+      "words": [
+        {
+          "text": "em",
+          "start": 76.419,
+          "end": 76.504
+        },
+        {
+          "text": "pesadelo",
+          "start": 76.515,
+          "end": 77.023
+        },
+        {
+          "text": "Segue",
+          "start": 77.754,
+          "end": 78.252
+        },
+        {
+          "text": "que",
+          "start": 78.411,
+          "end": 78.506
+        },
+        {
+          "text": "é",
+          "start": 78.517,
+          "end": 78.58
+        },
+        {
+          "text": "o",
+          "start": 78.591,
+          "end": 78.644
+        },
+        {
+          "text": "próximo",
+          "start": 78.655,
+          "end": 79.121
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Em 1957",
+      "start": 0.092,
+      "end": 1.734
+    },
+    {
+      "text": "a",
+      "start": 1.925,
+      "end": 1.989
+    },
+    {
+      "text": "televisão",
+      "start": 1.999,
+      "end": 2.444
+    },
+    {
+      "text": "inglesa",
+      "start": 2.455,
+      "end": 2.783
+    },
+    {
+      "text": "mostrou",
+      "start": 2.794,
+      "end": 3.111
+    },
+    {
+      "text": "uma",
+      "start": 3.122,
+      "end": 3.239
+    },
+    {
+      "text": "família",
+      "start": 3.249,
+      "end": 3.588
+    },
+    {
+      "text": "colhendo",
+      "start": 3.599,
+      "end": 3.948
+    },
+    {
+      "text": "macarrão",
+      "start": 3.959,
+      "end": 4.33
+    },
+    {
+      "text": "na",
+      "start": 4.34,
+      "end": 4.436
+    },
+    {
+      "text": "árvore",
+      "start": 4.446,
+      "end": 4.828
+    },
+    {
+      "text": "E",
+      "start": 5.551,
+      "end": 5.646
+    },
+    {
+      "text": "o",
+      "start": 5.657,
+      "end": 5.699
+    },
+    {
+      "text": "telefone",
+      "start": 5.71,
+      "end": 6.165
+    },
+    {
+      "text": "não",
+      "start": 6.176,
+      "end": 6.345
+    },
+    {
+      "text": "parou",
+      "start": 6.356,
+      "end": 6.6
+    },
+    {
+      "text": "de",
+      "start": 6.61,
+      "end": 6.705
+    },
+    {
+      "text": "tocar",
+      "start": 6.716,
+      "end": 7.044
+    },
+    {
+      "text": "tinha",
+      "start": 7.246,
+      "end": 7.479
+    },
+    {
+      "text": "gente",
+      "start": 7.489,
+      "end": 7.744
+    },
+    {
+      "text": "querendo",
+      "start": 7.754,
+      "end": 8.051
+    },
+    {
+      "text": "saber",
+      "start": 8.061,
+      "end": 8.358
+    },
+    {
+      "text": "como",
+      "start": 8.369,
+      "end": 8.591
+    },
+    {
+      "text": "plantar",
+      "start": 8.602,
+      "end": 9.004
+    },
+    {
+      "text": "Era",
+      "start": 9.735,
+      "end": 9.936
+    },
+    {
+      "text": "1º de",
+      "start": 9.947,
+      "end": 10.36
+    },
+    {
+      "text": "abril",
+      "start": 10.371,
+      "end": 10.678
+    },
+    {
+      "text": "o",
+      "start": 10.869,
+      "end": 10.943
+    },
+    {
+      "text": "dia",
+      "start": 10.953,
+      "end": 11.133
+    },
+    {
+      "text": "da",
+      "start": 11.144,
+      "end": 11.218
+    },
+    {
+      "text": "mentira",
+      "start": 11.229,
+      "end": 11.695
+    },
+    {
+      "text": "Mas",
+      "start": 12.426,
+      "end": 12.68
+    },
+    {
+      "text": "quem",
+      "start": 12.691,
+      "end": 12.881
+    },
+    {
+      "text": "inventou",
+      "start": 12.892,
+      "end": 13.316
+    },
+    {
+      "text": "isso",
+      "start": 13.326,
+      "end": 13.602
+    },
+    {
+      "text": "A",
+      "start": 14.333,
+      "end": 14.417
+    },
+    {
+      "text": "história",
+      "start": 14.428,
+      "end": 14.746
+    },
+    {
+      "text": "mais",
+      "start": 14.756,
+      "end": 14.936
+    },
+    {
+      "text": "contada",
+      "start": 14.947,
+      "end": 15.381
+    },
+    {
+      "text": "vem",
+      "start": 15.392,
+      "end": 15.551
+    },
+    {
+      "text": "da",
+      "start": 15.561,
+      "end": 15.678
+    },
+    {
+      "text": "França",
+      "start": 15.689,
+      "end": 16.123
+    },
+    {
+      "text": "Antigamente",
+      "start": 16.854,
+      "end": 17.542
+    },
+    {
+      "text": "em",
+      "start": 17.68,
+      "end": 17.775
+    },
+    {
+      "text": "muitos",
+      "start": 17.786,
+      "end": 18.104
+    },
+    {
+      "text": "lugares",
+      "start": 18.114,
+      "end": 18.559
+    },
+    {
+      "text": "o",
+      "start": 18.792,
+      "end": 18.909
+    },
+    {
+      "text": "ano",
+      "start": 18.919,
+      "end": 19.1
+    },
+    {
+      "text": "novo",
+      "start": 19.11,
+      "end": 19.396
+    },
+    {
+      "text": "era",
+      "start": 19.407,
+      "end": 19.534
+    },
+    {
+      "text": "festejado",
+      "start": 19.544,
+      "end": 20.095
+    },
+    {
+      "text": "na",
+      "start": 20.106,
+      "end": 20.18
+    },
+    {
+      "text": "chegada",
+      "start": 20.191,
+      "end": 20.572
+    },
+    {
+      "text": "da",
+      "start": 20.583,
+      "end": 20.678
+    },
+    {
+      "text": "primavera",
+      "start": 20.689,
+      "end": 21.229
+    },
+    {
+      "text": "Em 1564",
+      "start": 21.96,
+      "end": 23.591
+    },
+    {
+      "text": "o",
+      "start": 23.814,
+      "end": 23.877
+    },
+    {
+      "text": "rei",
+      "start": 23.888,
+      "end": 24.047
+    },
+    {
+      "text": "mandou",
+      "start": 24.057,
+      "end": 24.417
+    },
+    {
+      "text": "agora",
+      "start": 24.693,
+      "end": 25.095
+    },
+    {
+      "text": "o",
+      "start": 25.297,
+      "end": 25.403
+    },
+    {
+      "text": "ano",
+      "start": 25.413,
+      "end": 25.614
+    },
+    {
+      "text": "começa",
+      "start": 25.625,
+      "end": 25.996
+    },
+    {
+      "text": "em",
+      "start": 26.006,
+      "end": 26.049
+    },
+    {
+      "text": "janeiro",
+      "start": 26.059,
+      "end": 26.441
+    },
+    {
+      "text": "Só",
+      "start": 27.172,
+      "end": 27.415
+    },
+    {
+      "text": "que",
+      "start": 27.426,
+      "end": 27.521
+    },
+    {
+      "text": "não",
+      "start": 27.532,
+      "end": 27.68
+    },
+    {
+      "text": "tinha",
+      "start": 27.691,
+      "end": 27.913
+    },
+    {
+      "text": "jornal",
+      "start": 27.924,
+      "end": 28.305
+    },
+    {
+      "text": "não",
+      "start": 28.496,
+      "end": 28.665
+    },
+    {
+      "text": "tinha",
+      "start": 28.676,
+      "end": 28.856
+    },
+    {
+      "text": "internet",
+      "start": 28.867,
+      "end": 29.417
+    },
+    {
+      "text": "e",
+      "start": 29.629,
+      "end": 29.682
+    },
+    {
+      "text": "a",
+      "start": 29.693,
+      "end": 29.735
+    },
+    {
+      "text": "notícia",
+      "start": 29.746,
+      "end": 30.127
+    },
+    {
+      "text": "demorou",
+      "start": 30.138,
+      "end": 30.54
+    },
+    {
+      "text": "Quem",
+      "start": 31.271,
+      "end": 31.462
+    },
+    {
+      "text": "continuou",
+      "start": 31.472,
+      "end": 31.896
+    },
+    {
+      "text": "festejando",
+      "start": 31.907,
+      "end": 32.436
+    },
+    {
+      "text": "em",
+      "start": 32.447,
+      "end": 32.511
+    },
+    {
+      "text": "abril",
+      "start": 32.521,
+      "end": 32.839
+    },
+    {
+      "text": "virou",
+      "start": 33.083,
+      "end": 33.347
+    },
+    {
+      "text": "piada",
+      "start": 33.358,
+      "end": 33.761
+    },
+    {
+      "text": "Ganhava",
+      "start": 34.492,
+      "end": 34.894
+    },
+    {
+      "text": "convite",
+      "start": 34.905,
+      "end": 35.307
+    },
+    {
+      "text": "para",
+      "start": 35.318,
+      "end": 35.477
+    },
+    {
+      "text": "festa",
+      "start": 35.487,
+      "end": 35.826
+    },
+    {
+      "text": "que",
+      "start": 35.837,
+      "end": 35.922
+    },
+    {
+      "text": "não",
+      "start": 35.932,
+      "end": 36.123
+    },
+    {
+      "text": "existia",
+      "start": 36.133,
+      "end": 36.621
+    },
+    {
+      "text": "E",
+      "start": 37.352,
+      "end": 37.447
+    },
+    {
+      "text": "ganhava",
+      "start": 37.458,
+      "end": 37.807
+    },
+    {
+      "text": "um",
+      "start": 37.818,
+      "end": 37.892
+    },
+    {
+      "text": "peixe",
+      "start": 37.903,
+      "end": 38.199
+    },
+    {
+      "text": "de",
+      "start": 38.21,
+      "end": 38.294
+    },
+    {
+      "text": "papel",
+      "start": 38.305,
+      "end": 38.58
+    },
+    {
+      "text": "nas",
+      "start": 38.591,
+      "end": 38.771
+    },
+    {
+      "text": "costas",
+      "start": 38.782,
+      "end": 39.28
+    },
+    {
+      "text": "Até",
+      "start": 40.011,
+      "end": 40.275
+    },
+    {
+      "text": "hoje",
+      "start": 40.286,
+      "end": 40.614
+    },
+    {
+      "text": "na",
+      "start": 40.826,
+      "end": 40.975
+    },
+    {
+      "text": "França",
+      "start": 40.985,
+      "end": 41.419
+    },
+    {
+      "text": "a",
+      "start": 41.578,
+      "end": 41.631
+    },
+    {
+      "text": "brincadeira",
+      "start": 41.642,
+      "end": 42.14
+    },
+    {
+      "text": "se",
+      "start": 42.15,
+      "end": 42.256
+    },
+    {
+      "text": "chama",
+      "start": 42.267,
+      "end": 42.564
+    },
+    {
+      "text": "peixe",
+      "start": 42.574,
+      "end": 42.839
+    },
+    {
+      "text": "de",
+      "start": 42.85,
+      "end": 42.913
+    },
+    {
+      "text": "abril",
+      "start": 42.924,
+      "end": 43.231
+    },
+    {
+      "text": "História",
+      "start": 43.962,
+      "end": 44.343
+    },
+    {
+      "text": "perfeita",
+      "start": 44.354,
+      "end": 44.841
+    },
+    {
+      "text": "né",
+      "start": 45.053,
+      "end": 45.307
+    },
+    {
+      "text": "Perfeita",
+      "start": 46.038,
+      "end": 46.525
+    },
+    {
+      "text": "demais",
+      "start": 46.536,
+      "end": 47.013
+    },
+    {
+      "text": "Um",
+      "start": 47.744,
+      "end": 47.881
+    },
+    {
+      "text": "poeta",
+      "start": 47.892,
+      "end": 48.252
+    },
+    {
+      "text": "francês",
+      "start": 48.263,
+      "end": 48.665
+    },
+    {
+      "text": "já",
+      "start": 48.676,
+      "end": 48.761
+    },
+    {
+      "text": "falava",
+      "start": 48.771,
+      "end": 49.131
+    },
+    {
+      "text": "em",
+      "start": 49.142,
+      "end": 49.227
+    },
+    {
+      "text": "peixe",
+      "start": 49.237,
+      "end": 49.513
+    },
+    {
+      "text": "de",
+      "start": 49.523,
+      "end": 49.587
+    },
+    {
+      "text": "abril",
+      "start": 49.597,
+      "end": 49.873
+    },
+    {
+      "text": "em 1508",
+      "start": 49.883,
+      "end": 51.08
+    },
+    {
+      "text": "Mais",
+      "start": 51.811,
+      "end": 52.087
+    },
+    {
+      "text": "de",
+      "start": 52.097,
+      "end": 52.182
+    },
+    {
+      "text": "cinquenta",
+      "start": 52.193,
+      "end": 52.627
+    },
+    {
+      "text": "anos",
+      "start": 52.638,
+      "end": 52.903
+    },
+    {
+      "text": "antes",
+      "start": 52.913,
+      "end": 53.242
+    },
+    {
+      "text": "da",
+      "start": 53.252,
+      "end": 53.347
+    },
+    {
+      "text": "lei",
+      "start": 53.358,
+      "end": 53.538
+    },
+    {
+      "text": "do",
+      "start": 53.549,
+      "end": 53.655
+    },
+    {
+      "text": "rei",
+      "start": 53.665,
+      "end": 53.909
+    },
+    {
+      "text": "Ou",
+      "start": 54.64,
+      "end": 54.788
+    },
+    {
+      "text": "seja",
+      "start": 54.799,
+      "end": 55.191
+    },
+    {
+      "text": "a",
+      "start": 55.434,
+      "end": 55.508
+    },
+    {
+      "text": "explicação",
+      "start": 55.519,
+      "end": 56.081
+    },
+    {
+      "text": "do",
+      "start": 56.091,
+      "end": 56.197
+    },
+    {
+      "text": "dia",
+      "start": 56.208,
+      "end": 56.398
+    },
+    {
+      "text": "da",
+      "start": 56.409,
+      "end": 56.483
+    },
+    {
+      "text": "mentira",
+      "start": 56.494,
+      "end": 56.875
+    },
+    {
+      "text": "pode",
+      "start": 56.886,
+      "end": 57.097
+    },
+    {
+      "text": "ser",
+      "start": 57.108,
+      "end": 57.278
+    },
+    {
+      "text": "mentira",
+      "start": 57.288,
+      "end": 57.744
+    },
+    {
+      "text": "Mas",
+      "start": 58.475,
+      "end": 58.633
+    },
+    {
+      "text": "ela",
+      "start": 58.644,
+      "end": 58.909
+    },
+    {
+      "text": "funciona",
+      "start": 58.919,
+      "end": 59.449
+    },
+    {
+      "text": "porque",
+      "start": 59.64,
+      "end": 59.905
+    },
+    {
+      "text": "junta",
+      "start": 59.915,
+      "end": 60.244
+    },
+    {
+      "text": "todo",
+      "start": 60.254,
+      "end": 60.53
+    },
+    {
+      "text": "mundo",
+      "start": 60.54,
+      "end": 60.847
+    },
+    {
+      "text": "É",
+      "start": 61.578,
+      "end": 61.674
+    },
+    {
+      "text": "um",
+      "start": 61.684,
+      "end": 61.78
+    },
+    {
+      "text": "dia",
+      "start": 61.79,
+      "end": 62.002
+    },
+    {
+      "text": "no",
+      "start": 62.013,
+      "end": 62.14
+    },
+    {
+      "text": "ano",
+      "start": 62.15,
+      "end": 62.362
+    },
+    {
+      "text": "para",
+      "start": 62.373,
+      "end": 62.521
+    },
+    {
+      "text": "o",
+      "start": 62.532,
+      "end": 62.553
+    },
+    {
+      "text": "mundo",
+      "start": 62.564,
+      "end": 62.775
+    },
+    {
+      "text": "inteiro",
+      "start": 62.786,
+      "end": 63.083
+    },
+    {
+      "text": "rir",
+      "start": 63.093,
+      "end": 63.305
+    },
+    {
+      "text": "ao",
+      "start": 63.316,
+      "end": 63.4
+    },
+    {
+      "text": "mesmo",
+      "start": 63.411,
+      "end": 63.771
+    },
+    {
+      "text": "tempo",
+      "start": 63.782,
+      "end": 64.1
+    },
+    {
+      "text": "E",
+      "start": 64.831,
+      "end": 64.936
+    },
+    {
+      "text": "a",
+      "start": 64.947,
+      "end": 65.021
+    },
+    {
+      "text": "regra",
+      "start": 65.032,
+      "end": 65.328
+    },
+    {
+      "text": "é",
+      "start": 65.339,
+      "end": 65.371
+    },
+    {
+      "text": "boa",
+      "start": 65.381,
+      "end": 65.657
+    },
+    {
+      "text": "piada",
+      "start": 65.837,
+      "end": 66.165
+    },
+    {
+      "text": "de",
+      "start": 66.176,
+      "end": 66.25
+    },
+    {
+      "text": "verdade",
+      "start": 66.261,
+      "end": 66.663
+    },
+    {
+      "text": "é",
+      "start": 66.674,
+      "end": 66.716
+    },
+    {
+      "text": "aquela",
+      "start": 66.727,
+      "end": 66.981
+    },
+    {
+      "text": "em",
+      "start": 66.992,
+      "end": 67.034
+    },
+    {
+      "text": "que",
+      "start": 67.044,
+      "end": 67.14
+    },
+    {
+      "text": "os",
+      "start": 67.15,
+      "end": 67.225
+    },
+    {
+      "text": "dois",
+      "start": 67.235,
+      "end": 67.468
+    },
+    {
+      "text": "riem",
+      "start": 67.479,
+      "end": 67.754
+    },
+    {
+      "text": "Quem",
+      "start": 68.485,
+      "end": 68.697
+    },
+    {
+      "text": "fez",
+      "start": 68.708,
+      "end": 68.888
+    },
+    {
+      "text": "a",
+      "start": 68.898,
+      "end": 69.004
+    },
+    {
+      "text": "primeira",
+      "start": 69.015,
+      "end": 69.417
+    },
+    {
+      "text": "Isso",
+      "start": 70.148,
+      "end": 70.455
+    },
+    {
+      "text": "ninguém",
+      "start": 70.646,
+      "end": 70.943
+    },
+    {
+      "text": "sabe",
+      "start": 70.953,
+      "end": 71.229
+    },
+    {
+      "text": "ao",
+      "start": 71.239,
+      "end": 71.314
+    },
+    {
+      "text": "certo",
+      "start": 71.324,
+      "end": 71.706
+    },
+    {
+      "text": "E",
+      "start": 72.436,
+      "end": 72.521
+    },
+    {
+      "text": "na",
+      "start": 72.532,
+      "end": 72.627
+    },
+    {
+      "text": "Suécia",
+      "start": 72.638,
+      "end": 73.114
+    },
+    {
+      "text": "tem",
+      "start": 73.294,
+      "end": 73.411
+    },
+    {
+      "text": "uma",
+      "start": 73.422,
+      "end": 73.57
+    },
+    {
+      "text": "festa",
+      "start": 73.581,
+      "end": 73.898
+    },
+    {
+      "text": "linda",
+      "start": 73.909,
+      "end": 74.195
+    },
+    {
+      "text": "cheia",
+      "start": 74.46,
+      "end": 74.725
+    },
+    {
+      "text": "de",
+      "start": 74.735,
+      "end": 74.83
+    },
+    {
+      "text": "flores",
+      "start": 74.841,
+      "end": 75.265
+    },
+    {
+      "text": "que",
+      "start": 75.434,
+      "end": 75.519
+    },
+    {
+      "text": "o",
+      "start": 75.53,
+      "end": 75.561
+    },
+    {
+      "text": "cinema",
+      "start": 75.572,
+      "end": 75.932
+    },
+    {
+      "text": "transformou",
+      "start": 75.943,
+      "end": 76.409
+    },
+    {
+      "text": "em",
+      "start": 76.419,
+      "end": 76.504
+    },
+    {
+      "text": "pesadelo",
+      "start": 76.515,
+      "end": 77.023
+    },
+    {
+      "text": "Segue",
+      "start": 77.754,
+      "end": 78.252
+    },
+    {
+      "text": "que",
+      "start": 78.411,
+      "end": 78.506
+    },
+    {
+      "text": "é",
+      "start": 78.517,
+      "end": 78.58
+    },
+    {
+      "text": "o",
+      "start": 78.591,
+      "end": 78.644
+    },
+    {
+      "text": "próximo",
+      "start": 78.655,
+      "end": 79.121
+    }
+  ]
+}

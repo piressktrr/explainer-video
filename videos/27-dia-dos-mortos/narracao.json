@@ -1,0 +1,2463 @@
+{
+  "engine": "edge-tts",
+  "voice": "pt-BR-AntonioNeural",
+  "duration": 76.776,
+  "cues": [
+    {
+      "start": 0.092,
+      "end": 2.042,
+      "text": "O desfile mais famoso do México nasceu",
+      "words": [
+        {
+          "text": "O",
+          "start": 0.092,
+          "end": 0.188
+        },
+        {
+          "text": "desfile",
+          "start": 0.198,
+          "end": 0.601
+        },
+        {
+          "text": "mais",
+          "start": 0.611,
+          "end": 0.834
+        },
+        {
+          "text": "famoso",
+          "start": 0.845,
+          "end": 1.258
+        },
+        {
+          "text": "do",
+          "start": 1.268,
+          "end": 1.353
+        },
+        {
+          "text": "México",
+          "start": 1.364,
+          "end": 1.724
+        },
+        {
+          "text": "nasceu",
+          "start": 1.734,
+          "end": 2.042
+        }
+      ]
+    },
+    {
+      "start": 2.052,
+      "end": 3.472,
+      "text": "por causa de um filme do James",
+      "words": [
+        {
+          "text": "por",
+          "start": 2.052,
+          "end": 2.2
+        },
+        {
+          "text": "causa",
+          "start": 2.211,
+          "end": 2.508
+        },
+        {
+          "text": "de",
+          "start": 2.518,
+          "end": 2.603
+        },
+        {
+          "text": "um",
+          "start": 2.614,
+          "end": 2.709
+        },
+        {
+          "text": "filme",
+          "start": 2.72,
+          "end": 3.006
+        },
+        {
+          "text": "do",
+          "start": 3.016,
+          "end": 3.122
+        },
+        {
+          "text": "James",
+          "start": 3.133,
+          "end": 3.472
+        }
+      ]
+    },
+    {
+      "start": 3.482,
+      "end": 7.034,
+      "text": "Bond A festa não Essa é muito",
+      "words": [
+        {
+          "text": "Bond",
+          "start": 3.482,
+          "end": 3.874
+        },
+        {
+          "text": "A",
+          "start": 4.597,
+          "end": 4.714
+        },
+        {
+          "text": "festa",
+          "start": 4.725,
+          "end": 5.148
+        },
+        {
+          "text": "não",
+          "start": 5.318,
+          "end": 5.614
+        },
+        {
+          "text": "Essa",
+          "start": 6.345,
+          "end": 6.61
+        },
+        {
+          "text": "é",
+          "start": 6.621,
+          "end": 6.642
+        },
+        {
+          "text": "muito",
+          "start": 6.653,
+          "end": 7.034
+        }
+      ]
+    },
+    {
+      "start": 7.045,
+      "end": 10.244,
+      "text": "mais antiga Em 2015 o filme mostrou um",
+      "words": [
+        {
+          "text": "mais",
+          "start": 7.045,
+          "end": 7.182
+        },
+        {
+          "text": "antiga",
+          "start": 7.193,
+          "end": 7.669
+        },
+        {
+          "text": "Em 2015",
+          "start": 8.4,
+          "end": 9.248
+        },
+        {
+          "text": "o",
+          "start": 9.492,
+          "end": 9.566
+        },
+        {
+          "text": "filme",
+          "start": 9.576,
+          "end": 9.841
+        },
+        {
+          "text": "mostrou",
+          "start": 9.852,
+          "end": 10.169
+        },
+        {
+          "text": "um",
+          "start": 10.18,
+          "end": 10.244
+        }
+      ]
+    },
+    {
+      "start": 10.254,
+      "end": 12.087,
+      "text": "desfile gigante de caveiras na Cidade do",
+      "words": [
+        {
+          "text": "desfile",
+          "start": 10.254,
+          "end": 10.604
+        },
+        {
+          "text": "gigante",
+          "start": 10.614,
+          "end": 11.028
+        },
+        {
+          "text": "de",
+          "start": 11.038,
+          "end": 11.102
+        },
+        {
+          "text": "caveiras",
+          "start": 11.112,
+          "end": 11.525
+        },
+        {
+          "text": "na",
+          "start": 11.536,
+          "end": 11.61
+        },
+        {
+          "text": "Cidade",
+          "start": 11.621,
+          "end": 11.981
+        },
+        {
+          "text": "do",
+          "start": 11.992,
+          "end": 12.087
+        }
+      ]
+    },
+    {
+      "start": 12.097,
+      "end": 15.625,
+      "text": "México Lindo Só que ele não existia",
+      "words": [
+        {
+          "text": "México",
+          "start": 12.097,
+          "end": 12.521
+        },
+        {
+          "text": "Lindo",
+          "start": 13.252,
+          "end": 13.676
+        },
+        {
+          "text": "Só",
+          "start": 14.407,
+          "end": 14.672
+        },
+        {
+          "text": "que",
+          "start": 14.682,
+          "end": 14.778
+        },
+        {
+          "text": "ele",
+          "start": 14.788,
+          "end": 14.905
+        },
+        {
+          "text": "não",
+          "start": 14.915,
+          "end": 15.095
+        },
+        {
+          "text": "existia",
+          "start": 15.106,
+          "end": 15.625
+        }
+      ]
+    },
+    {
+      "start": 16.356,
+      "end": 17.987,
+      "text": "Todo mundo queria ver e no ano",
+      "words": [
+        {
+          "text": "Todo",
+          "start": 16.356,
+          "end": 16.578
+        },
+        {
+          "text": "mundo",
+          "start": 16.589,
+          "end": 16.843
+        },
+        {
+          "text": "queria",
+          "start": 16.854,
+          "end": 17.15
+        },
+        {
+          "text": "ver",
+          "start": 17.161,
+          "end": 17.373
+        },
+        {
+          "text": "e",
+          "start": 17.627,
+          "end": 17.669
+        },
+        {
+          "text": "no",
+          "start": 17.68,
+          "end": 17.807
+        },
+        {
+          "text": "ano",
+          "start": 17.818,
+          "end": 17.987
+        }
+      ]
+    },
+    {
+      "start": 17.998,
+      "end": 19.883,
+      "text": "seguinte a cidade criou o desfile de",
+      "words": [
+        {
+          "text": "seguinte",
+          "start": 17.998,
+          "end": 18.464
+        },
+        {
+          "text": "a",
+          "start": 18.633,
+          "end": 18.676
+        },
+        {
+          "text": "cidade",
+          "start": 18.686,
+          "end": 19.1
+        },
+        {
+          "text": "criou",
+          "start": 19.11,
+          "end": 19.364
+        },
+        {
+          "text": "o",
+          "start": 19.375,
+          "end": 19.428
+        },
+        {
+          "text": "desfile",
+          "start": 19.439,
+          "end": 19.809
+        },
+        {
+          "text": "de",
+          "start": 19.82,
+          "end": 19.883
+        }
+      ]
+    },
+    {
+      "start": 19.894,
+      "end": 22.627,
+      "text": "verdade Mas o Dia dos Mortos acontece",
+      "words": [
+        {
+          "text": "verdade",
+          "start": 19.894,
+          "end": 20.371
+        },
+        {
+          "text": "Mas",
+          "start": 21.102,
+          "end": 21.282
+        },
+        {
+          "text": "o",
+          "start": 21.292,
+          "end": 21.419
+        },
+        {
+          "text": "Dia",
+          "start": 21.43,
+          "end": 21.6
+        },
+        {
+          "text": "dos",
+          "start": 21.61,
+          "end": 21.758
+        },
+        {
+          "text": "Mortos",
+          "start": 21.769,
+          "end": 22.097
+        },
+        {
+          "text": "acontece",
+          "start": 22.108,
+          "end": 22.627
+        }
+      ]
+    },
+    {
+      "start": 22.638,
+      "end": 24.958,
+      "text": "mesmo é dentro de casa Nos dias",
+      "words": [
+        {
+          "text": "mesmo",
+          "start": 22.638,
+          "end": 22.945
+        },
+        {
+          "text": "é",
+          "start": 22.956,
+          "end": 23.008
+        },
+        {
+          "text": "dentro",
+          "start": 23.019,
+          "end": 23.347
+        },
+        {
+          "text": "de",
+          "start": 23.358,
+          "end": 23.453
+        },
+        {
+          "text": "casa",
+          "start": 23.464,
+          "end": 23.814
+        },
+        {
+          "text": "Nos",
+          "start": 24.544,
+          "end": 24.735
+        },
+        {
+          "text": "dias",
+          "start": 24.746,
+          "end": 24.958
+        }
+      ]
+    },
+    {
+      "start": 24.968,
+      "end": 27.15,
+      "text": "1 e 2 de novembro a família monta um altar",
+      "words": [
+        {
+          "text": "1 e",
+          "start": 24.968,
+          "end": 25.201
+        },
+        {
+          "text": "2 de novembro",
+          "start": 25.212,
+          "end": 25.964
+        },
+        {
+          "text": "a",
+          "start": 26.102,
+          "end": 26.155
+        },
+        {
+          "text": "família",
+          "start": 26.165,
+          "end": 26.483
+        },
+        {
+          "text": "monta",
+          "start": 26.494,
+          "end": 26.78
+        },
+        {
+          "text": "um",
+          "start": 26.79,
+          "end": 26.864
+        },
+        {
+          "text": "altar",
+          "start": 26.875,
+          "end": 27.15
+        }
+      ]
+    },
+    {
+      "start": 27.161,
+      "end": 29.449,
+      "text": "com foto vela pão e a comida",
+      "words": [
+        {
+          "text": "com",
+          "start": 27.161,
+          "end": 27.331
+        },
+        {
+          "text": "foto",
+          "start": 27.341,
+          "end": 27.669
+        },
+        {
+          "text": "vela",
+          "start": 27.934,
+          "end": 28.263
+        },
+        {
+          "text": "pão",
+          "start": 28.475,
+          "end": 28.686
+        },
+        {
+          "text": "e",
+          "start": 28.962,
+          "end": 29.036
+        },
+        {
+          "text": "a",
+          "start": 29.047,
+          "end": 29.1
+        },
+        {
+          "text": "comida",
+          "start": 29.11,
+          "end": 29.449
+        }
+      ]
+    },
+    {
+      "start": 29.46,
+      "end": 31.769,
+      "text": "preferida de quem partiu E faz um",
+      "words": [
+        {
+          "text": "preferida",
+          "start": 29.46,
+          "end": 29.894
+        },
+        {
+          "text": "de",
+          "start": 29.905,
+          "end": 29.979
+        },
+        {
+          "text": "quem",
+          "start": 29.989,
+          "end": 30.201
+        },
+        {
+          "text": "partiu",
+          "start": 30.212,
+          "end": 30.604
+        },
+        {
+          "text": "E",
+          "start": 31.335,
+          "end": 31.441
+        },
+        {
+          "text": "faz",
+          "start": 31.451,
+          "end": 31.621
+        },
+        {
+          "text": "um",
+          "start": 31.631,
+          "end": 31.769
+        }
+      ]
+    },
+    {
+      "start": 31.78,
+      "end": 33.686,
+      "text": "caminho de flores laranja para a pessoa",
+      "words": [
+        {
+          "text": "caminho",
+          "start": 31.78,
+          "end": 32.097
+        },
+        {
+          "text": "de",
+          "start": 32.108,
+          "end": 32.203
+        },
+        {
+          "text": "flores",
+          "start": 32.214,
+          "end": 32.5
+        },
+        {
+          "text": "laranja",
+          "start": 32.511,
+          "end": 32.955
+        },
+        {
+          "text": "para",
+          "start": 33.146,
+          "end": 33.284
+        },
+        {
+          "text": "a",
+          "start": 33.294,
+          "end": 33.326
+        },
+        {
+          "text": "pessoa",
+          "start": 33.337,
+          "end": 33.686
+        }
+      ]
+    },
+    {
+      "start": 33.697,
+      "end": 35.9,
+      "text": "achar a casa Se você chorou com",
+      "words": [
+        {
+          "text": "achar",
+          "start": 33.697,
+          "end": 33.909
+        },
+        {
+          "text": "a",
+          "start": 33.919,
+          "end": 33.983
+        },
+        {
+          "text": "casa",
+          "start": 33.994,
+          "end": 34.333
+        },
+        {
+          "text": "Se",
+          "start": 35.064,
+          "end": 35.244
+        },
+        {
+          "text": "você",
+          "start": 35.254,
+          "end": 35.477
+        },
+        {
+          "text": "chorou",
+          "start": 35.487,
+          "end": 35.731
+        },
+        {
+          "text": "com",
+          "start": 35.742,
+          "end": 35.9
+        }
+      ]
+    },
+    {
+      "start": 35.911,
+      "end": 37.712,
+      "text": "Viva a vida é uma festa você",
+      "words": [
+        {
+          "text": "Viva",
+          "start": 35.911,
+          "end": 36.239
+        },
+        {
+          "text": "a",
+          "start": 36.388,
+          "end": 36.483
+        },
+        {
+          "text": "vida",
+          "start": 36.494,
+          "end": 36.684
+        },
+        {
+          "text": "é",
+          "start": 36.695,
+          "end": 36.727
+        },
+        {
+          "text": "uma",
+          "start": 36.737,
+          "end": 36.886
+        },
+        {
+          "text": "festa",
+          "start": 36.896,
+          "end": 37.278
+        },
+        {
+          "text": "você",
+          "start": 37.458,
+          "end": 37.712
+        }
+      ]
+    },
+    {
+      "start": 37.722,
+      "end": 40.032,
+      "text": "já sabe A raiz vem dos povos",
+      "words": [
+        {
+          "text": "já",
+          "start": 37.722,
+          "end": 37.86
+        },
+        {
+          "text": "sabe",
+          "start": 37.871,
+          "end": 38.263
+        },
+        {
+          "text": "A",
+          "start": 38.994,
+          "end": 39.1
+        },
+        {
+          "text": "raiz",
+          "start": 39.11,
+          "end": 39.439
+        },
+        {
+          "text": "vem",
+          "start": 39.449,
+          "end": 39.555
+        },
+        {
+          "text": "dos",
+          "start": 39.566,
+          "end": 39.746
+        },
+        {
+          "text": "povos",
+          "start": 39.756,
+          "end": 40.032
+        }
+      ]
+    },
+    {
+      "start": 40.042,
+      "end": 42.458,
+      "text": "antigos do México misturada com os feriados",
+      "words": [
+        {
+          "text": "antigos",
+          "start": 40.042,
+          "end": 40.466
+        },
+        {
+          "text": "do",
+          "start": 40.477,
+          "end": 40.572
+        },
+        {
+          "text": "México",
+          "start": 40.583,
+          "end": 41.006
+        },
+        {
+          "text": "misturada",
+          "start": 41.25,
+          "end": 41.758
+        },
+        {
+          "text": "com",
+          "start": 41.769,
+          "end": 41.886
+        },
+        {
+          "text": "os",
+          "start": 41.896,
+          "end": 41.97
+        },
+        {
+          "text": "feriados",
+          "start": 41.981,
+          "end": 42.458
+        }
+      ]
+    },
+    {
+      "start": 42.468,
+      "end": 45.551,
+      "text": "católicos dos espanhóis Os astecas tinham até",
+      "words": [
+        {
+          "text": "católicos",
+          "start": 42.468,
+          "end": 42.987
+        },
+        {
+          "text": "dos",
+          "start": 42.998,
+          "end": 43.104
+        },
+        {
+          "text": "espanhóis",
+          "start": 43.114,
+          "end": 43.782
+        },
+        {
+          "text": "Os",
+          "start": 44.513,
+          "end": 44.608
+        },
+        {
+          "text": "astecas",
+          "start": 44.619,
+          "end": 45.127
+        },
+        {
+          "text": "tinham",
+          "start": 45.138,
+          "end": 45.339
+        },
+        {
+          "text": "até",
+          "start": 45.35,
+          "end": 45.551
+        }
+      ]
+    },
+    {
+      "start": 45.561,
+      "end": 48.189,
+      "text": "uma deusa dos mortos E aquela caveira",
+      "words": [
+        {
+          "text": "uma",
+          "start": 45.561,
+          "end": 45.72
+        },
+        {
+          "text": "deusa",
+          "start": 45.731,
+          "end": 45.996
+        },
+        {
+          "text": "dos",
+          "start": 46.006,
+          "end": 46.165
+        },
+        {
+          "text": "mortos",
+          "start": 46.176,
+          "end": 46.653
+        },
+        {
+          "text": "E",
+          "start": 47.383,
+          "end": 47.489
+        },
+        {
+          "text": "aquela",
+          "start": 47.5,
+          "end": 47.786
+        },
+        {
+          "text": "caveira",
+          "start": 47.797,
+          "end": 48.189
+        }
+      ]
+    },
+    {
+      "start": 48.199,
+      "end": 51.557,
+      "text": "de chapéu chique É a Catrina Nasceu",
+      "words": [
+        {
+          "text": "de",
+          "start": 48.199,
+          "end": 48.263
+        },
+        {
+          "text": "chapéu",
+          "start": 48.273,
+          "end": 48.591
+        },
+        {
+          "text": "chique",
+          "start": 48.602,
+          "end": 48.962
+        },
+        {
+          "text": "É",
+          "start": 49.693,
+          "end": 49.841
+        },
+        {
+          "text": "a",
+          "start": 49.852,
+          "end": 49.894
+        },
+        {
+          "text": "Catrina",
+          "start": 49.905,
+          "end": 50.413
+        },
+        {
+          "text": "Nasceu",
+          "start": 51.144,
+          "end": 51.557
+        }
+      ]
+    },
+    {
+      "start": 51.568,
+      "end": 54.047,
+      "text": "por volta de 1910 como piada de",
+      "words": [
+        {
+          "text": "por",
+          "start": 51.568,
+          "end": 51.695
+        },
+        {
+          "text": "volta",
+          "start": 51.706,
+          "end": 52.034
+        },
+        {
+          "text": "de",
+          "start": 52.044,
+          "end": 52.129
+        },
+        {
+          "text": "1910",
+          "start": 52.14,
+          "end": 53.189
+        },
+        {
+          "text": "como",
+          "start": 53.4,
+          "end": 53.623
+        },
+        {
+          "text": "piada",
+          "start": 53.633,
+          "end": 53.962
+        },
+        {
+          "text": "de",
+          "start": 53.972,
+          "end": 54.047
+        }
+      ]
+    },
+    {
+      "start": 54.057,
+      "end": 55.975,
+      "text": "um desenhista com quem fingia ser europeu",
+      "words": [
+        {
+          "text": "um",
+          "start": 54.057,
+          "end": 54.1
+        },
+        {
+          "text": "desenhista",
+          "start": 54.11,
+          "end": 54.629
+        },
+        {
+          "text": "com",
+          "start": 54.64,
+          "end": 54.778
+        },
+        {
+          "text": "quem",
+          "start": 54.788,
+          "end": 54.958
+        },
+        {
+          "text": "fingia",
+          "start": 54.968,
+          "end": 55.36
+        },
+        {
+          "text": "ser",
+          "start": 55.371,
+          "end": 55.54
+        },
+        {
+          "text": "europeu",
+          "start": 55.551,
+          "end": 55.975
+        }
+      ]
+    },
+    {
+      "start": 56.706,
+      "end": 58.814,
+      "text": "O recado dela rico ou pobre por",
+      "words": [
+        {
+          "text": "O",
+          "start": 56.706,
+          "end": 56.79
+        },
+        {
+          "text": "recado",
+          "start": 56.801,
+          "end": 57.214
+        },
+        {
+          "text": "dela",
+          "start": 57.225,
+          "end": 57.489
+        },
+        {
+          "text": "rico",
+          "start": 57.733,
+          "end": 57.998
+        },
+        {
+          "text": "ou",
+          "start": 58.008,
+          "end": 58.104
+        },
+        {
+          "text": "pobre",
+          "start": 58.114,
+          "end": 58.443
+        },
+        {
+          "text": "por",
+          "start": 58.665,
+          "end": 58.814
+        }
+      ]
+    },
+    {
+      "start": 58.824,
+      "end": 61.547,
+      "text": "baixo todo mundo é caveira Dizem que",
+      "words": [
+        {
+          "text": "baixo",
+          "start": 58.824,
+          "end": 59.237
+        },
+        {
+          "text": "todo",
+          "start": 59.407,
+          "end": 59.629
+        },
+        {
+          "text": "mundo",
+          "start": 59.64,
+          "end": 59.905
+        },
+        {
+          "text": "é",
+          "start": 59.915,
+          "end": 59.958
+        },
+        {
+          "text": "caveira",
+          "start": 59.968,
+          "end": 60.381
+        },
+        {
+          "text": "Dizem",
+          "start": 61.112,
+          "end": 61.483
+        },
+        {
+          "text": "que",
+          "start": 61.494,
+          "end": 61.547
+        }
+      ]
+    },
+    {
+      "start": 61.557,
+      "end": 62.966,
+      "text": "a gente só morre de verdade quando",
+      "words": [
+        {
+          "text": "a",
+          "start": 61.557,
+          "end": 61.6
+        },
+        {
+          "text": "gente",
+          "start": 61.61,
+          "end": 61.875
+        },
+        {
+          "text": "só",
+          "start": 61.886,
+          "end": 62.002
+        },
+        {
+          "text": "morre",
+          "start": 62.013,
+          "end": 62.267
+        },
+        {
+          "text": "de",
+          "start": 62.278,
+          "end": 62.33
+        },
+        {
+          "text": "verdade",
+          "start": 62.341,
+          "end": 62.786
+        },
+        {
+          "text": "quando",
+          "start": 62.797,
+          "end": 62.966
+        }
+      ]
+    },
+    {
+      "start": 62.977,
+      "end": 66.97,
+      "text": "ninguém mais lembra Então lembra Conta hoje",
+      "words": [
+        {
+          "text": "ninguém",
+          "start": 62.977,
+          "end": 63.284
+        },
+        {
+          "text": "mais",
+          "start": 63.294,
+          "end": 63.506
+        },
+        {
+          "text": "lembra",
+          "start": 63.517,
+          "end": 63.877
+        },
+        {
+          "text": "Então",
+          "start": 64.608,
+          "end": 65.053
+        },
+        {
+          "text": "lembra",
+          "start": 65.318,
+          "end": 65.689
+        },
+        {
+          "text": "Conta",
+          "start": 66.419,
+          "end": 66.737
+        },
+        {
+          "text": "hoje",
+          "start": 66.748,
+          "end": 66.97
+        }
+      ]
+    },
+    {
+      "start": 66.981,
+      "end": 68.273,
+      "text": "uma história de alguém que você ama",
+      "words": [
+        {
+          "text": "uma",
+          "start": 66.981,
+          "end": 67.066
+        },
+        {
+          "text": "história",
+          "start": 67.076,
+          "end": 67.394
+        },
+        {
+          "text": "de",
+          "start": 67.405,
+          "end": 67.468
+        },
+        {
+          "text": "alguém",
+          "start": 67.479,
+          "end": 67.691
+        },
+        {
+          "text": "que",
+          "start": 67.701,
+          "end": 67.765
+        },
+        {
+          "text": "você",
+          "start": 67.775,
+          "end": 68.019
+        },
+        {
+          "text": "ama",
+          "start": 68.03,
+          "end": 68.273
+        }
+      ]
+    },
+    {
+      "start": 68.506,
+      "end": 70.434,
+      "text": "e que não está mais aqui E",
+      "words": [
+        {
+          "text": "e",
+          "start": 68.506,
+          "end": 68.57
+        },
+        {
+          "text": "que",
+          "start": 68.581,
+          "end": 68.686
+        },
+        {
+          "text": "não",
+          "start": 68.697,
+          "end": 68.888
+        },
+        {
+          "text": "está",
+          "start": 68.898,
+          "end": 69.089
+        },
+        {
+          "text": "mais",
+          "start": 69.1,
+          "end": 69.258
+        },
+        {
+          "text": "aqui",
+          "start": 69.269,
+          "end": 69.608
+        },
+        {
+          "text": "E",
+          "start": 70.339,
+          "end": 70.434
+        }
+      ]
+    },
+    {
+      "start": 70.445,
+      "end": 72.341,
+      "text": "na Inglaterra tem uma noite para lembrar",
+      "words": [
+        {
+          "text": "na",
+          "start": 70.445,
+          "end": 70.508
+        },
+        {
+          "text": "Inglaterra",
+          "start": 70.519,
+          "end": 71.081
+        },
+        {
+          "text": "tem",
+          "start": 71.25,
+          "end": 71.356
+        },
+        {
+          "text": "uma",
+          "start": 71.367,
+          "end": 71.494
+        },
+        {
+          "text": "noite",
+          "start": 71.504,
+          "end": 71.822
+        },
+        {
+          "text": "para",
+          "start": 71.833,
+          "end": 71.97
+        },
+        {
+          "text": "lembrar",
+          "start": 71.981,
+          "end": 72.341
+        }
+      ]
+    },
+    {
+      "start": 72.352,
+      "end": 73.697,
+      "text": "de um homem que quase explodiu o",
+      "words": [
+        {
+          "text": "de",
+          "start": 72.352,
+          "end": 72.436
+        },
+        {
+          "text": "um",
+          "start": 72.447,
+          "end": 72.542
+        },
+        {
+          "text": "homem",
+          "start": 72.553,
+          "end": 72.786
+        },
+        {
+          "text": "que",
+          "start": 72.797,
+          "end": 72.913
+        },
+        {
+          "text": "quase",
+          "start": 72.924,
+          "end": 73.21
+        },
+        {
+          "text": "explodiu",
+          "start": 73.22,
+          "end": 73.665
+        },
+        {
+          "text": "o",
+          "start": 73.676,
+          "end": 73.697
+        }
+      ]
+    },
+    {
+      "start": 73.708,
+      "end": 76.038,
+      "text": "rei Segue que é o próximo",
+      "words": [
+        {
+          "text": "rei",
+          "start": 73.708,
+          "end": 73.941
+        },
+        {
+          "text": "Segue",
+          "start": 74.672,
+          "end": 75.169
+        },
+        {
+          "text": "que",
+          "start": 75.328,
+          "end": 75.424
+        },
+        {
+          "text": "é",
+          "start": 75.434,
+          "end": 75.498
+        },
+        {
+          "text": "o",
+          "start": 75.508,
+          "end": 75.561
+        },
+        {
+          "text": "próximo",
+          "start": 75.572,
+          "end": 76.038
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "O",
+      "start": 0.092,
+      "end": 0.188
+    },
+    {
+      "text": "desfile",
+      "start": 0.198,
+      "end": 0.601
+    },
+    {
+      "text": "mais",
+      "start": 0.611,
+      "end": 0.834
+    },
+    {
+      "text": "famoso",
+      "start": 0.845,
+      "end": 1.258
+    },
+    {
+      "text": "do",
+      "start": 1.268,
+      "end": 1.353
+    },
+    {
+      "text": "México",
+      "start": 1.364,
+      "end": 1.724
+    },
+    {
+      "text": "nasceu",
+      "start": 1.734,
+      "end": 2.042
+    },
+    {
+      "text": "por",
+      "start": 2.052,
+      "end": 2.2
+    },
+    {
+      "text": "causa",
+      "start": 2.211,
+      "end": 2.508
+    },
+    {
+      "text": "de",
+      "start": 2.518,
+      "end": 2.603
+    },
+    {
+      "text": "um",
+      "start": 2.614,
+      "end": 2.709
+    },
+    {
+      "text": "filme",
+      "start": 2.72,
+      "end": 3.006
+    },
+    {
+      "text": "do",
+      "start": 3.016,
+      "end": 3.122
+    },
+    {
+      "text": "James",
+      "start": 3.133,
+      "end": 3.472
+    },
+    {
+      "text": "Bond",
+      "start": 3.482,
+      "end": 3.874
+    },
+    {
+      "text": "A",
+      "start": 4.597,
+      "end": 4.714
+    },
+    {
+      "text": "festa",
+      "start": 4.725,
+      "end": 5.148
+    },
+    {
+      "text": "não",
+      "start": 5.318,
+      "end": 5.614
+    },
+    {
+      "text": "Essa",
+      "start": 6.345,
+      "end": 6.61
+    },
+    {
+      "text": "é",
+      "start": 6.621,
+      "end": 6.642
+    },
+    {
+      "text": "muito",
+      "start": 6.653,
+      "end": 7.034
+    },
+    {
+      "text": "mais",
+      "start": 7.045,
+      "end": 7.182
+    },
+    {
+      "text": "antiga",
+      "start": 7.193,
+      "end": 7.669
+    },
+    {
+      "text": "Em 2015",
+      "start": 8.4,
+      "end": 9.248
+    },
+    {
+      "text": "o",
+      "start": 9.492,
+      "end": 9.566
+    },
+    {
+      "text": "filme",
+      "start": 9.576,
+      "end": 9.841
+    },
+    {
+      "text": "mostrou",
+      "start": 9.852,
+      "end": 10.169
+    },
+    {
+      "text": "um",
+      "start": 10.18,
+      "end": 10.244
+    },
+    {
+      "text": "desfile",
+      "start": 10.254,
+      "end": 10.604
+    },
+    {
+      "text": "gigante",
+      "start": 10.614,
+      "end": 11.028
+    },
+    {
+      "text": "de",
+      "start": 11.038,
+      "end": 11.102
+    },
+    {
+      "text": "caveiras",
+      "start": 11.112,
+      "end": 11.525
+    },
+    {
+      "text": "na",
+      "start": 11.536,
+      "end": 11.61
+    },
+    {
+      "text": "Cidade",
+      "start": 11.621,
+      "end": 11.981
+    },
+    {
+      "text": "do",
+      "start": 11.992,
+      "end": 12.087
+    },
+    {
+      "text": "México",
+      "start": 12.097,
+      "end": 12.521
+    },
+    {
+      "text": "Lindo",
+      "start": 13.252,
+      "end": 13.676
+    },
+    {
+      "text": "Só",
+      "start": 14.407,
+      "end": 14.672
+    },
+    {
+      "text": "que",
+      "start": 14.682,
+      "end": 14.778
+    },
+    {
+      "text": "ele",
+      "start": 14.788,
+      "end": 14.905
+    },
+    {
+      "text": "não",
+      "start": 14.915,
+      "end": 15.095
+    },
+    {
+      "text": "existia",
+      "start": 15.106,
+      "end": 15.625
+    },
+    {
+      "text": "Todo",
+      "start": 16.356,
+      "end": 16.578
+    },
+    {
+      "text": "mundo",
+      "start": 16.589,
+      "end": 16.843
+    },
+    {
+      "text": "queria",
+      "start": 16.854,
+      "end": 17.15
+    },
+    {
+      "text": "ver",
+      "start": 17.161,
+      "end": 17.373
+    },
+    {
+      "text": "e",
+      "start": 17.627,
+      "end": 17.669
+    },
+    {
+      "text": "no",
+      "start": 17.68,
+      "end": 17.807
+    },
+    {
+      "text": "ano",
+      "start": 17.818,
+      "end": 17.987
+    },
+    {
+      "text": "seguinte",
+      "start": 17.998,
+      "end": 18.464
+    },
+    {
+      "text": "a",
+      "start": 18.633,
+      "end": 18.676
+    },
+    {
+      "text": "cidade",
+      "start": 18.686,
+      "end": 19.1
+    },
+    {
+      "text": "criou",
+      "start": 19.11,
+      "end": 19.364
+    },
+    {
+      "text": "o",
+      "start": 19.375,
+      "end": 19.428
+    },
+    {
+      "text": "desfile",
+      "start": 19.439,
+      "end": 19.809
+    },
+    {
+      "text": "de",
+      "start": 19.82,
+      "end": 19.883
+    },
+    {
+      "text": "verdade",
+      "start": 19.894,
+      "end": 20.371
+    },
+    {
+      "text": "Mas",
+      "start": 21.102,
+      "end": 21.282
+    },
+    {
+      "text": "o",
+      "start": 21.292,
+      "end": 21.419
+    },
+    {
+      "text": "Dia",
+      "start": 21.43,
+      "end": 21.6
+    },
+    {
+      "text": "dos",
+      "start": 21.61,
+      "end": 21.758
+    },
+    {
+      "text": "Mortos",
+      "start": 21.769,
+      "end": 22.097
+    },
+    {
+      "text": "acontece",
+      "start": 22.108,
+      "end": 22.627
+    },
+    {
+      "text": "mesmo",
+      "start": 22.638,
+      "end": 22.945
+    },
+    {
+      "text": "é",
+      "start": 22.956,
+      "end": 23.008
+    },
+    {
+      "text": "dentro",
+      "start": 23.019,
+      "end": 23.347
+    },
+    {
+      "text": "de",
+      "start": 23.358,
+      "end": 23.453
+    },
+    {
+      "text": "casa",
+      "start": 23.464,
+      "end": 23.814
+    },
+    {
+      "text": "Nos",
+      "start": 24.544,
+      "end": 24.735
+    },
+    {
+      "text": "dias",
+      "start": 24.746,
+      "end": 24.958
+    },
+    {
+      "text": "1 e",
+      "start": 24.968,
+      "end": 25.201
+    },
+    {
+      "text": "2 de novembro",
+      "start": 25.212,
+      "end": 25.964
+    },
+    {
+      "text": "a",
+      "start": 26.102,
+      "end": 26.155
+    },
+    {
+      "text": "família",
+      "start": 26.165,
+      "end": 26.483
+    },
+    {
+      "text": "monta",
+      "start": 26.494,
+      "end": 26.78
+    },
+    {
+      "text": "um",
+      "start": 26.79,
+      "end": 26.864
+    },
+    {
+      "text": "altar",
+      "start": 26.875,
+      "end": 27.15
+    },
+    {
+      "text": "com",
+      "start": 27.161,
+      "end": 27.331
+    },
+    {
+      "text": "foto",
+      "start": 27.341,
+      "end": 27.669
+    },
+    {
+      "text": "vela",
+      "start": 27.934,
+      "end": 28.263
+    },
+    {
+      "text": "pão",
+      "start": 28.475,
+      "end": 28.686
+    },
+    {
+      "text": "e",
+      "start": 28.962,
+      "end": 29.036
+    },
+    {
+      "text": "a",
+      "start": 29.047,
+      "end": 29.1
+    },
+    {
+      "text": "comida",
+      "start": 29.11,
+      "end": 29.449
+    },
+    {
+      "text": "preferida",
+      "start": 29.46,
+      "end": 29.894
+    },
+    {
+      "text": "de",
+      "start": 29.905,
+      "end": 29.979
+    },
+    {
+      "text": "quem",
+      "start": 29.989,
+      "end": 30.201
+    },
+    {
+      "text": "partiu",
+      "start": 30.212,
+      "end": 30.604
+    },
+    {
+      "text": "E",
+      "start": 31.335,
+      "end": 31.441
+    },
+    {
+      "text": "faz",
+      "start": 31.451,
+      "end": 31.621
+    },
+    {
+      "text": "um",
+      "start": 31.631,
+      "end": 31.769
+    },
+    {
+      "text": "caminho",
+      "start": 31.78,
+      "end": 32.097
+    },
+    {
+      "text": "de",
+      "start": 32.108,
+      "end": 32.203
+    },
+    {
+      "text": "flores",
+      "start": 32.214,
+      "end": 32.5
+    },
+    {
+      "text": "laranja",
+      "start": 32.511,
+      "end": 32.955
+    },
+    {
+      "text": "para",
+      "start": 33.146,
+      "end": 33.284
+    },
+    {
+      "text": "a",
+      "start": 33.294,
+      "end": 33.326
+    },
+    {
+      "text": "pessoa",
+      "start": 33.337,
+      "end": 33.686
+    },
+    {
+      "text": "achar",
+      "start": 33.697,
+      "end": 33.909
+    },
+    {
+      "text": "a",
+      "start": 33.919,
+      "end": 33.983
+    },
+    {
+      "text": "casa",
+      "start": 33.994,
+      "end": 34.333
+    },
+    {
+      "text": "Se",
+      "start": 35.064,
+      "end": 35.244
+    },
+    {
+      "text": "você",
+      "start": 35.254,
+      "end": 35.477
+    },
+    {
+      "text": "chorou",
+      "start": 35.487,
+      "end": 35.731
+    },
+    {
+      "text": "com",
+      "start": 35.742,
+      "end": 35.9
+    },
+    {
+      "text": "Viva",
+      "start": 35.911,
+      "end": 36.239
+    },
+    {
+      "text": "a",
+      "start": 36.388,
+      "end": 36.483
+    },
+    {
+      "text": "vida",
+      "start": 36.494,
+      "end": 36.684
+    },
+    {
+      "text": "é",
+      "start": 36.695,
+      "end": 36.727
+    },
+    {
+      "text": "uma",
+      "start": 36.737,
+      "end": 36.886
+    },
+    {
+      "text": "festa",
+      "start": 36.896,
+      "end": 37.278
+    },
+    {
+      "text": "você",
+      "start": 37.458,
+      "end": 37.712
+    },
+    {
+      "text": "já",
+      "start": 37.722,
+      "end": 37.86
+    },
+    {
+      "text": "sabe",
+      "start": 37.871,
+      "end": 38.263
+    },
+    {
+      "text": "A",
+      "start": 38.994,
+      "end": 39.1
+    },
+    {
+      "text": "raiz",
+      "start": 39.11,
+      "end": 39.439
+    },
+    {
+      "text": "vem",
+      "start": 39.449,
+      "end": 39.555
+    },
+    {
+      "text": "dos",
+      "start": 39.566,
+      "end": 39.746
+    },
+    {
+      "text": "povos",
+      "start": 39.756,
+      "end": 40.032
+    },
+    {
+      "text": "antigos",
+      "start": 40.042,
+      "end": 40.466
+    },
+    {
+      "text": "do",
+      "start": 40.477,
+      "end": 40.572
+    },
+    {
+      "text": "México",
+      "start": 40.583,
+      "end": 41.006
+    },
+    {
+      "text": "misturada",
+      "start": 41.25,
+      "end": 41.758
+    },
+    {
+      "text": "com",
+      "start": 41.769,
+      "end": 41.886
+    },
+    {
+      "text": "os",
+      "start": 41.896,
+      "end": 41.97
+    },
+    {
+      "text": "feriados",
+      "start": 41.981,
+      "end": 42.458
+    },
+    {
+      "text": "católicos",
+      "start": 42.468,
+      "end": 42.987
+    },
+    {
+      "text": "dos",
+      "start": 42.998,
+      "end": 43.104
+    },
+    {
+      "text": "espanhóis",
+      "start": 43.114,
+      "end": 43.782
+    },
+    {
+      "text": "Os",
+      "start": 44.513,
+      "end": 44.608
+    },
+    {
+      "text": "astecas",
+      "start": 44.619,
+      "end": 45.127
+    },
+    {
+      "text": "tinham",
+      "start": 45.138,
+      "end": 45.339
+    },
+    {
+      "text": "até",
+      "start": 45.35,
+      "end": 45.551
+    },
+    {
+      "text": "uma",
+      "start": 45.561,
+      "end": 45.72
+    },
+    {
+      "text": "deusa",
+      "start": 45.731,
+      "end": 45.996
+    },
+    {
+      "text": "dos",
+      "start": 46.006,
+      "end": 46.165
+    },
+    {
+      "text": "mortos",
+      "start": 46.176,
+      "end": 46.653
+    },
+    {
+      "text": "E",
+      "start": 47.383,
+      "end": 47.489
+    },
+    {
+      "text": "aquela",
+      "start": 47.5,
+      "end": 47.786
+    },
+    {
+      "text": "caveira",
+      "start": 47.797,
+      "end": 48.189
+    },
+    {
+      "text": "de",
+      "start": 48.199,
+      "end": 48.263
+    },
+    {
+      "text": "chapéu",
+      "start": 48.273,
+      "end": 48.591
+    },
+    {
+      "text": "chique",
+      "start": 48.602,
+      "end": 48.962
+    },
+    {
+      "text": "É",
+      "start": 49.693,
+      "end": 49.841
+    },
+    {
+      "text": "a",
+      "start": 49.852,
+      "end": 49.894
+    },
+    {
+      "text": "Catrina",
+      "start": 49.905,
+      "end": 50.413
+    },
+    {
+      "text": "Nasceu",
+      "start": 51.144,
+      "end": 51.557
+    },
+    {
+      "text": "por",
+      "start": 51.568,
+      "end": 51.695
+    },
+    {
+      "text": "volta",
+      "start": 51.706,
+      "end": 52.034
+    },
+    {
+      "text": "de",
+      "start": 52.044,
+      "end": 52.129
+    },
+    {
+      "text": "1910",
+      "start": 52.14,
+      "end": 53.189
+    },
+    {
+      "text": "como",
+      "start": 53.4,
+      "end": 53.623
+    },
+    {
+      "text": "piada",
+      "start": 53.633,
+      "end": 53.962
+    },
+    {
+      "text": "de",
+      "start": 53.972,
+      "end": 54.047
+    },
+    {
+      "text": "um",
+      "start": 54.057,
+      "end": 54.1
+    },
+    {
+      "text": "desenhista",
+      "start": 54.11,
+      "end": 54.629
+    },
+    {
+      "text": "com",
+      "start": 54.64,
+      "end": 54.778
+    },
+    {
+      "text": "quem",
+      "start": 54.788,
+      "end": 54.958
+    },
+    {
+      "text": "fingia",
+      "start": 54.968,
+      "end": 55.36
+    },
+    {
+      "text": "ser",
+      "start": 55.371,
+      "end": 55.54
+    },
+    {
+      "text": "europeu",
+      "start": 55.551,
+      "end": 55.975
+    },
+    {
+      "text": "O",
+      "start": 56.706,
+      "end": 56.79
+    },
+    {
+      "text": "recado",
+      "start": 56.801,
+      "end": 57.214
+    },
+    {
+      "text": "dela",
+      "start": 57.225,
+      "end": 57.489
+    },
+    {
+      "text": "rico",
+      "start": 57.733,
+      "end": 57.998
+    },
+    {
+      "text": "ou",
+      "start": 58.008,
+      "end": 58.104
+    },
+    {
+      "text": "pobre",
+      "start": 58.114,
+      "end": 58.443
+    },
+    {
+      "text": "por",
+      "start": 58.665,
+      "end": 58.814
+    },
+    {
+      "text": "baixo",
+      "start": 58.824,
+      "end": 59.237
+    },
+    {
+      "text": "todo",
+      "start": 59.407,
+      "end": 59.629
+    },
+    {
+      "text": "mundo",
+      "start": 59.64,
+      "end": 59.905
+    },
+    {
+      "text": "é",
+      "start": 59.915,
+      "end": 59.958
+    },
+    {
+      "text": "caveira",
+      "start": 59.968,
+      "end": 60.381
+    },
+    {
+      "text": "Dizem",
+      "start": 61.112,
+      "end": 61.483
+    },
+    {
+      "text": "que",
+      "start": 61.494,
+      "end": 61.547
+    },
+    {
+      "text": "a",
+      "start": 61.557,
+      "end": 61.6
+    },
+    {
+      "text": "gente",
+      "start": 61.61,
+      "end": 61.875
+    },
+    {
+      "text": "só",
+      "start": 61.886,
+      "end": 62.002
+    },
+    {
+      "text": "morre",
+      "start": 62.013,
+      "end": 62.267
+    },
+    {
+      "text": "de",
+      "start": 62.278,
+      "end": 62.33
+    },
+    {
+      "text": "verdade",
+      "start": 62.341,
+      "end": 62.786
+    },
+    {
+      "text": "quando",
+      "start": 62.797,
+      "end": 62.966
+    },
+    {
+      "text": "ninguém",
+      "start": 62.977,
+      "end": 63.284
+    },
+    {
+      "text": "mais",
+      "start": 63.294,
+      "end": 63.506
+    },
+    {
+      "text": "lembra",
+      "start": 63.517,
+      "end": 63.877
+    },
+    {
+      "text": "Então",
+      "start": 64.608,
+      "end": 65.053
+    },
+    {
+      "text": "lembra",
+      "start": 65.318,
+      "end": 65.689
+    },
+    {
+      "text": "Conta",
+      "start": 66.419,
+      "end": 66.737
+    },
+    {
+      "text": "hoje",
+      "start": 66.748,
+      "end": 66.97
+    },
+    {
+      "text": "uma",
+      "start": 66.981,
+      "end": 67.066
+    },
+    {
+      "text": "história",
+      "start": 67.076,
+      "end": 67.394
+    },
+    {
+      "text": "de",
+      "start": 67.405,
+      "end": 67.468
+    },
+    {
+      "text": "alguém",
+      "start": 67.479,
+      "end": 67.691
+    },
+    {
+      "text": "que",
+      "start": 67.701,
+      "end": 67.765
+    },
+    {
+      "text": "você",
+      "start": 67.775,
+      "end": 68.019
+    },
+    {
+      "text": "ama",
+      "start": 68.03,
+      "end": 68.273
+    },
+    {
+      "text": "e",
+      "start": 68.506,
+      "end": 68.57
+    },
+    {
+      "text": "que",
+      "start": 68.581,
+      "end": 68.686
+    },
+    {
+      "text": "não",
+      "start": 68.697,
+      "end": 68.888
+    },
+    {
+      "text": "está",
+      "start": 68.898,
+      "end": 69.089
+    },
+    {
+      "text": "mais",
+      "start": 69.1,
+      "end": 69.258
+    },
+    {
+      "text": "aqui",
+      "start": 69.269,
+      "end": 69.608
+    },
+    {
+      "text": "E",
+      "start": 70.339,
+      "end": 70.434
+    },
+    {
+      "text": "na",
+      "start": 70.445,
+      "end": 70.508
+    },
+    {
+      "text": "Inglaterra",
+      "start": 70.519,
+      "end": 71.081
+    },
+    {
+      "text": "tem",
+      "start": 71.25,
+      "end": 71.356
+    },
+    {
+      "text": "uma",
+      "start": 71.367,
+      "end": 71.494
+    },
+    {
+      "text": "noite",
+      "start": 71.504,
+      "end": 71.822
+    },
+    {
+      "text": "para",
+      "start": 71.833,
+      "end": 71.97
+    },
+    {
+      "text": "lembrar",
+      "start": 71.981,
+      "end": 72.341
+    },
+    {
+      "text": "de",
+      "start": 72.352,
+      "end": 72.436
+    },
+    {
+      "text": "um",
+      "start": 72.447,
+      "end": 72.542
+    },
+    {
+      "text": "homem",
+      "start": 72.553,
+      "end": 72.786
+    },
+    {
+      "text": "que",
+      "start": 72.797,
+      "end": 72.913
+    },
+    {
+      "text": "quase",
+      "start": 72.924,
+      "end": 73.21
+    },
+    {
+      "text": "explodiu",
+      "start": 73.22,
+      "end": 73.665
+    },
+    {
+      "text": "o",
+      "start": 73.676,
+      "end": 73.697
+    },
+    {
+      "text": "rei",
+      "start": 73.708,
+      "end": 73.941
+    },
+    {
+      "text": "Segue",
+      "start": 74.672,
+      "end": 75.169
+    },
+    {
+      "text": "que",
+      "start": 75.328,
+      "end": 75.424
+    },
+    {
+      "text": "é",
+      "start": 75.434,
+      "end": 75.498
+    },
+    {
+      "text": "o",
+      "start": 75.508,
+      "end": 75.561
+    },
+    {
+      "text": "próximo",
+      "start": 75.572,
+      "end": 76.038
+    }
+  ]
+}

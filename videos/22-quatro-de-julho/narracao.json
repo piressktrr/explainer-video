@@ -1,0 +1,2376 @@
+{
+  "engine": "edge-tts",
+  "voice": "pt-BR-AntonioNeural",
+  "duration": 83.832,
+  "cues": [
+    {
+      "start": 0.092,
+      "end": 2.232,
+      "text": "Os Estados Unidos comemoram a independência no",
+      "words": [
+        {
+          "text": "Os",
+          "start": 0.092,
+          "end": 0.177
+        },
+        {
+          "text": "Estados",
+          "start": 0.188,
+          "end": 0.558
+        },
+        {
+          "text": "Unidos",
+          "start": 0.569,
+          "end": 0.961
+        },
+        {
+          "text": "comemoram",
+          "start": 0.972,
+          "end": 1.448
+        },
+        {
+          "text": "a",
+          "start": 1.459,
+          "end": 1.48
+        },
+        {
+          "text": "independência",
+          "start": 1.491,
+          "end": 2.126
+        },
+        {
+          "text": "no",
+          "start": 2.137,
+          "end": 2.232
+        }
+      ]
+    },
+    {
+      "start": 2.243,
+      "end": 4.523,
+      "text": "dia errado Quem achava isso era um",
+      "words": [
+        {
+          "text": "dia",
+          "start": 2.243,
+          "end": 2.402
+        },
+        {
+          "text": "errado",
+          "start": 2.412,
+          "end": 2.783
+        },
+        {
+          "text": "Quem",
+          "start": 3.506,
+          "end": 3.697
+        },
+        {
+          "text": "achava",
+          "start": 3.708,
+          "end": 4.11
+        },
+        {
+          "text": "isso",
+          "start": 4.121,
+          "end": 4.343
+        },
+        {
+          "text": "era",
+          "start": 4.354,
+          "end": 4.439
+        },
+        {
+          "text": "um",
+          "start": 4.449,
+          "end": 4.523
+        }
+      ]
+    },
+    {
+      "start": 4.534,
+      "end": 9.301,
+      "text": "dos homens que fizeram a independência Em 2 de julho de 1776",
+      "words": [
+        {
+          "text": "dos",
+          "start": 4.534,
+          "end": 4.64
+        },
+        {
+          "text": "homens",
+          "start": 4.65,
+          "end": 5.011
+        },
+        {
+          "text": "que",
+          "start": 5.021,
+          "end": 5.106
+        },
+        {
+          "text": "fizeram",
+          "start": 5.117,
+          "end": 5.519
+        },
+        {
+          "text": "a",
+          "start": 5.53,
+          "end": 5.551
+        },
+        {
+          "text": "independência",
+          "start": 5.561,
+          "end": 6.261
+        },
+        {
+          "text": "Em 2 de julho de 1776",
+          "start": 6.992,
+          "end": 9.301
+        }
+      ]
+    },
+    {
+      "start": 9.544,
+      "end": 11.642,
+      "text": "o congresso votou a gente não obedece",
+      "words": [
+        {
+          "text": "o",
+          "start": 9.544,
+          "end": 9.597
+        },
+        {
+          "text": "congresso",
+          "start": 9.608,
+          "end": 10.032
+        },
+        {
+          "text": "votou",
+          "start": 10.042,
+          "end": 10.392
+        },
+        {
+          "text": "a",
+          "start": 10.657,
+          "end": 10.731
+        },
+        {
+          "text": "gente",
+          "start": 10.742,
+          "end": 11.028
+        },
+        {
+          "text": "não",
+          "start": 11.038,
+          "end": 11.176
+        },
+        {
+          "text": "obedece",
+          "start": 11.186,
+          "end": 11.642
+        }
+      ]
+    },
+    {
+      "start": 11.653,
+      "end": 14.036,
+      "text": "mais ao rei da Inglaterra John Adams",
+      "words": [
+        {
+          "text": "mais",
+          "start": 11.653,
+          "end": 11.833
+        },
+        {
+          "text": "ao",
+          "start": 11.843,
+          "end": 11.991
+        },
+        {
+          "text": "rei",
+          "start": 12.002,
+          "end": 12.161
+        },
+        {
+          "text": "da",
+          "start": 12.172,
+          "end": 12.246
+        },
+        {
+          "text": "Inglaterra",
+          "start": 12.256,
+          "end": 12.797
+        },
+        {
+          "text": "John",
+          "start": 13.528,
+          "end": 13.803
+        },
+        {
+          "text": "Adams",
+          "start": 13.814,
+          "end": 14.036
+        }
+      ]
+    },
+    {
+      "start": 14.047,
+      "end": 16.981,
+      "text": "escreveu para a esposa todo empolgado O",
+      "words": [
+        {
+          "text": "escreveu",
+          "start": 14.047,
+          "end": 14.545
+        },
+        {
+          "text": "para",
+          "start": 14.555,
+          "end": 14.703
+        },
+        {
+          "text": "a",
+          "start": 14.714,
+          "end": 14.725
+        },
+        {
+          "text": "esposa",
+          "start": 14.735,
+          "end": 15.159
+        },
+        {
+          "text": "todo",
+          "start": 15.36,
+          "end": 15.604
+        },
+        {
+          "text": "empolgado",
+          "start": 15.614,
+          "end": 16.133
+        },
+        {
+          "text": "O",
+          "start": 16.864,
+          "end": 16.981
+        }
+      ]
+    },
+    {
+      "start": 16.992,
+      "end": 19.258,
+      "text": "dia 2 de julho vai ser lembrado para sempre",
+      "words": [
+        {
+          "text": "dia",
+          "start": 16.992,
+          "end": 17.203
+        },
+        {
+          "text": "2 de julho",
+          "start": 17.214,
+          "end": 17.903
+        },
+        {
+          "text": "vai",
+          "start": 17.913,
+          "end": 18.04
+        },
+        {
+          "text": "ser",
+          "start": 18.051,
+          "end": 18.189
+        },
+        {
+          "text": "lembrado",
+          "start": 18.199,
+          "end": 18.633
+        },
+        {
+          "text": "para",
+          "start": 18.644,
+          "end": 18.814
+        },
+        {
+          "text": "sempre",
+          "start": 18.824,
+          "end": 19.258
+        }
+      ]
+    },
+    {
+      "start": 19.989,
+      "end": 21.928,
+      "text": "Com desfile sino tiro de canhão e",
+      "words": [
+        {
+          "text": "Com",
+          "start": 19.989,
+          "end": 20.169
+        },
+        {
+          "text": "desfile",
+          "start": 20.18,
+          "end": 20.604
+        },
+        {
+          "text": "sino",
+          "start": 20.794,
+          "end": 21.133
+        },
+        {
+          "text": "tiro",
+          "start": 21.292,
+          "end": 21.515
+        },
+        {
+          "text": "de",
+          "start": 21.525,
+          "end": 21.589
+        },
+        {
+          "text": "canhão",
+          "start": 21.6,
+          "end": 21.886
+        },
+        {
+          "text": "e",
+          "start": 21.896,
+          "end": 21.928
+        }
+      ]
+    },
+    {
+      "start": 21.939,
+      "end": 23.856,
+      "text": "fogueira de ponta a ponta do país",
+      "words": [
+        {
+          "text": "fogueira",
+          "start": 21.939,
+          "end": 22.362
+        },
+        {
+          "text": "de",
+          "start": 22.585,
+          "end": 22.712
+        },
+        {
+          "text": "ponta",
+          "start": 22.722,
+          "end": 22.998
+        },
+        {
+          "text": "a",
+          "start": 23.008,
+          "end": 23.051
+        },
+        {
+          "text": "ponta",
+          "start": 23.061,
+          "end": 23.337
+        },
+        {
+          "text": "do",
+          "start": 23.347,
+          "end": 23.432
+        },
+        {
+          "text": "país",
+          "start": 23.443,
+          "end": 23.856
+        }
+      ]
+    },
+    {
+      "start": 24.587,
+      "end": 27.267,
+      "text": "Acertou a festa inteira Errou a data",
+      "words": [
+        {
+          "text": "Acertou",
+          "start": 24.587,
+          "end": 25.064
+        },
+        {
+          "text": "a",
+          "start": 25.074,
+          "end": 25.138
+        },
+        {
+          "text": "festa",
+          "start": 25.148,
+          "end": 25.434
+        },
+        {
+          "text": "inteira",
+          "start": 25.445,
+          "end": 25.816
+        },
+        {
+          "text": "Errou",
+          "start": 26.547,
+          "end": 26.854
+        },
+        {
+          "text": "a",
+          "start": 26.864,
+          "end": 26.928
+        },
+        {
+          "text": "data",
+          "start": 26.939,
+          "end": 27.267
+        }
+      ]
+    },
+    {
+      "start": 27.998,
+      "end": 29.672,
+      "text": "Porque o texto da declaração só foi",
+      "words": [
+        {
+          "text": "Porque",
+          "start": 27.998,
+          "end": 28.294
+        },
+        {
+          "text": "o",
+          "start": 28.305,
+          "end": 28.39
+        },
+        {
+          "text": "texto",
+          "start": 28.4,
+          "end": 28.729
+        },
+        {
+          "text": "da",
+          "start": 28.739,
+          "end": 28.803
+        },
+        {
+          "text": "declaração",
+          "start": 28.814,
+          "end": 29.375
+        },
+        {
+          "text": "só",
+          "start": 29.386,
+          "end": 29.534
+        },
+        {
+          "text": "foi",
+          "start": 29.544,
+          "end": 29.672
+        }
+      ]
+    },
+    {
+      "start": 29.682,
+      "end": 32.468,
+      "text": "aprovado dois dias depois E no alto",
+      "words": [
+        {
+          "text": "aprovado",
+          "start": 29.682,
+          "end": 30.169
+        },
+        {
+          "text": "dois",
+          "start": 30.18,
+          "end": 30.498
+        },
+        {
+          "text": "dias",
+          "start": 30.508,
+          "end": 30.741
+        },
+        {
+          "text": "depois",
+          "start": 30.752,
+          "end": 31.239
+        },
+        {
+          "text": "E",
+          "start": 31.97,
+          "end": 32.066
+        },
+        {
+          "text": "no",
+          "start": 32.076,
+          "end": 32.235
+        },
+        {
+          "text": "alto",
+          "start": 32.246,
+          "end": 32.468
+        }
+      ]
+    },
+    {
+      "start": 32.479,
+      "end": 36.091,
+      "text": "do papel ficou escrito 4 de julho Sabe aquela",
+      "words": [
+        {
+          "text": "do",
+          "start": 32.479,
+          "end": 32.553
+        },
+        {
+          "text": "papel",
+          "start": 32.564,
+          "end": 32.934
+        },
+        {
+          "text": "ficou",
+          "start": 33.136,
+          "end": 33.432
+        },
+        {
+          "text": "escrito",
+          "start": 33.443,
+          "end": 33.898
+        },
+        {
+          "text": "4 de julho",
+          "start": 34.11,
+          "end": 34.873
+        },
+        {
+          "text": "Sabe",
+          "start": 35.604,
+          "end": 35.837
+        },
+        {
+          "text": "aquela",
+          "start": 35.847,
+          "end": 36.091
+        }
+      ]
+    },
+    {
+      "start": 36.102,
+      "end": 38.549,
+      "text": "cena de todo mundo assinando junto A",
+      "words": [
+        {
+          "text": "cena",
+          "start": 36.102,
+          "end": 36.388
+        },
+        {
+          "text": "de",
+          "start": 36.398,
+          "end": 36.525
+        },
+        {
+          "text": "todo",
+          "start": 36.536,
+          "end": 36.78
+        },
+        {
+          "text": "mundo",
+          "start": 36.79,
+          "end": 36.981
+        },
+        {
+          "text": "assinando",
+          "start": 36.992,
+          "end": 37.373
+        },
+        {
+          "text": "junto",
+          "start": 37.383,
+          "end": 37.744
+        },
+        {
+          "text": "A",
+          "start": 38.475,
+          "end": 38.549
+        }
+      ]
+    },
+    {
+      "start": 38.559,
+      "end": 41.419,
+      "text": "maioria só assinou em agosto Agora a",
+      "words": [
+        {
+          "text": "maioria",
+          "start": 38.559,
+          "end": 38.951
+        },
+        {
+          "text": "só",
+          "start": 38.962,
+          "end": 39.163
+        },
+        {
+          "text": "assinou",
+          "start": 39.174,
+          "end": 39.491
+        },
+        {
+          "text": "em",
+          "start": 39.502,
+          "end": 39.576
+        },
+        {
+          "text": "agosto",
+          "start": 39.587,
+          "end": 40.053
+        },
+        {
+          "text": "Agora",
+          "start": 40.784,
+          "end": 41.218
+        },
+        {
+          "text": "a",
+          "start": 41.345,
+          "end": 41.419
+        }
+      ]
+    },
+    {
+      "start": 41.43,
+      "end": 46.769,
+      "text": "parte que parece cinema Em 4 de julho de 1826 exatos cinquenta",
+      "words": [
+        {
+          "text": "parte",
+          "start": 41.43,
+          "end": 41.758
+        },
+        {
+          "text": "que",
+          "start": 41.769,
+          "end": 41.854
+        },
+        {
+          "text": "parece",
+          "start": 41.864,
+          "end": 42.214
+        },
+        {
+          "text": "cinema",
+          "start": 42.225,
+          "end": 42.659
+        },
+        {
+          "text": "Em 4 de julho de 1826",
+          "start": 43.39,
+          "end": 45.657
+        },
+        {
+          "text": "exatos",
+          "start": 45.975,
+          "end": 46.377
+        },
+        {
+          "text": "cinquenta",
+          "start": 46.388,
+          "end": 46.769
+        }
+      ]
+    },
+    {
+      "start": 46.78,
+      "end": 49.746,
+      "text": "anos depois John Adams morreu No mesmo",
+      "words": [
+        {
+          "text": "anos",
+          "start": 46.78,
+          "end": 47.044
+        },
+        {
+          "text": "depois",
+          "start": 47.055,
+          "end": 47.468
+        },
+        {
+          "text": "John",
+          "start": 47.68,
+          "end": 47.924
+        },
+        {
+          "text": "Adams",
+          "start": 47.934,
+          "end": 48.189
+        },
+        {
+          "text": "morreu",
+          "start": 48.199,
+          "end": 48.538
+        },
+        {
+          "text": "No",
+          "start": 49.269,
+          "end": 49.407
+        },
+        {
+          "text": "mesmo",
+          "start": 49.417,
+          "end": 49.746
+        }
+      ]
+    },
+    {
+      "start": 49.756,
+      "end": 52.023,
+      "text": "dia morreu Thomas Jefferson o homem que",
+      "words": [
+        {
+          "text": "dia",
+          "start": 49.756,
+          "end": 50.011
+        },
+        {
+          "text": "morreu",
+          "start": 50.265,
+          "end": 50.551
+        },
+        {
+          "text": "Thomas",
+          "start": 50.561,
+          "end": 50.858
+        },
+        {
+          "text": "Jefferson",
+          "start": 50.869,
+          "end": 51.345
+        },
+        {
+          "text": "o",
+          "start": 51.61,
+          "end": 51.663
+        },
+        {
+          "text": "homem",
+          "start": 51.674,
+          "end": 51.949
+        },
+        {
+          "text": "que",
+          "start": 51.96,
+          "end": 52.023
+        }
+      ]
+    },
+    {
+      "start": 52.034,
+      "end": 55.191,
+      "text": "escreveu a declaração Eles foram amigos viraram",
+      "words": [
+        {
+          "text": "escreveu",
+          "start": 52.034,
+          "end": 52.447
+        },
+        {
+          "text": "a",
+          "start": 52.458,
+          "end": 52.5
+        },
+        {
+          "text": "declaração",
+          "start": 52.511,
+          "end": 53.093
+        },
+        {
+          "text": "Eles",
+          "start": 53.824,
+          "end": 54.036
+        },
+        {
+          "text": "foram",
+          "start": 54.047,
+          "end": 54.29
+        },
+        {
+          "text": "amigos",
+          "start": 54.301,
+          "end": 54.714
+        },
+        {
+          "text": "viraram",
+          "start": 54.894,
+          "end": 55.191
+        }
+      ]
+    },
+    {
+      "start": 55.201,
+      "end": 57.595,
+      "text": "rivais e terminaram a vida trocando cartas",
+      "words": [
+        {
+          "text": "rivais",
+          "start": 55.201,
+          "end": 55.646
+        },
+        {
+          "text": "e",
+          "start": 55.869,
+          "end": 55.911
+        },
+        {
+          "text": "terminaram",
+          "start": 55.922,
+          "end": 56.43
+        },
+        {
+          "text": "a",
+          "start": 56.441,
+          "end": 56.483
+        },
+        {
+          "text": "vida",
+          "start": 56.494,
+          "end": 56.716
+        },
+        {
+          "text": "trocando",
+          "start": 56.727,
+          "end": 57.076
+        },
+        {
+          "text": "cartas",
+          "start": 57.087,
+          "end": 57.595
+        }
+      ]
+    },
+    {
+      "start": 58.326,
+      "end": 61.006,
+      "text": "Hoje os filmes adoram essa data Tem",
+      "words": [
+        {
+          "text": "Hoje",
+          "start": 58.326,
+          "end": 58.644
+        },
+        {
+          "text": "os",
+          "start": 58.845,
+          "end": 58.983
+        },
+        {
+          "text": "filmes",
+          "start": 58.994,
+          "end": 59.258
+        },
+        {
+          "text": "adoram",
+          "start": 59.269,
+          "end": 59.608
+        },
+        {
+          "text": "essa",
+          "start": 59.619,
+          "end": 59.82
+        },
+        {
+          "text": "data",
+          "start": 59.831,
+          "end": 60.127
+        },
+        {
+          "text": "Tem",
+          "start": 60.858,
+          "end": 61.006
+        }
+      ]
+    },
+    {
+      "start": 61.017,
+      "end": 63.633,
+      "text": "invasão alienígena tem tubarão e sempre tem",
+      "words": [
+        {
+          "text": "invasão",
+          "start": 61.017,
+          "end": 61.441
+        },
+        {
+          "text": "alienígena",
+          "start": 61.451,
+          "end": 62.023
+        },
+        {
+          "text": "tem",
+          "start": 62.203,
+          "end": 62.341
+        },
+        {
+          "text": "tubarão",
+          "start": 62.352,
+          "end": 62.733
+        },
+        {
+          "text": "e",
+          "start": 63.019,
+          "end": 63.083
+        },
+        {
+          "text": "sempre",
+          "start": 63.093,
+          "end": 63.506
+        },
+        {
+          "text": "tem",
+          "start": 63.517,
+          "end": 63.633
+        }
+      ]
+    },
+    {
+      "start": 63.644,
+      "end": 66.578,
+      "text": "fogos Mas aquele papel falava em liberdade",
+      "words": [
+        {
+          "text": "fogos",
+          "start": 63.644,
+          "end": 64.11
+        },
+        {
+          "text": "Mas",
+          "start": 64.841,
+          "end": 65.0
+        },
+        {
+          "text": "aquele",
+          "start": 65.011,
+          "end": 65.328
+        },
+        {
+          "text": "papel",
+          "start": 65.339,
+          "end": 65.636
+        },
+        {
+          "text": "falava",
+          "start": 65.646,
+          "end": 65.953
+        },
+        {
+          "text": "em",
+          "start": 65.964,
+          "end": 66.017
+        },
+        {
+          "text": "liberdade",
+          "start": 66.028,
+          "end": 66.578
+        }
+      ]
+    },
+    {
+      "start": 66.811,
+      "end": 69.343,
+      "text": "num país que ainda tinha escravidão Muita",
+      "words": [
+        {
+          "text": "num",
+          "start": 66.811,
+          "end": 66.928
+        },
+        {
+          "text": "país",
+          "start": 66.939,
+          "end": 67.256
+        },
+        {
+          "text": "que",
+          "start": 67.267,
+          "end": 67.341
+        },
+        {
+          "text": "ainda",
+          "start": 67.352,
+          "end": 67.606
+        },
+        {
+          "text": "tinha",
+          "start": 67.617,
+          "end": 67.797
+        },
+        {
+          "text": "escravidão",
+          "start": 67.807,
+          "end": 68.326
+        },
+        {
+          "text": "Muita",
+          "start": 69.057,
+          "end": 69.343
+        }
+      ]
+    },
+    {
+      "start": 69.354,
+      "end": 70.763,
+      "text": "gente teve que lutar para a frase",
+      "words": [
+        {
+          "text": "gente",
+          "start": 69.354,
+          "end": 69.661
+        },
+        {
+          "text": "teve",
+          "start": 69.672,
+          "end": 69.841
+        },
+        {
+          "text": "que",
+          "start": 69.852,
+          "end": 69.936
+        },
+        {
+          "text": "lutar",
+          "start": 69.947,
+          "end": 70.244
+        },
+        {
+          "text": "para",
+          "start": 70.254,
+          "end": 70.381
+        },
+        {
+          "text": "a",
+          "start": 70.392,
+          "end": 70.424
+        },
+        {
+          "text": "frase",
+          "start": 70.434,
+          "end": 70.763
+        }
+      ]
+    },
+    {
+      "start": 70.773,
+      "end": 73.602,
+      "text": "valer de verdade Liberdade não se assina",
+      "words": [
+        {
+          "text": "valer",
+          "start": 70.773,
+          "end": 71.07
+        },
+        {
+          "text": "de",
+          "start": 71.081,
+          "end": 71.155
+        },
+        {
+          "text": "verdade",
+          "start": 71.165,
+          "end": 71.663
+        },
+        {
+          "text": "Liberdade",
+          "start": 72.394,
+          "end": 73.008
+        },
+        {
+          "text": "não",
+          "start": 73.019,
+          "end": 73.178
+        },
+        {
+          "text": "se",
+          "start": 73.189,
+          "end": 73.284
+        },
+        {
+          "text": "assina",
+          "start": 73.294,
+          "end": 73.602
+        }
+      ]
+    },
+    {
+      "start": 73.612,
+      "end": 75.911,
+      "text": "uma vez só A gente cuida dela",
+      "words": [
+        {
+          "text": "uma",
+          "start": 73.612,
+          "end": 73.771
+        },
+        {
+          "text": "vez",
+          "start": 73.782,
+          "end": 74.015
+        },
+        {
+          "text": "só",
+          "start": 74.025,
+          "end": 74.248
+        },
+        {
+          "text": "A",
+          "start": 74.979,
+          "end": 75.064
+        },
+        {
+          "text": "gente",
+          "start": 75.074,
+          "end": 75.392
+        },
+        {
+          "text": "cuida",
+          "start": 75.403,
+          "end": 75.678
+        },
+        {
+          "text": "dela",
+          "start": 75.689,
+          "end": 75.911
+        }
+      ]
+    },
+    {
+      "start": 75.922,
+      "end": 78.761,
+      "text": "junto todo dia E no Japão julho",
+      "words": [
+        {
+          "text": "junto",
+          "start": 75.922,
+          "end": 76.229
+        },
+        {
+          "text": "todo",
+          "start": 76.398,
+          "end": 76.653
+        },
+        {
+          "text": "dia",
+          "start": 76.663,
+          "end": 76.96
+        },
+        {
+          "text": "E",
+          "start": 77.691,
+          "end": 77.775
+        },
+        {
+          "text": "no",
+          "start": 77.786,
+          "end": 77.86
+        },
+        {
+          "text": "Japão",
+          "start": 77.871,
+          "end": 78.231
+        },
+        {
+          "text": "julho",
+          "start": 78.475,
+          "end": 78.761
+        }
+      ]
+    },
+    {
+      "start": 78.771,
+      "end": 79.725,
+      "text": "é o mês de um casal que",
+      "words": [
+        {
+          "text": "é",
+          "start": 78.771,
+          "end": 78.835
+        },
+        {
+          "text": "o",
+          "start": 78.845,
+          "end": 78.888
+        },
+        {
+          "text": "mês",
+          "start": 78.898,
+          "end": 79.131
+        },
+        {
+          "text": "de",
+          "start": 79.142,
+          "end": 79.195
+        },
+        {
+          "text": "um",
+          "start": 79.206,
+          "end": 79.258
+        },
+        {
+          "text": "casal",
+          "start": 79.269,
+          "end": 79.619
+        },
+        {
+          "text": "que",
+          "start": 79.629,
+          "end": 79.725
+        }
+      ]
+    },
+    {
+      "start": 79.735,
+      "end": 81.006,
+      "text": "só se vê uma vez por ano",
+      "words": [
+        {
+          "text": "só",
+          "start": 79.735,
+          "end": 79.894
+        },
+        {
+          "text": "se",
+          "start": 79.905,
+          "end": 80.042
+        },
+        {
+          "text": "vê",
+          "start": 80.053,
+          "end": 80.169
+        },
+        {
+          "text": "uma",
+          "start": 80.18,
+          "end": 80.36
+        },
+        {
+          "text": "vez",
+          "start": 80.371,
+          "end": 80.583
+        },
+        {
+          "text": "por",
+          "start": 80.593,
+          "end": 80.741
+        },
+        {
+          "text": "ano",
+          "start": 80.752,
+          "end": 81.006
+        }
+      ]
+    },
+    {
+      "start": 81.737,
+      "end": 83.104,
+      "text": "Segue que é o próximo",
+      "words": [
+        {
+          "text": "Segue",
+          "start": 81.737,
+          "end": 82.235
+        },
+        {
+          "text": "que",
+          "start": 82.394,
+          "end": 82.489
+        },
+        {
+          "text": "é",
+          "start": 82.5,
+          "end": 82.564
+        },
+        {
+          "text": "o",
+          "start": 82.574,
+          "end": 82.627
+        },
+        {
+          "text": "próximo",
+          "start": 82.638,
+          "end": 83.104
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Os",
+      "start": 0.092,
+      "end": 0.177
+    },
+    {
+      "text": "Estados",
+      "start": 0.188,
+      "end": 0.558
+    },
+    {
+      "text": "Unidos",
+      "start": 0.569,
+      "end": 0.961
+    },
+    {
+      "text": "comemoram",
+      "start": 0.972,
+      "end": 1.448
+    },
+    {
+      "text": "a",
+      "start": 1.459,
+      "end": 1.48
+    },
+    {
+      "text": "independência",
+      "start": 1.491,
+      "end": 2.126
+    },
+    {
+      "text": "no",
+      "start": 2.137,
+      "end": 2.232
+    },
+    {
+      "text": "dia",
+      "start": 2.243,
+      "end": 2.402
+    },
+    {
+      "text": "errado",
+      "start": 2.412,
+      "end": 2.783
+    },
+    {
+      "text": "Quem",
+      "start": 3.506,
+      "end": 3.697
+    },
+    {
+      "text": "achava",
+      "start": 3.708,
+      "end": 4.11
+    },
+    {
+      "text": "isso",
+      "start": 4.121,
+      "end": 4.343
+    },
+    {
+      "text": "era",
+      "start": 4.354,
+      "end": 4.439
+    },
+    {
+      "text": "um",
+      "start": 4.449,
+      "end": 4.523
+    },
+    {
+      "text": "dos",
+      "start": 4.534,
+      "end": 4.64
+    },
+    {
+      "text": "homens",
+      "start": 4.65,
+      "end": 5.011
+    },
+    {
+      "text": "que",
+      "start": 5.021,
+      "end": 5.106
+    },
+    {
+      "text": "fizeram",
+      "start": 5.117,
+      "end": 5.519
+    },
+    {
+      "text": "a",
+      "start": 5.53,
+      "end": 5.551
+    },
+    {
+      "text": "independência",
+      "start": 5.561,
+      "end": 6.261
+    },
+    {
+      "text": "Em 2 de julho de 1776",
+      "start": 6.992,
+      "end": 9.301
+    },
+    {
+      "text": "o",
+      "start": 9.544,
+      "end": 9.597
+    },
+    {
+      "text": "congresso",
+      "start": 9.608,
+      "end": 10.032
+    },
+    {
+      "text": "votou",
+      "start": 10.042,
+      "end": 10.392
+    },
+    {
+      "text": "a",
+      "start": 10.657,
+      "end": 10.731
+    },
+    {
+      "text": "gente",
+      "start": 10.742,
+      "end": 11.028
+    },
+    {
+      "text": "não",
+      "start": 11.038,
+      "end": 11.176
+    },
+    {
+      "text": "obedece",
+      "start": 11.186,
+      "end": 11.642
+    },
+    {
+      "text": "mais",
+      "start": 11.653,
+      "end": 11.833
+    },
+    {
+      "text": "ao",
+      "start": 11.843,
+      "end": 11.991
+    },
+    {
+      "text": "rei",
+      "start": 12.002,
+      "end": 12.161
+    },
+    {
+      "text": "da",
+      "start": 12.172,
+      "end": 12.246
+    },
+    {
+      "text": "Inglaterra",
+      "start": 12.256,
+      "end": 12.797
+    },
+    {
+      "text": "John",
+      "start": 13.528,
+      "end": 13.803
+    },
+    {
+      "text": "Adams",
+      "start": 13.814,
+      "end": 14.036
+    },
+    {
+      "text": "escreveu",
+      "start": 14.047,
+      "end": 14.545
+    },
+    {
+      "text": "para",
+      "start": 14.555,
+      "end": 14.703
+    },
+    {
+      "text": "a",
+      "start": 14.714,
+      "end": 14.725
+    },
+    {
+      "text": "esposa",
+      "start": 14.735,
+      "end": 15.159
+    },
+    {
+      "text": "todo",
+      "start": 15.36,
+      "end": 15.604
+    },
+    {
+      "text": "empolgado",
+      "start": 15.614,
+      "end": 16.133
+    },
+    {
+      "text": "O",
+      "start": 16.864,
+      "end": 16.981
+    },
+    {
+      "text": "dia",
+      "start": 16.992,
+      "end": 17.203
+    },
+    {
+      "text": "2 de julho",
+      "start": 17.214,
+      "end": 17.903
+    },
+    {
+      "text": "vai",
+      "start": 17.913,
+      "end": 18.04
+    },
+    {
+      "text": "ser",
+      "start": 18.051,
+      "end": 18.189
+    },
+    {
+      "text": "lembrado",
+      "start": 18.199,
+      "end": 18.633
+    },
+    {
+      "text": "para",
+      "start": 18.644,
+      "end": 18.814
+    },
+    {
+      "text": "sempre",
+      "start": 18.824,
+      "end": 19.258
+    },
+    {
+      "text": "Com",
+      "start": 19.989,
+      "end": 20.169
+    },
+    {
+      "text": "desfile",
+      "start": 20.18,
+      "end": 20.604
+    },
+    {
+      "text": "sino",
+      "start": 20.794,
+      "end": 21.133
+    },
+    {
+      "text": "tiro",
+      "start": 21.292,
+      "end": 21.515
+    },
+    {
+      "text": "de",
+      "start": 21.525,
+      "end": 21.589
+    },
+    {
+      "text": "canhão",
+      "start": 21.6,
+      "end": 21.886
+    },
+    {
+      "text": "e",
+      "start": 21.896,
+      "end": 21.928
+    },
+    {
+      "text": "fogueira",
+      "start": 21.939,
+      "end": 22.362
+    },
+    {
+      "text": "de",
+      "start": 22.585,
+      "end": 22.712
+    },
+    {
+      "text": "ponta",
+      "start": 22.722,
+      "end": 22.998
+    },
+    {
+      "text": "a",
+      "start": 23.008,
+      "end": 23.051
+    },
+    {
+      "text": "ponta",
+      "start": 23.061,
+      "end": 23.337
+    },
+    {
+      "text": "do",
+      "start": 23.347,
+      "end": 23.432
+    },
+    {
+      "text": "país",
+      "start": 23.443,
+      "end": 23.856
+    },
+    {
+      "text": "Acertou",
+      "start": 24.587,
+      "end": 25.064
+    },
+    {
+      "text": "a",
+      "start": 25.074,
+      "end": 25.138
+    },
+    {
+      "text": "festa",
+      "start": 25.148,
+      "end": 25.434
+    },
+    {
+      "text": "inteira",
+      "start": 25.445,
+      "end": 25.816
+    },
+    {
+      "text": "Errou",
+      "start": 26.547,
+      "end": 26.854
+    },
+    {
+      "text": "a",
+      "start": 26.864,
+      "end": 26.928
+    },
+    {
+      "text": "data",
+      "start": 26.939,
+      "end": 27.267
+    },
+    {
+      "text": "Porque",
+      "start": 27.998,
+      "end": 28.294
+    },
+    {
+      "text": "o",
+      "start": 28.305,
+      "end": 28.39
+    },
+    {
+      "text": "texto",
+      "start": 28.4,
+      "end": 28.729
+    },
+    {
+      "text": "da",
+      "start": 28.739,
+      "end": 28.803
+    },
+    {
+      "text": "declaração",
+      "start": 28.814,
+      "end": 29.375
+    },
+    {
+      "text": "só",
+      "start": 29.386,
+      "end": 29.534
+    },
+    {
+      "text": "foi",
+      "start": 29.544,
+      "end": 29.672
+    },
+    {
+      "text": "aprovado",
+      "start": 29.682,
+      "end": 30.169
+    },
+    {
+      "text": "dois",
+      "start": 30.18,
+      "end": 30.498
+    },
+    {
+      "text": "dias",
+      "start": 30.508,
+      "end": 30.741
+    },
+    {
+      "text": "depois",
+      "start": 30.752,
+      "end": 31.239
+    },
+    {
+      "text": "E",
+      "start": 31.97,
+      "end": 32.066
+    },
+    {
+      "text": "no",
+      "start": 32.076,
+      "end": 32.235
+    },
+    {
+      "text": "alto",
+      "start": 32.246,
+      "end": 32.468
+    },
+    {
+      "text": "do",
+      "start": 32.479,
+      "end": 32.553
+    },
+    {
+      "text": "papel",
+      "start": 32.564,
+      "end": 32.934
+    },
+    {
+      "text": "ficou",
+      "start": 33.136,
+      "end": 33.432
+    },
+    {
+      "text": "escrito",
+      "start": 33.443,
+      "end": 33.898
+    },
+    {
+      "text": "4 de julho",
+      "start": 34.11,
+      "end": 34.873
+    },
+    {
+      "text": "Sabe",
+      "start": 35.604,
+      "end": 35.837
+    },
+    {
+      "text": "aquela",
+      "start": 35.847,
+      "end": 36.091
+    },
+    {
+      "text": "cena",
+      "start": 36.102,
+      "end": 36.388
+    },
+    {
+      "text": "de",
+      "start": 36.398,
+      "end": 36.525
+    },
+    {
+      "text": "todo",
+      "start": 36.536,
+      "end": 36.78
+    },
+    {
+      "text": "mundo",
+      "start": 36.79,
+      "end": 36.981
+    },
+    {
+      "text": "assinando",
+      "start": 36.992,
+      "end": 37.373
+    },
+    {
+      "text": "junto",
+      "start": 37.383,
+      "end": 37.744
+    },
+    {
+      "text": "A",
+      "start": 38.475,
+      "end": 38.549
+    },
+    {
+      "text": "maioria",
+      "start": 38.559,
+      "end": 38.951
+    },
+    {
+      "text": "só",
+      "start": 38.962,
+      "end": 39.163
+    },
+    {
+      "text": "assinou",
+      "start": 39.174,
+      "end": 39.491
+    },
+    {
+      "text": "em",
+      "start": 39.502,
+      "end": 39.576
+    },
+    {
+      "text": "agosto",
+      "start": 39.587,
+      "end": 40.053
+    },
+    {
+      "text": "Agora",
+      "start": 40.784,
+      "end": 41.218
+    },
+    {
+      "text": "a",
+      "start": 41.345,
+      "end": 41.419
+    },
+    {
+      "text": "parte",
+      "start": 41.43,
+      "end": 41.758
+    },
+    {
+      "text": "que",
+      "start": 41.769,
+      "end": 41.854
+    },
+    {
+      "text": "parece",
+      "start": 41.864,
+      "end": 42.214
+    },
+    {
+      "text": "cinema",
+      "start": 42.225,
+      "end": 42.659
+    },
+    {
+      "text": "Em 4 de julho de 1826",
+      "start": 43.39,
+      "end": 45.657
+    },
+    {
+      "text": "exatos",
+      "start": 45.975,
+      "end": 46.377
+    },
+    {
+      "text": "cinquenta",
+      "start": 46.388,
+      "end": 46.769
+    },
+    {
+      "text": "anos",
+      "start": 46.78,
+      "end": 47.044
+    },
+    {
+      "text": "depois",
+      "start": 47.055,
+      "end": 47.468
+    },
+    {
+      "text": "John",
+      "start": 47.68,
+      "end": 47.924
+    },
+    {
+      "text": "Adams",
+      "start": 47.934,
+      "end": 48.189
+    },
+    {
+      "text": "morreu",
+      "start": 48.199,
+      "end": 48.538
+    },
+    {
+      "text": "No",
+      "start": 49.269,
+      "end": 49.407
+    },
+    {
+      "text": "mesmo",
+      "start": 49.417,
+      "end": 49.746
+    },
+    {
+      "text": "dia",
+      "start": 49.756,
+      "end": 50.011
+    },
+    {
+      "text": "morreu",
+      "start": 50.265,
+      "end": 50.551
+    },
+    {
+      "text": "Thomas",
+      "start": 50.561,
+      "end": 50.858
+    },
+    {
+      "text": "Jefferson",
+      "start": 50.869,
+      "end": 51.345
+    },
+    {
+      "text": "o",
+      "start": 51.61,
+      "end": 51.663
+    },
+    {
+      "text": "homem",
+      "start": 51.674,
+      "end": 51.949
+    },
+    {
+      "text": "que",
+      "start": 51.96,
+      "end": 52.023
+    },
+    {
+      "text": "escreveu",
+      "start": 52.034,
+      "end": 52.447
+    },
+    {
+      "text": "a",
+      "start": 52.458,
+      "end": 52.5
+    },
+    {
+      "text": "declaração",
+      "start": 52.511,
+      "end": 53.093
+    },
+    {
+      "text": "Eles",
+      "start": 53.824,
+      "end": 54.036
+    },
+    {
+      "text": "foram",
+      "start": 54.047,
+      "end": 54.29
+    },
+    {
+      "text": "amigos",
+      "start": 54.301,
+      "end": 54.714
+    },
+    {
+      "text": "viraram",
+      "start": 54.894,
+      "end": 55.191
+    },
+    {
+      "text": "rivais",
+      "start": 55.201,
+      "end": 55.646
+    },
+    {
+      "text": "e",
+      "start": 55.869,
+      "end": 55.911
+    },
+    {
+      "text": "terminaram",
+      "start": 55.922,
+      "end": 56.43
+    },
+    {
+      "text": "a",
+      "start": 56.441,
+      "end": 56.483
+    },
+    {
+      "text": "vida",
+      "start": 56.494,
+      "end": 56.716
+    },
+    {
+      "text": "trocando",
+      "start": 56.727,
+      "end": 57.076
+    },
+    {
+      "text": "cartas",
+      "start": 57.087,
+      "end": 57.595
+    },
+    {
+      "text": "Hoje",
+      "start": 58.326,
+      "end": 58.644
+    },
+    {
+      "text": "os",
+      "start": 58.845,
+      "end": 58.983
+    },
+    {
+      "text": "filmes",
+      "start": 58.994,
+      "end": 59.258
+    },
+    {
+      "text": "adoram",
+      "start": 59.269,
+      "end": 59.608
+    },
+    {
+      "text": "essa",
+      "start": 59.619,
+      "end": 59.82
+    },
+    {
+      "text": "data",
+      "start": 59.831,
+      "end": 60.127
+    },
+    {
+      "text": "Tem",
+      "start": 60.858,
+      "end": 61.006
+    },
+    {
+      "text": "invasão",
+      "start": 61.017,
+      "end": 61.441
+    },
+    {
+      "text": "alienígena",
+      "start": 61.451,
+      "end": 62.023
+    },
+    {
+      "text": "tem",
+      "start": 62.203,
+      "end": 62.341
+    },
+    {
+      "text": "tubarão",
+      "start": 62.352,
+      "end": 62.733
+    },
+    {
+      "text": "e",
+      "start": 63.019,
+      "end": 63.083
+    },
+    {
+      "text": "sempre",
+      "start": 63.093,
+      "end": 63.506
+    },
+    {
+      "text": "tem",
+      "start": 63.517,
+      "end": 63.633
+    },
+    {
+      "text": "fogos",
+      "start": 63.644,
+      "end": 64.11
+    },
+    {
+      "text": "Mas",
+      "start": 64.841,
+      "end": 65.0
+    },
+    {
+      "text": "aquele",
+      "start": 65.011,
+      "end": 65.328
+    },
+    {
+      "text": "papel",
+      "start": 65.339,
+      "end": 65.636
+    },
+    {
+      "text": "falava",
+      "start": 65.646,
+      "end": 65.953
+    },
+    {
+      "text": "em",
+      "start": 65.964,
+      "end": 66.017
+    },
+    {
+      "text": "liberdade",
+      "start": 66.028,
+      "end": 66.578
+    },
+    {
+      "text": "num",
+      "start": 66.811,
+      "end": 66.928
+    },
+    {
+      "text": "país",
+      "start": 66.939,
+      "end": 67.256
+    },
+    {
+      "text": "que",
+      "start": 67.267,
+      "end": 67.341
+    },
+    {
+      "text": "ainda",
+      "start": 67.352,
+      "end": 67.606
+    },
+    {
+      "text": "tinha",
+      "start": 67.617,
+      "end": 67.797
+    },
+    {
+      "text": "escravidão",
+      "start": 67.807,
+      "end": 68.326
+    },
+    {
+      "text": "Muita",
+      "start": 69.057,
+      "end": 69.343
+    },
+    {
+      "text": "gente",
+      "start": 69.354,
+      "end": 69.661
+    },
+    {
+      "text": "teve",
+      "start": 69.672,
+      "end": 69.841
+    },
+    {
+      "text": "que",
+      "start": 69.852,
+      "end": 69.936
+    },
+    {
+      "text": "lutar",
+      "start": 69.947,
+      "end": 70.244
+    },
+    {
+      "text": "para",
+      "start": 70.254,
+      "end": 70.381
+    },
+    {
+      "text": "a",
+      "start": 70.392,
+      "end": 70.424
+    },
+    {
+      "text": "frase",
+      "start": 70.434,
+      "end": 70.763
+    },
+    {
+      "text": "valer",
+      "start": 70.773,
+      "end": 71.07
+    },
+    {
+      "text": "de",
+      "start": 71.081,
+      "end": 71.155
+    },
+    {
+      "text": "verdade",
+      "start": 71.165,
+      "end": 71.663
+    },
+    {
+      "text": "Liberdade",
+      "start": 72.394,
+      "end": 73.008
+    },
+    {
+      "text": "não",
+      "start": 73.019,
+      "end": 73.178
+    },
+    {
+      "text": "se",
+      "start": 73.189,
+      "end": 73.284
+    },
+    {
+      "text": "assina",
+      "start": 73.294,
+      "end": 73.602
+    },
+    {
+      "text": "uma",
+      "start": 73.612,
+      "end": 73.771
+    },
+    {
+      "text": "vez",
+      "start": 73.782,
+      "end": 74.015
+    },
+    {
+      "text": "só",
+      "start": 74.025,
+      "end": 74.248
+    },
+    {
+      "text": "A",
+      "start": 74.979,
+      "end": 75.064
+    },
+    {
+      "text": "gente",
+      "start": 75.074,
+      "end": 75.392
+    },
+    {
+      "text": "cuida",
+      "start": 75.403,
+      "end": 75.678
+    },
+    {
+      "text": "dela",
+      "start": 75.689,
+      "end": 75.911
+    },
+    {
+      "text": "junto",
+      "start": 75.922,
+      "end": 76.229
+    },
+    {
+      "text": "todo",
+      "start": 76.398,
+      "end": 76.653
+    },
+    {
+      "text": "dia",
+      "start": 76.663,
+      "end": 76.96
+    },
+    {
+      "text": "E",
+      "start": 77.691,
+      "end": 77.775
+    },
+    {
+      "text": "no",
+      "start": 77.786,
+      "end": 77.86
+    },
+    {
+      "text": "Japão",
+      "start": 77.871,
+      "end": 78.231
+    },
+    {
+      "text": "julho",
+      "start": 78.475,
+      "end": 78.761
+    },
+    {
+      "text": "é",
+      "start": 78.771,
+      "end": 78.835
+    },
+    {
+      "text": "o",
+      "start": 78.845,
+      "end": 78.888
+    },
+    {
+      "text": "mês",
+      "start": 78.898,
+      "end": 79.131
+    },
+    {
+      "text": "de",
+      "start": 79.142,
+      "end": 79.195
+    },
+    {
+      "text": "um",
+      "start": 79.206,
+      "end": 79.258
+    },
+    {
+      "text": "casal",
+      "start": 79.269,
+      "end": 79.619
+    },
+    {
+      "text": "que",
+      "start": 79.629,
+      "end": 79.725
+    },
+    {
+      "text": "só",
+      "start": 79.735,
+      "end": 79.894
+    },
+    {
+      "text": "se",
+      "start": 79.905,
+      "end": 80.042
+    },
+    {
+      "text": "vê",
+      "start": 80.053,
+      "end": 80.169
+    },
+    {
+      "text": "uma",
+      "start": 80.18,
+      "end": 80.36
+    },
+    {
+      "text": "vez",
+      "start": 80.371,
+      "end": 80.583
+    },
+    {
+      "text": "por",
+      "start": 80.593,
+      "end": 80.741
+    },
+    {
+      "text": "ano",
+      "start": 80.752,
+      "end": 81.006
+    },
+    {
+      "text": "Segue",
+      "start": 81.737,
+      "end": 82.235
+    },
+    {
+      "text": "que",
+      "start": 82.394,
+      "end": 82.489
+    },
+    {
+      "text": "é",
+      "start": 82.5,
+      "end": 82.564
+    },
+    {
+      "text": "o",
+      "start": 82.574,
+      "end": 82.627
+    },
+    {
+      "text": "próximo",
+      "start": 82.638,
+      "end": 83.104
+    }
+  ]
+}

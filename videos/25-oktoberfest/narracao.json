@@ -1,0 +1,2530 @@
+{
+  "engine": "edge-tts",
+  "voice": "pt-BR-AntonioNeural",
+  "duration": 82.776,
+  "cues": [
+    {
+      "start": 0.092,
+      "end": 1.766,
+      "text": "A festa de outubro mais famosa do",
+      "words": [
+        {
+          "text": "A",
+          "start": 0.092,
+          "end": 0.209
+        },
+        {
+          "text": "festa",
+          "start": 0.22,
+          "end": 0.59
+        },
+        {
+          "text": "de",
+          "start": 0.601,
+          "end": 0.686
+        },
+        {
+          "text": "outubro",
+          "start": 0.696,
+          "end": 1.046
+        },
+        {
+          "text": "mais",
+          "start": 1.056,
+          "end": 1.258
+        },
+        {
+          "text": "famosa",
+          "start": 1.268,
+          "end": 1.681
+        },
+        {
+          "text": "do",
+          "start": 1.692,
+          "end": 1.766
+        }
+      ]
+    },
+    {
+      "start": 1.777,
+      "end": 4.153,
+      "text": "mundo começa em setembro E ela não",
+      "words": [
+        {
+          "text": "mundo",
+          "start": 1.777,
+          "end": 2.02
+        },
+        {
+          "text": "começa",
+          "start": 2.031,
+          "end": 2.423
+        },
+        {
+          "text": "em",
+          "start": 2.433,
+          "end": 2.486
+        },
+        {
+          "text": "setembro",
+          "start": 2.497,
+          "end": 2.984
+        },
+        {
+          "text": "E",
+          "start": 3.708,
+          "end": 3.792
+        },
+        {
+          "text": "ela",
+          "start": 3.803,
+          "end": 4.015
+        },
+        {
+          "text": "não",
+          "start": 4.025,
+          "end": 4.153
+        }
+      ]
+    },
+    {
+      "start": 4.163,
+      "end": 6.79,
+      "text": "nasceu por causa da cerveja Nasceu por",
+      "words": [
+        {
+          "text": "nasceu",
+          "start": 4.163,
+          "end": 4.47
+        },
+        {
+          "text": "por",
+          "start": 4.481,
+          "end": 4.619
+        },
+        {
+          "text": "causa",
+          "start": 4.629,
+          "end": 4.905
+        },
+        {
+          "text": "da",
+          "start": 4.915,
+          "end": 5.0
+        },
+        {
+          "text": "cerveja",
+          "start": 5.011,
+          "end": 5.572
+        },
+        {
+          "text": "Nasceu",
+          "start": 6.303,
+          "end": 6.653
+        },
+        {
+          "text": "por",
+          "start": 6.663,
+          "end": 6.79
+        }
+      ]
+    },
+    {
+      "start": 6.801,
+      "end": 9.756,
+      "text": "causa de um casamento Munique outubro de",
+      "words": [
+        {
+          "text": "causa",
+          "start": 6.801,
+          "end": 7.119
+        },
+        {
+          "text": "de",
+          "start": 7.129,
+          "end": 7.203
+        },
+        {
+          "text": "um",
+          "start": 7.214,
+          "end": 7.278
+        },
+        {
+          "text": "casamento",
+          "start": 7.288,
+          "end": 7.828
+        },
+        {
+          "text": "Munique",
+          "start": 8.559,
+          "end": 9.004
+        },
+        {
+          "text": "outubro",
+          "start": 9.258,
+          "end": 9.661
+        },
+        {
+          "text": "de",
+          "start": 9.672,
+          "end": 9.756
+        }
+      ]
+    },
+    {
+      "start": 9.767,
+      "end": 13.114,
+      "text": "1810 O príncipe Ludwig casa com a",
+      "words": [
+        {
+          "text": "1810",
+          "start": 9.767,
+          "end": 10.943
+        },
+        {
+          "text": "O",
+          "start": 11.674,
+          "end": 11.79
+        },
+        {
+          "text": "príncipe",
+          "start": 11.801,
+          "end": 12.172
+        },
+        {
+          "text": "Ludwig",
+          "start": 12.182,
+          "end": 12.638
+        },
+        {
+          "text": "casa",
+          "start": 12.648,
+          "end": 12.955
+        },
+        {
+          "text": "com",
+          "start": 12.966,
+          "end": 13.072
+        },
+        {
+          "text": "a",
+          "start": 13.083,
+          "end": 13.114
+        }
+      ]
+    },
+    {
+      "start": 13.125,
+      "end": 15.116,
+      "text": "princesa Therese e a cidade inteira vai",
+      "words": [
+        {
+          "text": "princesa",
+          "start": 13.125,
+          "end": 13.517
+        },
+        {
+          "text": "Therese",
+          "start": 13.528,
+          "end": 13.93
+        },
+        {
+          "text": "e",
+          "start": 14.184,
+          "end": 14.258
+        },
+        {
+          "text": "a",
+          "start": 14.269,
+          "end": 14.311
+        },
+        {
+          "text": "cidade",
+          "start": 14.322,
+          "end": 14.672
+        },
+        {
+          "text": "inteira",
+          "start": 14.682,
+          "end": 15.0
+        },
+        {
+          "text": "vai",
+          "start": 15.011,
+          "end": 15.116
+        }
+      ]
+    },
+    {
+      "start": 15.127,
+      "end": 18.22,
+      "text": "para a festa A grande atração Uma",
+      "words": [
+        {
+          "text": "para",
+          "start": 15.127,
+          "end": 15.254
+        },
+        {
+          "text": "a",
+          "start": 15.265,
+          "end": 15.297
+        },
+        {
+          "text": "festa",
+          "start": 15.307,
+          "end": 15.657
+        },
+        {
+          "text": "A",
+          "start": 16.388,
+          "end": 16.494
+        },
+        {
+          "text": "grande",
+          "start": 16.504,
+          "end": 16.822
+        },
+        {
+          "text": "atração",
+          "start": 16.833,
+          "end": 17.288
+        },
+        {
+          "text": "Uma",
+          "start": 18.019,
+          "end": 18.22
+        }
+      ]
+    },
+    {
+      "start": 18.231,
+      "end": 21.028,
+      "text": "corrida de cavalos Foi tão bom que",
+      "words": [
+        {
+          "text": "corrida",
+          "start": 18.231,
+          "end": 18.602
+        },
+        {
+          "text": "de",
+          "start": 18.612,
+          "end": 18.697
+        },
+        {
+          "text": "cavalos",
+          "start": 18.708,
+          "end": 19.28
+        },
+        {
+          "text": "Foi",
+          "start": 20.011,
+          "end": 20.254
+        },
+        {
+          "text": "tão",
+          "start": 20.265,
+          "end": 20.445
+        },
+        {
+          "text": "bom",
+          "start": 20.456,
+          "end": 20.699
+        },
+        {
+          "text": "que",
+          "start": 20.943,
+          "end": 21.028
+        }
+      ]
+    },
+    {
+      "start": 21.038,
+      "end": 22.383,
+      "text": "alguém teve a ideia mais humana do",
+      "words": [
+        {
+          "text": "alguém",
+          "start": 21.038,
+          "end": 21.303
+        },
+        {
+          "text": "teve",
+          "start": 21.314,
+          "end": 21.494
+        },
+        {
+          "text": "a",
+          "start": 21.504,
+          "end": 21.547
+        },
+        {
+          "text": "ideia",
+          "start": 21.557,
+          "end": 21.801
+        },
+        {
+          "text": "mais",
+          "start": 21.811,
+          "end": 21.992
+        },
+        {
+          "text": "humana",
+          "start": 22.002,
+          "end": 22.299
+        },
+        {
+          "text": "do",
+          "start": 22.309,
+          "end": 22.383
+        }
+      ]
+    },
+    {
+      "start": 22.394,
+      "end": 25.593,
+      "text": "mundo vamos repetir ano que vem Repetiram",
+      "words": [
+        {
+          "text": "mundo",
+          "start": 22.394,
+          "end": 22.659
+        },
+        {
+          "text": "vamos",
+          "start": 22.998,
+          "end": 23.231
+        },
+        {
+          "text": "repetir",
+          "start": 23.242,
+          "end": 23.633
+        },
+        {
+          "text": "ano",
+          "start": 23.644,
+          "end": 23.835
+        },
+        {
+          "text": "que",
+          "start": 23.845,
+          "end": 23.951
+        },
+        {
+          "text": "vem",
+          "start": 23.962,
+          "end": 24.206
+        },
+        {
+          "text": "Repetiram",
+          "start": 24.936,
+          "end": 25.593
+        }
+      ]
+    },
+    {
+      "start": 26.324,
+      "end": 27.542,
+      "text": "E o campo da festa ganhou o",
+      "words": [
+        {
+          "text": "E",
+          "start": 26.324,
+          "end": 26.441
+        },
+        {
+          "text": "o",
+          "start": 26.451,
+          "end": 26.504
+        },
+        {
+          "text": "campo",
+          "start": 26.515,
+          "end": 26.78
+        },
+        {
+          "text": "da",
+          "start": 26.79,
+          "end": 26.886
+        },
+        {
+          "text": "festa",
+          "start": 26.896,
+          "end": 27.235
+        },
+        {
+          "text": "ganhou",
+          "start": 27.246,
+          "end": 27.489
+        },
+        {
+          "text": "o",
+          "start": 27.5,
+          "end": 27.542
+        }
+      ]
+    },
+    {
+      "start": 27.553,
+      "end": 30.127,
+      "text": "nome da noiva Com o tempo vieram",
+      "words": [
+        {
+          "text": "nome",
+          "start": 27.553,
+          "end": 27.797
+        },
+        {
+          "text": "da",
+          "start": 27.807,
+          "end": 27.892
+        },
+        {
+          "text": "noiva",
+          "start": 27.903,
+          "end": 28.252
+        },
+        {
+          "text": "Com",
+          "start": 28.983,
+          "end": 29.163
+        },
+        {
+          "text": "o",
+          "start": 29.174,
+          "end": 29.216
+        },
+        {
+          "text": "tempo",
+          "start": 29.227,
+          "end": 29.544
+        },
+        {
+          "text": "vieram",
+          "start": 29.809,
+          "end": 30.127
+        }
+      ]
+    },
+    {
+      "start": 30.138,
+      "end": 32.553,
+      "text": "as barracas os brinquedos a música e",
+      "words": [
+        {
+          "text": "as",
+          "start": 30.138,
+          "end": 30.212
+        },
+        {
+          "text": "barracas",
+          "start": 30.222,
+          "end": 30.742
+        },
+        {
+          "text": "os",
+          "start": 30.985,
+          "end": 31.08
+        },
+        {
+          "text": "brinquedos",
+          "start": 31.091,
+          "end": 31.642
+        },
+        {
+          "text": "a",
+          "start": 31.748,
+          "end": 31.811
+        },
+        {
+          "text": "música",
+          "start": 31.822,
+          "end": 32.288
+        },
+        {
+          "text": "e",
+          "start": 32.468,
+          "end": 32.553
+        }
+      ]
+    },
+    {
+      "start": 32.564,
+      "end": 35.275,
+      "text": "as tendas gigantes A corrida de cavalos",
+      "words": [
+        {
+          "text": "as",
+          "start": 32.564,
+          "end": 32.722
+        },
+        {
+          "text": "tendas",
+          "start": 32.733,
+          "end": 33.008
+        },
+        {
+          "text": "gigantes",
+          "start": 33.019,
+          "end": 33.538
+        },
+        {
+          "text": "A",
+          "start": 34.269,
+          "end": 34.375
+        },
+        {
+          "text": "corrida",
+          "start": 34.386,
+          "end": 34.767
+        },
+        {
+          "text": "de",
+          "start": 34.778,
+          "end": 34.862
+        },
+        {
+          "text": "cavalos",
+          "start": 34.873,
+          "end": 35.275
+        }
+      ]
+    },
+    {
+      "start": 35.286,
+      "end": 38.697,
+      "text": "acabou A festa não E por que",
+      "words": [
+        {
+          "text": "acabou",
+          "start": 35.286,
+          "end": 35.773
+        },
+        {
+          "text": "A",
+          "start": 36.504,
+          "end": 36.621
+        },
+        {
+          "text": "festa",
+          "start": 36.631,
+          "end": 37.055
+        },
+        {
+          "text": "não",
+          "start": 37.225,
+          "end": 37.521
+        },
+        {
+          "text": "E",
+          "start": 38.252,
+          "end": 38.358
+        },
+        {
+          "text": "por",
+          "start": 38.369,
+          "end": 38.517
+        },
+        {
+          "text": "que",
+          "start": 38.528,
+          "end": 38.697
+        }
+      ]
+    },
+    {
+      "start": 38.708,
+      "end": 41.271,
+      "text": "setembro Porque no fim de outubro em",
+      "words": [
+        {
+          "text": "setembro",
+          "start": 38.708,
+          "end": 39.206
+        },
+        {
+          "text": "Porque",
+          "start": 39.936,
+          "end": 40.233
+        },
+        {
+          "text": "no",
+          "start": 40.244,
+          "end": 40.35
+        },
+        {
+          "text": "fim",
+          "start": 40.36,
+          "end": 40.551
+        },
+        {
+          "text": "de",
+          "start": 40.561,
+          "end": 40.636
+        },
+        {
+          "text": "outubro",
+          "start": 40.646,
+          "end": 41.049
+        },
+        {
+          "text": "em",
+          "start": 41.186,
+          "end": 41.271
+        }
+      ]
+    },
+    {
+      "start": 41.282,
+      "end": 44.29,
+      "text": "Munique já faz frio Então foram puxando",
+      "words": [
+        {
+          "text": "Munique",
+          "start": 41.282,
+          "end": 41.716
+        },
+        {
+          "text": "já",
+          "start": 41.907,
+          "end": 42.076
+        },
+        {
+          "text": "faz",
+          "start": 42.087,
+          "end": 42.309
+        },
+        {
+          "text": "frio",
+          "start": 42.32,
+          "end": 42.627
+        },
+        {
+          "text": "Então",
+          "start": 43.358,
+          "end": 43.729
+        },
+        {
+          "text": "foram",
+          "start": 43.739,
+          "end": 43.962
+        },
+        {
+          "text": "puxando",
+          "start": 43.972,
+          "end": 44.29
+        }
+      ]
+    },
+    {
+      "start": 44.301,
+      "end": 45.879,
+      "text": "a data para pegar os dias mais",
+      "words": [
+        {
+          "text": "a",
+          "start": 44.301,
+          "end": 44.354
+        },
+        {
+          "text": "data",
+          "start": 44.364,
+          "end": 44.661
+        },
+        {
+          "text": "para",
+          "start": 44.862,
+          "end": 45.032
+        },
+        {
+          "text": "pegar",
+          "start": 45.042,
+          "end": 45.307
+        },
+        {
+          "text": "os",
+          "start": 45.318,
+          "end": 45.403
+        },
+        {
+          "text": "dias",
+          "start": 45.413,
+          "end": 45.646
+        },
+        {
+          "text": "mais",
+          "start": 45.657,
+          "end": 45.879
+        }
+      ]
+    },
+    {
+      "start": 45.89,
+      "end": 48.644,
+      "text": "quentes Só o finalzinho cai em outubro",
+      "words": [
+        {
+          "text": "quentes",
+          "start": 45.89,
+          "end": 46.345
+        },
+        {
+          "text": "Só",
+          "start": 47.076,
+          "end": 47.288
+        },
+        {
+          "text": "o",
+          "start": 47.299,
+          "end": 47.352
+        },
+        {
+          "text": "finalzinho",
+          "start": 47.362,
+          "end": 47.903
+        },
+        {
+          "text": "cai",
+          "start": 47.913,
+          "end": 48.083
+        },
+        {
+          "text": "em",
+          "start": 48.093,
+          "end": 48.167
+        },
+        {
+          "text": "outubro",
+          "start": 48.178,
+          "end": 48.644
+        }
+      ]
+    },
+    {
+      "start": 49.375,
+      "end": 51.091,
+      "text": "Em mais de duzentos anos ela foi",
+      "words": [
+        {
+          "text": "Em",
+          "start": 49.375,
+          "end": 49.523
+        },
+        {
+          "text": "mais",
+          "start": 49.534,
+          "end": 49.756
+        },
+        {
+          "text": "de",
+          "start": 49.767,
+          "end": 49.82
+        },
+        {
+          "text": "duzentos",
+          "start": 49.831,
+          "end": 50.191
+        },
+        {
+          "text": "anos",
+          "start": 50.201,
+          "end": 50.53
+        },
+        {
+          "text": "ela",
+          "start": 50.794,
+          "end": 50.953
+        },
+        {
+          "text": "foi",
+          "start": 50.964,
+          "end": 51.091
+        }
+      ]
+    },
+    {
+      "start": 51.102,
+      "end": 54.015,
+      "text": "cancelada umas 26 vezes quase sempre por causa",
+      "words": [
+        {
+          "text": "cancelada",
+          "start": 51.102,
+          "end": 51.61
+        },
+        {
+          "text": "umas",
+          "start": 51.621,
+          "end": 51.864
+        },
+        {
+          "text": "26 vezes",
+          "start": 51.875,
+          "end": 52.691
+        },
+        {
+          "text": "quase",
+          "start": 52.881,
+          "end": 53.21
+        },
+        {
+          "text": "sempre",
+          "start": 53.22,
+          "end": 53.602
+        },
+        {
+          "text": "por",
+          "start": 53.612,
+          "end": 53.729
+        },
+        {
+          "text": "causa",
+          "start": 53.739,
+          "end": 54.015
+        }
+      ]
+    },
+    {
+      "start": 54.025,
+      "end": 57.076,
+      "text": "de guerra E sempre voltou E tem",
+      "words": [
+        {
+          "text": "de",
+          "start": 54.025,
+          "end": 54.11
+        },
+        {
+          "text": "guerra",
+          "start": 54.121,
+          "end": 54.46
+        },
+        {
+          "text": "E",
+          "start": 55.191,
+          "end": 55.297
+        },
+        {
+          "text": "sempre",
+          "start": 55.307,
+          "end": 55.699
+        },
+        {
+          "text": "voltou",
+          "start": 55.71,
+          "end": 56.091
+        },
+        {
+          "text": "E",
+          "start": 56.822,
+          "end": 56.928
+        },
+        {
+          "text": "tem",
+          "start": 56.939,
+          "end": 57.076
+        }
+      ]
+    },
+    {
+      "start": 57.087,
+      "end": 59.153,
+      "text": "uma versão enorme bem aqui no Brasil",
+      "words": [
+        {
+          "text": "uma",
+          "start": 57.087,
+          "end": 57.203
+        },
+        {
+          "text": "versão",
+          "start": 57.214,
+          "end": 57.553
+        },
+        {
+          "text": "enorme",
+          "start": 57.564,
+          "end": 57.924
+        },
+        {
+          "text": "bem",
+          "start": 57.934,
+          "end": 58.167
+        },
+        {
+          "text": "aqui",
+          "start": 58.178,
+          "end": 58.464
+        },
+        {
+          "text": "no",
+          "start": 58.665,
+          "end": 58.739
+        },
+        {
+          "text": "Brasil",
+          "start": 58.75,
+          "end": 59.153
+        }
+      ]
+    },
+    {
+      "start": 59.883,
+      "end": 62.023,
+      "text": "Em Blumenau a festa já estava planejada",
+      "words": [
+        {
+          "text": "Em",
+          "start": 59.883,
+          "end": 59.989
+        },
+        {
+          "text": "Blumenau",
+          "start": 60.0,
+          "end": 60.477
+        },
+        {
+          "text": "a",
+          "start": 60.689,
+          "end": 60.763
+        },
+        {
+          "text": "festa",
+          "start": 60.773,
+          "end": 61.102
+        },
+        {
+          "text": "já",
+          "start": 61.112,
+          "end": 61.197
+        },
+        {
+          "text": "estava",
+          "start": 61.208,
+          "end": 61.483
+        },
+        {
+          "text": "planejada",
+          "start": 61.494,
+          "end": 62.023
+        }
+      ]
+    },
+    {
+      "start": 62.034,
+      "end": 65.71,
+      "text": "quando veio uma enchente Ela abriu em 1984",
+      "words": [
+        {
+          "text": "quando",
+          "start": 62.034,
+          "end": 62.246
+        },
+        {
+          "text": "veio",
+          "start": 62.256,
+          "end": 62.5
+        },
+        {
+          "text": "uma",
+          "start": 62.511,
+          "end": 62.616
+        },
+        {
+          "text": "enchente",
+          "start": 62.627,
+          "end": 63.061
+        },
+        {
+          "text": "Ela",
+          "start": 63.792,
+          "end": 63.962
+        },
+        {
+          "text": "abriu",
+          "start": 63.972,
+          "end": 64.269
+        },
+        {
+          "text": "em 1984",
+          "start": 64.28,
+          "end": 65.71
+        }
+      ]
+    },
+    {
+      "start": 65.953,
+      "end": 67.553,
+      "text": "e devolveu a alegria para uma cidade",
+      "words": [
+        {
+          "text": "e",
+          "start": 65.953,
+          "end": 66.006
+        },
+        {
+          "text": "devolveu",
+          "start": 66.017,
+          "end": 66.462
+        },
+        {
+          "text": "a",
+          "start": 66.472,
+          "end": 66.494
+        },
+        {
+          "text": "alegria",
+          "start": 66.504,
+          "end": 66.907
+        },
+        {
+          "text": "para",
+          "start": 66.917,
+          "end": 67.066
+        },
+        {
+          "text": "uma",
+          "start": 67.076,
+          "end": 67.182
+        },
+        {
+          "text": "cidade",
+          "start": 67.193,
+          "end": 67.553
+        }
+      ]
+    },
+    {
+      "start": 67.564,
+      "end": 70.053,
+      "text": "cansada de tanta água Porque é para",
+      "words": [
+        {
+          "text": "cansada",
+          "start": 67.564,
+          "end": 68.04
+        },
+        {
+          "text": "de",
+          "start": 68.051,
+          "end": 68.178
+        },
+        {
+          "text": "tanta",
+          "start": 68.189,
+          "end": 68.485
+        },
+        {
+          "text": "água",
+          "start": 68.496,
+          "end": 68.803
+        },
+        {
+          "text": "Porque",
+          "start": 69.534,
+          "end": 69.777
+        },
+        {
+          "text": "é",
+          "start": 69.788,
+          "end": 69.841
+        },
+        {
+          "text": "para",
+          "start": 69.852,
+          "end": 70.053
+        }
+      ]
+    },
+    {
+      "start": 70.064,
+      "end": 72.627,
+      "text": "isso que serve uma mesa comprida Você",
+      "words": [
+        {
+          "text": "isso",
+          "start": 70.064,
+          "end": 70.307
+        },
+        {
+          "text": "que",
+          "start": 70.318,
+          "end": 70.413
+        },
+        {
+          "text": "serve",
+          "start": 70.424,
+          "end": 70.72
+        },
+        {
+          "text": "uma",
+          "start": 70.731,
+          "end": 70.869
+        },
+        {
+          "text": "mesa",
+          "start": 70.879,
+          "end": 71.155
+        },
+        {
+          "text": "comprida",
+          "start": 71.165,
+          "end": 71.61
+        },
+        {
+          "text": "Você",
+          "start": 72.341,
+          "end": 72.627
+        }
+      ]
+    },
+    {
+      "start": 72.638,
+      "end": 74.184,
+      "text": "senta do lado de um estranho e",
+      "words": [
+        {
+          "text": "senta",
+          "start": 72.638,
+          "end": 72.934
+        },
+        {
+          "text": "do",
+          "start": 72.945,
+          "end": 73.019
+        },
+        {
+          "text": "lado",
+          "start": 73.03,
+          "end": 73.305
+        },
+        {
+          "text": "de",
+          "start": 73.316,
+          "end": 73.4
+        },
+        {
+          "text": "um",
+          "start": 73.411,
+          "end": 73.506
+        },
+        {
+          "text": "estranho",
+          "start": 73.517,
+          "end": 73.919
+        },
+        {
+          "text": "e",
+          "start": 74.121,
+          "end": 74.184
+        }
+      ]
+    },
+    {
+      "start": 74.195,
+      "end": 76.388,
+      "text": "levanta com um amigo E no fim",
+      "words": [
+        {
+          "text": "levanta",
+          "start": 74.195,
+          "end": 74.629
+        },
+        {
+          "text": "com",
+          "start": 74.64,
+          "end": 74.778
+        },
+        {
+          "text": "um",
+          "start": 74.788,
+          "end": 74.894
+        },
+        {
+          "text": "amigo",
+          "start": 74.905,
+          "end": 75.265
+        },
+        {
+          "text": "E",
+          "start": 75.996,
+          "end": 76.07
+        },
+        {
+          "text": "no",
+          "start": 76.081,
+          "end": 76.176
+        },
+        {
+          "text": "fim",
+          "start": 76.186,
+          "end": 76.388
+        }
+      ]
+    },
+    {
+      "start": 76.398,
+      "end": 78.199,
+      "text": "de outubro a festa muda de cara",
+      "words": [
+        {
+          "text": "de",
+          "start": 76.398,
+          "end": 76.472
+        },
+        {
+          "text": "outubro",
+          "start": 76.483,
+          "end": 76.917
+        },
+        {
+          "text": "a",
+          "start": 77.087,
+          "end": 77.161
+        },
+        {
+          "text": "festa",
+          "start": 77.172,
+          "end": 77.5
+        },
+        {
+          "text": "muda",
+          "start": 77.511,
+          "end": 77.797
+        },
+        {
+          "text": "de",
+          "start": 77.807,
+          "end": 77.892
+        },
+        {
+          "text": "cara",
+          "start": 77.903,
+          "end": 78.199
+        }
+      ]
+    },
+    {
+      "start": 78.93,
+      "end": 79.958,
+      "text": "E a cara é de dar medo",
+      "words": [
+        {
+          "text": "E",
+          "start": 78.93,
+          "end": 79.036
+        },
+        {
+          "text": "a",
+          "start": 79.047,
+          "end": 79.121
+        },
+        {
+          "text": "cara",
+          "start": 79.131,
+          "end": 79.343
+        },
+        {
+          "text": "é",
+          "start": 79.354,
+          "end": 79.375
+        },
+        {
+          "text": "de",
+          "start": 79.386,
+          "end": 79.47
+        },
+        {
+          "text": "dar",
+          "start": 79.481,
+          "end": 79.629
+        },
+        {
+          "text": "medo",
+          "start": 79.64,
+          "end": 79.958
+        }
+      ]
+    },
+    {
+      "start": 80.689,
+      "end": 82.055,
+      "text": "Segue que é o próximo",
+      "words": [
+        {
+          "text": "Segue",
+          "start": 80.689,
+          "end": 81.186
+        },
+        {
+          "text": "que",
+          "start": 81.345,
+          "end": 81.441
+        },
+        {
+          "text": "é",
+          "start": 81.451,
+          "end": 81.515
+        },
+        {
+          "text": "o",
+          "start": 81.525,
+          "end": 81.578
+        },
+        {
+          "text": "próximo",
+          "start": 81.589,
+          "end": 82.055
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "A",
+      "start": 0.092,
+      "end": 0.209
+    },
+    {
+      "text": "festa",
+      "start": 0.22,
+      "end": 0.59
+    },
+    {
+      "text": "de",
+      "start": 0.601,
+      "end": 0.686
+    },
+    {
+      "text": "outubro",
+      "start": 0.696,
+      "end": 1.046
+    },
+    {
+      "text": "mais",
+      "start": 1.056,
+      "end": 1.258
+    },
+    {
+      "text": "famosa",
+      "start": 1.268,
+      "end": 1.681
+    },
+    {
+      "text": "do",
+      "start": 1.692,
+      "end": 1.766
+    },
+    {
+      "text": "mundo",
+      "start": 1.777,
+      "end": 2.02
+    },
+    {
+      "text": "começa",
+      "start": 2.031,
+      "end": 2.423
+    },
+    {
+      "text": "em",
+      "start": 2.433,
+      "end": 2.486
+    },
+    {
+      "text": "setembro",
+      "start": 2.497,
+      "end": 2.984
+    },
+    {
+      "text": "E",
+      "start": 3.708,
+      "end": 3.792
+    },
+    {
+      "text": "ela",
+      "start": 3.803,
+      "end": 4.015
+    },
+    {
+      "text": "não",
+      "start": 4.025,
+      "end": 4.153
+    },
+    {
+      "text": "nasceu",
+      "start": 4.163,
+      "end": 4.47
+    },
+    {
+      "text": "por",
+      "start": 4.481,
+      "end": 4.619
+    },
+    {
+      "text": "causa",
+      "start": 4.629,
+      "end": 4.905
+    },
+    {
+      "text": "da",
+      "start": 4.915,
+      "end": 5.0
+    },
+    {
+      "text": "cerveja",
+      "start": 5.011,
+      "end": 5.572
+    },
+    {
+      "text": "Nasceu",
+      "start": 6.303,
+      "end": 6.653
+    },
+    {
+      "text": "por",
+      "start": 6.663,
+      "end": 6.79
+    },
+    {
+      "text": "causa",
+      "start": 6.801,
+      "end": 7.119
+    },
+    {
+      "text": "de",
+      "start": 7.129,
+      "end": 7.203
+    },
+    {
+      "text": "um",
+      "start": 7.214,
+      "end": 7.278
+    },
+    {
+      "text": "casamento",
+      "start": 7.288,
+      "end": 7.828
+    },
+    {
+      "text": "Munique",
+      "start": 8.559,
+      "end": 9.004
+    },
+    {
+      "text": "outubro",
+      "start": 9.258,
+      "end": 9.661
+    },
+    {
+      "text": "de",
+      "start": 9.672,
+      "end": 9.756
+    },
+    {
+      "text": "1810",
+      "start": 9.767,
+      "end": 10.943
+    },
+    {
+      "text": "O",
+      "start": 11.674,
+      "end": 11.79
+    },
+    {
+      "text": "príncipe",
+      "start": 11.801,
+      "end": 12.172
+    },
+    {
+      "text": "Ludwig",
+      "start": 12.182,
+      "end": 12.638
+    },
+    {
+      "text": "casa",
+      "start": 12.648,
+      "end": 12.955
+    },
+    {
+      "text": "com",
+      "start": 12.966,
+      "end": 13.072
+    },
+    {
+      "text": "a",
+      "start": 13.083,
+      "end": 13.114
+    },
+    {
+      "text": "princesa",
+      "start": 13.125,
+      "end": 13.517
+    },
+    {
+      "text": "Therese",
+      "start": 13.528,
+      "end": 13.93
+    },
+    {
+      "text": "e",
+      "start": 14.184,
+      "end": 14.258
+    },
+    {
+      "text": "a",
+      "start": 14.269,
+      "end": 14.311
+    },
+    {
+      "text": "cidade",
+      "start": 14.322,
+      "end": 14.672
+    },
+    {
+      "text": "inteira",
+      "start": 14.682,
+      "end": 15.0
+    },
+    {
+      "text": "vai",
+      "start": 15.011,
+      "end": 15.116
+    },
+    {
+      "text": "para",
+      "start": 15.127,
+      "end": 15.254
+    },
+    {
+      "text": "a",
+      "start": 15.265,
+      "end": 15.297
+    },
+    {
+      "text": "festa",
+      "start": 15.307,
+      "end": 15.657
+    },
+    {
+      "text": "A",
+      "start": 16.388,
+      "end": 16.494
+    },
+    {
+      "text": "grande",
+      "start": 16.504,
+      "end": 16.822
+    },
+    {
+      "text": "atração",
+      "start": 16.833,
+      "end": 17.288
+    },
+    {
+      "text": "Uma",
+      "start": 18.019,
+      "end": 18.22
+    },
+    {
+      "text": "corrida",
+      "start": 18.231,
+      "end": 18.602
+    },
+    {
+      "text": "de",
+      "start": 18.612,
+      "end": 18.697
+    },
+    {
+      "text": "cavalos",
+      "start": 18.708,
+      "end": 19.28
+    },
+    {
+      "text": "Foi",
+      "start": 20.011,
+      "end": 20.254
+    },
+    {
+      "text": "tão",
+      "start": 20.265,
+      "end": 20.445
+    },
+    {
+      "text": "bom",
+      "start": 20.456,
+      "end": 20.699
+    },
+    {
+      "text": "que",
+      "start": 20.943,
+      "end": 21.028
+    },
+    {
+      "text": "alguém",
+      "start": 21.038,
+      "end": 21.303
+    },
+    {
+      "text": "teve",
+      "start": 21.314,
+      "end": 21.494
+    },
+    {
+      "text": "a",
+      "start": 21.504,
+      "end": 21.547
+    },
+    {
+      "text": "ideia",
+      "start": 21.557,
+      "end": 21.801
+    },
+    {
+      "text": "mais",
+      "start": 21.811,
+      "end": 21.992
+    },
+    {
+      "text": "humana",
+      "start": 22.002,
+      "end": 22.299
+    },
+    {
+      "text": "do",
+      "start": 22.309,
+      "end": 22.383
+    },
+    {
+      "text": "mundo",
+      "start": 22.394,
+      "end": 22.659
+    },
+    {
+      "text": "vamos",
+      "start": 22.998,
+      "end": 23.231
+    },
+    {
+      "text": "repetir",
+      "start": 23.242,
+      "end": 23.633
+    },
+    {
+      "text": "ano",
+      "start": 23.644,
+      "end": 23.835
+    },
+    {
+      "text": "que",
+      "start": 23.845,
+      "end": 23.951
+    },
+    {
+      "text": "vem",
+      "start": 23.962,
+      "end": 24.206
+    },
+    {
+      "text": "Repetiram",
+      "start": 24.936,
+      "end": 25.593
+    },
+    {
+      "text": "E",
+      "start": 26.324,
+      "end": 26.441
+    },
+    {
+      "text": "o",
+      "start": 26.451,
+      "end": 26.504
+    },
+    {
+      "text": "campo",
+      "start": 26.515,
+      "end": 26.78
+    },
+    {
+      "text": "da",
+      "start": 26.79,
+      "end": 26.886
+    },
+    {
+      "text": "festa",
+      "start": 26.896,
+      "end": 27.235
+    },
+    {
+      "text": "ganhou",
+      "start": 27.246,
+      "end": 27.489
+    },
+    {
+      "text": "o",
+      "start": 27.5,
+      "end": 27.542
+    },
+    {
+      "text": "nome",
+      "start": 27.553,
+      "end": 27.797
+    },
+    {
+      "text": "da",
+      "start": 27.807,
+      "end": 27.892
+    },
+    {
+      "text": "noiva",
+      "start": 27.903,
+      "end": 28.252
+    },
+    {
+      "text": "Com",
+      "start": 28.983,
+      "end": 29.163
+    },
+    {
+      "text": "o",
+      "start": 29.174,
+      "end": 29.216
+    },
+    {
+      "text": "tempo",
+      "start": 29.227,
+      "end": 29.544
+    },
+    {
+      "text": "vieram",
+      "start": 29.809,
+      "end": 30.127
+    },
+    {
+      "text": "as",
+      "start": 30.138,
+      "end": 30.212
+    },
+    {
+      "text": "barracas",
+      "start": 30.222,
+      "end": 30.742
+    },
+    {
+      "text": "os",
+      "start": 30.985,
+      "end": 31.08
+    },
+    {
+      "text": "brinquedos",
+      "start": 31.091,
+      "end": 31.642
+    },
+    {
+      "text": "a",
+      "start": 31.748,
+      "end": 31.811
+    },
+    {
+      "text": "música",
+      "start": 31.822,
+      "end": 32.288
+    },
+    {
+      "text": "e",
+      "start": 32.468,
+      "end": 32.553
+    },
+    {
+      "text": "as",
+      "start": 32.564,
+      "end": 32.722
+    },
+    {
+      "text": "tendas",
+      "start": 32.733,
+      "end": 33.008
+    },
+    {
+      "text": "gigantes",
+      "start": 33.019,
+      "end": 33.538
+    },
+    {
+      "text": "A",
+      "start": 34.269,
+      "end": 34.375
+    },
+    {
+      "text": "corrida",
+      "start": 34.386,
+      "end": 34.767
+    },
+    {
+      "text": "de",
+      "start": 34.778,
+      "end": 34.862
+    },
+    {
+      "text": "cavalos",
+      "start": 34.873,
+      "end": 35.275
+    },
+    {
+      "text": "acabou",
+      "start": 35.286,
+      "end": 35.773
+    },
+    {
+      "text": "A",
+      "start": 36.504,
+      "end": 36.621
+    },
+    {
+      "text": "festa",
+      "start": 36.631,
+      "end": 37.055
+    },
+    {
+      "text": "não",
+      "start": 37.225,
+      "end": 37.521
+    },
+    {
+      "text": "E",
+      "start": 38.252,
+      "end": 38.358
+    },
+    {
+      "text": "por",
+      "start": 38.369,
+      "end": 38.517
+    },
+    {
+      "text": "que",
+      "start": 38.528,
+      "end": 38.697
+    },
+    {
+      "text": "setembro",
+      "start": 38.708,
+      "end": 39.206
+    },
+    {
+      "text": "Porque",
+      "start": 39.936,
+      "end": 40.233
+    },
+    {
+      "text": "no",
+      "start": 40.244,
+      "end": 40.35
+    },
+    {
+      "text": "fim",
+      "start": 40.36,
+      "end": 40.551
+    },
+    {
+      "text": "de",
+      "start": 40.561,
+      "end": 40.636
+    },
+    {
+      "text": "outubro",
+      "start": 40.646,
+      "end": 41.049
+    },
+    {
+      "text": "em",
+      "start": 41.186,
+      "end": 41.271
+    },
+    {
+      "text": "Munique",
+      "start": 41.282,
+      "end": 41.716
+    },
+    {
+      "text": "já",
+      "start": 41.907,
+      "end": 42.076
+    },
+    {
+      "text": "faz",
+      "start": 42.087,
+      "end": 42.309
+    },
+    {
+      "text": "frio",
+      "start": 42.32,
+      "end": 42.627
+    },
+    {
+      "text": "Então",
+      "start": 43.358,
+      "end": 43.729
+    },
+    {
+      "text": "foram",
+      "start": 43.739,
+      "end": 43.962
+    },
+    {
+      "text": "puxando",
+      "start": 43.972,
+      "end": 44.29
+    },
+    {
+      "text": "a",
+      "start": 44.301,
+      "end": 44.354
+    },
+    {
+      "text": "data",
+      "start": 44.364,
+      "end": 44.661
+    },
+    {
+      "text": "para",
+      "start": 44.862,
+      "end": 45.032
+    },
+    {
+      "text": "pegar",
+      "start": 45.042,
+      "end": 45.307
+    },
+    {
+      "text": "os",
+      "start": 45.318,
+      "end": 45.403
+    },
+    {
+      "text": "dias",
+      "start": 45.413,
+      "end": 45.646
+    },
+    {
+      "text": "mais",
+      "start": 45.657,
+      "end": 45.879
+    },
+    {
+      "text": "quentes",
+      "start": 45.89,
+      "end": 46.345
+    },
+    {
+      "text": "Só",
+      "start": 47.076,
+      "end": 47.288
+    },
+    {
+      "text": "o",
+      "start": 47.299,
+      "end": 47.352
+    },
+    {
+      "text": "finalzinho",
+      "start": 47.362,
+      "end": 47.903
+    },
+    {
+      "text": "cai",
+      "start": 47.913,
+      "end": 48.083
+    },
+    {
+      "text": "em",
+      "start": 48.093,
+      "end": 48.167
+    },
+    {
+      "text": "outubro",
+      "start": 48.178,
+      "end": 48.644
+    },
+    {
+      "text": "Em",
+      "start": 49.375,
+      "end": 49.523
+    },
+    {
+      "text": "mais",
+      "start": 49.534,
+      "end": 49.756
+    },
+    {
+      "text": "de",
+      "start": 49.767,
+      "end": 49.82
+    },
+    {
+      "text": "duzentos",
+      "start": 49.831,
+      "end": 50.191
+    },
+    {
+      "text": "anos",
+      "start": 50.201,
+      "end": 50.53
+    },
+    {
+      "text": "ela",
+      "start": 50.794,
+      "end": 50.953
+    },
+    {
+      "text": "foi",
+      "start": 50.964,
+      "end": 51.091
+    },
+    {
+      "text": "cancelada",
+      "start": 51.102,
+      "end": 51.61
+    },
+    {
+      "text": "umas",
+      "start": 51.621,
+      "end": 51.864
+    },
+    {
+      "text": "26 vezes",
+      "start": 51.875,
+      "end": 52.691
+    },
+    {
+      "text": "quase",
+      "start": 52.881,
+      "end": 53.21
+    },
+    {
+      "text": "sempre",
+      "start": 53.22,
+      "end": 53.602
+    },
+    {
+      "text": "por",
+      "start": 53.612,
+      "end": 53.729
+    },
+    {
+      "text": "causa",
+      "start": 53.739,
+      "end": 54.015
+    },
+    {
+      "text": "de",
+      "start": 54.025,
+      "end": 54.11
+    },
+    {
+      "text": "guerra",
+      "start": 54.121,
+      "end": 54.46
+    },
+    {
+      "text": "E",
+      "start": 55.191,
+      "end": 55.297
+    },
+    {
+      "text": "sempre",
+      "start": 55.307,
+      "end": 55.699
+    },
+    {
+      "text": "voltou",
+      "start": 55.71,
+      "end": 56.091
+    },
+    {
+      "text": "E",
+      "start": 56.822,
+      "end": 56.928
+    },
+    {
+      "text": "tem",
+      "start": 56.939,
+      "end": 57.076
+    },
+    {
+      "text": "uma",
+      "start": 57.087,
+      "end": 57.203
+    },
+    {
+      "text": "versão",
+      "start": 57.214,
+      "end": 57.553
+    },
+    {
+      "text": "enorme",
+      "start": 57.564,
+      "end": 57.924
+    },
+    {
+      "text": "bem",
+      "start": 57.934,
+      "end": 58.167
+    },
+    {
+      "text": "aqui",
+      "start": 58.178,
+      "end": 58.464
+    },
+    {
+      "text": "no",
+      "start": 58.665,
+      "end": 58.739
+    },
+    {
+      "text": "Brasil",
+      "start": 58.75,
+      "end": 59.153
+    },
+    {
+      "text": "Em",
+      "start": 59.883,
+      "end": 59.989
+    },
+    {
+      "text": "Blumenau",
+      "start": 60.0,
+      "end": 60.477
+    },
+    {
+      "text": "a",
+      "start": 60.689,
+      "end": 60.763
+    },
+    {
+      "text": "festa",
+      "start": 60.773,
+      "end": 61.102
+    },
+    {
+      "text": "já",
+      "start": 61.112,
+      "end": 61.197
+    },
+    {
+      "text": "estava",
+      "start": 61.208,
+      "end": 61.483
+    },
+    {
+      "text": "planejada",
+      "start": 61.494,
+      "end": 62.023
+    },
+    {
+      "text": "quando",
+      "start": 62.034,
+      "end": 62.246
+    },
+    {
+      "text": "veio",
+      "start": 62.256,
+      "end": 62.5
+    },
+    {
+      "text": "uma",
+      "start": 62.511,
+      "end": 62.616
+    },
+    {
+      "text": "enchente",
+      "start": 62.627,
+      "end": 63.061
+    },
+    {
+      "text": "Ela",
+      "start": 63.792,
+      "end": 63.962
+    },
+    {
+      "text": "abriu",
+      "start": 63.972,
+      "end": 64.269
+    },
+    {
+      "text": "em 1984",
+      "start": 64.28,
+      "end": 65.71
+    },
+    {
+      "text": "e",
+      "start": 65.953,
+      "end": 66.006
+    },
+    {
+      "text": "devolveu",
+      "start": 66.017,
+      "end": 66.462
+    },
+    {
+      "text": "a",
+      "start": 66.472,
+      "end": 66.494
+    },
+    {
+      "text": "alegria",
+      "start": 66.504,
+      "end": 66.907
+    },
+    {
+      "text": "para",
+      "start": 66.917,
+      "end": 67.066
+    },
+    {
+      "text": "uma",
+      "start": 67.076,
+      "end": 67.182
+    },
+    {
+      "text": "cidade",
+      "start": 67.193,
+      "end": 67.553
+    },
+    {
+      "text": "cansada",
+      "start": 67.564,
+      "end": 68.04
+    },
+    {
+      "text": "de",
+      "start": 68.051,
+      "end": 68.178
+    },
+    {
+      "text": "tanta",
+      "start": 68.189,
+      "end": 68.485
+    },
+    {
+      "text": "água",
+      "start": 68.496,
+      "end": 68.803
+    },
+    {
+      "text": "Porque",
+      "start": 69.534,
+      "end": 69.777
+    },
+    {
+      "text": "é",
+      "start": 69.788,
+      "end": 69.841
+    },
+    {
+      "text": "para",
+      "start": 69.852,
+      "end": 70.053
+    },
+    {
+      "text": "isso",
+      "start": 70.064,
+      "end": 70.307
+    },
+    {
+      "text": "que",
+      "start": 70.318,
+      "end": 70.413
+    },
+    {
+      "text": "serve",
+      "start": 70.424,
+      "end": 70.72
+    },
+    {
+      "text": "uma",
+      "start": 70.731,
+      "end": 70.869
+    },
+    {
+      "text": "mesa",
+      "start": 70.879,
+      "end": 71.155
+    },
+    {
+      "text": "comprida",
+      "start": 71.165,
+      "end": 71.61
+    },
+    {
+      "text": "Você",
+      "start": 72.341,
+      "end": 72.627
+    },
+    {
+      "text": "senta",
+      "start": 72.638,
+      "end": 72.934
+    },
+    {
+      "text": "do",
+      "start": 72.945,
+      "end": 73.019
+    },
+    {
+      "text": "lado",
+      "start": 73.03,
+      "end": 73.305
+    },
+    {
+      "text": "de",
+      "start": 73.316,
+      "end": 73.4
+    },
+    {
+      "text": "um",
+      "start": 73.411,
+      "end": 73.506
+    },
+    {
+      "text": "estranho",
+      "start": 73.517,
+      "end": 73.919
+    },
+    {
+      "text": "e",
+      "start": 74.121,
+      "end": 74.184
+    },
+    {
+      "text": "levanta",
+      "start": 74.195,
+      "end": 74.629
+    },
+    {
+      "text": "com",
+      "start": 74.64,
+      "end": 74.778
+    },
+    {
+      "text": "um",
+      "start": 74.788,
+      "end": 74.894
+    },
+    {
+      "text": "amigo",
+      "start": 74.905,
+      "end": 75.265
+    },
+    {
+      "text": "E",
+      "start": 75.996,
+      "end": 76.07
+    },
+    {
+      "text": "no",
+      "start": 76.081,
+      "end": 76.176
+    },
+    {
+      "text": "fim",
+      "start": 76.186,
+      "end": 76.388
+    },
+    {
+      "text": "de",
+      "start": 76.398,
+      "end": 76.472
+    },
+    {
+      "text": "outubro",
+      "start": 76.483,
+      "end": 76.917
+    },
+    {
+      "text": "a",
+      "start": 77.087,
+      "end": 77.161
+    },
+    {
+      "text": "festa",
+      "start": 77.172,
+      "end": 77.5
+    },
+    {
+      "text": "muda",
+      "start": 77.511,
+      "end": 77.797
+    },
+    {
+      "text": "de",
+      "start": 77.807,
+      "end": 77.892
+    },
+    {
+      "text": "cara",
+      "start": 77.903,
+      "end": 78.199
+    },
+    {
+      "text": "E",
+      "start": 78.93,
+      "end": 79.036
+    },
+    {
+      "text": "a",
+      "start": 79.047,
+      "end": 79.121
+    },
+    {
+      "text": "cara",
+      "start": 79.131,
+      "end": 79.343
+    },
+    {
+      "text": "é",
+      "start": 79.354,
+      "end": 79.375
+    },
+    {
+      "text": "de",
+      "start": 79.386,
+      "end": 79.47
+    },
+    {
+      "text": "dar",
+      "start": 79.481,
+      "end": 79.629
+    },
+    {
+      "text": "medo",
+      "start": 79.64,
+      "end": 79.958
+    },
+    {
+      "text": "Segue",
+      "start": 80.689,
+      "end": 81.186
+    },
+    {
+      "text": "que",
+      "start": 81.345,
+      "end": 81.441
+    },
+    {
+      "text": "é",
+      "start": 81.451,
+      "end": 81.515
+    },
+    {
+      "text": "o",
+      "start": 81.525,
+      "end": 81.578
+    },
+    {
+      "text": "próximo",
+      "start": 81.589,
+      "end": 82.055
+    }
+  ]
+}

@@ -1,0 +1,2433 @@
+{
+  "engine": "edge-tts",
+  "voice": "pt-BR-AntonioNeural",
+  "duration": 78.264,
+  "cues": [
+    {
+      "start": 0.092,
+      "end": 2.105,
+      "text": "Todo ano os Estados Unidos param para",
+      "words": [
+        {
+          "text": "Todo",
+          "start": 0.092,
+          "end": 0.378
+        },
+        {
+          "text": "ano",
+          "start": 0.389,
+          "end": 0.611
+        },
+        {
+          "text": "os",
+          "start": 0.876,
+          "end": 0.94
+        },
+        {
+          "text": "Estados",
+          "start": 0.95,
+          "end": 1.342
+        },
+        {
+          "text": "Unidos",
+          "start": 1.353,
+          "end": 1.734
+        },
+        {
+          "text": "param",
+          "start": 1.745,
+          "end": 1.936
+        },
+        {
+          "text": "para",
+          "start": 1.946,
+          "end": 2.105
+        }
+      ]
+    },
+    {
+      "start": 2.116,
+      "end": 3.662,
+      "text": "perguntar a um roedor se o inverno",
+      "words": [
+        {
+          "text": "perguntar",
+          "start": 2.116,
+          "end": 2.539
+        },
+        {
+          "text": "a",
+          "start": 2.55,
+          "end": 2.582
+        },
+        {
+          "text": "um",
+          "start": 2.592,
+          "end": 2.667
+        },
+        {
+          "text": "roedor",
+          "start": 2.677,
+          "end": 3.08
+        },
+        {
+          "text": "se",
+          "start": 3.09,
+          "end": 3.196
+        },
+        {
+          "text": "o",
+          "start": 3.207,
+          "end": 3.228
+        },
+        {
+          "text": "inverno",
+          "start": 3.239,
+          "end": 3.662
+        }
+      ]
+    },
+    {
+      "start": 3.673,
+      "end": 5.763,
+      "text": "vai acabar E ele erra mais do",
+      "words": [
+        {
+          "text": "vai",
+          "start": 3.673,
+          "end": 3.789
+        },
+        {
+          "text": "acabar",
+          "start": 3.8,
+          "end": 4.181
+        },
+        {
+          "text": "E",
+          "start": 4.905,
+          "end": 5.032
+        },
+        {
+          "text": "ele",
+          "start": 5.042,
+          "end": 5.18
+        },
+        {
+          "text": "erra",
+          "start": 5.191,
+          "end": 5.424
+        },
+        {
+          "text": "mais",
+          "start": 5.434,
+          "end": 5.646
+        },
+        {
+          "text": "do",
+          "start": 5.657,
+          "end": 5.763
+        }
+      ]
+    },
+    {
+      "start": 5.773,
+      "end": 8.655,
+      "text": "que uma moeda É dia 2 de fevereiro numa",
+      "words": [
+        {
+          "text": "que",
+          "start": 5.773,
+          "end": 5.869
+        },
+        {
+          "text": "uma",
+          "start": 5.879,
+          "end": 5.996
+        },
+        {
+          "text": "moeda",
+          "start": 6.006,
+          "end": 6.398
+        },
+        {
+          "text": "É",
+          "start": 7.129,
+          "end": 7.256
+        },
+        {
+          "text": "dia",
+          "start": 7.267,
+          "end": 7.458
+        },
+        {
+          "text": "2 de fevereiro",
+          "start": 7.468,
+          "end": 8.252
+        },
+        {
+          "text": "numa",
+          "start": 8.485,
+          "end": 8.655
+        }
+      ]
+    },
+    {
+      "start": 8.665,
+      "end": 11.695,
+      "text": "cidadezinha da Pensilvânia Antes do sol nascer",
+      "words": [
+        {
+          "text": "cidadezinha",
+          "start": 8.665,
+          "end": 9.227
+        },
+        {
+          "text": "da",
+          "start": 9.237,
+          "end": 9.322
+        },
+        {
+          "text": "Pensilvânia",
+          "start": 9.333,
+          "end": 9.958
+        },
+        {
+          "text": "Antes",
+          "start": 10.689,
+          "end": 11.006
+        },
+        {
+          "text": "do",
+          "start": 11.017,
+          "end": 11.102
+        },
+        {
+          "text": "sol",
+          "start": 11.112,
+          "end": 11.314
+        },
+        {
+          "text": "nascer",
+          "start": 11.324,
+          "end": 11.695
+        }
+      ]
+    },
+    {
+      "start": 11.928,
+      "end": 13.708,
+      "text": "milhares de pessoas se juntam no frio",
+      "words": [
+        {
+          "text": "milhares",
+          "start": 11.928,
+          "end": 12.33
+        },
+        {
+          "text": "de",
+          "start": 12.341,
+          "end": 12.405
+        },
+        {
+          "text": "pessoas",
+          "start": 12.415,
+          "end": 12.86
+        },
+        {
+          "text": "se",
+          "start": 12.871,
+          "end": 12.966
+        },
+        {
+          "text": "juntam",
+          "start": 12.977,
+          "end": 13.305
+        },
+        {
+          "text": "no",
+          "start": 13.316,
+          "end": 13.39
+        },
+        {
+          "text": "frio",
+          "start": 13.4,
+          "end": 13.708
+        }
+      ]
+    },
+    {
+      "start": 13.941,
+      "end": 15.36,
+      "text": "em volta de um toco de árvore",
+      "words": [
+        {
+          "text": "em",
+          "start": 13.941,
+          "end": 14.036
+        },
+        {
+          "text": "volta",
+          "start": 14.047,
+          "end": 14.375
+        },
+        {
+          "text": "de",
+          "start": 14.386,
+          "end": 14.46
+        },
+        {
+          "text": "um",
+          "start": 14.47,
+          "end": 14.576
+        },
+        {
+          "text": "toco",
+          "start": 14.587,
+          "end": 14.862
+        },
+        {
+          "text": "de",
+          "start": 14.873,
+          "end": 14.979
+        },
+        {
+          "text": "árvore",
+          "start": 14.989,
+          "end": 15.36
+        }
+      ]
+    },
+    {
+      "start": 16.091,
+      "end": 18.03,
+      "text": "Homens de cartola batem na portinha e",
+      "words": [
+        {
+          "text": "Homens",
+          "start": 16.091,
+          "end": 16.398
+        },
+        {
+          "text": "de",
+          "start": 16.409,
+          "end": 16.483
+        },
+        {
+          "text": "cartola",
+          "start": 16.494,
+          "end": 16.886
+        },
+        {
+          "text": "batem",
+          "start": 16.896,
+          "end": 17.193
+        },
+        {
+          "text": "na",
+          "start": 17.203,
+          "end": 17.331
+        },
+        {
+          "text": "portinha",
+          "start": 17.341,
+          "end": 17.775
+        },
+        {
+          "text": "e",
+          "start": 17.966,
+          "end": 18.03
+        }
+      ]
+    },
+    {
+      "start": 18.04,
+      "end": 20.233,
+      "text": "tiram de lá a marmota Phil A",
+      "words": [
+        {
+          "text": "tiram",
+          "start": 18.04,
+          "end": 18.316
+        },
+        {
+          "text": "de",
+          "start": 18.326,
+          "end": 18.432
+        },
+        {
+          "text": "lá",
+          "start": 18.443,
+          "end": 18.623
+        },
+        {
+          "text": "a",
+          "start": 18.633,
+          "end": 18.665
+        },
+        {
+          "text": "marmota",
+          "start": 18.676,
+          "end": 19.142
+        },
+        {
+          "text": "Phil",
+          "start": 19.153,
+          "end": 19.396
+        },
+        {
+          "text": "A",
+          "start": 20.127,
+          "end": 20.233
+        }
+      ]
+    },
+    {
+      "start": 20.244,
+      "end": 22.521,
+      "text": "regra é simples Se ela vê a",
+      "words": [
+        {
+          "text": "regra",
+          "start": 20.244,
+          "end": 20.572
+        },
+        {
+          "text": "é",
+          "start": 20.583,
+          "end": 20.625
+        },
+        {
+          "text": "simples",
+          "start": 20.636,
+          "end": 21.197
+        },
+        {
+          "text": "Se",
+          "start": 21.928,
+          "end": 22.097
+        },
+        {
+          "text": "ela",
+          "start": 22.108,
+          "end": 22.299
+        },
+        {
+          "text": "vê",
+          "start": 22.309,
+          "end": 22.426
+        },
+        {
+          "text": "a",
+          "start": 22.436,
+          "end": 22.521
+        }
+      ]
+    },
+    {
+      "start": 22.532,
+      "end": 24.46,
+      "text": "própria sombra vêm mais seis semanas de",
+      "words": [
+        {
+          "text": "própria",
+          "start": 22.532,
+          "end": 22.85
+        },
+        {
+          "text": "sombra",
+          "start": 22.86,
+          "end": 23.199
+        },
+        {
+          "text": "vêm",
+          "start": 23.432,
+          "end": 23.57
+        },
+        {
+          "text": "mais",
+          "start": 23.581,
+          "end": 23.771
+        },
+        {
+          "text": "seis",
+          "start": 23.782,
+          "end": 23.972
+        },
+        {
+          "text": "semanas",
+          "start": 23.983,
+          "end": 24.375
+        },
+        {
+          "text": "de",
+          "start": 24.386,
+          "end": 24.46
+        }
+      ]
+    },
+    {
+      "start": 24.47,
+      "end": 27.172,
+      "text": "inverno Se não vê a primavera chega",
+      "words": [
+        {
+          "text": "inverno",
+          "start": 24.47,
+          "end": 24.905
+        },
+        {
+          "text": "Se",
+          "start": 25.636,
+          "end": 25.794
+        },
+        {
+          "text": "não",
+          "start": 25.805,
+          "end": 25.975
+        },
+        {
+          "text": "vê",
+          "start": 25.985,
+          "end": 26.218
+        },
+        {
+          "text": "a",
+          "start": 26.409,
+          "end": 26.483
+        },
+        {
+          "text": "primavera",
+          "start": 26.494,
+          "end": 26.917
+        },
+        {
+          "text": "chega",
+          "start": 26.928,
+          "end": 27.172
+        }
+      ]
+    },
+    {
+      "start": 27.182,
+      "end": 29.619,
+      "text": "mais cedo Mas por que uma marmota",
+      "words": [
+        {
+          "text": "mais",
+          "start": 27.182,
+          "end": 27.373
+        },
+        {
+          "text": "cedo",
+          "start": 27.383,
+          "end": 27.68
+        },
+        {
+          "text": "Mas",
+          "start": 28.411,
+          "end": 28.665
+        },
+        {
+          "text": "por",
+          "start": 28.676,
+          "end": 28.824
+        },
+        {
+          "text": "que",
+          "start": 28.835,
+          "end": 28.962
+        },
+        {
+          "text": "uma",
+          "start": 28.972,
+          "end": 29.121
+        },
+        {
+          "text": "marmota",
+          "start": 29.131,
+          "end": 29.619
+        }
+      ]
+    },
+    {
+      "start": 30.35,
+      "end": 32.617,
+      "text": "A ideia veio da Europa No dia",
+      "words": [
+        {
+          "text": "A",
+          "start": 30.35,
+          "end": 30.466
+        },
+        {
+          "text": "ideia",
+          "start": 30.477,
+          "end": 30.816
+        },
+        {
+          "text": "veio",
+          "start": 30.826,
+          "end": 31.07
+        },
+        {
+          "text": "da",
+          "start": 31.081,
+          "end": 31.144
+        },
+        {
+          "text": "Europa",
+          "start": 31.155,
+          "end": 31.578
+        },
+        {
+          "text": "No",
+          "start": 32.309,
+          "end": 32.436
+        },
+        {
+          "text": "dia",
+          "start": 32.447,
+          "end": 32.617
+        }
+      ]
+    },
+    {
+      "start": 32.627,
+      "end": 34.523,
+      "text": "das velas sol forte era sinal de",
+      "words": [
+        {
+          "text": "das",
+          "start": 32.627,
+          "end": 32.807
+        },
+        {
+          "text": "velas",
+          "start": 32.818,
+          "end": 33.241
+        },
+        {
+          "text": "sol",
+          "start": 33.432,
+          "end": 33.602
+        },
+        {
+          "text": "forte",
+          "start": 33.612,
+          "end": 33.972
+        },
+        {
+          "text": "era",
+          "start": 33.983,
+          "end": 34.1
+        },
+        {
+          "text": "sinal",
+          "start": 34.11,
+          "end": 34.428
+        },
+        {
+          "text": "de",
+          "start": 34.439,
+          "end": 34.523
+        }
+      ]
+    },
+    {
+      "start": 34.534,
+      "end": 37.341,
+      "text": "mais frio pela frente Na Alemanha quem",
+      "words": [
+        {
+          "text": "mais",
+          "start": 34.534,
+          "end": 34.735
+        },
+        {
+          "text": "frio",
+          "start": 34.746,
+          "end": 35.011
+        },
+        {
+          "text": "pela",
+          "start": 35.021,
+          "end": 35.222
+        },
+        {
+          "text": "frente",
+          "start": 35.233,
+          "end": 35.614
+        },
+        {
+          "text": "Na",
+          "start": 36.345,
+          "end": 36.472
+        },
+        {
+          "text": "Alemanha",
+          "start": 36.483,
+          "end": 36.96
+        },
+        {
+          "text": "quem",
+          "start": 37.172,
+          "end": 37.341
+        }
+      ]
+    },
+    {
+      "start": 37.352,
+      "end": 39.534,
+      "text": "dava o recado era o texugo Os",
+      "words": [
+        {
+          "text": "dava",
+          "start": 37.352,
+          "end": 37.564
+        },
+        {
+          "text": "o",
+          "start": 37.574,
+          "end": 37.585
+        },
+        {
+          "text": "recado",
+          "start": 37.595,
+          "end": 38.04
+        },
+        {
+          "text": "era",
+          "start": 38.051,
+          "end": 38.167
+        },
+        {
+          "text": "o",
+          "start": 38.178,
+          "end": 38.21
+        },
+        {
+          "text": "texugo",
+          "start": 38.22,
+          "end": 38.697
+        },
+        {
+          "text": "Os",
+          "start": 39.428,
+          "end": 39.534
+        }
+      ]
+    },
+    {
+      "start": 39.544,
+      "end": 41.684,
+      "text": "imigrantes chegaram na América não acharam o",
+      "words": [
+        {
+          "text": "imigrantes",
+          "start": 39.544,
+          "end": 40.095
+        },
+        {
+          "text": "chegaram",
+          "start": 40.106,
+          "end": 40.392
+        },
+        {
+          "text": "na",
+          "start": 40.403,
+          "end": 40.477
+        },
+        {
+          "text": "América",
+          "start": 40.487,
+          "end": 40.837
+        },
+        {
+          "text": "não",
+          "start": 41.102,
+          "end": 41.314
+        },
+        {
+          "text": "acharam",
+          "start": 41.324,
+          "end": 41.653
+        },
+        {
+          "text": "o",
+          "start": 41.663,
+          "end": 41.684
+        }
+      ]
+    },
+    {
+      "start": 41.695,
+      "end": 46.017,
+      "text": "bicho e contrataram a marmota Aí em 1993",
+      "words": [
+        {
+          "text": "bicho",
+          "start": 41.695,
+          "end": 42.013
+        },
+        {
+          "text": "e",
+          "start": 42.278,
+          "end": 42.341
+        },
+        {
+          "text": "contrataram",
+          "start": 42.352,
+          "end": 42.892
+        },
+        {
+          "text": "a",
+          "start": 42.903,
+          "end": 42.924
+        },
+        {
+          "text": "marmota",
+          "start": 42.934,
+          "end": 43.4
+        },
+        {
+          "text": "Aí",
+          "start": 44.131,
+          "end": 44.439
+        },
+        {
+          "text": "em 1993",
+          "start": 44.619,
+          "end": 46.017
+        }
+      ]
+    },
+    {
+      "start": 46.292,
+      "end": 48.867,
+      "text": "um filme mudou tudo Um homem acorda",
+      "words": [
+        {
+          "text": "um",
+          "start": 46.292,
+          "end": 46.419
+        },
+        {
+          "text": "filme",
+          "start": 46.43,
+          "end": 46.695
+        },
+        {
+          "text": "mudou",
+          "start": 46.706,
+          "end": 47.002
+        },
+        {
+          "text": "tudo",
+          "start": 47.013,
+          "end": 47.309
+        },
+        {
+          "text": "Um",
+          "start": 48.04,
+          "end": 48.178
+        },
+        {
+          "text": "homem",
+          "start": 48.189,
+          "end": 48.453
+        },
+        {
+          "text": "acorda",
+          "start": 48.464,
+          "end": 48.867
+        }
+      ]
+    },
+    {
+      "start": 48.877,
+      "end": 52.066,
+      "text": "sempre no mesmo dia De novo E",
+      "words": [
+        {
+          "text": "sempre",
+          "start": 48.877,
+          "end": 49.258
+        },
+        {
+          "text": "no",
+          "start": 49.269,
+          "end": 49.343
+        },
+        {
+          "text": "mesmo",
+          "start": 49.354,
+          "end": 49.682
+        },
+        {
+          "text": "dia",
+          "start": 49.693,
+          "end": 49.989
+        },
+        {
+          "text": "De",
+          "start": 50.72,
+          "end": 50.89
+        },
+        {
+          "text": "novo",
+          "start": 50.9,
+          "end": 51.239
+        },
+        {
+          "text": "E",
+          "start": 51.97,
+          "end": 52.066
+        }
+      ]
+    },
+    {
+      "start": 52.076,
+      "end": 55.212,
+      "text": "de novo E de novo Hoje dia",
+      "words": [
+        {
+          "text": "de",
+          "start": 52.076,
+          "end": 52.182
+        },
+        {
+          "text": "novo",
+          "start": 52.193,
+          "end": 52.532
+        },
+        {
+          "text": "E",
+          "start": 53.263,
+          "end": 53.358
+        },
+        {
+          "text": "de",
+          "start": 53.369,
+          "end": 53.475
+        },
+        {
+          "text": "novo",
+          "start": 53.485,
+          "end": 53.824
+        },
+        {
+          "text": "Hoje",
+          "start": 54.555,
+          "end": 54.862
+        },
+        {
+          "text": "dia",
+          "start": 55.032,
+          "end": 55.212
+        }
+      ]
+    },
+    {
+      "start": 55.222,
+      "end": 56.886,
+      "text": "da marmota virou apelido de rotina que",
+      "words": [
+        {
+          "text": "da",
+          "start": 55.222,
+          "end": 55.297
+        },
+        {
+          "text": "marmota",
+          "start": 55.307,
+          "end": 55.731
+        },
+        {
+          "text": "virou",
+          "start": 55.742,
+          "end": 55.911
+        },
+        {
+          "text": "apelido",
+          "start": 55.922,
+          "end": 56.292
+        },
+        {
+          "text": "de",
+          "start": 56.303,
+          "end": 56.388
+        },
+        {
+          "text": "rotina",
+          "start": 56.398,
+          "end": 56.79
+        },
+        {
+          "text": "que",
+          "start": 56.801,
+          "end": 56.886
+        }
+      ]
+    },
+    {
+      "start": 56.896,
+      "end": 60.021,
+      "text": "não muda nunca E a previsão Nas",
+      "words": [
+        {
+          "text": "não",
+          "start": 56.896,
+          "end": 57.034
+        },
+        {
+          "text": "muda",
+          "start": 57.044,
+          "end": 57.288
+        },
+        {
+          "text": "nunca",
+          "start": 57.299,
+          "end": 57.638
+        },
+        {
+          "text": "E",
+          "start": 58.369,
+          "end": 58.475
+        },
+        {
+          "text": "a",
+          "start": 58.485,
+          "end": 58.549
+        },
+        {
+          "text": "previsão",
+          "start": 58.559,
+          "end": 59.057
+        },
+        {
+          "text": "Nas",
+          "start": 59.788,
+          "end": 60.021
+        }
+      ]
+    },
+    {
+      "start": 60.032,
+      "end": 62.447,
+      "text": "contas mais citadas a marmota acerta menos",
+      "words": [
+        {
+          "text": "contas",
+          "start": 60.032,
+          "end": 60.371
+        },
+        {
+          "text": "mais",
+          "start": 60.381,
+          "end": 60.583
+        },
+        {
+          "text": "citadas",
+          "start": 60.593,
+          "end": 61.102
+        },
+        {
+          "text": "a",
+          "start": 61.314,
+          "end": 61.366
+        },
+        {
+          "text": "marmota",
+          "start": 61.377,
+          "end": 61.78
+        },
+        {
+          "text": "acerta",
+          "start": 61.79,
+          "end": 62.129
+        },
+        {
+          "text": "menos",
+          "start": 62.14,
+          "end": 62.447
+        }
+      ]
+    },
+    {
+      "start": 62.458,
+      "end": 65.275,
+      "text": "de 40 por cento das vezes Mas ninguém",
+      "words": [
+        {
+          "text": "de",
+          "start": 62.458,
+          "end": 62.542
+        },
+        {
+          "text": "40 por",
+          "start": 62.553,
+          "end": 63.061
+        },
+        {
+          "text": "cento",
+          "start": 63.072,
+          "end": 63.337
+        },
+        {
+          "text": "das",
+          "start": 63.347,
+          "end": 63.517
+        },
+        {
+          "text": "vezes",
+          "start": 63.528,
+          "end": 63.919
+        },
+        {
+          "text": "Mas",
+          "start": 64.65,
+          "end": 64.915
+        },
+        {
+          "text": "ninguém",
+          "start": 64.926,
+          "end": 65.275
+        }
+      ]
+    },
+    {
+      "start": 65.286,
+      "end": 67.913,
+      "text": "vai lá pela previsão Vai porque no",
+      "words": [
+        {
+          "text": "vai",
+          "start": 65.286,
+          "end": 65.413
+        },
+        {
+          "text": "lá",
+          "start": 65.424,
+          "end": 65.583
+        },
+        {
+          "text": "pela",
+          "start": 65.593,
+          "end": 65.784
+        },
+        {
+          "text": "previsão",
+          "start": 65.794,
+          "end": 66.271
+        },
+        {
+          "text": "Vai",
+          "start": 67.002,
+          "end": 67.203
+        },
+        {
+          "text": "porque",
+          "start": 67.214,
+          "end": 67.542
+        },
+        {
+          "text": "no",
+          "start": 67.807,
+          "end": 67.913
+        }
+      ]
+    },
+    {
+      "start": 67.924,
+      "end": 69.979,
+      "text": "meio do inverno mais escuro uma cidade",
+      "words": [
+        {
+          "text": "meio",
+          "start": 67.924,
+          "end": 68.146
+        },
+        {
+          "text": "do",
+          "start": 68.157,
+          "end": 68.231
+        },
+        {
+          "text": "inverno",
+          "start": 68.242,
+          "end": 68.623
+        },
+        {
+          "text": "mais",
+          "start": 68.633,
+          "end": 68.792
+        },
+        {
+          "text": "escuro",
+          "start": 68.803,
+          "end": 69.237
+        },
+        {
+          "text": "uma",
+          "start": 69.481,
+          "end": 69.619
+        },
+        {
+          "text": "cidade",
+          "start": 69.629,
+          "end": 69.979
+        }
+      ]
+    },
+    {
+      "start": 69.989,
+      "end": 71.875,
+      "text": "inteira acorda cedo para esperar a primavera",
+      "words": [
+        {
+          "text": "inteira",
+          "start": 69.989,
+          "end": 70.244
+        },
+        {
+          "text": "acorda",
+          "start": 70.254,
+          "end": 70.561
+        },
+        {
+          "text": "cedo",
+          "start": 70.572,
+          "end": 70.869
+        },
+        {
+          "text": "para",
+          "start": 70.879,
+          "end": 70.996
+        },
+        {
+          "text": "esperar",
+          "start": 71.006,
+          "end": 71.335
+        },
+        {
+          "text": "a",
+          "start": 71.345,
+          "end": 71.398
+        },
+        {
+          "text": "primavera",
+          "start": 71.409,
+          "end": 71.875
+        }
+      ]
+    },
+    {
+      "start": 71.886,
+      "end": 74.025,
+      "text": "junto E tem uma festa que só",
+      "words": [
+        {
+          "text": "junto",
+          "start": 71.886,
+          "end": 72.235
+        },
+        {
+          "text": "E",
+          "start": 72.966,
+          "end": 73.072
+        },
+        {
+          "text": "tem",
+          "start": 73.083,
+          "end": 73.231
+        },
+        {
+          "text": "uma",
+          "start": 73.242,
+          "end": 73.39
+        },
+        {
+          "text": "festa",
+          "start": 73.4,
+          "end": 73.761
+        },
+        {
+          "text": "que",
+          "start": 73.771,
+          "end": 73.866
+        },
+        {
+          "text": "só",
+          "start": 73.877,
+          "end": 74.025
+        }
+      ]
+    },
+    {
+      "start": 74.036,
+      "end": 76.928,
+      "text": "acontece quando a Lua deixa Segue que",
+      "words": [
+        {
+          "text": "acontece",
+          "start": 74.036,
+          "end": 74.587
+        },
+        {
+          "text": "quando",
+          "start": 74.597,
+          "end": 74.767
+        },
+        {
+          "text": "a",
+          "start": 74.778,
+          "end": 74.809
+        },
+        {
+          "text": "Lua",
+          "start": 74.82,
+          "end": 75.074
+        },
+        {
+          "text": "deixa",
+          "start": 75.085,
+          "end": 75.445
+        },
+        {
+          "text": "Segue",
+          "start": 76.176,
+          "end": 76.674
+        },
+        {
+          "text": "que",
+          "start": 76.833,
+          "end": 76.928
+        }
+      ]
+    },
+    {
+      "start": 76.939,
+      "end": 77.542,
+      "text": "é o próximo",
+      "words": [
+        {
+          "text": "é",
+          "start": 76.939,
+          "end": 77.002
+        },
+        {
+          "text": "o",
+          "start": 77.013,
+          "end": 77.066
+        },
+        {
+          "text": "próximo",
+          "start": 77.076,
+          "end": 77.542
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Todo",
+      "start": 0.092,
+      "end": 0.378
+    },
+    {
+      "text": "ano",
+      "start": 0.389,
+      "end": 0.611
+    },
+    {
+      "text": "os",
+      "start": 0.876,
+      "end": 0.94
+    },
+    {
+      "text": "Estados",
+      "start": 0.95,
+      "end": 1.342
+    },
+    {
+      "text": "Unidos",
+      "start": 1.353,
+      "end": 1.734
+    },
+    {
+      "text": "param",
+      "start": 1.745,
+      "end": 1.936
+    },
+    {
+      "text": "para",
+      "start": 1.946,
+      "end": 2.105
+    },
+    {
+      "text": "perguntar",
+      "start": 2.116,
+      "end": 2.539
+    },
+    {
+      "text": "a",
+      "start": 2.55,
+      "end": 2.582
+    },
+    {
+      "text": "um",
+      "start": 2.592,
+      "end": 2.667
+    },
+    {
+      "text": "roedor",
+      "start": 2.677,
+      "end": 3.08
+    },
+    {
+      "text": "se",
+      "start": 3.09,
+      "end": 3.196
+    },
+    {
+      "text": "o",
+      "start": 3.207,
+      "end": 3.228
+    },
+    {
+      "text": "inverno",
+      "start": 3.239,
+      "end": 3.662
+    },
+    {
+      "text": "vai",
+      "start": 3.673,
+      "end": 3.789
+    },
+    {
+      "text": "acabar",
+      "start": 3.8,
+      "end": 4.181
+    },
+    {
+      "text": "E",
+      "start": 4.905,
+      "end": 5.032
+    },
+    {
+      "text": "ele",
+      "start": 5.042,
+      "end": 5.18
+    },
+    {
+      "text": "erra",
+      "start": 5.191,
+      "end": 5.424
+    },
+    {
+      "text": "mais",
+      "start": 5.434,
+      "end": 5.646
+    },
+    {
+      "text": "do",
+      "start": 5.657,
+      "end": 5.763
+    },
+    {
+      "text": "que",
+      "start": 5.773,
+      "end": 5.869
+    },
+    {
+      "text": "uma",
+      "start": 5.879,
+      "end": 5.996
+    },
+    {
+      "text": "moeda",
+      "start": 6.006,
+      "end": 6.398
+    },
+    {
+      "text": "É",
+      "start": 7.129,
+      "end": 7.256
+    },
+    {
+      "text": "dia",
+      "start": 7.267,
+      "end": 7.458
+    },
+    {
+      "text": "2 de fevereiro",
+      "start": 7.468,
+      "end": 8.252
+    },
+    {
+      "text": "numa",
+      "start": 8.485,
+      "end": 8.655
+    },
+    {
+      "text": "cidadezinha",
+      "start": 8.665,
+      "end": 9.227
+    },
+    {
+      "text": "da",
+      "start": 9.237,
+      "end": 9.322
+    },
+    {
+      "text": "Pensilvânia",
+      "start": 9.333,
+      "end": 9.958
+    },
+    {
+      "text": "Antes",
+      "start": 10.689,
+      "end": 11.006
+    },
+    {
+      "text": "do",
+      "start": 11.017,
+      "end": 11.102
+    },
+    {
+      "text": "sol",
+      "start": 11.112,
+      "end": 11.314
+    },
+    {
+      "text": "nascer",
+      "start": 11.324,
+      "end": 11.695
+    },
+    {
+      "text": "milhares",
+      "start": 11.928,
+      "end": 12.33
+    },
+    {
+      "text": "de",
+      "start": 12.341,
+      "end": 12.405
+    },
+    {
+      "text": "pessoas",
+      "start": 12.415,
+      "end": 12.86
+    },
+    {
+      "text": "se",
+      "start": 12.871,
+      "end": 12.966
+    },
+    {
+      "text": "juntam",
+      "start": 12.977,
+      "end": 13.305
+    },
+    {
+      "text": "no",
+      "start": 13.316,
+      "end": 13.39
+    },
+    {
+      "text": "frio",
+      "start": 13.4,
+      "end": 13.708
+    },
+    {
+      "text": "em",
+      "start": 13.941,
+      "end": 14.036
+    },
+    {
+      "text": "volta",
+      "start": 14.047,
+      "end": 14.375
+    },
+    {
+      "text": "de",
+      "start": 14.386,
+      "end": 14.46
+    },
+    {
+      "text": "um",
+      "start": 14.47,
+      "end": 14.576
+    },
+    {
+      "text": "toco",
+      "start": 14.587,
+      "end": 14.862
+    },
+    {
+      "text": "de",
+      "start": 14.873,
+      "end": 14.979
+    },
+    {
+      "text": "árvore",
+      "start": 14.989,
+      "end": 15.36
+    },
+    {
+      "text": "Homens",
+      "start": 16.091,
+      "end": 16.398
+    },
+    {
+      "text": "de",
+      "start": 16.409,
+      "end": 16.483
+    },
+    {
+      "text": "cartola",
+      "start": 16.494,
+      "end": 16.886
+    },
+    {
+      "text": "batem",
+      "start": 16.896,
+      "end": 17.193
+    },
+    {
+      "text": "na",
+      "start": 17.203,
+      "end": 17.331
+    },
+    {
+      "text": "portinha",
+      "start": 17.341,
+      "end": 17.775
+    },
+    {
+      "text": "e",
+      "start": 17.966,
+      "end": 18.03
+    },
+    {
+      "text": "tiram",
+      "start": 18.04,
+      "end": 18.316
+    },
+    {
+      "text": "de",
+      "start": 18.326,
+      "end": 18.432
+    },
+    {
+      "text": "lá",
+      "start": 18.443,
+      "end": 18.623
+    },
+    {
+      "text": "a",
+      "start": 18.633,
+      "end": 18.665
+    },
+    {
+      "text": "marmota",
+      "start": 18.676,
+      "end": 19.142
+    },
+    {
+      "text": "Phil",
+      "start": 19.153,
+      "end": 19.396
+    },
+    {
+      "text": "A",
+      "start": 20.127,
+      "end": 20.233
+    },
+    {
+      "text": "regra",
+      "start": 20.244,
+      "end": 20.572
+    },
+    {
+      "text": "é",
+      "start": 20.583,
+      "end": 20.625
+    },
+    {
+      "text": "simples",
+      "start": 20.636,
+      "end": 21.197
+    },
+    {
+      "text": "Se",
+      "start": 21.928,
+      "end": 22.097
+    },
+    {
+      "text": "ela",
+      "start": 22.108,
+      "end": 22.299
+    },
+    {
+      "text": "vê",
+      "start": 22.309,
+      "end": 22.426
+    },
+    {
+      "text": "a",
+      "start": 22.436,
+      "end": 22.521
+    },
+    {
+      "text": "própria",
+      "start": 22.532,
+      "end": 22.85
+    },
+    {
+      "text": "sombra",
+      "start": 22.86,
+      "end": 23.199
+    },
+    {
+      "text": "vêm",
+      "start": 23.432,
+      "end": 23.57
+    },
+    {
+      "text": "mais",
+      "start": 23.581,
+      "end": 23.771
+    },
+    {
+      "text": "seis",
+      "start": 23.782,
+      "end": 23.972
+    },
+    {
+      "text": "semanas",
+      "start": 23.983,
+      "end": 24.375
+    },
+    {
+      "text": "de",
+      "start": 24.386,
+      "end": 24.46
+    },
+    {
+      "text": "inverno",
+      "start": 24.47,
+      "end": 24.905
+    },
+    {
+      "text": "Se",
+      "start": 25.636,
+      "end": 25.794
+    },
+    {
+      "text": "não",
+      "start": 25.805,
+      "end": 25.975
+    },
+    {
+      "text": "vê",
+      "start": 25.985,
+      "end": 26.218
+    },
+    {
+      "text": "a",
+      "start": 26.409,
+      "end": 26.483
+    },
+    {
+      "text": "primavera",
+      "start": 26.494,
+      "end": 26.917
+    },
+    {
+      "text": "chega",
+      "start": 26.928,
+      "end": 27.172
+    },
+    {
+      "text": "mais",
+      "start": 27.182,
+      "end": 27.373
+    },
+    {
+      "text": "cedo",
+      "start": 27.383,
+      "end": 27.68
+    },
+    {
+      "text": "Mas",
+      "start": 28.411,
+      "end": 28.665
+    },
+    {
+      "text": "por",
+      "start": 28.676,
+      "end": 28.824
+    },
+    {
+      "text": "que",
+      "start": 28.835,
+      "end": 28.962
+    },
+    {
+      "text": "uma",
+      "start": 28.972,
+      "end": 29.121
+    },
+    {
+      "text": "marmota",
+      "start": 29.131,
+      "end": 29.619
+    },
+    {
+      "text": "A",
+      "start": 30.35,
+      "end": 30.466
+    },
+    {
+      "text": "ideia",
+      "start": 30.477,
+      "end": 30.816
+    },
+    {
+      "text": "veio",
+      "start": 30.826,
+      "end": 31.07
+    },
+    {
+      "text": "da",
+      "start": 31.081,
+      "end": 31.144
+    },
+    {
+      "text": "Europa",
+      "start": 31.155,
+      "end": 31.578
+    },
+    {
+      "text": "No",
+      "start": 32.309,
+      "end": 32.436
+    },
+    {
+      "text": "dia",
+      "start": 32.447,
+      "end": 32.617
+    },
+    {
+      "text": "das",
+      "start": 32.627,
+      "end": 32.807
+    },
+    {
+      "text": "velas",
+      "start": 32.818,
+      "end": 33.241
+    },
+    {
+      "text": "sol",
+      "start": 33.432,
+      "end": 33.602
+    },
+    {
+      "text": "forte",
+      "start": 33.612,
+      "end": 33.972
+    },
+    {
+      "text": "era",
+      "start": 33.983,
+      "end": 34.1
+    },
+    {
+      "text": "sinal",
+      "start": 34.11,
+      "end": 34.428
+    },
+    {
+      "text": "de",
+      "start": 34.439,
+      "end": 34.523
+    },
+    {
+      "text": "mais",
+      "start": 34.534,
+      "end": 34.735
+    },
+    {
+      "text": "frio",
+      "start": 34.746,
+      "end": 35.011
+    },
+    {
+      "text": "pela",
+      "start": 35.021,
+      "end": 35.222
+    },
+    {
+      "text": "frente",
+      "start": 35.233,
+      "end": 35.614
+    },
+    {
+      "text": "Na",
+      "start": 36.345,
+      "end": 36.472
+    },
+    {
+      "text": "Alemanha",
+      "start": 36.483,
+      "end": 36.96
+    },
+    {
+      "text": "quem",
+      "start": 37.172,
+      "end": 37.341
+    },
+    {
+      "text": "dava",
+      "start": 37.352,
+      "end": 37.564
+    },
+    {
+      "text": "o",
+      "start": 37.574,
+      "end": 37.585
+    },
+    {
+      "text": "recado",
+      "start": 37.595,
+      "end": 38.04
+    },
+    {
+      "text": "era",
+      "start": 38.051,
+      "end": 38.167
+    },
+    {
+      "text": "o",
+      "start": 38.178,
+      "end": 38.21
+    },
+    {
+      "text": "texugo",
+      "start": 38.22,
+      "end": 38.697
+    },
+    {
+      "text": "Os",
+      "start": 39.428,
+      "end": 39.534
+    },
+    {
+      "text": "imigrantes",
+      "start": 39.544,
+      "end": 40.095
+    },
+    {
+      "text": "chegaram",
+      "start": 40.106,
+      "end": 40.392
+    },
+    {
+      "text": "na",
+      "start": 40.403,
+      "end": 40.477
+    },
+    {
+      "text": "América",
+      "start": 40.487,
+      "end": 40.837
+    },
+    {
+      "text": "não",
+      "start": 41.102,
+      "end": 41.314
+    },
+    {
+      "text": "acharam",
+      "start": 41.324,
+      "end": 41.653
+    },
+    {
+      "text": "o",
+      "start": 41.663,
+      "end": 41.684
+    },
+    {
+      "text": "bicho",
+      "start": 41.695,
+      "end": 42.013
+    },
+    {
+      "text": "e",
+      "start": 42.278,
+      "end": 42.341
+    },
+    {
+      "text": "contrataram",
+      "start": 42.352,
+      "end": 42.892
+    },
+    {
+      "text": "a",
+      "start": 42.903,
+      "end": 42.924
+    },
+    {
+      "text": "marmota",
+      "start": 42.934,
+      "end": 43.4
+    },
+    {
+      "text": "Aí",
+      "start": 44.131,
+      "end": 44.439
+    },
+    {
+      "text": "em 1993",
+      "start": 44.619,
+      "end": 46.017
+    },
+    {
+      "text": "um",
+      "start": 46.292,
+      "end": 46.419
+    },
+    {
+      "text": "filme",
+      "start": 46.43,
+      "end": 46.695
+    },
+    {
+      "text": "mudou",
+      "start": 46.706,
+      "end": 47.002
+    },
+    {
+      "text": "tudo",
+      "start": 47.013,
+      "end": 47.309
+    },
+    {
+      "text": "Um",
+      "start": 48.04,
+      "end": 48.178
+    },
+    {
+      "text": "homem",
+      "start": 48.189,
+      "end": 48.453
+    },
+    {
+      "text": "acorda",
+      "start": 48.464,
+      "end": 48.867
+    },
+    {
+      "text": "sempre",
+      "start": 48.877,
+      "end": 49.258
+    },
+    {
+      "text": "no",
+      "start": 49.269,
+      "end": 49.343
+    },
+    {
+      "text": "mesmo",
+      "start": 49.354,
+      "end": 49.682
+    },
+    {
+      "text": "dia",
+      "start": 49.693,
+      "end": 49.989
+    },
+    {
+      "text": "De",
+      "start": 50.72,
+      "end": 50.89
+    },
+    {
+      "text": "novo",
+      "start": 50.9,
+      "end": 51.239
+    },
+    {
+      "text": "E",
+      "start": 51.97,
+      "end": 52.066
+    },
+    {
+      "text": "de",
+      "start": 52.076,
+      "end": 52.182
+    },
+    {
+      "text": "novo",
+      "start": 52.193,
+      "end": 52.532
+    },
+    {
+      "text": "E",
+      "start": 53.263,
+      "end": 53.358
+    },
+    {
+      "text": "de",
+      "start": 53.369,
+      "end": 53.475
+    },
+    {
+      "text": "novo",
+      "start": 53.485,
+      "end": 53.824
+    },
+    {
+      "text": "Hoje",
+      "start": 54.555,
+      "end": 54.862
+    },
+    {
+      "text": "dia",
+      "start": 55.032,
+      "end": 55.212
+    },
+    {
+      "text": "da",
+      "start": 55.222,
+      "end": 55.297
+    },
+    {
+      "text": "marmota",
+      "start": 55.307,
+      "end": 55.731
+    },
+    {
+      "text": "virou",
+      "start": 55.742,
+      "end": 55.911
+    },
+    {
+      "text": "apelido",
+      "start": 55.922,
+      "end": 56.292
+    },
+    {
+      "text": "de",
+      "start": 56.303,
+      "end": 56.388
+    },
+    {
+      "text": "rotina",
+      "start": 56.398,
+      "end": 56.79
+    },
+    {
+      "text": "que",
+      "start": 56.801,
+      "end": 56.886
+    },
+    {
+      "text": "não",
+      "start": 56.896,
+      "end": 57.034
+    },
+    {
+      "text": "muda",
+      "start": 57.044,
+      "end": 57.288
+    },
+    {
+      "text": "nunca",
+      "start": 57.299,
+      "end": 57.638
+    },
+    {
+      "text": "E",
+      "start": 58.369,
+      "end": 58.475
+    },
+    {
+      "text": "a",
+      "start": 58.485,
+      "end": 58.549
+    },
+    {
+      "text": "previsão",
+      "start": 58.559,
+      "end": 59.057
+    },
+    {
+      "text": "Nas",
+      "start": 59.788,
+      "end": 60.021
+    },
+    {
+      "text": "contas",
+      "start": 60.032,
+      "end": 60.371
+    },
+    {
+      "text": "mais",
+      "start": 60.381,
+      "end": 60.583
+    },
+    {
+      "text": "citadas",
+      "start": 60.593,
+      "end": 61.102
+    },
+    {
+      "text": "a",
+      "start": 61.314,
+      "end": 61.366
+    },
+    {
+      "text": "marmota",
+      "start": 61.377,
+      "end": 61.78
+    },
+    {
+      "text": "acerta",
+      "start": 61.79,
+      "end": 62.129
+    },
+    {
+      "text": "menos",
+      "start": 62.14,
+      "end": 62.447
+    },
+    {
+      "text": "de",
+      "start": 62.458,
+      "end": 62.542
+    },
+    {
+      "text": "40 por",
+      "start": 62.553,
+      "end": 63.061
+    },
+    {
+      "text": "cento",
+      "start": 63.072,
+      "end": 63.337
+    },
+    {
+      "text": "das",
+      "start": 63.347,
+      "end": 63.517
+    },
+    {
+      "text": "vezes",
+      "start": 63.528,
+      "end": 63.919
+    },
+    {
+      "text": "Mas",
+      "start": 64.65,
+      "end": 64.915
+    },
+    {
+      "text": "ninguém",
+      "start": 64.926,
+      "end": 65.275
+    },
+    {
+      "text": "vai",
+      "start": 65.286,
+      "end": 65.413
+    },
+    {
+      "text": "lá",
+      "start": 65.424,
+      "end": 65.583
+    },
+    {
+      "text": "pela",
+      "start": 65.593,
+      "end": 65.784
+    },
+    {
+      "text": "previsão",
+      "start": 65.794,
+      "end": 66.271
+    },
+    {
+      "text": "Vai",
+      "start": 67.002,
+      "end": 67.203
+    },
+    {
+      "text": "porque",
+      "start": 67.214,
+      "end": 67.542
+    },
+    {
+      "text": "no",
+      "start": 67.807,
+      "end": 67.913
+    },
+    {
+      "text": "meio",
+      "start": 67.924,
+      "end": 68.146
+    },
+    {
+      "text": "do",
+      "start": 68.157,
+      "end": 68.231
+    },
+    {
+      "text": "inverno",
+      "start": 68.242,
+      "end": 68.623
+    },
+    {
+      "text": "mais",
+      "start": 68.633,
+      "end": 68.792
+    },
+    {
+      "text": "escuro",
+      "start": 68.803,
+      "end": 69.237
+    },
+    {
+      "text": "uma",
+      "start": 69.481,
+      "end": 69.619
+    },
+    {
+      "text": "cidade",
+      "start": 69.629,
+      "end": 69.979
+    },
+    {
+      "text": "inteira",
+      "start": 69.989,
+      "end": 70.244
+    },
+    {
+      "text": "acorda",
+      "start": 70.254,
+      "end": 70.561
+    },
+    {
+      "text": "cedo",
+      "start": 70.572,
+      "end": 70.869
+    },
+    {
+      "text": "para",
+      "start": 70.879,
+      "end": 70.996
+    },
+    {
+      "text": "esperar",
+      "start": 71.006,
+      "end": 71.335
+    },
+    {
+      "text": "a",
+      "start": 71.345,
+      "end": 71.398
+    },
+    {
+      "text": "primavera",
+      "start": 71.409,
+      "end": 71.875
+    },
+    {
+      "text": "junto",
+      "start": 71.886,
+      "end": 72.235
+    },
+    {
+      "text": "E",
+      "start": 72.966,
+      "end": 73.072
+    },
+    {
+      "text": "tem",
+      "start": 73.083,
+      "end": 73.231
+    },
+    {
+      "text": "uma",
+      "start": 73.242,
+      "end": 73.39
+    },
+    {
+      "text": "festa",
+      "start": 73.4,
+      "end": 73.761
+    },
+    {
+      "text": "que",
+      "start": 73.771,
+      "end": 73.866
+    },
+    {
+      "text": "só",
+      "start": 73.877,
+      "end": 74.025
+    },
+    {
+      "text": "acontece",
+      "start": 74.036,
+      "end": 74.587
+    },
+    {
+      "text": "quando",
+      "start": 74.597,
+      "end": 74.767
+    },
+    {
+      "text": "a",
+      "start": 74.778,
+      "end": 74.809
+    },
+    {
+      "text": "Lua",
+      "start": 74.82,
+      "end": 75.074
+    },
+    {
+      "text": "deixa",
+      "start": 75.085,
+      "end": 75.445
+    },
+    {
+      "text": "Segue",
+      "start": 76.176,
+      "end": 76.674
+    },
+    {
+      "text": "que",
+      "start": 76.833,
+      "end": 76.928
+    },
+    {
+      "text": "é",
+      "start": 76.939,
+      "end": 77.002
+    },
+    {
+      "text": "o",
+      "start": 77.013,
+      "end": 77.066
+    },
+    {
+      "text": "próximo",
+      "start": 77.076,
+      "end": 77.542
+    }
+  ]
+}

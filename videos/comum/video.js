@@ -20,7 +20,8 @@ export async function video(def, montar) {
   const inicio = (k) => T[k] - 0.12;
   /** Frase grande dos primeiros segundos, que também serve de capa. */
   const gancho = (l1, l2, t, ate) => { if (t >= ate || !st.isPortrait) return; const o = { strokeColor: kit.C.ink, strokeWidth: 26, maxWidth: 930 }; kit.text(l1, kit.X, 215, 112, kit.C.cream, o); kit.text(l2, kit.X, 335, 128, kit.C.gold, o); };
-  const d3 = def.tresd ? (await import("./tresd.js")).criar3D(kit.ctx) : null;
-  const cenas = await montar({ ...kit, ...M, T, st, inicio, gancho, d3 });
+  const d3 = def.tresd || def.mundo ? (await import("./tresd.js")).criar3D(kit.ctx) : null;
+  const mundo = def.mundo ? (await import("./mundo.js")).criarMundo(st, kit, d3) : {};
+  const cenas = await montar({ ...kit, ...M, T, st, inicio, gancho, d3, ...mundo });
   kit.rodar([...cenas, (t) => kit.fim(t, T.fim, ...def.proximo)]);
 }

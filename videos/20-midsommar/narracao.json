@@ -1,0 +1,2463 @@
+{
+  "engine": "edge-tts",
+  "voice": "pt-BR-AntonioNeural",
+  "duration": 78.096,
+  "cues": [
+    {
+      "start": 0.092,
+      "end": 1.999,
+      "text": "Um filme de terror transformou esta festa",
+      "words": [
+        {
+          "text": "Um",
+          "start": 0.092,
+          "end": 0.241
+        },
+        {
+          "text": "filme",
+          "start": 0.251,
+          "end": 0.537
+        },
+        {
+          "text": "de",
+          "start": 0.548,
+          "end": 0.654
+        },
+        {
+          "text": "terror",
+          "start": 0.664,
+          "end": 0.993
+        },
+        {
+          "text": "transformou",
+          "start": 1.003,
+          "end": 1.469
+        },
+        {
+          "text": "esta",
+          "start": 1.48,
+          "end": 1.681
+        },
+        {
+          "text": "festa",
+          "start": 1.692,
+          "end": 1.999
+        }
+      ]
+    },
+    {
+      "start": 2.01,
+      "end": 4.587,
+      "text": "em pesadelo Na vida real o maior",
+      "words": [
+        {
+          "text": "em",
+          "start": 2.01,
+          "end": 2.073
+        },
+        {
+          "text": "pesadelo",
+          "start": 2.084,
+          "end": 2.561
+        },
+        {
+          "text": "Na",
+          "start": 3.284,
+          "end": 3.464
+        },
+        {
+          "text": "vida",
+          "start": 3.475,
+          "end": 3.708
+        },
+        {
+          "text": "real",
+          "start": 3.718,
+          "end": 4.015
+        },
+        {
+          "text": "o",
+          "start": 4.248,
+          "end": 4.29
+        },
+        {
+          "text": "maior",
+          "start": 4.301,
+          "end": 4.587
+        }
+      ]
+    },
+    {
+      "start": 4.597,
+      "end": 6.525,
+      "text": "susto é ver adulto dançando igual sapo",
+      "words": [
+        {
+          "text": "susto",
+          "start": 4.597,
+          "end": 4.926
+        },
+        {
+          "text": "é",
+          "start": 4.936,
+          "end": 4.979
+        },
+        {
+          "text": "ver",
+          "start": 4.989,
+          "end": 5.138
+        },
+        {
+          "text": "adulto",
+          "start": 5.148,
+          "end": 5.487
+        },
+        {
+          "text": "dançando",
+          "start": 5.498,
+          "end": 5.911
+        },
+        {
+          "text": "igual",
+          "start": 5.922,
+          "end": 6.144
+        },
+        {
+          "text": "sapo",
+          "start": 6.155,
+          "end": 6.525
+        }
+      ]
+    },
+    {
+      "start": 7.256,
+      "end": 8.93,
+      "text": "É o Midsommar o meio do verão",
+      "words": [
+        {
+          "text": "É",
+          "start": 7.256,
+          "end": 7.373
+        },
+        {
+          "text": "o",
+          "start": 7.383,
+          "end": 7.426
+        },
+        {
+          "text": "Midsommar",
+          "start": 7.436,
+          "end": 7.945
+        },
+        {
+          "text": "o",
+          "start": 8.231,
+          "end": 8.284
+        },
+        {
+          "text": "meio",
+          "start": 8.294,
+          "end": 8.58
+        },
+        {
+          "text": "do",
+          "start": 8.591,
+          "end": 8.686
+        },
+        {
+          "text": "verão",
+          "start": 8.697,
+          "end": 8.93
+        }
+      ]
+    },
+    {
+      "start": 8.941,
+      "end": 11.653,
+      "text": "na Suécia Cai sempre numa sexta-feira de",
+      "words": [
+        {
+          "text": "na",
+          "start": 8.941,
+          "end": 9.036
+        },
+        {
+          "text": "Suécia",
+          "start": 9.047,
+          "end": 9.513
+        },
+        {
+          "text": "Cai",
+          "start": 10.244,
+          "end": 10.434
+        },
+        {
+          "text": "sempre",
+          "start": 10.445,
+          "end": 10.794
+        },
+        {
+          "text": "numa",
+          "start": 10.805,
+          "end": 10.975
+        },
+        {
+          "text": "sexta-feira",
+          "start": 10.985,
+          "end": 11.557
+        },
+        {
+          "text": "de",
+          "start": 11.568,
+          "end": 11.653
+        }
+      ]
+    },
+    {
+      "start": 11.663,
+      "end": 13.252,
+      "text": "junho quando o sol quase não se",
+      "words": [
+        {
+          "text": "junho",
+          "start": 11.663,
+          "end": 11.981
+        },
+        {
+          "text": "quando",
+          "start": 12.193,
+          "end": 12.373
+        },
+        {
+          "text": "o",
+          "start": 12.383,
+          "end": 12.405
+        },
+        {
+          "text": "sol",
+          "start": 12.415,
+          "end": 12.617
+        },
+        {
+          "text": "quase",
+          "start": 12.627,
+          "end": 12.977
+        },
+        {
+          "text": "não",
+          "start": 12.987,
+          "end": 13.125
+        },
+        {
+          "text": "se",
+          "start": 13.136,
+          "end": 13.252
+        }
+      ]
+    },
+    {
+      "start": 13.263,
+      "end": 15.54,
+      "text": "põe Depois de um inverno inteiro no",
+      "words": [
+        {
+          "text": "põe",
+          "start": 13.263,
+          "end": 13.506
+        },
+        {
+          "text": "Depois",
+          "start": 14.237,
+          "end": 14.64
+        },
+        {
+          "text": "de",
+          "start": 14.65,
+          "end": 14.714
+        },
+        {
+          "text": "um",
+          "start": 14.725,
+          "end": 14.788
+        },
+        {
+          "text": "inverno",
+          "start": 14.799,
+          "end": 15.127
+        },
+        {
+          "text": "inteiro",
+          "start": 15.138,
+          "end": 15.466
+        },
+        {
+          "text": "no",
+          "start": 15.477,
+          "end": 15.54
+        }
+      ]
+    },
+    {
+      "start": 15.551,
+      "end": 18.242,
+      "text": "escuro dá para entender a alegria Todo",
+      "words": [
+        {
+          "text": "escuro",
+          "start": 15.551,
+          "end": 15.911
+        },
+        {
+          "text": "dá",
+          "start": 16.123,
+          "end": 16.25
+        },
+        {
+          "text": "para",
+          "start": 16.261,
+          "end": 16.409
+        },
+        {
+          "text": "entender",
+          "start": 16.419,
+          "end": 16.811
+        },
+        {
+          "text": "a",
+          "start": 16.822,
+          "end": 16.854
+        },
+        {
+          "text": "alegria",
+          "start": 16.864,
+          "end": 17.299
+        },
+        {
+          "text": "Todo",
+          "start": 18.03,
+          "end": 18.242
+        }
+      ]
+    },
+    {
+      "start": 18.252,
+      "end": 19.873,
+      "text": "mundo põe uma coroa de flores e",
+      "words": [
+        {
+          "text": "mundo",
+          "start": 18.252,
+          "end": 18.528
+        },
+        {
+          "text": "põe",
+          "start": 18.538,
+          "end": 18.708
+        },
+        {
+          "text": "uma",
+          "start": 18.718,
+          "end": 18.835
+        },
+        {
+          "text": "coroa",
+          "start": 18.845,
+          "end": 19.121
+        },
+        {
+          "text": "de",
+          "start": 19.131,
+          "end": 19.227
+        },
+        {
+          "text": "flores",
+          "start": 19.237,
+          "end": 19.629
+        },
+        {
+          "text": "e",
+          "start": 19.841,
+          "end": 19.873
+        }
+      ]
+    },
+    {
+      "start": 19.883,
+      "end": 22.648,
+      "text": "levanta um mastro coberto de folhas Muita",
+      "words": [
+        {
+          "text": "levanta",
+          "start": 19.883,
+          "end": 20.233
+        },
+        {
+          "text": "um",
+          "start": 20.244,
+          "end": 20.318
+        },
+        {
+          "text": "mastro",
+          "start": 20.328,
+          "end": 20.646
+        },
+        {
+          "text": "coberto",
+          "start": 20.657,
+          "end": 21.07
+        },
+        {
+          "text": "de",
+          "start": 21.081,
+          "end": 21.165
+        },
+        {
+          "text": "folhas",
+          "start": 21.176,
+          "end": 21.631
+        },
+        {
+          "text": "Muita",
+          "start": 22.362,
+          "end": 22.648
+        }
+      ]
+    },
+    {
+      "start": 22.659,
+      "end": 23.835,
+      "text": "gente diz que ele é um símbolo",
+      "words": [
+        {
+          "text": "gente",
+          "start": 22.659,
+          "end": 22.913
+        },
+        {
+          "text": "diz",
+          "start": 22.924,
+          "end": 23.136
+        },
+        {
+          "text": "que",
+          "start": 23.146,
+          "end": 23.241
+        },
+        {
+          "text": "ele",
+          "start": 23.252,
+          "end": 23.347
+        },
+        {
+          "text": "é",
+          "start": 23.358,
+          "end": 23.379
+        },
+        {
+          "text": "um",
+          "start": 23.39,
+          "end": 23.464
+        },
+        {
+          "text": "símbolo",
+          "start": 23.475,
+          "end": 23.835
+        }
+      ]
+    },
+    {
+      "start": 23.845,
+      "end": 26.684,
+      "text": "antigo de fertilidade Mas essa teoria é",
+      "words": [
+        {
+          "text": "antigo",
+          "start": 23.845,
+          "end": 24.195
+        },
+        {
+          "text": "de",
+          "start": 24.206,
+          "end": 24.29
+        },
+        {
+          "text": "fertilidade",
+          "start": 24.301,
+          "end": 24.989
+        },
+        {
+          "text": "Mas",
+          "start": 25.72,
+          "end": 25.9
+        },
+        {
+          "text": "essa",
+          "start": 25.911,
+          "end": 26.25
+        },
+        {
+          "text": "teoria",
+          "start": 26.261,
+          "end": 26.621
+        },
+        {
+          "text": "é",
+          "start": 26.631,
+          "end": 26.684
+        }
+      ]
+    },
+    {
+      "start": 26.695,
+      "end": 29.174,
+      "text": "contestada O nome dele parece vir de",
+      "words": [
+        {
+          "text": "contestada",
+          "start": 26.695,
+          "end": 27.299
+        },
+        {
+          "text": "O",
+          "start": 28.03,
+          "end": 28.114
+        },
+        {
+          "text": "nome",
+          "start": 28.125,
+          "end": 28.379
+        },
+        {
+          "text": "dele",
+          "start": 28.39,
+          "end": 28.612
+        },
+        {
+          "text": "parece",
+          "start": 28.623,
+          "end": 28.941
+        },
+        {
+          "text": "vir",
+          "start": 28.951,
+          "end": 29.11
+        },
+        {
+          "text": "de",
+          "start": 29.121,
+          "end": 29.174
+        }
+      ]
+    },
+    {
+      "start": 29.184,
+      "end": 30.741,
+      "text": "uma palavra que quer dizer enfeitar com",
+      "words": [
+        {
+          "text": "uma",
+          "start": 29.184,
+          "end": 29.29
+        },
+        {
+          "text": "palavra",
+          "start": 29.301,
+          "end": 29.672
+        },
+        {
+          "text": "que",
+          "start": 29.682,
+          "end": 29.778
+        },
+        {
+          "text": "quer",
+          "start": 29.788,
+          "end": 29.936
+        },
+        {
+          "text": "dizer",
+          "start": 29.947,
+          "end": 30.169
+        },
+        {
+          "text": "enfeitar",
+          "start": 30.18,
+          "end": 30.583
+        },
+        {
+          "text": "com",
+          "start": 30.593,
+          "end": 30.741
+        }
+      ]
+    },
+    {
+      "start": 30.752,
+      "end": 33.623,
+      "text": "verde E só E aí vem a",
+      "words": [
+        {
+          "text": "verde",
+          "start": 30.752,
+          "end": 31.091
+        },
+        {
+          "text": "E",
+          "start": 31.822,
+          "end": 31.928
+        },
+        {
+          "text": "só",
+          "start": 31.939,
+          "end": 32.256
+        },
+        {
+          "text": "E",
+          "start": 32.987,
+          "end": 33.093
+        },
+        {
+          "text": "aí",
+          "start": 33.104,
+          "end": 33.316
+        },
+        {
+          "text": "vem",
+          "start": 33.326,
+          "end": 33.538
+        },
+        {
+          "text": "a",
+          "start": 33.549,
+          "end": 33.623
+        }
+      ]
+    },
+    {
+      "start": 33.633,
+      "end": 36.695,
+      "text": "dança dos sapinhos Gente séria pulando em",
+      "words": [
+        {
+          "text": "dança",
+          "start": 33.633,
+          "end": 33.962
+        },
+        {
+          "text": "dos",
+          "start": 33.972,
+          "end": 34.121
+        },
+        {
+          "text": "sapinhos",
+          "start": 34.131,
+          "end": 34.65
+        },
+        {
+          "text": "Gente",
+          "start": 35.381,
+          "end": 35.72
+        },
+        {
+          "text": "séria",
+          "start": 35.731,
+          "end": 36.059
+        },
+        {
+          "text": "pulando",
+          "start": 36.303,
+          "end": 36.642
+        },
+        {
+          "text": "em",
+          "start": 36.653,
+          "end": 36.695
+        }
+      ]
+    },
+    {
+      "start": 36.706,
+      "end": 38.845,
+      "text": "roda cantando que sapo não tem orelha",
+      "words": [
+        {
+          "text": "roda",
+          "start": 36.706,
+          "end": 37.044
+        },
+        {
+          "text": "cantando",
+          "start": 37.256,
+          "end": 37.722
+        },
+        {
+          "text": "que",
+          "start": 37.733,
+          "end": 37.839
+        },
+        {
+          "text": "sapo",
+          "start": 37.85,
+          "end": 38.157
+        },
+        {
+          "text": "não",
+          "start": 38.167,
+          "end": 38.326
+        },
+        {
+          "text": "tem",
+          "start": 38.337,
+          "end": 38.464
+        },
+        {
+          "text": "orelha",
+          "start": 38.475,
+          "end": 38.845
+        }
+      ]
+    },
+    {
+      "start": 38.983,
+      "end": 41.472,
+      "text": "nem rabo À noite vem a parte",
+      "words": [
+        {
+          "text": "nem",
+          "start": 38.983,
+          "end": 39.174
+        },
+        {
+          "text": "rabo",
+          "start": 39.184,
+          "end": 39.534
+        },
+        {
+          "text": "À",
+          "start": 40.265,
+          "end": 40.36
+        },
+        {
+          "text": "noite",
+          "start": 40.371,
+          "end": 40.731
+        },
+        {
+          "text": "vem",
+          "start": 40.932,
+          "end": 41.102
+        },
+        {
+          "text": "a",
+          "start": 41.112,
+          "end": 41.197
+        },
+        {
+          "text": "parte",
+          "start": 41.208,
+          "end": 41.472
+        }
+      ]
+    },
+    {
+      "start": 41.483,
+      "end": 44.788,
+      "text": "mágica Você colhe sete flores diferentes em",
+      "words": [
+        {
+          "text": "mágica",
+          "start": 41.483,
+          "end": 41.875
+        },
+        {
+          "text": "Você",
+          "start": 42.606,
+          "end": 42.903
+        },
+        {
+          "text": "colhe",
+          "start": 42.913,
+          "end": 43.21
+        },
+        {
+          "text": "sete",
+          "start": 43.22,
+          "end": 43.517
+        },
+        {
+          "text": "flores",
+          "start": 43.528,
+          "end": 43.856
+        },
+        {
+          "text": "diferentes",
+          "start": 43.867,
+          "end": 44.47
+        },
+        {
+          "text": "em",
+          "start": 44.703,
+          "end": 44.788
+        }
+      ]
+    },
+    {
+      "start": 44.799,
+      "end": 47.288,
+      "text": "silêncio total e põe debaixo do travesseiro",
+      "words": [
+        {
+          "text": "silêncio",
+          "start": 44.799,
+          "end": 45.222
+        },
+        {
+          "text": "total",
+          "start": 45.233,
+          "end": 45.614
+        },
+        {
+          "text": "e",
+          "start": 45.922,
+          "end": 46.017
+        },
+        {
+          "text": "põe",
+          "start": 46.028,
+          "end": 46.186
+        },
+        {
+          "text": "debaixo",
+          "start": 46.197,
+          "end": 46.621
+        },
+        {
+          "text": "do",
+          "start": 46.631,
+          "end": 46.737
+        },
+        {
+          "text": "travesseiro",
+          "start": 46.748,
+          "end": 47.288
+        }
+      ]
+    },
+    {
+      "start": 48.019,
+      "end": 49.502,
+      "text": "Dizem que você sonha com quem vai",
+      "words": [
+        {
+          "text": "Dizem",
+          "start": 48.019,
+          "end": 48.369
+        },
+        {
+          "text": "que",
+          "start": 48.379,
+          "end": 48.453
+        },
+        {
+          "text": "você",
+          "start": 48.464,
+          "end": 48.676
+        },
+        {
+          "text": "sonha",
+          "start": 48.686,
+          "end": 49.025
+        },
+        {
+          "text": "com",
+          "start": 49.036,
+          "end": 49.184
+        },
+        {
+          "text": "quem",
+          "start": 49.195,
+          "end": 49.354
+        },
+        {
+          "text": "vai",
+          "start": 49.364,
+          "end": 49.502
+        }
+      ]
+    },
+    {
+      "start": 49.513,
+      "end": 52.383,
+      "text": "casar Se falar uma palavra já era",
+      "words": [
+        {
+          "text": "casar",
+          "start": 49.513,
+          "end": 49.852
+        },
+        {
+          "text": "Se",
+          "start": 50.583,
+          "end": 50.773
+        },
+        {
+          "text": "falar",
+          "start": 50.784,
+          "end": 51.091
+        },
+        {
+          "text": "uma",
+          "start": 51.102,
+          "end": 51.229
+        },
+        {
+          "text": "palavra",
+          "start": 51.239,
+          "end": 51.663
+        },
+        {
+          "text": "já",
+          "start": 51.917,
+          "end": 52.097
+        },
+        {
+          "text": "era",
+          "start": 52.108,
+          "end": 52.383
+        }
+      ]
+    },
+    {
+      "start": 53.114,
+      "end": 55.0,
+      "text": "No filme quem chega não consegue ir",
+      "words": [
+        {
+          "text": "No",
+          "start": 53.114,
+          "end": 53.284
+        },
+        {
+          "text": "filme",
+          "start": 53.294,
+          "end": 53.602
+        },
+        {
+          "text": "quem",
+          "start": 53.803,
+          "end": 53.983
+        },
+        {
+          "text": "chega",
+          "start": 53.994,
+          "end": 54.227
+        },
+        {
+          "text": "não",
+          "start": 54.237,
+          "end": 54.407
+        },
+        {
+          "text": "consegue",
+          "start": 54.417,
+          "end": 54.894
+        },
+        {
+          "text": "ir",
+          "start": 54.905,
+          "end": 55.0
+        }
+      ]
+    },
+    {
+      "start": 55.011,
+      "end": 57.691,
+      "text": "embora Na vida real ninguém quer ir",
+      "words": [
+        {
+          "text": "embora",
+          "start": 55.011,
+          "end": 55.403
+        },
+        {
+          "text": "Na",
+          "start": 56.133,
+          "end": 56.314
+        },
+        {
+          "text": "vida",
+          "start": 56.324,
+          "end": 56.547
+        },
+        {
+          "text": "real",
+          "start": 56.557,
+          "end": 56.864
+        },
+        {
+          "text": "ninguém",
+          "start": 57.055,
+          "end": 57.362
+        },
+        {
+          "text": "quer",
+          "start": 57.373,
+          "end": 57.532
+        },
+        {
+          "text": "ir",
+          "start": 57.542,
+          "end": 57.691
+        }
+      ]
+    },
+    {
+      "start": 57.892,
+      "end": 60.403,
+      "text": "tem batata morango música e uma mesa",
+      "words": [
+        {
+          "text": "tem",
+          "start": 57.892,
+          "end": 57.998
+        },
+        {
+          "text": "batata",
+          "start": 58.008,
+          "end": 58.475
+        },
+        {
+          "text": "morango",
+          "start": 58.665,
+          "end": 59.057
+        },
+        {
+          "text": "música",
+          "start": 59.301,
+          "end": 59.661
+        },
+        {
+          "text": "e",
+          "start": 59.894,
+          "end": 59.968
+        },
+        {
+          "text": "uma",
+          "start": 59.979,
+          "end": 60.127
+        },
+        {
+          "text": "mesa",
+          "start": 60.138,
+          "end": 60.403
+        }
+      ]
+    },
+    {
+      "start": 60.413,
+      "end": 62.966,
+      "text": "comprida onde sempre cabe mais um É",
+      "words": [
+        {
+          "text": "comprida",
+          "start": 60.413,
+          "end": 60.816
+        },
+        {
+          "text": "onde",
+          "start": 60.826,
+          "end": 61.038
+        },
+        {
+          "text": "sempre",
+          "start": 61.049,
+          "end": 61.409
+        },
+        {
+          "text": "cabe",
+          "start": 61.419,
+          "end": 61.663
+        },
+        {
+          "text": "mais",
+          "start": 61.674,
+          "end": 61.864
+        },
+        {
+          "text": "um",
+          "start": 61.875,
+          "end": 62.108
+        },
+        {
+          "text": "É",
+          "start": 62.839,
+          "end": 62.966
+        }
+      ]
+    },
+    {
+      "start": 62.977,
+      "end": 64.693,
+      "text": "uma das noites mais claras do ano",
+      "words": [
+        {
+          "text": "uma",
+          "start": 62.977,
+          "end": 63.167
+        },
+        {
+          "text": "das",
+          "start": 63.178,
+          "end": 63.337
+        },
+        {
+          "text": "noites",
+          "start": 63.347,
+          "end": 63.676
+        },
+        {
+          "text": "mais",
+          "start": 63.686,
+          "end": 63.919
+        },
+        {
+          "text": "claras",
+          "start": 63.93,
+          "end": 64.29
+        },
+        {
+          "text": "do",
+          "start": 64.301,
+          "end": 64.449
+        },
+        {
+          "text": "ano",
+          "start": 64.46,
+          "end": 64.693
+        }
+      ]
+    },
+    {
+      "start": 64.936,
+      "end": 67.797,
+      "text": "e ninguém quer passar sozinho Quando começou",
+      "words": [
+        {
+          "text": "e",
+          "start": 64.936,
+          "end": 65.0
+        },
+        {
+          "text": "ninguém",
+          "start": 65.011,
+          "end": 65.318
+        },
+        {
+          "text": "quer",
+          "start": 65.328,
+          "end": 65.477
+        },
+        {
+          "text": "passar",
+          "start": 65.487,
+          "end": 65.784
+        },
+        {
+          "text": "sozinho",
+          "start": 65.794,
+          "end": 66.282
+        },
+        {
+          "text": "Quando",
+          "start": 67.013,
+          "end": 67.267
+        },
+        {
+          "text": "começou",
+          "start": 67.278,
+          "end": 67.797
+        }
+      ]
+    },
+    {
+      "start": 68.528,
+      "end": 71.049,
+      "text": "Isso ninguém sabe ao certo E do",
+      "words": [
+        {
+          "text": "Isso",
+          "start": 68.528,
+          "end": 68.835
+        },
+        {
+          "text": "ninguém",
+          "start": 69.025,
+          "end": 69.322
+        },
+        {
+          "text": "sabe",
+          "start": 69.333,
+          "end": 69.608
+        },
+        {
+          "text": "ao",
+          "start": 69.619,
+          "end": 69.693
+        },
+        {
+          "text": "certo",
+          "start": 69.703,
+          "end": 70.085
+        },
+        {
+          "text": "E",
+          "start": 70.816,
+          "end": 70.911
+        },
+        {
+          "text": "do",
+          "start": 70.922,
+          "end": 71.049
+        }
+      ]
+    },
+    {
+      "start": 71.059,
+      "end": 73.146,
+      "text": "outro lado do planeta no mesmo mês",
+      "words": [
+        {
+          "text": "outro",
+          "start": 71.059,
+          "end": 71.314
+        },
+        {
+          "text": "lado",
+          "start": 71.324,
+          "end": 71.568
+        },
+        {
+          "text": "do",
+          "start": 71.578,
+          "end": 71.663
+        },
+        {
+          "text": "planeta",
+          "start": 71.674,
+          "end": 72.119
+        },
+        {
+          "text": "no",
+          "start": 72.373,
+          "end": 72.489
+        },
+        {
+          "text": "mesmo",
+          "start": 72.5,
+          "end": 72.828
+        },
+        {
+          "text": "mês",
+          "start": 72.839,
+          "end": 73.146
+        }
+      ]
+    },
+    {
+      "start": 73.39,
+      "end": 74.905,
+      "text": "um povo inteiro pedia para o sol",
+      "words": [
+        {
+          "text": "um",
+          "start": 73.39,
+          "end": 73.517
+        },
+        {
+          "text": "povo",
+          "start": 73.528,
+          "end": 73.782
+        },
+        {
+          "text": "inteiro",
+          "start": 73.792,
+          "end": 74.11
+        },
+        {
+          "text": "pedia",
+          "start": 74.121,
+          "end": 74.47
+        },
+        {
+          "text": "para",
+          "start": 74.481,
+          "end": 74.608
+        },
+        {
+          "text": "o",
+          "start": 74.619,
+          "end": 74.65
+        },
+        {
+          "text": "sol",
+          "start": 74.661,
+          "end": 74.905
+        }
+      ]
+    },
+    {
+      "start": 74.915,
+      "end": 77.373,
+      "text": "voltar Segue que é o próximo",
+      "words": [
+        {
+          "text": "voltar",
+          "start": 74.915,
+          "end": 75.275
+        },
+        {
+          "text": "Segue",
+          "start": 76.006,
+          "end": 76.504
+        },
+        {
+          "text": "que",
+          "start": 76.663,
+          "end": 76.758
+        },
+        {
+          "text": "é",
+          "start": 76.769,
+          "end": 76.833
+        },
+        {
+          "text": "o",
+          "start": 76.843,
+          "end": 76.896
+        },
+        {
+          "text": "próximo",
+          "start": 76.907,
+          "end": 77.373
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Um",
+      "start": 0.092,
+      "end": 0.241
+    },
+    {
+      "text": "filme",
+      "start": 0.251,
+      "end": 0.537
+    },
+    {
+      "text": "de",
+      "start": 0.548,
+      "end": 0.654
+    },
+    {
+      "text": "terror",
+      "start": 0.664,
+      "end": 0.993
+    },
+    {
+      "text": "transformou",
+      "start": 1.003,
+      "end": 1.469
+    },
+    {
+      "text": "esta",
+      "start": 1.48,
+      "end": 1.681
+    },
+    {
+      "text": "festa",
+      "start": 1.692,
+      "end": 1.999
+    },
+    {
+      "text": "em",
+      "start": 2.01,
+      "end": 2.073
+    },
+    {
+      "text": "pesadelo",
+      "start": 2.084,
+      "end": 2.561
+    },
+    {
+      "text": "Na",
+      "start": 3.284,
+      "end": 3.464
+    },
+    {
+      "text": "vida",
+      "start": 3.475,
+      "end": 3.708
+    },
+    {
+      "text": "real",
+      "start": 3.718,
+      "end": 4.015
+    },
+    {
+      "text": "o",
+      "start": 4.248,
+      "end": 4.29
+    },
+    {
+      "text": "maior",
+      "start": 4.301,
+      "end": 4.587
+    },
+    {
+      "text": "susto",
+      "start": 4.597,
+      "end": 4.926
+    },
+    {
+      "text": "é",
+      "start": 4.936,
+      "end": 4.979
+    },
+    {
+      "text": "ver",
+      "start": 4.989,
+      "end": 5.138
+    },
+    {
+      "text": "adulto",
+      "start": 5.148,
+      "end": 5.487
+    },
+    {
+      "text": "dançando",
+      "start": 5.498,
+      "end": 5.911
+    },
+    {
+      "text": "igual",
+      "start": 5.922,
+      "end": 6.144
+    },
+    {
+      "text": "sapo",
+      "start": 6.155,
+      "end": 6.525
+    },
+    {
+      "text": "É",
+      "start": 7.256,
+      "end": 7.373
+    },
+    {
+      "text": "o",
+      "start": 7.383,
+      "end": 7.426
+    },
+    {
+      "text": "Midsommar",
+      "start": 7.436,
+      "end": 7.945
+    },
+    {
+      "text": "o",
+      "start": 8.231,
+      "end": 8.284
+    },
+    {
+      "text": "meio",
+      "start": 8.294,
+      "end": 8.58
+    },
+    {
+      "text": "do",
+      "start": 8.591,
+      "end": 8.686
+    },
+    {
+      "text": "verão",
+      "start": 8.697,
+      "end": 8.93
+    },
+    {
+      "text": "na",
+      "start": 8.941,
+      "end": 9.036
+    },
+    {
+      "text": "Suécia",
+      "start": 9.047,
+      "end": 9.513
+    },
+    {
+      "text": "Cai",
+      "start": 10.244,
+      "end": 10.434
+    },
+    {
+      "text": "sempre",
+      "start": 10.445,
+      "end": 10.794
+    },
+    {
+      "text": "numa",
+      "start": 10.805,
+      "end": 10.975
+    },
+    {
+      "text": "sexta-feira",
+      "start": 10.985,
+      "end": 11.557
+    },
+    {
+      "text": "de",
+      "start": 11.568,
+      "end": 11.653
+    },
+    {
+      "text": "junho",
+      "start": 11.663,
+      "end": 11.981
+    },
+    {
+      "text": "quando",
+      "start": 12.193,
+      "end": 12.373
+    },
+    {
+      "text": "o",
+      "start": 12.383,
+      "end": 12.405
+    },
+    {
+      "text": "sol",
+      "start": 12.415,
+      "end": 12.617
+    },
+    {
+      "text": "quase",
+      "start": 12.627,
+      "end": 12.977
+    },
+    {
+      "text": "não",
+      "start": 12.987,
+      "end": 13.125
+    },
+    {
+      "text": "se",
+      "start": 13.136,
+      "end": 13.252
+    },
+    {
+      "text": "põe",
+      "start": 13.263,
+      "end": 13.506
+    },
+    {
+      "text": "Depois",
+      "start": 14.237,
+      "end": 14.64
+    },
+    {
+      "text": "de",
+      "start": 14.65,
+      "end": 14.714
+    },
+    {
+      "text": "um",
+      "start": 14.725,
+      "end": 14.788
+    },
+    {
+      "text": "inverno",
+      "start": 14.799,
+      "end": 15.127
+    },
+    {
+      "text": "inteiro",
+      "start": 15.138,
+      "end": 15.466
+    },
+    {
+      "text": "no",
+      "start": 15.477,
+      "end": 15.54
+    },
+    {
+      "text": "escuro",
+      "start": 15.551,
+      "end": 15.911
+    },
+    {
+      "text": "dá",
+      "start": 16.123,
+      "end": 16.25
+    },
+    {
+      "text": "para",
+      "start": 16.261,
+      "end": 16.409
+    },
+    {
+      "text": "entender",
+      "start": 16.419,
+      "end": 16.811
+    },
+    {
+      "text": "a",
+      "start": 16.822,
+      "end": 16.854
+    },
+    {
+      "text": "alegria",
+      "start": 16.864,
+      "end": 17.299
+    },
+    {
+      "text": "Todo",
+      "start": 18.03,
+      "end": 18.242
+    },
+    {
+      "text": "mundo",
+      "start": 18.252,
+      "end": 18.528
+    },
+    {
+      "text": "põe",
+      "start": 18.538,
+      "end": 18.708
+    },
+    {
+      "text": "uma",
+      "start": 18.718,
+      "end": 18.835
+    },
+    {
+      "text": "coroa",
+      "start": 18.845,
+      "end": 19.121
+    },
+    {
+      "text": "de",
+      "start": 19.131,
+      "end": 19.227
+    },
+    {
+      "text": "flores",
+      "start": 19.237,
+      "end": 19.629
+    },
+    {
+      "text": "e",
+      "start": 19.841,
+      "end": 19.873
+    },
+    {
+      "text": "levanta",
+      "start": 19.883,
+      "end": 20.233
+    },
+    {
+      "text": "um",
+      "start": 20.244,
+      "end": 20.318
+    },
+    {
+      "text": "mastro",
+      "start": 20.328,
+      "end": 20.646
+    },
+    {
+      "text": "coberto",
+      "start": 20.657,
+      "end": 21.07
+    },
+    {
+      "text": "de",
+      "start": 21.081,
+      "end": 21.165
+    },
+    {
+      "text": "folhas",
+      "start": 21.176,
+      "end": 21.631
+    },
+    {
+      "text": "Muita",
+      "start": 22.362,
+      "end": 22.648
+    },
+    {
+      "text": "gente",
+      "start": 22.659,
+      "end": 22.913
+    },
+    {
+      "text": "diz",
+      "start": 22.924,
+      "end": 23.136
+    },
+    {
+      "text": "que",
+      "start": 23.146,
+      "end": 23.241
+    },
+    {
+      "text": "ele",
+      "start": 23.252,
+      "end": 23.347
+    },
+    {
+      "text": "é",
+      "start": 23.358,
+      "end": 23.379
+    },
+    {
+      "text": "um",
+      "start": 23.39,
+      "end": 23.464
+    },
+    {
+      "text": "símbolo",
+      "start": 23.475,
+      "end": 23.835
+    },
+    {
+      "text": "antigo",
+      "start": 23.845,
+      "end": 24.195
+    },
+    {
+      "text": "de",
+      "start": 24.206,
+      "end": 24.29
+    },
+    {
+      "text": "fertilidade",
+      "start": 24.301,
+      "end": 24.989
+    },
+    {
+      "text": "Mas",
+      "start": 25.72,
+      "end": 25.9
+    },
+    {
+      "text": "essa",
+      "start": 25.911,
+      "end": 26.25
+    },
+    {
+      "text": "teoria",
+      "start": 26.261,
+      "end": 26.621
+    },
+    {
+      "text": "é",
+      "start": 26.631,
+      "end": 26.684
+    },
+    {
+      "text": "contestada",
+      "start": 26.695,
+      "end": 27.299
+    },
+    {
+      "text": "O",
+      "start": 28.03,
+      "end": 28.114
+    },
+    {
+      "text": "nome",
+      "start": 28.125,
+      "end": 28.379
+    },
+    {
+      "text": "dele",
+      "start": 28.39,
+      "end": 28.612
+    },
+    {
+      "text": "parece",
+      "start": 28.623,
+      "end": 28.941
+    },
+    {
+      "text": "vir",
+      "start": 28.951,
+      "end": 29.11
+    },
+    {
+      "text": "de",
+      "start": 29.121,
+      "end": 29.174
+    },
+    {
+      "text": "uma",
+      "start": 29.184,
+      "end": 29.29
+    },
+    {
+      "text": "palavra",
+      "start": 29.301,
+      "end": 29.672
+    },
+    {
+      "text": "que",
+      "start": 29.682,
+      "end": 29.778
+    },
+    {
+      "text": "quer",
+      "start": 29.788,
+      "end": 29.936
+    },
+    {
+      "text": "dizer",
+      "start": 29.947,
+      "end": 30.169
+    },
+    {
+      "text": "enfeitar",
+      "start": 30.18,
+      "end": 30.583
+    },
+    {
+      "text": "com",
+      "start": 30.593,
+      "end": 30.741
+    },
+    {
+      "text": "verde",
+      "start": 30.752,
+      "end": 31.091
+    },
+    {
+      "text": "E",
+      "start": 31.822,
+      "end": 31.928
+    },
+    {
+      "text": "só",
+      "start": 31.939,
+      "end": 32.256
+    },
+    {
+      "text": "E",
+      "start": 32.987,
+      "end": 33.093
+    },
+    {
+      "text": "aí",
+      "start": 33.104,
+      "end": 33.316
+    },
+    {
+      "text": "vem",
+      "start": 33.326,
+      "end": 33.538
+    },
+    {
+      "text": "a",
+      "start": 33.549,
+      "end": 33.623
+    },
+    {
+      "text": "dança",
+      "start": 33.633,
+      "end": 33.962
+    },
+    {
+      "text": "dos",
+      "start": 33.972,
+      "end": 34.121
+    },
+    {
+      "text": "sapinhos",
+      "start": 34.131,
+      "end": 34.65
+    },
+    {
+      "text": "Gente",
+      "start": 35.381,
+      "end": 35.72
+    },
+    {
+      "text": "séria",
+      "start": 35.731,
+      "end": 36.059
+    },
+    {
+      "text": "pulando",
+      "start": 36.303,
+      "end": 36.642
+    },
+    {
+      "text": "em",
+      "start": 36.653,
+      "end": 36.695
+    },
+    {
+      "text": "roda",
+      "start": 36.706,
+      "end": 37.044
+    },
+    {
+      "text": "cantando",
+      "start": 37.256,
+      "end": 37.722
+    },
+    {
+      "text": "que",
+      "start": 37.733,
+      "end": 37.839
+    },
+    {
+      "text": "sapo",
+      "start": 37.85,
+      "end": 38.157
+    },
+    {
+      "text": "não",
+      "start": 38.167,
+      "end": 38.326
+    },
+    {
+      "text": "tem",
+      "start": 38.337,
+      "end": 38.464
+    },
+    {
+      "text": "orelha",
+      "start": 38.475,
+      "end": 38.845
+    },
+    {
+      "text": "nem",
+      "start": 38.983,
+      "end": 39.174
+    },
+    {
+      "text": "rabo",
+      "start": 39.184,
+      "end": 39.534
+    },
+    {
+      "text": "À",
+      "start": 40.265,
+      "end": 40.36
+    },
+    {
+      "text": "noite",
+      "start": 40.371,
+      "end": 40.731
+    },
+    {
+      "text": "vem",
+      "start": 40.932,
+      "end": 41.102
+    },
+    {
+      "text": "a",
+      "start": 41.112,
+      "end": 41.197
+    },
+    {
+      "text": "parte",
+      "start": 41.208,
+      "end": 41.472
+    },
+    {
+      "text": "mágica",
+      "start": 41.483,
+      "end": 41.875
+    },
+    {
+      "text": "Você",
+      "start": 42.606,
+      "end": 42.903
+    },
+    {
+      "text": "colhe",
+      "start": 42.913,
+      "end": 43.21
+    },
+    {
+      "text": "sete",
+      "start": 43.22,
+      "end": 43.517
+    },
+    {
+      "text": "flores",
+      "start": 43.528,
+      "end": 43.856
+    },
+    {
+      "text": "diferentes",
+      "start": 43.867,
+      "end": 44.47
+    },
+    {
+      "text": "em",
+      "start": 44.703,
+      "end": 44.788
+    },
+    {
+      "text": "silêncio",
+      "start": 44.799,
+      "end": 45.222
+    },
+    {
+      "text": "total",
+      "start": 45.233,
+      "end": 45.614
+    },
+    {
+      "text": "e",
+      "start": 45.922,
+      "end": 46.017
+    },
+    {
+      "text": "põe",
+      "start": 46.028,
+      "end": 46.186
+    },
+    {
+      "text": "debaixo",
+      "start": 46.197,
+      "end": 46.621
+    },
+    {
+      "text": "do",
+      "start": 46.631,
+      "end": 46.737
+    },
+    {
+      "text": "travesseiro",
+      "start": 46.748,
+      "end": 47.288
+    },
+    {
+      "text": "Dizem",
+      "start": 48.019,
+      "end": 48.369
+    },
+    {
+      "text": "que",
+      "start": 48.379,
+      "end": 48.453
+    },
+    {
+      "text": "você",
+      "start": 48.464,
+      "end": 48.676
+    },
+    {
+      "text": "sonha",
+      "start": 48.686,
+      "end": 49.025
+    },
+    {
+      "text": "com",
+      "start": 49.036,
+      "end": 49.184
+    },
+    {
+      "text": "quem",
+      "start": 49.195,
+      "end": 49.354
+    },
+    {
+      "text": "vai",
+      "start": 49.364,
+      "end": 49.502
+    },
+    {
+      "text": "casar",
+      "start": 49.513,
+      "end": 49.852
+    },
+    {
+      "text": "Se",
+      "start": 50.583,
+      "end": 50.773
+    },
+    {
+      "text": "falar",
+      "start": 50.784,
+      "end": 51.091
+    },
+    {
+      "text": "uma",
+      "start": 51.102,
+      "end": 51.229
+    },
+    {
+      "text": "palavra",
+      "start": 51.239,
+      "end": 51.663
+    },
+    {
+      "text": "já",
+      "start": 51.917,
+      "end": 52.097
+    },
+    {
+      "text": "era",
+      "start": 52.108,
+      "end": 52.383
+    },
+    {
+      "text": "No",
+      "start": 53.114,
+      "end": 53.284
+    },
+    {
+      "text": "filme",
+      "start": 53.294,
+      "end": 53.602
+    },
+    {
+      "text": "quem",
+      "start": 53.803,
+      "end": 53.983
+    },
+    {
+      "text": "chega",
+      "start": 53.994,
+      "end": 54.227
+    },
+    {
+      "text": "não",
+      "start": 54.237,
+      "end": 54.407
+    },
+    {
+      "text": "consegue",
+      "start": 54.417,
+      "end": 54.894
+    },
+    {
+      "text": "ir",
+      "start": 54.905,
+      "end": 55.0
+    },
+    {
+      "text": "embora",
+      "start": 55.011,
+      "end": 55.403
+    },
+    {
+      "text": "Na",
+      "start": 56.133,
+      "end": 56.314
+    },
+    {
+      "text": "vida",
+      "start": 56.324,
+      "end": 56.547
+    },
+    {
+      "text": "real",
+      "start": 56.557,
+      "end": 56.864
+    },
+    {
+      "text": "ninguém",
+      "start": 57.055,
+      "end": 57.362
+    },
+    {
+      "text": "quer",
+      "start": 57.373,
+      "end": 57.532
+    },
+    {
+      "text": "ir",
+      "start": 57.542,
+      "end": 57.691
+    },
+    {
+      "text": "tem",
+      "start": 57.892,
+      "end": 57.998
+    },
+    {
+      "text": "batata",
+      "start": 58.008,
+      "end": 58.475
+    },
+    {
+      "text": "morango",
+      "start": 58.665,
+      "end": 59.057
+    },
+    {
+      "text": "música",
+      "start": 59.301,
+      "end": 59.661
+    },
+    {
+      "text": "e",
+      "start": 59.894,
+      "end": 59.968
+    },
+    {
+      "text": "uma",
+      "start": 59.979,
+      "end": 60.127
+    },
+    {
+      "text": "mesa",
+      "start": 60.138,
+      "end": 60.403
+    },
+    {
+      "text": "comprida",
+      "start": 60.413,
+      "end": 60.816
+    },
+    {
+      "text": "onde",
+      "start": 60.826,
+      "end": 61.038
+    },
+    {
+      "text": "sempre",
+      "start": 61.049,
+      "end": 61.409
+    },
+    {
+      "text": "cabe",
+      "start": 61.419,
+      "end": 61.663
+    },
+    {
+      "text": "mais",
+      "start": 61.674,
+      "end": 61.864
+    },
+    {
+      "text": "um",
+      "start": 61.875,
+      "end": 62.108
+    },
+    {
+      "text": "É",
+      "start": 62.839,
+      "end": 62.966
+    },
+    {
+      "text": "uma",
+      "start": 62.977,
+      "end": 63.167
+    },
+    {
+      "text": "das",
+      "start": 63.178,
+      "end": 63.337
+    },
+    {
+      "text": "noites",
+      "start": 63.347,
+      "end": 63.676
+    },
+    {
+      "text": "mais",
+      "start": 63.686,
+      "end": 63.919
+    },
+    {
+      "text": "claras",
+      "start": 63.93,
+      "end": 64.29
+    },
+    {
+      "text": "do",
+      "start": 64.301,
+      "end": 64.449
+    },
+    {
+      "text": "ano",
+      "start": 64.46,
+      "end": 64.693
+    },
+    {
+      "text": "e",
+      "start": 64.936,
+      "end": 65.0
+    },
+    {
+      "text": "ninguém",
+      "start": 65.011,
+      "end": 65.318
+    },
+    {
+      "text": "quer",
+      "start": 65.328,
+      "end": 65.477
+    },
+    {
+      "text": "passar",
+      "start": 65.487,
+      "end": 65.784
+    },
+    {
+      "text": "sozinho",
+      "start": 65.794,
+      "end": 66.282
+    },
+    {
+      "text": "Quando",
+      "start": 67.013,
+      "end": 67.267
+    },
+    {
+      "text": "começou",
+      "start": 67.278,
+      "end": 67.797
+    },
+    {
+      "text": "Isso",
+      "start": 68.528,
+      "end": 68.835
+    },
+    {
+      "text": "ninguém",
+      "start": 69.025,
+      "end": 69.322
+    },
+    {
+      "text": "sabe",
+      "start": 69.333,
+      "end": 69.608
+    },
+    {
+      "text": "ao",
+      "start": 69.619,
+      "end": 69.693
+    },
+    {
+      "text": "certo",
+      "start": 69.703,
+      "end": 70.085
+    },
+    {
+      "text": "E",
+      "start": 70.816,
+      "end": 70.911
+    },
+    {
+      "text": "do",
+      "start": 70.922,
+      "end": 71.049
+    },
+    {
+      "text": "outro",
+      "start": 71.059,
+      "end": 71.314
+    },
+    {
+      "text": "lado",
+      "start": 71.324,
+      "end": 71.568
+    },
+    {
+      "text": "do",
+      "start": 71.578,
+      "end": 71.663
+    },
+    {
+      "text": "planeta",
+      "start": 71.674,
+      "end": 72.119
+    },
+    {
+      "text": "no",
+      "start": 72.373,
+      "end": 72.489
+    },
+    {
+      "text": "mesmo",
+      "start": 72.5,
+      "end": 72.828
+    },
+    {
+      "text": "mês",
+      "start": 72.839,
+      "end": 73.146
+    },
+    {
+      "text": "um",
+      "start": 73.39,
+      "end": 73.517
+    },
+    {
+      "text": "povo",
+      "start": 73.528,
+      "end": 73.782
+    },
+    {
+      "text": "inteiro",
+      "start": 73.792,
+      "end": 74.11
+    },
+    {
+      "text": "pedia",
+      "start": 74.121,
+      "end": 74.47
+    },
+    {
+      "text": "para",
+      "start": 74.481,
+      "end": 74.608
+    },
+    {
+      "text": "o",
+      "start": 74.619,
+      "end": 74.65
+    },
+    {
+      "text": "sol",
+      "start": 74.661,
+      "end": 74.905
+    },
+    {
+      "text": "voltar",
+      "start": 74.915,
+      "end": 75.275
+    },
+    {
+      "text": "Segue",
+      "start": 76.006,
+      "end": 76.504
+    },
+    {
+      "text": "que",
+      "start": 76.663,
+      "end": 76.758
+    },
+    {
+      "text": "é",
+      "start": 76.769,
+      "end": 76.833
+    },
+    {
+      "text": "o",
+      "start": 76.843,
+      "end": 76.896
+    },
+    {
+      "text": "próximo",
+      "start": 76.907,
+      "end": 77.373
+    }
+  ]
+}

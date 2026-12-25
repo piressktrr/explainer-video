@@ -12,6 +12,7 @@ import os
 import wave
 import numpy as np
 from scipy import signal
+from world_audio import WORLD_BGM, WORLD_SFX, world_bgm, world_sfx
 
 SR = 48000
 
@@ -57,6 +58,8 @@ def stereo_pan(mono: np.ndarray, pan: float = 0.0) -> np.ndarray:
 def synth_sfx(kind: str, seed: int = 42, pan: float = 0.0) -> np.ndarray:
     rng = np.random.default_rng(seed)
     k = kind.lower().strip()
+    if k in WORLD_SFX:
+        return world_sfx(k, seed, pan)
 
     if k == "whoosh":
         dur = 0.36
@@ -202,6 +205,8 @@ CHORD_PROGRESSIONS = {
 
 
 def synth_bgm(style: str, duration: float, seed: int = 7) -> np.ndarray:
+    if style in WORLD_BGM:
+        return world_bgm(style, duration)
     total_n = max(1, int(duration * SR))
     chords = CHORD_PROGRESSIONS.get(style, CHORD_PROGRESSIONS["editorial_pulse"])
     bar_dur = 3.2 if style not in ("minimal_pad", "docu_drone") else 4.8
@@ -278,8 +283,8 @@ def write_wav_stereo(path: str, audio: np.ndarray):
 
 def main():
     parser = argparse.ArgumentParser(description="Synthesize procedural Foley SFX or BGM WAV")
-    parser.add_argument("--sfx", help="SFX name (whoosh, pop, click, keystroke, marker, riser, sub_drop, chime, radar_ping, paper_flip, data_tick, glitch, shutter, stamp)")
-    parser.add_argument("--bgm", help="BGM style (editorial_pulse, minimal_pad, cyber_grid, docu_drone, bento_warm, finance_drive)")
+    parser.add_argument("--sfx", help="SFX name (whoosh, pop, click, keystroke, marker, riser, sub_drop, chime, radar_ping, paper_flip, data_tick, glitch, shutter, stamp, or any name in world_audio.WORLD_SFX)")
+    parser.add_argument("--bgm", help="BGM style (editorial_pulse, minimal_pad, cyber_grid, docu_drone, bento_warm, finance_drive, or any name in world_audio.WORLD_BGM)")
     parser.add_argument("--duration", type=float, default=12.0, help="Duration in seconds for BGM")
     parser.add_argument("--out", required=True, help="Output WAV path")
     args = parser.parse_args()

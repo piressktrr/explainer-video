@@ -1,0 +1,2413 @@
+{
+  "engine": "edge-tts",
+  "voice": "pt-BR-AntonioNeural",
+  "duration": 79.944,
+  "cues": [
+    {
+      "start": 0.092,
+      "end": 1.978,
+      "text": "No alto dos Andes um povo inteiro",
+      "words": [
+        {
+          "text": "No",
+          "start": 0.092,
+          "end": 0.272
+        },
+        {
+          "text": "alto",
+          "start": 0.283,
+          "end": 0.527
+        },
+        {
+          "text": "dos",
+          "start": 0.537,
+          "end": 0.633
+        },
+        {
+          "text": "Andes",
+          "start": 0.643,
+          "end": 1.025
+        },
+        {
+          "text": "um",
+          "start": 1.3,
+          "end": 1.427
+        },
+        {
+          "text": "povo",
+          "start": 1.438,
+          "end": 1.692
+        },
+        {
+          "text": "inteiro",
+          "start": 1.703,
+          "end": 1.978
+        }
+      ]
+    },
+    {
+      "start": 1.989,
+      "end": 3.694,
+      "text": "acordava no escuro para fazer um pedido",
+      "words": [
+        {
+          "text": "acordava",
+          "start": 1.989,
+          "end": 2.444
+        },
+        {
+          "text": "no",
+          "start": 2.455,
+          "end": 2.529
+        },
+        {
+          "text": "escuro",
+          "start": 2.539,
+          "end": 2.878
+        },
+        {
+          "text": "para",
+          "start": 2.889,
+          "end": 3.058
+        },
+        {
+          "text": "fazer",
+          "start": 3.069,
+          "end": 3.313
+        },
+        {
+          "text": "um",
+          "start": 3.323,
+          "end": 3.387
+        },
+        {
+          "text": "pedido",
+          "start": 3.397,
+          "end": 3.694
+        }
+      ]
+    },
+    {
+      "start": 3.705,
+      "end": 6.25,
+      "text": "ao sol volta Era o Inti Raymi",
+      "words": [
+        {
+          "text": "ao",
+          "start": 3.705,
+          "end": 3.768
+        },
+        {
+          "text": "sol",
+          "start": 3.779,
+          "end": 4.065
+        },
+        {
+          "text": "volta",
+          "start": 4.308,
+          "end": 4.658
+        },
+        {
+          "text": "Era",
+          "start": 5.381,
+          "end": 5.561
+        },
+        {
+          "text": "o",
+          "start": 5.572,
+          "end": 5.604
+        },
+        {
+          "text": "Inti",
+          "start": 5.614,
+          "end": 5.879
+        },
+        {
+          "text": "Raymi",
+          "start": 5.89,
+          "end": 6.25
+        }
+      ]
+    },
+    {
+      "start": 6.43,
+      "end": 8.369,
+      "text": "a festa do sol a mais importante",
+      "words": [
+        {
+          "text": "a",
+          "start": 6.43,
+          "end": 6.515
+        },
+        {
+          "text": "festa",
+          "start": 6.525,
+          "end": 6.843
+        },
+        {
+          "text": "do",
+          "start": 6.854,
+          "end": 6.939
+        },
+        {
+          "text": "sol",
+          "start": 6.949,
+          "end": 7.267
+        },
+        {
+          "text": "a",
+          "start": 7.436,
+          "end": 7.5
+        },
+        {
+          "text": "mais",
+          "start": 7.511,
+          "end": 7.744
+        },
+        {
+          "text": "importante",
+          "start": 7.754,
+          "end": 8.369
+        }
+      ]
+    },
+    {
+      "start": 8.379,
+      "end": 10.858,
+      "text": "do império inca Em junho no sul",
+      "words": [
+        {
+          "text": "do",
+          "start": 8.379,
+          "end": 8.453
+        },
+        {
+          "text": "império",
+          "start": 8.464,
+          "end": 8.824
+        },
+        {
+          "text": "inca",
+          "start": 8.835,
+          "end": 9.089
+        },
+        {
+          "text": "Em",
+          "start": 9.82,
+          "end": 9.968
+        },
+        {
+          "text": "junho",
+          "start": 9.979,
+          "end": 10.286
+        },
+        {
+          "text": "no",
+          "start": 10.551,
+          "end": 10.646
+        },
+        {
+          "text": "sul",
+          "start": 10.657,
+          "end": 10.858
+        }
+      ]
+    },
+    {
+      "start": 10.869,
+      "end": 13.061,
+      "text": "do planeta os dias vão encolhendo até",
+      "words": [
+        {
+          "text": "do",
+          "start": 10.869,
+          "end": 10.953
+        },
+        {
+          "text": "planeta",
+          "start": 10.964,
+          "end": 11.42
+        },
+        {
+          "text": "os",
+          "start": 11.642,
+          "end": 11.78
+        },
+        {
+          "text": "dias",
+          "start": 11.79,
+          "end": 12.034
+        },
+        {
+          "text": "vão",
+          "start": 12.044,
+          "end": 12.193
+        },
+        {
+          "text": "encolhendo",
+          "start": 12.203,
+          "end": 12.701
+        },
+        {
+          "text": "até",
+          "start": 12.881,
+          "end": 13.061
+        }
+      ]
+    },
+    {
+      "start": 13.072,
+      "end": 15.297,
+      "text": "chegar o mais curto do ano Para",
+      "words": [
+        {
+          "text": "chegar",
+          "start": 13.072,
+          "end": 13.39
+        },
+        {
+          "text": "o",
+          "start": 13.4,
+          "end": 13.432
+        },
+        {
+          "text": "mais",
+          "start": 13.443,
+          "end": 13.697
+        },
+        {
+          "text": "curto",
+          "start": 13.708,
+          "end": 14.025
+        },
+        {
+          "text": "do",
+          "start": 14.036,
+          "end": 14.153
+        },
+        {
+          "text": "ano",
+          "start": 14.163,
+          "end": 14.396
+        },
+        {
+          "text": "Para",
+          "start": 15.127,
+          "end": 15.297
+        }
+      ]
+    },
+    {
+      "start": 15.307,
+      "end": 17.701,
+      "text": "quem vive da terra dava medo E",
+      "words": [
+        {
+          "text": "quem",
+          "start": 15.307,
+          "end": 15.498
+        },
+        {
+          "text": "vive",
+          "start": 15.508,
+          "end": 15.731
+        },
+        {
+          "text": "da",
+          "start": 15.742,
+          "end": 15.847
+        },
+        {
+          "text": "terra",
+          "start": 15.858,
+          "end": 16.133
+        },
+        {
+          "text": "dava",
+          "start": 16.303,
+          "end": 16.568
+        },
+        {
+          "text": "medo",
+          "start": 16.578,
+          "end": 16.864
+        },
+        {
+          "text": "E",
+          "start": 17.595,
+          "end": 17.701
+        }
+      ]
+    },
+    {
+      "start": 17.712,
+      "end": 20.561,
+      "text": "se ele não voltasse Então em Cusco",
+      "words": [
+        {
+          "text": "se",
+          "start": 17.712,
+          "end": 17.85
+        },
+        {
+          "text": "ele",
+          "start": 17.86,
+          "end": 17.987
+        },
+        {
+          "text": "não",
+          "start": 17.998,
+          "end": 18.146
+        },
+        {
+          "text": "voltasse",
+          "start": 18.157,
+          "end": 18.676
+        },
+        {
+          "text": "Então",
+          "start": 19.407,
+          "end": 19.852
+        },
+        {
+          "text": "em",
+          "start": 20.064,
+          "end": 20.169
+        },
+        {
+          "text": "Cusco",
+          "start": 20.18,
+          "end": 20.561
+        }
+      ]
+    },
+    {
+      "start": 20.689,
+      "end": 22.669,
+      "text": "a multidão se juntava antes do amanhecer",
+      "words": [
+        {
+          "text": "a",
+          "start": 20.689,
+          "end": 20.752
+        },
+        {
+          "text": "multidão",
+          "start": 20.763,
+          "end": 21.229
+        },
+        {
+          "text": "se",
+          "start": 21.239,
+          "end": 21.335
+        },
+        {
+          "text": "juntava",
+          "start": 21.345,
+          "end": 21.758
+        },
+        {
+          "text": "antes",
+          "start": 21.769,
+          "end": 22.044
+        },
+        {
+          "text": "do",
+          "start": 22.055,
+          "end": 22.15
+        },
+        {
+          "text": "amanhecer",
+          "start": 22.161,
+          "end": 22.669
+        }
+      ]
+    },
+    {
+      "start": 22.903,
+      "end": 25.911,
+      "text": "em silêncio olhando para as montanhas Quando",
+      "words": [
+        {
+          "text": "em",
+          "start": 22.903,
+          "end": 22.966
+        },
+        {
+          "text": "silêncio",
+          "start": 22.977,
+          "end": 23.464
+        },
+        {
+          "text": "olhando",
+          "start": 23.676,
+          "end": 24.036
+        },
+        {
+          "text": "para",
+          "start": 24.047,
+          "end": 24.195
+        },
+        {
+          "text": "as",
+          "start": 24.206,
+          "end": 24.29
+        },
+        {
+          "text": "montanhas",
+          "start": 24.301,
+          "end": 24.915
+        },
+        {
+          "text": "Quando",
+          "start": 25.646,
+          "end": 25.911
+        }
+      ]
+    },
+    {
+      "start": 25.922,
+      "end": 28.559,
+      "text": "o primeiro raio aparecia o imperador chamado",
+      "words": [
+        {
+          "text": "o",
+          "start": 25.922,
+          "end": 25.943
+        },
+        {
+          "text": "primeiro",
+          "start": 25.953,
+          "end": 26.261
+        },
+        {
+          "text": "raio",
+          "start": 26.271,
+          "end": 26.536
+        },
+        {
+          "text": "aparecia",
+          "start": 26.547,
+          "end": 27.087
+        },
+        {
+          "text": "o",
+          "start": 27.246,
+          "end": 27.32
+        },
+        {
+          "text": "imperador",
+          "start": 27.331,
+          "end": 27.85
+        },
+        {
+          "text": "chamado",
+          "start": 28.136,
+          "end": 28.559
+        }
+      ]
+    },
+    {
+      "start": 28.57,
+      "end": 30.477,
+      "text": "de filho do sol levantava um copo",
+      "words": [
+        {
+          "text": "de",
+          "start": 28.57,
+          "end": 28.676
+        },
+        {
+          "text": "filho",
+          "start": 28.686,
+          "end": 28.93
+        },
+        {
+          "text": "do",
+          "start": 28.941,
+          "end": 29.025
+        },
+        {
+          "text": "sol",
+          "start": 29.036,
+          "end": 29.311
+        },
+        {
+          "text": "levantava",
+          "start": 29.576,
+          "end": 30.074
+        },
+        {
+          "text": "um",
+          "start": 30.085,
+          "end": 30.169
+        },
+        {
+          "text": "copo",
+          "start": 30.18,
+          "end": 30.477
+        }
+      ]
+    },
+    {
+      "start": 30.487,
+      "end": 33.03,
+      "text": "de ouro e brindava com ele Se",
+      "words": [
+        {
+          "text": "de",
+          "start": 30.487,
+          "end": 30.593
+        },
+        {
+          "text": "ouro",
+          "start": 30.604,
+          "end": 30.837
+        },
+        {
+          "text": "e",
+          "start": 31.102,
+          "end": 31.186
+        },
+        {
+          "text": "brindava",
+          "start": 31.197,
+          "end": 31.674
+        },
+        {
+          "text": "com",
+          "start": 31.684,
+          "end": 31.864
+        },
+        {
+          "text": "ele",
+          "start": 31.875,
+          "end": 32.119
+        },
+        {
+          "text": "Se",
+          "start": 32.85,
+          "end": 33.03
+        }
+      ]
+    },
+    {
+      "start": 33.04,
+      "end": 34.216,
+      "text": "você já viu A Nova Onda do",
+      "words": [
+        {
+          "text": "você",
+          "start": 33.04,
+          "end": 33.284
+        },
+        {
+          "text": "já",
+          "start": 33.294,
+          "end": 33.422
+        },
+        {
+          "text": "viu",
+          "start": 33.432,
+          "end": 33.623
+        },
+        {
+          "text": "A",
+          "start": 33.633,
+          "end": 33.665
+        },
+        {
+          "text": "Nova",
+          "start": 33.676,
+          "end": 33.898
+        },
+        {
+          "text": "Onda",
+          "start": 33.909,
+          "end": 34.131
+        },
+        {
+          "text": "do",
+          "start": 34.142,
+          "end": 34.216
+        }
+      ]
+    },
+    {
+      "start": 34.227,
+      "end": 36.261,
+      "text": "Imperador agora sabe por que tem sol",
+      "words": [
+        {
+          "text": "Imperador",
+          "start": 34.227,
+          "end": 34.703
+        },
+        {
+          "text": "agora",
+          "start": 34.979,
+          "end": 35.275
+        },
+        {
+          "text": "sabe",
+          "start": 35.286,
+          "end": 35.572
+        },
+        {
+          "text": "por",
+          "start": 35.583,
+          "end": 35.72
+        },
+        {
+          "text": "que",
+          "start": 35.731,
+          "end": 35.858
+        },
+        {
+          "text": "tem",
+          "start": 35.869,
+          "end": 36.017
+        },
+        {
+          "text": "sol",
+          "start": 36.028,
+          "end": 36.261
+        }
+      ]
+    },
+    {
+      "start": 36.271,
+      "end": 39.46,
+      "text": "em todo canto Aí vieram os espanhóis",
+      "words": [
+        {
+          "text": "em",
+          "start": 36.271,
+          "end": 36.377
+        },
+        {
+          "text": "todo",
+          "start": 36.388,
+          "end": 36.663
+        },
+        {
+          "text": "canto",
+          "start": 36.674,
+          "end": 37.013
+        },
+        {
+          "text": "Aí",
+          "start": 37.744,
+          "end": 38.072
+        },
+        {
+          "text": "vieram",
+          "start": 38.337,
+          "end": 38.729
+        },
+        {
+          "text": "os",
+          "start": 38.739,
+          "end": 38.792
+        },
+        {
+          "text": "espanhóis",
+          "start": 38.803,
+          "end": 39.46
+        }
+      ]
+    },
+    {
+      "start": 40.191,
+      "end": 44.534,
+      "text": "Em 1572 a festa foi proibida Quem continuou",
+      "words": [
+        {
+          "text": "Em 1572",
+          "start": 40.191,
+          "end": 41.769
+        },
+        {
+          "text": "a",
+          "start": 41.992,
+          "end": 42.066
+        },
+        {
+          "text": "festa",
+          "start": 42.076,
+          "end": 42.447
+        },
+        {
+          "text": "foi",
+          "start": 42.458,
+          "end": 42.585
+        },
+        {
+          "text": "proibida",
+          "start": 42.595,
+          "end": 43.061
+        },
+        {
+          "text": "Quem",
+          "start": 43.792,
+          "end": 43.983
+        },
+        {
+          "text": "continuou",
+          "start": 43.994,
+          "end": 44.534
+        }
+      ]
+    },
+    {
+      "start": 44.735,
+      "end": 48.718,
+      "text": "continuou escondido E ela quase sumiu Quase",
+      "words": [
+        {
+          "text": "continuou",
+          "start": 44.735,
+          "end": 45.254
+        },
+        {
+          "text": "escondido",
+          "start": 45.265,
+          "end": 45.816
+        },
+        {
+          "text": "E",
+          "start": 46.547,
+          "end": 46.621
+        },
+        {
+          "text": "ela",
+          "start": 46.631,
+          "end": 46.833
+        },
+        {
+          "text": "quase",
+          "start": 46.843,
+          "end": 47.172
+        },
+        {
+          "text": "sumiu",
+          "start": 47.182,
+          "end": 47.564
+        },
+        {
+          "text": "Quase",
+          "start": 48.294,
+          "end": 48.718
+        }
+      ]
+    },
+    {
+      "start": 49.449,
+      "end": 52.246,
+      "text": "Porque alguém tinha escrito tudo Garcilaso de",
+      "words": [
+        {
+          "text": "Porque",
+          "start": 49.449,
+          "end": 49.693
+        },
+        {
+          "text": "alguém",
+          "start": 49.703,
+          "end": 49.968
+        },
+        {
+          "text": "tinha",
+          "start": 49.979,
+          "end": 50.148
+        },
+        {
+          "text": "escrito",
+          "start": 50.159,
+          "end": 50.53
+        },
+        {
+          "text": "tudo",
+          "start": 50.54,
+          "end": 50.847
+        },
+        {
+          "text": "Garcilaso",
+          "start": 51.578,
+          "end": 52.161
+        },
+        {
+          "text": "de",
+          "start": 52.172,
+          "end": 52.246
+        }
+      ]
+    },
+    {
+      "start": 52.256,
+      "end": 54.131,
+      "text": "la Vega filho de uma princesa inca",
+      "words": [
+        {
+          "text": "la",
+          "start": 52.256,
+          "end": 52.373
+        },
+        {
+          "text": "Vega",
+          "start": 52.383,
+          "end": 52.701
+        },
+        {
+          "text": "filho",
+          "start": 52.934,
+          "end": 53.157
+        },
+        {
+          "text": "de",
+          "start": 53.167,
+          "end": 53.231
+        },
+        {
+          "text": "uma",
+          "start": 53.242,
+          "end": 53.347
+        },
+        {
+          "text": "princesa",
+          "start": 53.358,
+          "end": 53.814
+        },
+        {
+          "text": "inca",
+          "start": 53.824,
+          "end": 54.131
+        }
+      ]
+    },
+    {
+      "start": 54.142,
+      "end": 57.733,
+      "text": "e de um espanhol Em 1944 o povo",
+      "words": [
+        {
+          "text": "e",
+          "start": 54.142,
+          "end": 54.195
+        },
+        {
+          "text": "de",
+          "start": 54.206,
+          "end": 54.301
+        },
+        {
+          "text": "um",
+          "start": 54.311,
+          "end": 54.407
+        },
+        {
+          "text": "espanhol",
+          "start": 54.417,
+          "end": 54.862
+        },
+        {
+          "text": "Em 1944",
+          "start": 55.593,
+          "end": 57.119
+        },
+        {
+          "text": "o",
+          "start": 57.352,
+          "end": 57.436
+        },
+        {
+          "text": "povo",
+          "start": 57.447,
+          "end": 57.733
+        }
+      ]
+    },
+    {
+      "start": 57.744,
+      "end": 59.873,
+      "text": "de Cusco pegou aquelas histórias montou um",
+      "words": [
+        {
+          "text": "de",
+          "start": 57.744,
+          "end": 57.839
+        },
+        {
+          "text": "Cusco",
+          "start": 57.85,
+          "end": 58.157
+        },
+        {
+          "text": "pegou",
+          "start": 58.167,
+          "end": 58.422
+        },
+        {
+          "text": "aquelas",
+          "start": 58.432,
+          "end": 58.676
+        },
+        {
+          "text": "histórias",
+          "start": 58.686,
+          "end": 59.237
+        },
+        {
+          "text": "montou",
+          "start": 59.449,
+          "end": 59.767
+        },
+        {
+          "text": "um",
+          "start": 59.778,
+          "end": 59.873
+        }
+      ]
+    },
+    {
+      "start": 59.883,
+      "end": 62.934,
+      "text": "roteiro e a festa voltou Hoje todo",
+      "words": [
+        {
+          "text": "roteiro",
+          "start": 59.883,
+          "end": 60.318
+        },
+        {
+          "text": "e",
+          "start": 60.519,
+          "end": 60.593
+        },
+        {
+          "text": "a",
+          "start": 60.604,
+          "end": 60.689
+        },
+        {
+          "text": "festa",
+          "start": 60.699,
+          "end": 61.059
+        },
+        {
+          "text": "voltou",
+          "start": 61.07,
+          "end": 61.451
+        },
+        {
+          "text": "Hoje",
+          "start": 62.182,
+          "end": 62.532
+        },
+        {
+          "text": "todo",
+          "start": 62.691,
+          "end": 62.934
+        }
+      ]
+    },
+    {
+      "start": 62.945,
+      "end": 65.466,
+      "text": "24 de junho a cidade inteira para e o",
+      "words": [
+        {
+          "text": "24 de junho",
+          "start": 62.945,
+          "end": 63.835
+        },
+        {
+          "text": "a",
+          "start": 64.068,
+          "end": 64.121
+        },
+        {
+          "text": "cidade",
+          "start": 64.131,
+          "end": 64.47
+        },
+        {
+          "text": "inteira",
+          "start": 64.481,
+          "end": 64.788
+        },
+        {
+          "text": "para",
+          "start": 64.799,
+          "end": 65.042
+        },
+        {
+          "text": "e",
+          "start": 65.307,
+          "end": 65.403
+        },
+        {
+          "text": "o",
+          "start": 65.413,
+          "end": 65.466
+        }
+      ]
+    },
+    {
+      "start": 65.477,
+      "end": 67.458,
+      "text": "sol é recebido de novo com música",
+      "words": [
+        {
+          "text": "sol",
+          "start": 65.477,
+          "end": 65.72
+        },
+        {
+          "text": "é",
+          "start": 65.731,
+          "end": 65.763
+        },
+        {
+          "text": "recebido",
+          "start": 65.773,
+          "end": 66.197
+        },
+        {
+          "text": "de",
+          "start": 66.208,
+          "end": 66.314
+        },
+        {
+          "text": "novo",
+          "start": 66.324,
+          "end": 66.631
+        },
+        {
+          "text": "com",
+          "start": 66.864,
+          "end": 67.044
+        },
+        {
+          "text": "música",
+          "start": 67.055,
+          "end": 67.458
+        }
+      ]
+    },
+    {
+      "start": 67.659,
+      "end": 69.799,
+      "text": "cor e gente do mundo todo Dá",
+      "words": [
+        {
+          "text": "cor",
+          "start": 67.659,
+          "end": 67.839
+        },
+        {
+          "text": "e",
+          "start": 67.85,
+          "end": 67.871
+        },
+        {
+          "text": "gente",
+          "start": 67.881,
+          "end": 68.21
+        },
+        {
+          "text": "do",
+          "start": 68.22,
+          "end": 68.305
+        },
+        {
+          "text": "mundo",
+          "start": 68.316,
+          "end": 68.602
+        },
+        {
+          "text": "todo",
+          "start": 68.612,
+          "end": 68.898
+        },
+        {
+          "text": "Dá",
+          "start": 69.629,
+          "end": 69.799
+        }
+      ]
+    },
+    {
+      "start": 69.809,
+      "end": 72.5,
+      "text": "para proibir uma festa Difícil é fazer",
+      "words": [
+        {
+          "text": "para",
+          "start": 69.809,
+          "end": 69.989
+        },
+        {
+          "text": "proibir",
+          "start": 70.0,
+          "end": 70.328
+        },
+        {
+          "text": "uma",
+          "start": 70.339,
+          "end": 70.498
+        },
+        {
+          "text": "festa",
+          "start": 70.508,
+          "end": 70.9
+        },
+        {
+          "text": "Difícil",
+          "start": 71.631,
+          "end": 72.161
+        },
+        {
+          "text": "é",
+          "start": 72.172,
+          "end": 72.203
+        },
+        {
+          "text": "fazer",
+          "start": 72.214,
+          "end": 72.5
+        }
+      ]
+    },
+    {
+      "start": 72.511,
+      "end": 74.661,
+      "text": "um povo esquecer quem ele é E",
+      "words": [
+        {
+          "text": "um",
+          "start": 72.511,
+          "end": 72.595
+        },
+        {
+          "text": "povo",
+          "start": 72.606,
+          "end": 72.797
+        },
+        {
+          "text": "esquecer",
+          "start": 72.807,
+          "end": 73.231
+        },
+        {
+          "text": "quem",
+          "start": 73.242,
+          "end": 73.485
+        },
+        {
+          "text": "ele",
+          "start": 73.496,
+          "end": 73.644
+        },
+        {
+          "text": "é",
+          "start": 73.655,
+          "end": 73.835
+        },
+        {
+          "text": "E",
+          "start": 74.566,
+          "end": 74.661
+        }
+      ]
+    },
+    {
+      "start": 74.672,
+      "end": 76.441,
+      "text": "tem um país que comemora a independência",
+      "words": [
+        {
+          "text": "tem",
+          "start": 74.672,
+          "end": 74.799
+        },
+        {
+          "text": "um",
+          "start": 74.809,
+          "end": 74.894
+        },
+        {
+          "text": "país",
+          "start": 74.905,
+          "end": 75.212
+        },
+        {
+          "text": "que",
+          "start": 75.222,
+          "end": 75.307
+        },
+        {
+          "text": "comemora",
+          "start": 75.318,
+          "end": 75.752
+        },
+        {
+          "text": "a",
+          "start": 75.763,
+          "end": 75.773
+        },
+        {
+          "text": "independência",
+          "start": 75.784,
+          "end": 76.441
+        }
+      ]
+    },
+    {
+      "start": 76.451,
+      "end": 78.729,
+      "text": "no dia errado Segue que é o",
+      "words": [
+        {
+          "text": "no",
+          "start": 76.451,
+          "end": 76.547
+        },
+        {
+          "text": "dia",
+          "start": 76.557,
+          "end": 76.727
+        },
+        {
+          "text": "errado",
+          "start": 76.737,
+          "end": 77.108
+        },
+        {
+          "text": "Segue",
+          "start": 77.839,
+          "end": 78.337
+        },
+        {
+          "text": "que",
+          "start": 78.496,
+          "end": 78.591
+        },
+        {
+          "text": "é",
+          "start": 78.602,
+          "end": 78.665
+        },
+        {
+          "text": "o",
+          "start": 78.676,
+          "end": 78.729
+        }
+      ]
+    },
+    {
+      "start": 78.739,
+      "end": 79.205,
+      "text": "próximo",
+      "words": [
+        {
+          "text": "próximo",
+          "start": 78.739,
+          "end": 79.205
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "No",
+      "start": 0.092,
+      "end": 0.272
+    },
+    {
+      "text": "alto",
+      "start": 0.283,
+      "end": 0.527
+    },
+    {
+      "text": "dos",
+      "start": 0.537,
+      "end": 0.633
+    },
+    {
+      "text": "Andes",
+      "start": 0.643,
+      "end": 1.025
+    },
+    {
+      "text": "um",
+      "start": 1.3,
+      "end": 1.427
+    },
+    {
+      "text": "povo",
+      "start": 1.438,
+      "end": 1.692
+    },
+    {
+      "text": "inteiro",
+      "start": 1.703,
+      "end": 1.978
+    },
+    {
+      "text": "acordava",
+      "start": 1.989,
+      "end": 2.444
+    },
+    {
+      "text": "no",
+      "start": 2.455,
+      "end": 2.529
+    },
+    {
+      "text": "escuro",
+      "start": 2.539,
+      "end": 2.878
+    },
+    {
+      "text": "para",
+      "start": 2.889,
+      "end": 3.058
+    },
+    {
+      "text": "fazer",
+      "start": 3.069,
+      "end": 3.313
+    },
+    {
+      "text": "um",
+      "start": 3.323,
+      "end": 3.387
+    },
+    {
+      "text": "pedido",
+      "start": 3.397,
+      "end": 3.694
+    },
+    {
+      "text": "ao",
+      "start": 3.705,
+      "end": 3.768
+    },
+    {
+      "text": "sol",
+      "start": 3.779,
+      "end": 4.065
+    },
+    {
+      "text": "volta",
+      "start": 4.308,
+      "end": 4.658
+    },
+    {
+      "text": "Era",
+      "start": 5.381,
+      "end": 5.561
+    },
+    {
+      "text": "o",
+      "start": 5.572,
+      "end": 5.604
+    },
+    {
+      "text": "Inti",
+      "start": 5.614,
+      "end": 5.879
+    },
+    {
+      "text": "Raymi",
+      "start": 5.89,
+      "end": 6.25
+    },
+    {
+      "text": "a",
+      "start": 6.43,
+      "end": 6.515
+    },
+    {
+      "text": "festa",
+      "start": 6.525,
+      "end": 6.843
+    },
+    {
+      "text": "do",
+      "start": 6.854,
+      "end": 6.939
+    },
+    {
+      "text": "sol",
+      "start": 6.949,
+      "end": 7.267
+    },
+    {
+      "text": "a",
+      "start": 7.436,
+      "end": 7.5
+    },
+    {
+      "text": "mais",
+      "start": 7.511,
+      "end": 7.744
+    },
+    {
+      "text": "importante",
+      "start": 7.754,
+      "end": 8.369
+    },
+    {
+      "text": "do",
+      "start": 8.379,
+      "end": 8.453
+    },
+    {
+      "text": "império",
+      "start": 8.464,
+      "end": 8.824
+    },
+    {
+      "text": "inca",
+      "start": 8.835,
+      "end": 9.089
+    },
+    {
+      "text": "Em",
+      "start": 9.82,
+      "end": 9.968
+    },
+    {
+      "text": "junho",
+      "start": 9.979,
+      "end": 10.286
+    },
+    {
+      "text": "no",
+      "start": 10.551,
+      "end": 10.646
+    },
+    {
+      "text": "sul",
+      "start": 10.657,
+      "end": 10.858
+    },
+    {
+      "text": "do",
+      "start": 10.869,
+      "end": 10.953
+    },
+    {
+      "text": "planeta",
+      "start": 10.964,
+      "end": 11.42
+    },
+    {
+      "text": "os",
+      "start": 11.642,
+      "end": 11.78
+    },
+    {
+      "text": "dias",
+      "start": 11.79,
+      "end": 12.034
+    },
+    {
+      "text": "vão",
+      "start": 12.044,
+      "end": 12.193
+    },
+    {
+      "text": "encolhendo",
+      "start": 12.203,
+      "end": 12.701
+    },
+    {
+      "text": "até",
+      "start": 12.881,
+      "end": 13.061
+    },
+    {
+      "text": "chegar",
+      "start": 13.072,
+      "end": 13.39
+    },
+    {
+      "text": "o",
+      "start": 13.4,
+      "end": 13.432
+    },
+    {
+      "text": "mais",
+      "start": 13.443,
+      "end": 13.697
+    },
+    {
+      "text": "curto",
+      "start": 13.708,
+      "end": 14.025
+    },
+    {
+      "text": "do",
+      "start": 14.036,
+      "end": 14.153
+    },
+    {
+      "text": "ano",
+      "start": 14.163,
+      "end": 14.396
+    },
+    {
+      "text": "Para",
+      "start": 15.127,
+      "end": 15.297
+    },
+    {
+      "text": "quem",
+      "start": 15.307,
+      "end": 15.498
+    },
+    {
+      "text": "vive",
+      "start": 15.508,
+      "end": 15.731
+    },
+    {
+      "text": "da",
+      "start": 15.742,
+      "end": 15.847
+    },
+    {
+      "text": "terra",
+      "start": 15.858,
+      "end": 16.133
+    },
+    {
+      "text": "dava",
+      "start": 16.303,
+      "end": 16.568
+    },
+    {
+      "text": "medo",
+      "start": 16.578,
+      "end": 16.864
+    },
+    {
+      "text": "E",
+      "start": 17.595,
+      "end": 17.701
+    },
+    {
+      "text": "se",
+      "start": 17.712,
+      "end": 17.85
+    },
+    {
+      "text": "ele",
+      "start": 17.86,
+      "end": 17.987
+    },
+    {
+      "text": "não",
+      "start": 17.998,
+      "end": 18.146
+    },
+    {
+      "text": "voltasse",
+      "start": 18.157,
+      "end": 18.676
+    },
+    {
+      "text": "Então",
+      "start": 19.407,
+      "end": 19.852
+    },
+    {
+      "text": "em",
+      "start": 20.064,
+      "end": 20.169
+    },
+    {
+      "text": "Cusco",
+      "start": 20.18,
+      "end": 20.561
+    },
+    {
+      "text": "a",
+      "start": 20.689,
+      "end": 20.752
+    },
+    {
+      "text": "multidão",
+      "start": 20.763,
+      "end": 21.229
+    },
+    {
+      "text": "se",
+      "start": 21.239,
+      "end": 21.335
+    },
+    {
+      "text": "juntava",
+      "start": 21.345,
+      "end": 21.758
+    },
+    {
+      "text": "antes",
+      "start": 21.769,
+      "end": 22.044
+    },
+    {
+      "text": "do",
+      "start": 22.055,
+      "end": 22.15
+    },
+    {
+      "text": "amanhecer",
+      "start": 22.161,
+      "end": 22.669
+    },
+    {
+      "text": "em",
+      "start": 22.903,
+      "end": 22.966
+    },
+    {
+      "text": "silêncio",
+      "start": 22.977,
+      "end": 23.464
+    },
+    {
+      "text": "olhando",
+      "start": 23.676,
+      "end": 24.036
+    },
+    {
+      "text": "para",
+      "start": 24.047,
+      "end": 24.195
+    },
+    {
+      "text": "as",
+      "start": 24.206,
+      "end": 24.29
+    },
+    {
+      "text": "montanhas",
+      "start": 24.301,
+      "end": 24.915
+    },
+    {
+      "text": "Quando",
+      "start": 25.646,
+      "end": 25.911
+    },
+    {
+      "text": "o",
+      "start": 25.922,
+      "end": 25.943
+    },
+    {
+      "text": "primeiro",
+      "start": 25.953,
+      "end": 26.261
+    },
+    {
+      "text": "raio",
+      "start": 26.271,
+      "end": 26.536
+    },
+    {
+      "text": "aparecia",
+      "start": 26.547,
+      "end": 27.087
+    },
+    {
+      "text": "o",
+      "start": 27.246,
+      "end": 27.32
+    },
+    {
+      "text": "imperador",
+      "start": 27.331,
+      "end": 27.85
+    },
+    {
+      "text": "chamado",
+      "start": 28.136,
+      "end": 28.559
+    },
+    {
+      "text": "de",
+      "start": 28.57,
+      "end": 28.676
+    },
+    {
+      "text": "filho",
+      "start": 28.686,
+      "end": 28.93
+    },
+    {
+      "text": "do",
+      "start": 28.941,
+      "end": 29.025
+    },
+    {
+      "text": "sol",
+      "start": 29.036,
+      "end": 29.311
+    },
+    {
+      "text": "levantava",
+      "start": 29.576,
+      "end": 30.074
+    },
+    {
+      "text": "um",
+      "start": 30.085,
+      "end": 30.169
+    },
+    {
+      "text": "copo",
+      "start": 30.18,
+      "end": 30.477
+    },
+    {
+      "text": "de",
+      "start": 30.487,
+      "end": 30.593
+    },
+    {
+      "text": "ouro",
+      "start": 30.604,
+      "end": 30.837
+    },
+    {
+      "text": "e",
+      "start": 31.102,
+      "end": 31.186
+    },
+    {
+      "text": "brindava",
+      "start": 31.197,
+      "end": 31.674
+    },
+    {
+      "text": "com",
+      "start": 31.684,
+      "end": 31.864
+    },
+    {
+      "text": "ele",
+      "start": 31.875,
+      "end": 32.119
+    },
+    {
+      "text": "Se",
+      "start": 32.85,
+      "end": 33.03
+    },
+    {
+      "text": "você",
+      "start": 33.04,
+      "end": 33.284
+    },
+    {
+      "text": "já",
+      "start": 33.294,
+      "end": 33.422
+    },
+    {
+      "text": "viu",
+      "start": 33.432,
+      "end": 33.623
+    },
+    {
+      "text": "A",
+      "start": 33.633,
+      "end": 33.665
+    },
+    {
+      "text": "Nova",
+      "start": 33.676,
+      "end": 33.898
+    },
+    {
+      "text": "Onda",
+      "start": 33.909,
+      "end": 34.131
+    },
+    {
+      "text": "do",
+      "start": 34.142,
+      "end": 34.216
+    },
+    {
+      "text": "Imperador",
+      "start": 34.227,
+      "end": 34.703
+    },
+    {
+      "text": "agora",
+      "start": 34.979,
+      "end": 35.275
+    },
+    {
+      "text": "sabe",
+      "start": 35.286,
+      "end": 35.572
+    },
+    {
+      "text": "por",
+      "start": 35.583,
+      "end": 35.72
+    },
+    {
+      "text": "que",
+      "start": 35.731,
+      "end": 35.858
+    },
+    {
+      "text": "tem",
+      "start": 35.869,
+      "end": 36.017
+    },
+    {
+      "text": "sol",
+      "start": 36.028,
+      "end": 36.261
+    },
+    {
+      "text": "em",
+      "start": 36.271,
+      "end": 36.377
+    },
+    {
+      "text": "todo",
+      "start": 36.388,
+      "end": 36.663
+    },
+    {
+      "text": "canto",
+      "start": 36.674,
+      "end": 37.013
+    },
+    {
+      "text": "Aí",
+      "start": 37.744,
+      "end": 38.072
+    },
+    {
+      "text": "vieram",
+      "start": 38.337,
+      "end": 38.729
+    },
+    {
+      "text": "os",
+      "start": 38.739,
+      "end": 38.792
+    },
+    {
+      "text": "espanhóis",
+      "start": 38.803,
+      "end": 39.46
+    },
+    {
+      "text": "Em 1572",
+      "start": 40.191,
+      "end": 41.769
+    },
+    {
+      "text": "a",
+      "start": 41.992,
+      "end": 42.066
+    },
+    {
+      "text": "festa",
+      "start": 42.076,
+      "end": 42.447
+    },
+    {
+      "text": "foi",
+      "start": 42.458,
+      "end": 42.585
+    },
+    {
+      "text": "proibida",
+      "start": 42.595,
+      "end": 43.061
+    },
+    {
+      "text": "Quem",
+      "start": 43.792,
+      "end": 43.983
+    },
+    {
+      "text": "continuou",
+      "start": 43.994,
+      "end": 44.534
+    },
+    {
+      "text": "continuou",
+      "start": 44.735,
+      "end": 45.254
+    },
+    {
+      "text": "escondido",
+      "start": 45.265,
+      "end": 45.816
+    },
+    {
+      "text": "E",
+      "start": 46.547,
+      "end": 46.621
+    },
+    {
+      "text": "ela",
+      "start": 46.631,
+      "end": 46.833
+    },
+    {
+      "text": "quase",
+      "start": 46.843,
+      "end": 47.172
+    },
+    {
+      "text": "sumiu",
+      "start": 47.182,
+      "end": 47.564
+    },
+    {
+      "text": "Quase",
+      "start": 48.294,
+      "end": 48.718
+    },
+    {
+      "text": "Porque",
+      "start": 49.449,
+      "end": 49.693
+    },
+    {
+      "text": "alguém",
+      "start": 49.703,
+      "end": 49.968
+    },
+    {
+      "text": "tinha",
+      "start": 49.979,
+      "end": 50.148
+    },
+    {
+      "text": "escrito",
+      "start": 50.159,
+      "end": 50.53
+    },
+    {
+      "text": "tudo",
+      "start": 50.54,
+      "end": 50.847
+    },
+    {
+      "text": "Garcilaso",
+      "start": 51.578,
+      "end": 52.161
+    },
+    {
+      "text": "de",
+      "start": 52.172,
+      "end": 52.246
+    },
+    {
+      "text": "la",
+      "start": 52.256,
+      "end": 52.373
+    },
+    {
+      "text": "Vega",
+      "start": 52.383,
+      "end": 52.701
+    },
+    {
+      "text": "filho",
+      "start": 52.934,
+      "end": 53.157
+    },
+    {
+      "text": "de",
+      "start": 53.167,
+      "end": 53.231
+    },
+    {
+      "text": "uma",
+      "start": 53.242,
+      "end": 53.347
+    },
+    {
+      "text": "princesa",
+      "start": 53.358,
+      "end": 53.814
+    },
+    {
+      "text": "inca",
+      "start": 53.824,
+      "end": 54.131
+    },
+    {
+      "text": "e",
+      "start": 54.142,
+      "end": 54.195
+    },
+    {
+      "text": "de",
+      "start": 54.206,
+      "end": 54.301
+    },
+    {
+      "text": "um",
+      "start": 54.311,
+      "end": 54.407
+    },
+    {
+      "text": "espanhol",
+      "start": 54.417,
+      "end": 54.862
+    },
+    {
+      "text": "Em 1944",
+      "start": 55.593,
+      "end": 57.119
+    },
+    {
+      "text": "o",
+      "start": 57.352,
+      "end": 57.436
+    },
+    {
+      "text": "povo",
+      "start": 57.447,
+      "end": 57.733
+    },
+    {
+      "text": "de",
+      "start": 57.744,
+      "end": 57.839
+    },
+    {
+      "text": "Cusco",
+      "start": 57.85,
+      "end": 58.157
+    },
+    {
+      "text": "pegou",
+      "start": 58.167,
+      "end": 58.422
+    },
+    {
+      "text": "aquelas",
+      "start": 58.432,
+      "end": 58.676
+    },
+    {
+      "text": "histórias",
+      "start": 58.686,
+      "end": 59.237
+    },
+    {
+      "text": "montou",
+      "start": 59.449,
+      "end": 59.767
+    },
+    {
+      "text": "um",
+      "start": 59.778,
+      "end": 59.873
+    },
+    {
+      "text": "roteiro",
+      "start": 59.883,
+      "end": 60.318
+    },
+    {
+      "text": "e",
+      "start": 60.519,
+      "end": 60.593
+    },
+    {
+      "text": "a",
+      "start": 60.604,
+      "end": 60.689
+    },
+    {
+      "text": "festa",
+      "start": 60.699,
+      "end": 61.059
+    },
+    {
+      "text": "voltou",
+      "start": 61.07,
+      "end": 61.451
+    },
+    {
+      "text": "Hoje",
+      "start": 62.182,
+      "end": 62.532
+    },
+    {
+      "text": "todo",
+      "start": 62.691,
+      "end": 62.934
+    },
+    {
+      "text": "24 de junho",
+      "start": 62.945,
+      "end": 63.835
+    },
+    {
+      "text": "a",
+      "start": 64.068,
+      "end": 64.121
+    },
+    {
+      "text": "cidade",
+      "start": 64.131,
+      "end": 64.47
+    },
+    {
+      "text": "inteira",
+      "start": 64.481,
+      "end": 64.788
+    },
+    {
+      "text": "para",
+      "start": 64.799,
+      "end": 65.042
+    },
+    {
+      "text": "e",
+      "start": 65.307,
+      "end": 65.403
+    },
+    {
+      "text": "o",
+      "start": 65.413,
+      "end": 65.466
+    },
+    {
+      "text": "sol",
+      "start": 65.477,
+      "end": 65.72
+    },
+    {
+      "text": "é",
+      "start": 65.731,
+      "end": 65.763
+    },
+    {
+      "text": "recebido",
+      "start": 65.773,
+      "end": 66.197
+    },
+    {
+      "text": "de",
+      "start": 66.208,
+      "end": 66.314
+    },
+    {
+      "text": "novo",
+      "start": 66.324,
+      "end": 66.631
+    },
+    {
+      "text": "com",
+      "start": 66.864,
+      "end": 67.044
+    },
+    {
+      "text": "música",
+      "start": 67.055,
+      "end": 67.458
+    },
+    {
+      "text": "cor",
+      "start": 67.659,
+      "end": 67.839
+    },
+    {
+      "text": "e",
+      "start": 67.85,
+      "end": 67.871
+    },
+    {
+      "text": "gente",
+      "start": 67.881,
+      "end": 68.21
+    },
+    {
+      "text": "do",
+      "start": 68.22,
+      "end": 68.305
+    },
+    {
+      "text": "mundo",
+      "start": 68.316,
+      "end": 68.602
+    },
+    {
+      "text": "todo",
+      "start": 68.612,
+      "end": 68.898
+    },
+    {
+      "text": "Dá",
+      "start": 69.629,
+      "end": 69.799
+    },
+    {
+      "text": "para",
+      "start": 69.809,
+      "end": 69.989
+    },
+    {
+      "text": "proibir",
+      "start": 70.0,
+      "end": 70.328
+    },
+    {
+      "text": "uma",
+      "start": 70.339,
+      "end": 70.498
+    },
+    {
+      "text": "festa",
+      "start": 70.508,
+      "end": 70.9
+    },
+    {
+      "text": "Difícil",
+      "start": 71.631,
+      "end": 72.161
+    },
+    {
+      "text": "é",
+      "start": 72.172,
+      "end": 72.203
+    },
+    {
+      "text": "fazer",
+      "start": 72.214,
+      "end": 72.5
+    },
+    {
+      "text": "um",
+      "start": 72.511,
+      "end": 72.595
+    },
+    {
+      "text": "povo",
+      "start": 72.606,
+      "end": 72.797
+    },
+    {
+      "text": "esquecer",
+      "start": 72.807,
+      "end": 73.231
+    },
+    {
+      "text": "quem",
+      "start": 73.242,
+      "end": 73.485
+    },
+    {
+      "text": "ele",
+      "start": 73.496,
+      "end": 73.644
+    },
+    {
+      "text": "é",
+      "start": 73.655,
+      "end": 73.835
+    },
+    {
+      "text": "E",
+      "start": 74.566,
+      "end": 74.661
+    },
+    {
+      "text": "tem",
+      "start": 74.672,
+      "end": 74.799
+    },
+    {
+      "text": "um",
+      "start": 74.809,
+      "end": 74.894
+    },
+    {
+      "text": "país",
+      "start": 74.905,
+      "end": 75.212
+    },
+    {
+      "text": "que",
+      "start": 75.222,
+      "end": 75.307
+    },
+    {
+      "text": "comemora",
+      "start": 75.318,
+      "end": 75.752
+    },
+    {
+      "text": "a",
+      "start": 75.763,
+      "end": 75.773
+    },
+    {
+      "text": "independência",
+      "start": 75.784,
+      "end": 76.441
+    },
+    {
+      "text": "no",
+      "start": 76.451,
+      "end": 76.547
+    },
+    {
+      "text": "dia",
+      "start": 76.557,
+      "end": 76.727
+    },
+    {
+      "text": "errado",
+      "start": 76.737,
+      "end": 77.108
+    },
+    {
+      "text": "Segue",
+      "start": 77.839,
+      "end": 78.337
+    },
+    {
+      "text": "que",
+      "start": 78.496,
+      "end": 78.591
+    },
+    {
+      "text": "é",
+      "start": 78.602,
+      "end": 78.665
+    },
+    {
+      "text": "o",
+      "start": 78.676,
+      "end": 78.729
+    },
+    {
+      "text": "próximo",
+      "start": 78.739,
+      "end": 79.205
+    }
+  ]
+}

@@ -1,0 +1,2473 @@
+{
+  "engine": "edge-tts",
+  "voice": "pt-BR-AntonioNeural",
+  "duration": 76.56,
+  "cues": [
+    {
+      "start": 0.092,
+      "end": 1.999,
+      "text": "Sabe a cena das lanternas de Enrolados",
+      "words": [
+        {
+          "text": "Sabe",
+          "start": 0.092,
+          "end": 0.378
+        },
+        {
+          "text": "a",
+          "start": 0.389,
+          "end": 0.431
+        },
+        {
+          "text": "cena",
+          "start": 0.442,
+          "end": 0.717
+        },
+        {
+          "text": "das",
+          "start": 0.728,
+          "end": 0.844
+        },
+        {
+          "text": "lanternas",
+          "start": 0.855,
+          "end": 1.342
+        },
+        {
+          "text": "de",
+          "start": 1.353,
+          "end": 1.416
+        },
+        {
+          "text": "Enrolados",
+          "start": 1.427,
+          "end": 1.999
+        }
+      ]
+    },
+    {
+      "start": 2.722,
+      "end": 5.159,
+      "text": "Dá para viver aquilo de verdade No",
+      "words": [
+        {
+          "text": "Dá",
+          "start": 2.722,
+          "end": 2.913
+        },
+        {
+          "text": "para",
+          "start": 2.924,
+          "end": 3.104
+        },
+        {
+          "text": "viver",
+          "start": 3.114,
+          "end": 3.379
+        },
+        {
+          "text": "aquilo",
+          "start": 3.39,
+          "end": 3.708
+        },
+        {
+          "text": "de",
+          "start": 3.718,
+          "end": 3.782
+        },
+        {
+          "text": "verdade",
+          "start": 3.792,
+          "end": 4.28
+        },
+        {
+          "text": "No",
+          "start": 5.011,
+          "end": 5.159
+        }
+      ]
+    },
+    {
+      "start": 5.17,
+      "end": 7.013,
+      "text": "norte da Tailândia na lua cheia de",
+      "words": [
+        {
+          "text": "norte",
+          "start": 5.17,
+          "end": 5.509
+        },
+        {
+          "text": "da",
+          "start": 5.519,
+          "end": 5.604
+        },
+        {
+          "text": "Tailândia",
+          "start": 5.614,
+          "end": 6.091
+        },
+        {
+          "text": "na",
+          "start": 6.303,
+          "end": 6.419
+        },
+        {
+          "text": "lua",
+          "start": 6.43,
+          "end": 6.642
+        },
+        {
+          "text": "cheia",
+          "start": 6.653,
+          "end": 6.939
+        },
+        {
+          "text": "de",
+          "start": 6.949,
+          "end": 7.013
+        }
+      ]
+    },
+    {
+      "start": 7.023,
+      "end": 9.28,
+      "text": "novembro milhares de lanternas de papel sobem",
+      "words": [
+        {
+          "text": "novembro",
+          "start": 7.023,
+          "end": 7.447
+        },
+        {
+          "text": "milhares",
+          "start": 7.638,
+          "end": 8.019
+        },
+        {
+          "text": "de",
+          "start": 8.03,
+          "end": 8.093
+        },
+        {
+          "text": "lanternas",
+          "start": 8.104,
+          "end": 8.549
+        },
+        {
+          "text": "de",
+          "start": 8.559,
+          "end": 8.644
+        },
+        {
+          "text": "papel",
+          "start": 8.655,
+          "end": 8.93
+        },
+        {
+          "text": "sobem",
+          "start": 8.941,
+          "end": 9.28
+        }
+      ]
+    },
+    {
+      "start": 9.29,
+      "end": 11.833,
+      "text": "ao mesmo tempo Muita gente aposta que",
+      "words": [
+        {
+          "text": "ao",
+          "start": 9.29,
+          "end": 9.386
+        },
+        {
+          "text": "mesmo",
+          "start": 9.396,
+          "end": 9.703
+        },
+        {
+          "text": "tempo",
+          "start": 9.714,
+          "end": 10.021
+        },
+        {
+          "text": "Muita",
+          "start": 10.752,
+          "end": 11.059
+        },
+        {
+          "text": "gente",
+          "start": 11.07,
+          "end": 11.292
+        },
+        {
+          "text": "aposta",
+          "start": 11.303,
+          "end": 11.716
+        },
+        {
+          "text": "que",
+          "start": 11.727,
+          "end": 11.833
+        }
+      ]
+    },
+    {
+      "start": 11.843,
+      "end": 14.407,
+      "text": "o filme se inspirou ali Você acende",
+      "words": [
+        {
+          "text": "o",
+          "start": 11.843,
+          "end": 11.886
+        },
+        {
+          "text": "filme",
+          "start": 11.896,
+          "end": 12.193
+        },
+        {
+          "text": "se",
+          "start": 12.203,
+          "end": 12.299
+        },
+        {
+          "text": "inspirou",
+          "start": 12.309,
+          "end": 12.691
+        },
+        {
+          "text": "ali",
+          "start": 12.701,
+          "end": 12.956
+        },
+        {
+          "text": "Você",
+          "start": 13.686,
+          "end": 13.994
+        },
+        {
+          "text": "acende",
+          "start": 14.004,
+          "end": 14.407
+        }
+      ]
+    },
+    {
+      "start": 14.682,
+      "end": 16.716,
+      "text": "segura espera o ar quente encher e",
+      "words": [
+        {
+          "text": "segura",
+          "start": 14.682,
+          "end": 15.117
+        },
+        {
+          "text": "espera",
+          "start": 15.371,
+          "end": 15.625
+        },
+        {
+          "text": "o",
+          "start": 15.636,
+          "end": 15.678
+        },
+        {
+          "text": "ar",
+          "start": 15.689,
+          "end": 15.816
+        },
+        {
+          "text": "quente",
+          "start": 15.826,
+          "end": 16.081
+        },
+        {
+          "text": "encher",
+          "start": 16.091,
+          "end": 16.419
+        },
+        {
+          "text": "e",
+          "start": 16.663,
+          "end": 16.716
+        }
+      ]
+    },
+    {
+      "start": 16.727,
+      "end": 19.227,
+      "text": "solta Dizem que a lanterna leva embora",
+      "words": [
+        {
+          "text": "solta",
+          "start": 16.727,
+          "end": 17.108
+        },
+        {
+          "text": "Dizem",
+          "start": 17.839,
+          "end": 18.167
+        },
+        {
+          "text": "que",
+          "start": 18.178,
+          "end": 18.22
+        },
+        {
+          "text": "a",
+          "start": 18.231,
+          "end": 18.252
+        },
+        {
+          "text": "lanterna",
+          "start": 18.263,
+          "end": 18.697
+        },
+        {
+          "text": "leva",
+          "start": 18.708,
+          "end": 18.919
+        },
+        {
+          "text": "embora",
+          "start": 18.93,
+          "end": 19.227
+        }
+      ]
+    },
+    {
+      "start": 19.237,
+      "end": 21.006,
+      "text": "o que foi ruim uma mágoa um",
+      "words": [
+        {
+          "text": "o",
+          "start": 19.237,
+          "end": 19.258
+        },
+        {
+          "text": "que",
+          "start": 19.269,
+          "end": 19.364
+        },
+        {
+          "text": "foi",
+          "start": 19.375,
+          "end": 19.502
+        },
+        {
+          "text": "ruim",
+          "start": 19.513,
+          "end": 19.767
+        },
+        {
+          "text": "uma",
+          "start": 20.053,
+          "end": 20.233
+        },
+        {
+          "text": "mágoa",
+          "start": 20.244,
+          "end": 20.593
+        },
+        {
+          "text": "um",
+          "start": 20.858,
+          "end": 21.006
+        }
+      ]
+    },
+    {
+      "start": 21.017,
+      "end": 24.025,
+      "text": "azar um medo E embaixo nos rios",
+      "words": [
+        {
+          "text": "azar",
+          "start": 21.017,
+          "end": 21.335
+        },
+        {
+          "text": "um",
+          "start": 21.557,
+          "end": 21.716
+        },
+        {
+          "text": "medo",
+          "start": 21.727,
+          "end": 22.034
+        },
+        {
+          "text": "E",
+          "start": 22.765,
+          "end": 22.828
+        },
+        {
+          "text": "embaixo",
+          "start": 22.839,
+          "end": 23.316
+        },
+        {
+          "text": "nos",
+          "start": 23.559,
+          "end": 23.708
+        },
+        {
+          "text": "rios",
+          "start": 23.718,
+          "end": 24.025
+        }
+      ]
+    },
+    {
+      "start": 24.227,
+      "end": 25.975,
+      "text": "tem outra festa na mesma lua cheia",
+      "words": [
+        {
+          "text": "tem",
+          "start": 24.227,
+          "end": 24.354
+        },
+        {
+          "text": "outra",
+          "start": 24.364,
+          "end": 24.597
+        },
+        {
+          "text": "festa",
+          "start": 24.608,
+          "end": 24.947
+        },
+        {
+          "text": "na",
+          "start": 24.958,
+          "end": 25.042
+        },
+        {
+          "text": "mesma",
+          "start": 25.053,
+          "end": 25.35
+        },
+        {
+          "text": "lua",
+          "start": 25.36,
+          "end": 25.583
+        },
+        {
+          "text": "cheia",
+          "start": 25.593,
+          "end": 25.975
+        }
+      ]
+    },
+    {
+      "start": 26.706,
+      "end": 28.464,
+      "text": "As pessoas fazem um barquinho de folha",
+      "words": [
+        {
+          "text": "As",
+          "start": 26.706,
+          "end": 26.864
+        },
+        {
+          "text": "pessoas",
+          "start": 26.875,
+          "end": 27.288
+        },
+        {
+          "text": "fazem",
+          "start": 27.299,
+          "end": 27.585
+        },
+        {
+          "text": "um",
+          "start": 27.595,
+          "end": 27.648
+        },
+        {
+          "text": "barquinho",
+          "start": 27.659,
+          "end": 28.072
+        },
+        {
+          "text": "de",
+          "start": 28.083,
+          "end": 28.167
+        },
+        {
+          "text": "folha",
+          "start": 28.178,
+          "end": 28.464
+        }
+      ]
+    },
+    {
+      "start": 28.475,
+      "end": 30.657,
+      "text": "de bananeira com flores incenso e uma",
+      "words": [
+        {
+          "text": "de",
+          "start": 28.475,
+          "end": 28.538
+        },
+        {
+          "text": "bananeira",
+          "start": 28.549,
+          "end": 28.994
+        },
+        {
+          "text": "com",
+          "start": 29.184,
+          "end": 29.354
+        },
+        {
+          "text": "flores",
+          "start": 29.364,
+          "end": 29.767
+        },
+        {
+          "text": "incenso",
+          "start": 29.979,
+          "end": 30.455
+        },
+        {
+          "text": "e",
+          "start": 30.466,
+          "end": 30.498
+        },
+        {
+          "text": "uma",
+          "start": 30.508,
+          "end": 30.657
+        }
+      ]
+    },
+    {
+      "start": 30.667,
+      "end": 32.86,
+      "text": "vela É um jeito de agradecer ao",
+      "words": [
+        {
+          "text": "vela",
+          "start": 30.667,
+          "end": 30.996
+        },
+        {
+          "text": "É",
+          "start": 31.727,
+          "end": 31.822
+        },
+        {
+          "text": "um",
+          "start": 31.833,
+          "end": 31.949
+        },
+        {
+          "text": "jeito",
+          "start": 31.96,
+          "end": 32.246
+        },
+        {
+          "text": "de",
+          "start": 32.256,
+          "end": 32.309
+        },
+        {
+          "text": "agradecer",
+          "start": 32.32,
+          "end": 32.775
+        },
+        {
+          "text": "ao",
+          "start": 32.786,
+          "end": 32.86
+        }
+      ]
+    },
+    {
+      "start": 32.871,
+      "end": 35.244,
+      "text": "rio pela água do ano inteiro Só",
+      "words": [
+        {
+          "text": "rio",
+          "start": 32.871,
+          "end": 33.072
+        },
+        {
+          "text": "pela",
+          "start": 33.083,
+          "end": 33.273
+        },
+        {
+          "text": "água",
+          "start": 33.284,
+          "end": 33.549
+        },
+        {
+          "text": "do",
+          "start": 33.559,
+          "end": 33.686
+        },
+        {
+          "text": "ano",
+          "start": 33.697,
+          "end": 33.867
+        },
+        {
+          "text": "inteiro",
+          "start": 33.877,
+          "end": 34.258
+        },
+        {
+          "text": "Só",
+          "start": 34.989,
+          "end": 35.244
+        }
+      ]
+    },
+    {
+      "start": 35.254,
+      "end": 37.172,
+      "text": "que milhares de barquinhos também viram lixo",
+      "words": [
+        {
+          "text": "que",
+          "start": 35.254,
+          "end": 35.35
+        },
+        {
+          "text": "milhares",
+          "start": 35.36,
+          "end": 35.71
+        },
+        {
+          "text": "de",
+          "start": 35.72,
+          "end": 35.773
+        },
+        {
+          "text": "barquinhos",
+          "start": 35.784,
+          "end": 36.271
+        },
+        {
+          "text": "também",
+          "start": 36.282,
+          "end": 36.6
+        },
+        {
+          "text": "viram",
+          "start": 36.61,
+          "end": 36.833
+        },
+        {
+          "text": "lixo",
+          "start": 36.843,
+          "end": 37.172
+        }
+      ]
+    },
+    {
+      "start": 37.903,
+      "end": 40.011,
+      "text": "Então muita gente trocou o isopor por",
+      "words": [
+        {
+          "text": "Então",
+          "start": 37.903,
+          "end": 38.326
+        },
+        {
+          "text": "muita",
+          "start": 38.549,
+          "end": 38.845
+        },
+        {
+          "text": "gente",
+          "start": 38.856,
+          "end": 39.1
+        },
+        {
+          "text": "trocou",
+          "start": 39.11,
+          "end": 39.396
+        },
+        {
+          "text": "o",
+          "start": 39.407,
+          "end": 39.46
+        },
+        {
+          "text": "isopor",
+          "start": 39.47,
+          "end": 39.83
+        },
+        {
+          "text": "por",
+          "start": 39.841,
+          "end": 40.011
+        }
+      ]
+    },
+    {
+      "start": 40.021,
+      "end": 42.468,
+      "text": "pão A vela apaga e os peixes",
+      "words": [
+        {
+          "text": "pão",
+          "start": 40.021,
+          "end": 40.244
+        },
+        {
+          "text": "A",
+          "start": 40.975,
+          "end": 41.091
+        },
+        {
+          "text": "vela",
+          "start": 41.102,
+          "end": 41.324
+        },
+        {
+          "text": "apaga",
+          "start": 41.335,
+          "end": 41.695
+        },
+        {
+          "text": "e",
+          "start": 41.886,
+          "end": 41.949
+        },
+        {
+          "text": "os",
+          "start": 41.96,
+          "end": 42.097
+        },
+        {
+          "text": "peixes",
+          "start": 42.108,
+          "end": 42.468
+        }
+      ]
+    },
+    {
+      "start": 42.479,
+      "end": 45.71,
+      "text": "jantam De onde veio A história mais",
+      "words": [
+        {
+          "text": "jantam",
+          "start": 42.479,
+          "end": 42.839
+        },
+        {
+          "text": "De",
+          "start": 43.57,
+          "end": 43.729
+        },
+        {
+          "text": "onde",
+          "start": 43.739,
+          "end": 44.015
+        },
+        {
+          "text": "veio",
+          "start": 44.025,
+          "end": 44.354
+        },
+        {
+          "text": "A",
+          "start": 45.085,
+          "end": 45.18
+        },
+        {
+          "text": "história",
+          "start": 45.191,
+          "end": 45.53
+        },
+        {
+          "text": "mais",
+          "start": 45.54,
+          "end": 45.71
+        }
+      ]
+    },
+    {
+      "start": 45.72,
+      "end": 47.288,
+      "text": "contada fala de uma moça da corte",
+      "words": [
+        {
+          "text": "contada",
+          "start": 45.72,
+          "end": 46.112
+        },
+        {
+          "text": "fala",
+          "start": 46.123,
+          "end": 46.356
+        },
+        {
+          "text": "de",
+          "start": 46.367,
+          "end": 46.43
+        },
+        {
+          "text": "uma",
+          "start": 46.441,
+          "end": 46.536
+        },
+        {
+          "text": "moça",
+          "start": 46.547,
+          "end": 46.822
+        },
+        {
+          "text": "da",
+          "start": 46.833,
+          "end": 46.928
+        },
+        {
+          "text": "corte",
+          "start": 46.939,
+          "end": 47.288
+        }
+      ]
+    },
+    {
+      "start": 47.5,
+      "end": 49.227,
+      "text": "que fez o primeiro barquinho há setecentos",
+      "words": [
+        {
+          "text": "que",
+          "start": 47.5,
+          "end": 47.627
+        },
+        {
+          "text": "fez",
+          "start": 47.638,
+          "end": 47.786
+        },
+        {
+          "text": "o",
+          "start": 47.797,
+          "end": 47.881
+        },
+        {
+          "text": "primeiro",
+          "start": 47.892,
+          "end": 48.167
+        },
+        {
+          "text": "barquinho",
+          "start": 48.178,
+          "end": 48.559
+        },
+        {
+          "text": "há",
+          "start": 48.57,
+          "end": 48.612
+        },
+        {
+          "text": "setecentos",
+          "start": 48.623,
+          "end": 49.227
+        }
+      ]
+    },
+    {
+      "start": 49.237,
+      "end": 52.225,
+      "text": "anos Mas muitos historiadores acham que ela",
+      "words": [
+        {
+          "text": "anos",
+          "start": 49.237,
+          "end": 49.672
+        },
+        {
+          "text": "Mas",
+          "start": 50.403,
+          "end": 50.678
+        },
+        {
+          "text": "muitos",
+          "start": 50.689,
+          "end": 50.985
+        },
+        {
+          "text": "historiadores",
+          "start": 50.996,
+          "end": 51.589
+        },
+        {
+          "text": "acham",
+          "start": 51.6,
+          "end": 51.96
+        },
+        {
+          "text": "que",
+          "start": 51.97,
+          "end": 52.055
+        },
+        {
+          "text": "ela",
+          "start": 52.066,
+          "end": 52.225
+        }
+      ]
+    },
+    {
+      "start": 52.235,
+      "end": 54.544,
+      "text": "foi inventada num livro do século 19",
+      "words": [
+        {
+          "text": "foi",
+          "start": 52.235,
+          "end": 52.352
+        },
+        {
+          "text": "inventada",
+          "start": 52.362,
+          "end": 52.881
+        },
+        {
+          "text": "num",
+          "start": 53.125,
+          "end": 53.294
+        },
+        {
+          "text": "livro",
+          "start": 53.305,
+          "end": 53.58
+        },
+        {
+          "text": "do",
+          "start": 53.591,
+          "end": 53.665
+        },
+        {
+          "text": "século",
+          "start": 53.676,
+          "end": 54.036
+        },
+        {
+          "text": "19",
+          "start": 54.047,
+          "end": 54.544
+        }
+      ]
+    },
+    {
+      "start": 55.275,
+      "end": 56.886,
+      "text": "A festa deve ser ainda mais velha",
+      "words": [
+        {
+          "text": "A",
+          "start": 55.275,
+          "end": 55.381
+        },
+        {
+          "text": "festa",
+          "start": 55.392,
+          "end": 55.742
+        },
+        {
+          "text": "deve",
+          "start": 55.752,
+          "end": 55.932
+        },
+        {
+          "text": "ser",
+          "start": 55.943,
+          "end": 56.091
+        },
+        {
+          "text": "ainda",
+          "start": 56.102,
+          "end": 56.345
+        },
+        {
+          "text": "mais",
+          "start": 56.356,
+          "end": 56.568
+        },
+        {
+          "text": "velha",
+          "start": 56.578,
+          "end": 56.886
+        }
+      ]
+    },
+    {
+      "start": 57.617,
+      "end": 60.117,
+      "text": "E talvez nem importe Por uma noite",
+      "words": [
+        {
+          "text": "E",
+          "start": 57.617,
+          "end": 57.712
+        },
+        {
+          "text": "talvez",
+          "start": 57.722,
+          "end": 58.104
+        },
+        {
+          "text": "nem",
+          "start": 58.114,
+          "end": 58.294
+        },
+        {
+          "text": "importe",
+          "start": 58.305,
+          "end": 58.761
+        },
+        {
+          "text": "Por",
+          "start": 59.492,
+          "end": 59.619
+        },
+        {
+          "text": "uma",
+          "start": 59.629,
+          "end": 59.767
+        },
+        {
+          "text": "noite",
+          "start": 59.778,
+          "end": 60.117
+        }
+      ]
+    },
+    {
+      "start": 60.339,
+      "end": 61.758,
+      "text": "o céu e o rio ficam iguais",
+      "words": [
+        {
+          "text": "o",
+          "start": 60.339,
+          "end": 60.403
+        },
+        {
+          "text": "céu",
+          "start": 60.413,
+          "end": 60.742
+        },
+        {
+          "text": "e",
+          "start": 60.752,
+          "end": 60.826
+        },
+        {
+          "text": "o",
+          "start": 60.837,
+          "end": 60.879
+        },
+        {
+          "text": "rio",
+          "start": 60.89,
+          "end": 61.08
+        },
+        {
+          "text": "ficam",
+          "start": 61.091,
+          "end": 61.366
+        },
+        {
+          "text": "iguais",
+          "start": 61.377,
+          "end": 61.758
+        }
+      ]
+    },
+    {
+      "start": 61.928,
+      "end": 64.089,
+      "text": "cheios de luz E cada luz é",
+      "words": [
+        {
+          "text": "cheios",
+          "start": 61.928,
+          "end": 62.267
+        },
+        {
+          "text": "de",
+          "start": 62.278,
+          "end": 62.362
+        },
+        {
+          "text": "luz",
+          "start": 62.373,
+          "end": 62.722
+        },
+        {
+          "text": "E",
+          "start": 63.453,
+          "end": 63.559
+        },
+        {
+          "text": "cada",
+          "start": 63.57,
+          "end": 63.814
+        },
+        {
+          "text": "luz",
+          "start": 63.824,
+          "end": 63.962
+        },
+        {
+          "text": "é",
+          "start": 63.972,
+          "end": 64.089
+        }
+      ]
+    },
+    {
+      "start": 64.1,
+      "end": 66.261,
+      "text": "alguém tentando ficar mais leve do lado",
+      "words": [
+        {
+          "text": "alguém",
+          "start": 64.1,
+          "end": 64.354
+        },
+        {
+          "text": "tentando",
+          "start": 64.364,
+          "end": 64.756
+        },
+        {
+          "text": "ficar",
+          "start": 64.767,
+          "end": 65.053
+        },
+        {
+          "text": "mais",
+          "start": 65.064,
+          "end": 65.265
+        },
+        {
+          "text": "leve",
+          "start": 65.275,
+          "end": 65.614
+        },
+        {
+          "text": "do",
+          "start": 65.826,
+          "end": 65.953
+        },
+        {
+          "text": "lado",
+          "start": 65.964,
+          "end": 66.261
+        }
+      ]
+    },
+    {
+      "start": 66.271,
+      "end": 68.591,
+      "text": "de quem ama O que você soltaria",
+      "words": [
+        {
+          "text": "de",
+          "start": 66.271,
+          "end": 66.366
+        },
+        {
+          "text": "quem",
+          "start": 66.377,
+          "end": 66.6
+        },
+        {
+          "text": "ama",
+          "start": 66.61,
+          "end": 66.843
+        },
+        {
+          "text": "O",
+          "start": 67.574,
+          "end": 67.68
+        },
+        {
+          "text": "que",
+          "start": 67.691,
+          "end": 67.839
+        },
+        {
+          "text": "você",
+          "start": 67.85,
+          "end": 68.083
+        },
+        {
+          "text": "soltaria",
+          "start": 68.093,
+          "end": 68.591
+        }
+      ]
+    },
+    {
+      "start": 68.602,
+      "end": 71.706,
+      "text": "hoje E nos Estados Unidos novembro termina",
+      "words": [
+        {
+          "text": "hoje",
+          "start": 68.602,
+          "end": 68.909
+        },
+        {
+          "text": "E",
+          "start": 69.64,
+          "end": 69.725
+        },
+        {
+          "text": "nos",
+          "start": 69.735,
+          "end": 69.82
+        },
+        {
+          "text": "Estados",
+          "start": 69.831,
+          "end": 70.244
+        },
+        {
+          "text": "Unidos",
+          "start": 70.254,
+          "end": 70.71
+        },
+        {
+          "text": "novembro",
+          "start": 70.89,
+          "end": 71.356
+        },
+        {
+          "text": "termina",
+          "start": 71.367,
+          "end": 71.706
+        }
+      ]
+    },
+    {
+      "start": 71.716,
+      "end": 73.252,
+      "text": "com um peru que talvez nem estivesse",
+      "words": [
+        {
+          "text": "com",
+          "start": 71.716,
+          "end": 71.833
+        },
+        {
+          "text": "um",
+          "start": 71.843,
+          "end": 71.917
+        },
+        {
+          "text": "peru",
+          "start": 71.928,
+          "end": 72.15
+        },
+        {
+          "text": "que",
+          "start": 72.161,
+          "end": 72.246
+        },
+        {
+          "text": "talvez",
+          "start": 72.256,
+          "end": 72.616
+        },
+        {
+          "text": "nem",
+          "start": 72.627,
+          "end": 72.797
+        },
+        {
+          "text": "estivesse",
+          "start": 72.807,
+          "end": 73.252
+        }
+      ]
+    },
+    {
+      "start": 73.263,
+      "end": 75.837,
+      "text": "na festa Segue que é o próximo",
+      "words": [
+        {
+          "text": "na",
+          "start": 73.263,
+          "end": 73.358
+        },
+        {
+          "text": "festa",
+          "start": 73.369,
+          "end": 73.739
+        },
+        {
+          "text": "Segue",
+          "start": 74.47,
+          "end": 74.968
+        },
+        {
+          "text": "que",
+          "start": 75.127,
+          "end": 75.222
+        },
+        {
+          "text": "é",
+          "start": 75.233,
+          "end": 75.297
+        },
+        {
+          "text": "o",
+          "start": 75.307,
+          "end": 75.36
+        },
+        {
+          "text": "próximo",
+          "start": 75.371,
+          "end": 75.837
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Sabe",
+      "start": 0.092,
+      "end": 0.378
+    },
+    {
+      "text": "a",
+      "start": 0.389,
+      "end": 0.431
+    },
+    {
+      "text": "cena",
+      "start": 0.442,
+      "end": 0.717
+    },
+    {
+      "text": "das",
+      "start": 0.728,
+      "end": 0.844
+    },
+    {
+      "text": "lanternas",
+      "start": 0.855,
+      "end": 1.342
+    },
+    {
+      "text": "de",
+      "start": 1.353,
+      "end": 1.416
+    },
+    {
+      "text": "Enrolados",
+      "start": 1.427,
+      "end": 1.999
+    },
+    {
+      "text": "Dá",
+      "start": 2.722,
+      "end": 2.913
+    },
+    {
+      "text": "para",
+      "start": 2.924,
+      "end": 3.104
+    },
+    {
+      "text": "viver",
+      "start": 3.114,
+      "end": 3.379
+    },
+    {
+      "text": "aquilo",
+      "start": 3.39,
+      "end": 3.708
+    },
+    {
+      "text": "de",
+      "start": 3.718,
+      "end": 3.782
+    },
+    {
+      "text": "verdade",
+      "start": 3.792,
+      "end": 4.28
+    },
+    {
+      "text": "No",
+      "start": 5.011,
+      "end": 5.159
+    },
+    {
+      "text": "norte",
+      "start": 5.17,
+      "end": 5.509
+    },
+    {
+      "text": "da",
+      "start": 5.519,
+      "end": 5.604
+    },
+    {
+      "text": "Tailândia",
+      "start": 5.614,
+      "end": 6.091
+    },
+    {
+      "text": "na",
+      "start": 6.303,
+      "end": 6.419
+    },
+    {
+      "text": "lua",
+      "start": 6.43,
+      "end": 6.642
+    },
+    {
+      "text": "cheia",
+      "start": 6.653,
+      "end": 6.939
+    },
+    {
+      "text": "de",
+      "start": 6.949,
+      "end": 7.013
+    },
+    {
+      "text": "novembro",
+      "start": 7.023,
+      "end": 7.447
+    },
+    {
+      "text": "milhares",
+      "start": 7.638,
+      "end": 8.019
+    },
+    {
+      "text": "de",
+      "start": 8.03,
+      "end": 8.093
+    },
+    {
+      "text": "lanternas",
+      "start": 8.104,
+      "end": 8.549
+    },
+    {
+      "text": "de",
+      "start": 8.559,
+      "end": 8.644
+    },
+    {
+      "text": "papel",
+      "start": 8.655,
+      "end": 8.93
+    },
+    {
+      "text": "sobem",
+      "start": 8.941,
+      "end": 9.28
+    },
+    {
+      "text": "ao",
+      "start": 9.29,
+      "end": 9.386
+    },
+    {
+      "text": "mesmo",
+      "start": 9.396,
+      "end": 9.703
+    },
+    {
+      "text": "tempo",
+      "start": 9.714,
+      "end": 10.021
+    },
+    {
+      "text": "Muita",
+      "start": 10.752,
+      "end": 11.059
+    },
+    {
+      "text": "gente",
+      "start": 11.07,
+      "end": 11.292
+    },
+    {
+      "text": "aposta",
+      "start": 11.303,
+      "end": 11.716
+    },
+    {
+      "text": "que",
+      "start": 11.727,
+      "end": 11.833
+    },
+    {
+      "text": "o",
+      "start": 11.843,
+      "end": 11.886
+    },
+    {
+      "text": "filme",
+      "start": 11.896,
+      "end": 12.193
+    },
+    {
+      "text": "se",
+      "start": 12.203,
+      "end": 12.299
+    },
+    {
+      "text": "inspirou",
+      "start": 12.309,
+      "end": 12.691
+    },
+    {
+      "text": "ali",
+      "start": 12.701,
+      "end": 12.956
+    },
+    {
+      "text": "Você",
+      "start": 13.686,
+      "end": 13.994
+    },
+    {
+      "text": "acende",
+      "start": 14.004,
+      "end": 14.407
+    },
+    {
+      "text": "segura",
+      "start": 14.682,
+      "end": 15.117
+    },
+    {
+      "text": "espera",
+      "start": 15.371,
+      "end": 15.625
+    },
+    {
+      "text": "o",
+      "start": 15.636,
+      "end": 15.678
+    },
+    {
+      "text": "ar",
+      "start": 15.689,
+      "end": 15.816
+    },
+    {
+      "text": "quente",
+      "start": 15.826,
+      "end": 16.081
+    },
+    {
+      "text": "encher",
+      "start": 16.091,
+      "end": 16.419
+    },
+    {
+      "text": "e",
+      "start": 16.663,
+      "end": 16.716
+    },
+    {
+      "text": "solta",
+      "start": 16.727,
+      "end": 17.108
+    },
+    {
+      "text": "Dizem",
+      "start": 17.839,
+      "end": 18.167
+    },
+    {
+      "text": "que",
+      "start": 18.178,
+      "end": 18.22
+    },
+    {
+      "text": "a",
+      "start": 18.231,
+      "end": 18.252
+    },
+    {
+      "text": "lanterna",
+      "start": 18.263,
+      "end": 18.697
+    },
+    {
+      "text": "leva",
+      "start": 18.708,
+      "end": 18.919
+    },
+    {
+      "text": "embora",
+      "start": 18.93,
+      "end": 19.227
+    },
+    {
+      "text": "o",
+      "start": 19.237,
+      "end": 19.258
+    },
+    {
+      "text": "que",
+      "start": 19.269,
+      "end": 19.364
+    },
+    {
+      "text": "foi",
+      "start": 19.375,
+      "end": 19.502
+    },
+    {
+      "text": "ruim",
+      "start": 19.513,
+      "end": 19.767
+    },
+    {
+      "text": "uma",
+      "start": 20.053,
+      "end": 20.233
+    },
+    {
+      "text": "mágoa",
+      "start": 20.244,
+      "end": 20.593
+    },
+    {
+      "text": "um",
+      "start": 20.858,
+      "end": 21.006
+    },
+    {
+      "text": "azar",
+      "start": 21.017,
+      "end": 21.335
+    },
+    {
+      "text": "um",
+      "start": 21.557,
+      "end": 21.716
+    },
+    {
+      "text": "medo",
+      "start": 21.727,
+      "end": 22.034
+    },
+    {
+      "text": "E",
+      "start": 22.765,
+      "end": 22.828
+    },
+    {
+      "text": "embaixo",
+      "start": 22.839,
+      "end": 23.316
+    },
+    {
+      "text": "nos",
+      "start": 23.559,
+      "end": 23.708
+    },
+    {
+      "text": "rios",
+      "start": 23.718,
+      "end": 24.025
+    },
+    {
+      "text": "tem",
+      "start": 24.227,
+      "end": 24.354
+    },
+    {
+      "text": "outra",
+      "start": 24.364,
+      "end": 24.597
+    },
+    {
+      "text": "festa",
+      "start": 24.608,
+      "end": 24.947
+    },
+    {
+      "text": "na",
+      "start": 24.958,
+      "end": 25.042
+    },
+    {
+      "text": "mesma",
+      "start": 25.053,
+      "end": 25.35
+    },
+    {
+      "text": "lua",
+      "start": 25.36,
+      "end": 25.583
+    },
+    {
+      "text": "cheia",
+      "start": 25.593,
+      "end": 25.975
+    },
+    {
+      "text": "As",
+      "start": 26.706,
+      "end": 26.864
+    },
+    {
+      "text": "pessoas",
+      "start": 26.875,
+      "end": 27.288
+    },
+    {
+      "text": "fazem",
+      "start": 27.299,
+      "end": 27.585
+    },
+    {
+      "text": "um",
+      "start": 27.595,
+      "end": 27.648
+    },
+    {
+      "text": "barquinho",
+      "start": 27.659,
+      "end": 28.072
+    },
+    {
+      "text": "de",
+      "start": 28.083,
+      "end": 28.167
+    },
+    {
+      "text": "folha",
+      "start": 28.178,
+      "end": 28.464
+    },
+    {
+      "text": "de",
+      "start": 28.475,
+      "end": 28.538
+    },
+    {
+      "text": "bananeira",
+      "start": 28.549,
+      "end": 28.994
+    },
+    {
+      "text": "com",
+      "start": 29.184,
+      "end": 29.354
+    },
+    {
+      "text": "flores",
+      "start": 29.364,
+      "end": 29.767
+    },
+    {
+      "text": "incenso",
+      "start": 29.979,
+      "end": 30.455
+    },
+    {
+      "text": "e",
+      "start": 30.466,
+      "end": 30.498
+    },
+    {
+      "text": "uma",
+      "start": 30.508,
+      "end": 30.657
+    },
+    {
+      "text": "vela",
+      "start": 30.667,
+      "end": 30.996
+    },
+    {
+      "text": "É",
+      "start": 31.727,
+      "end": 31.822
+    },
+    {
+      "text": "um",
+      "start": 31.833,
+      "end": 31.949
+    },
+    {
+      "text": "jeito",
+      "start": 31.96,
+      "end": 32.246
+    },
+    {
+      "text": "de",
+      "start": 32.256,
+      "end": 32.309
+    },
+    {
+      "text": "agradecer",
+      "start": 32.32,
+      "end": 32.775
+    },
+    {
+      "text": "ao",
+      "start": 32.786,
+      "end": 32.86
+    },
+    {
+      "text": "rio",
+      "start": 32.871,
+      "end": 33.072
+    },
+    {
+      "text": "pela",
+      "start": 33.083,
+      "end": 33.273
+    },
+    {
+      "text": "água",
+      "start": 33.284,
+      "end": 33.549
+    },
+    {
+      "text": "do",
+      "start": 33.559,
+      "end": 33.686
+    },
+    {
+      "text": "ano",
+      "start": 33.697,
+      "end": 33.867
+    },
+    {
+      "text": "inteiro",
+      "start": 33.877,
+      "end": 34.258
+    },
+    {
+      "text": "Só",
+      "start": 34.989,
+      "end": 35.244
+    },
+    {
+      "text": "que",
+      "start": 35.254,
+      "end": 35.35
+    },
+    {
+      "text": "milhares",
+      "start": 35.36,
+      "end": 35.71
+    },
+    {
+      "text": "de",
+      "start": 35.72,
+      "end": 35.773
+    },
+    {
+      "text": "barquinhos",
+      "start": 35.784,
+      "end": 36.271
+    },
+    {
+      "text": "também",
+      "start": 36.282,
+      "end": 36.6
+    },
+    {
+      "text": "viram",
+      "start": 36.61,
+      "end": 36.833
+    },
+    {
+      "text": "lixo",
+      "start": 36.843,
+      "end": 37.172
+    },
+    {
+      "text": "Então",
+      "start": 37.903,
+      "end": 38.326
+    },
+    {
+      "text": "muita",
+      "start": 38.549,
+      "end": 38.845
+    },
+    {
+      "text": "gente",
+      "start": 38.856,
+      "end": 39.1
+    },
+    {
+      "text": "trocou",
+      "start": 39.11,
+      "end": 39.396
+    },
+    {
+      "text": "o",
+      "start": 39.407,
+      "end": 39.46
+    },
+    {
+      "text": "isopor",
+      "start": 39.47,
+      "end": 39.83
+    },
+    {
+      "text": "por",
+      "start": 39.841,
+      "end": 40.011
+    },
+    {
+      "text": "pão",
+      "start": 40.021,
+      "end": 40.244
+    },
+    {
+      "text": "A",
+      "start": 40.975,
+      "end": 41.091
+    },
+    {
+      "text": "vela",
+      "start": 41.102,
+      "end": 41.324
+    },
+    {
+      "text": "apaga",
+      "start": 41.335,
+      "end": 41.695
+    },
+    {
+      "text": "e",
+      "start": 41.886,
+      "end": 41.949
+    },
+    {
+      "text": "os",
+      "start": 41.96,
+      "end": 42.097
+    },
+    {
+      "text": "peixes",
+      "start": 42.108,
+      "end": 42.468
+    },
+    {
+      "text": "jantam",
+      "start": 42.479,
+      "end": 42.839
+    },
+    {
+      "text": "De",
+      "start": 43.57,
+      "end": 43.729
+    },
+    {
+      "text": "onde",
+      "start": 43.739,
+      "end": 44.015
+    },
+    {
+      "text": "veio",
+      "start": 44.025,
+      "end": 44.354
+    },
+    {
+      "text": "A",
+      "start": 45.085,
+      "end": 45.18
+    },
+    {
+      "text": "história",
+      "start": 45.191,
+      "end": 45.53
+    },
+    {
+      "text": "mais",
+      "start": 45.54,
+      "end": 45.71
+    },
+    {
+      "text": "contada",
+      "start": 45.72,
+      "end": 46.112
+    },
+    {
+      "text": "fala",
+      "start": 46.123,
+      "end": 46.356
+    },
+    {
+      "text": "de",
+      "start": 46.367,
+      "end": 46.43
+    },
+    {
+      "text": "uma",
+      "start": 46.441,
+      "end": 46.536
+    },
+    {
+      "text": "moça",
+      "start": 46.547,
+      "end": 46.822
+    },
+    {
+      "text": "da",
+      "start": 46.833,
+      "end": 46.928
+    },
+    {
+      "text": "corte",
+      "start": 46.939,
+      "end": 47.288
+    },
+    {
+      "text": "que",
+      "start": 47.5,
+      "end": 47.627
+    },
+    {
+      "text": "fez",
+      "start": 47.638,
+      "end": 47.786
+    },
+    {
+      "text": "o",
+      "start": 47.797,
+      "end": 47.881
+    },
+    {
+      "text": "primeiro",
+      "start": 47.892,
+      "end": 48.167
+    },
+    {
+      "text": "barquinho",
+      "start": 48.178,
+      "end": 48.559
+    },
+    {
+      "text": "há",
+      "start": 48.57,
+      "end": 48.612
+    },
+    {
+      "text": "setecentos",
+      "start": 48.623,
+      "end": 49.227
+    },
+    {
+      "text": "anos",
+      "start": 49.237,
+      "end": 49.672
+    },
+    {
+      "text": "Mas",
+      "start": 50.403,
+      "end": 50.678
+    },
+    {
+      "text": "muitos",
+      "start": 50.689,
+      "end": 50.985
+    },
+    {
+      "text": "historiadores",
+      "start": 50.996,
+      "end": 51.589
+    },
+    {
+      "text": "acham",
+      "start": 51.6,
+      "end": 51.96
+    },
+    {
+      "text": "que",
+      "start": 51.97,
+      "end": 52.055
+    },
+    {
+      "text": "ela",
+      "start": 52.066,
+      "end": 52.225
+    },
+    {
+      "text": "foi",
+      "start": 52.235,
+      "end": 52.352
+    },
+    {
+      "text": "inventada",
+      "start": 52.362,
+      "end": 52.881
+    },
+    {
+      "text": "num",
+      "start": 53.125,
+      "end": 53.294
+    },
+    {
+      "text": "livro",
+      "start": 53.305,
+      "end": 53.58
+    },
+    {
+      "text": "do",
+      "start": 53.591,
+      "end": 53.665
+    },
+    {
+      "text": "século",
+      "start": 53.676,
+      "end": 54.036
+    },
+    {
+      "text": "19",
+      "start": 54.047,
+      "end": 54.544
+    },
+    {
+      "text": "A",
+      "start": 55.275,
+      "end": 55.381
+    },
+    {
+      "text": "festa",
+      "start": 55.392,
+      "end": 55.742
+    },
+    {
+      "text": "deve",
+      "start": 55.752,
+      "end": 55.932
+    },
+    {
+      "text": "ser",
+      "start": 55.943,
+      "end": 56.091
+    },
+    {
+      "text": "ainda",
+      "start": 56.102,
+      "end": 56.345
+    },
+    {
+      "text": "mais",
+      "start": 56.356,
+      "end": 56.568
+    },
+    {
+      "text": "velha",
+      "start": 56.578,
+      "end": 56.886
+    },
+    {
+      "text": "E",
+      "start": 57.617,
+      "end": 57.712
+    },
+    {
+      "text": "talvez",
+      "start": 57.722,
+      "end": 58.104
+    },
+    {
+      "text": "nem",
+      "start": 58.114,
+      "end": 58.294
+    },
+    {
+      "text": "importe",
+      "start": 58.305,
+      "end": 58.761
+    },
+    {
+      "text": "Por",
+      "start": 59.492,
+      "end": 59.619
+    },
+    {
+      "text": "uma",
+      "start": 59.629,
+      "end": 59.767
+    },
+    {
+      "text": "noite",
+      "start": 59.778,
+      "end": 60.117
+    },
+    {
+      "text": "o",
+      "start": 60.339,
+      "end": 60.403
+    },
+    {
+      "text": "céu",
+      "start": 60.413,
+      "end": 60.742
+    },
+    {
+      "text": "e",
+      "start": 60.752,
+      "end": 60.826
+    },
+    {
+      "text": "o",
+      "start": 60.837,
+      "end": 60.879
+    },
+    {
+      "text": "rio",
+      "start": 60.89,
+      "end": 61.08
+    },
+    {
+      "text": "ficam",
+      "start": 61.091,
+      "end": 61.366
+    },
+    {
+      "text": "iguais",
+      "start": 61.377,
+      "end": 61.758
+    },
+    {
+      "text": "cheios",
+      "start": 61.928,
+      "end": 62.267
+    },
+    {
+      "text": "de",
+      "start": 62.278,
+      "end": 62.362
+    },
+    {
+      "text": "luz",
+      "start": 62.373,
+      "end": 62.722
+    },
+    {
+      "text": "E",
+      "start": 63.453,
+      "end": 63.559
+    },
+    {
+      "text": "cada",
+      "start": 63.57,
+      "end": 63.814
+    },
+    {
+      "text": "luz",
+      "start": 63.824,
+      "end": 63.962
+    },
+    {
+      "text": "é",
+      "start": 63.972,
+      "end": 64.089
+    },
+    {
+      "text": "alguém",
+      "start": 64.1,
+      "end": 64.354
+    },
+    {
+      "text": "tentando",
+      "start": 64.364,
+      "end": 64.756
+    },
+    {
+      "text": "ficar",
+      "start": 64.767,
+      "end": 65.053
+    },
+    {
+      "text": "mais",
+      "start": 65.064,
+      "end": 65.265
+    },
+    {
+      "text": "leve",
+      "start": 65.275,
+      "end": 65.614
+    },
+    {
+      "text": "do",
+      "start": 65.826,
+      "end": 65.953
+    },
+    {
+      "text": "lado",
+      "start": 65.964,
+      "end": 66.261
+    },
+    {
+      "text": "de",
+      "start": 66.271,
+      "end": 66.366
+    },
+    {
+      "text": "quem",
+      "start": 66.377,
+      "end": 66.6
+    },
+    {
+      "text": "ama",
+      "start": 66.61,
+      "end": 66.843
+    },
+    {
+      "text": "O",
+      "start": 67.574,
+      "end": 67.68
+    },
+    {
+      "text": "que",
+      "start": 67.691,
+      "end": 67.839
+    },
+    {
+      "text": "você",
+      "start": 67.85,
+      "end": 68.083
+    },
+    {
+      "text": "soltaria",
+      "start": 68.093,
+      "end": 68.591
+    },
+    {
+      "text": "hoje",
+      "start": 68.602,
+      "end": 68.909
+    },
+    {
+      "text": "E",
+      "start": 69.64,
+      "end": 69.725
+    },
+    {
+      "text": "nos",
+      "start": 69.735,
+      "end": 69.82
+    },
+    {
+      "text": "Estados",
+      "start": 69.831,
+      "end": 70.244
+    },
+    {
+      "text": "Unidos",
+      "start": 70.254,
+      "end": 70.71
+    },
+    {
+      "text": "novembro",
+      "start": 70.89,
+      "end": 71.356
+    },
+    {
+      "text": "termina",
+      "start": 71.367,
+      "end": 71.706
+    },
+    {
+      "text": "com",
+      "start": 71.716,
+      "end": 71.833
+    },
+    {
+      "text": "um",
+      "start": 71.843,
+      "end": 71.917
+    },
+    {
+      "text": "peru",
+      "start": 71.928,
+      "end": 72.15
+    },
+    {
+      "text": "que",
+      "start": 72.161,
+      "end": 72.246
+    },
+    {
+      "text": "talvez",
+      "start": 72.256,
+      "end": 72.616
+    },
+    {
+      "text": "nem",
+      "start": 72.627,
+      "end": 72.797
+    },
+    {
+      "text": "estivesse",
+      "start": 72.807,
+      "end": 73.252
+    },
+    {
+      "text": "na",
+      "start": 73.263,
+      "end": 73.358
+    },
+    {
+      "text": "festa",
+      "start": 73.369,
+      "end": 73.739
+    },
+    {
+      "text": "Segue",
+      "start": 74.47,
+      "end": 74.968
+    },
+    {
+      "text": "que",
+      "start": 75.127,
+      "end": 75.222
+    },
+    {
+      "text": "é",
+      "start": 75.233,
+      "end": 75.297
+    },
+    {
+      "text": "o",
+      "start": 75.307,
+      "end": 75.36
+    },
+    {
+      "text": "próximo",
+      "start": 75.371,
+      "end": 75.837
+    }
+  ]
+}

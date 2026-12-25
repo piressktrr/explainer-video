@@ -1,0 +1,2376 @@
+{
+  "engine": "edge-tts",
+  "voice": "pt-BR-AntonioNeural",
+  "duration": 78.264,
+  "cues": [
+    {
+      "start": 0.092,
+      "end": 1.819,
+      "text": "O santo mais famoso da Irlanda não",
+      "words": [
+        {
+          "text": "O",
+          "start": 0.092,
+          "end": 0.188
+        },
+        {
+          "text": "santo",
+          "start": 0.198,
+          "end": 0.537
+        },
+        {
+          "text": "mais",
+          "start": 0.548,
+          "end": 0.728
+        },
+        {
+          "text": "famoso",
+          "start": 0.739,
+          "end": 1.12
+        },
+        {
+          "text": "da",
+          "start": 1.131,
+          "end": 1.205
+        },
+        {
+          "text": "Irlanda",
+          "start": 1.215,
+          "end": 1.618
+        },
+        {
+          "text": "não",
+          "start": 1.628,
+          "end": 1.819
+        }
+      ]
+    },
+    {
+      "start": 1.83,
+      "end": 4.131,
+      "text": "era irlandês E a cor dele não",
+      "words": [
+        {
+          "text": "era",
+          "start": 1.83,
+          "end": 1.967
+        },
+        {
+          "text": "irlandês",
+          "start": 1.978,
+          "end": 2.561
+        },
+        {
+          "text": "E",
+          "start": 3.284,
+          "end": 3.39
+        },
+        {
+          "text": "a",
+          "start": 3.4,
+          "end": 3.485
+        },
+        {
+          "text": "cor",
+          "start": 3.496,
+          "end": 3.729
+        },
+        {
+          "text": "dele",
+          "start": 3.739,
+          "end": 3.951
+        },
+        {
+          "text": "não",
+          "start": 3.962,
+          "end": 4.131
+        }
+      ]
+    },
+    {
+      "start": 4.142,
+      "end": 6.886,
+      "text": "era o verde Patrício nasceu na Grã-Bretanha",
+      "words": [
+        {
+          "text": "era",
+          "start": 4.142,
+          "end": 4.269
+        },
+        {
+          "text": "o",
+          "start": 4.28,
+          "end": 4.311
+        },
+        {
+          "text": "verde",
+          "start": 4.322,
+          "end": 4.693
+        },
+        {
+          "text": "Patrício",
+          "start": 5.424,
+          "end": 5.869
+        },
+        {
+          "text": "nasceu",
+          "start": 5.879,
+          "end": 6.186
+        },
+        {
+          "text": "na",
+          "start": 6.197,
+          "end": 6.303
+        },
+        {
+          "text": "Grã-Bretanha",
+          "start": 6.314,
+          "end": 6.886
+        }
+      ]
+    },
+    {
+      "start": 7.055,
+      "end": 9.915,
+      "text": "no tempo dos romanos Com uns 16 anos",
+      "words": [
+        {
+          "text": "no",
+          "start": 7.055,
+          "end": 7.225
+        },
+        {
+          "text": "tempo",
+          "start": 7.235,
+          "end": 7.521
+        },
+        {
+          "text": "dos",
+          "start": 7.532,
+          "end": 7.659
+        },
+        {
+          "text": "romanos",
+          "start": 7.67,
+          "end": 8.199
+        },
+        {
+          "text": "Com",
+          "start": 8.93,
+          "end": 9.089
+        },
+        {
+          "text": "uns",
+          "start": 9.1,
+          "end": 9.174
+        },
+        {
+          "text": "16 anos",
+          "start": 9.184,
+          "end": 9.915
+        }
+      ]
+    },
+    {
+      "start": 10.169,
+      "end": 12.606,
+      "text": "foi sequestrado por irlandeses e virou escravo",
+      "words": [
+        {
+          "text": "foi",
+          "start": 10.169,
+          "end": 10.307
+        },
+        {
+          "text": "sequestrado",
+          "start": 10.318,
+          "end": 10.922
+        },
+        {
+          "text": "por",
+          "start": 10.932,
+          "end": 11.049
+        },
+        {
+          "text": "irlandeses",
+          "start": 11.059,
+          "end": 11.663
+        },
+        {
+          "text": "e",
+          "start": 11.875,
+          "end": 11.917
+        },
+        {
+          "text": "virou",
+          "start": 11.928,
+          "end": 12.172
+        },
+        {
+          "text": "escravo",
+          "start": 12.182,
+          "end": 12.606
+        }
+      ]
+    },
+    {
+      "start": 13.337,
+      "end": 16.727,
+      "text": "Passou anos sozinho cuidando de ovelhas Até",
+      "words": [
+        {
+          "text": "Passou",
+          "start": 13.337,
+          "end": 13.718
+        },
+        {
+          "text": "anos",
+          "start": 13.729,
+          "end": 13.93
+        },
+        {
+          "text": "sozinho",
+          "start": 13.941,
+          "end": 14.407
+        },
+        {
+          "text": "cuidando",
+          "start": 14.629,
+          "end": 15.074
+        },
+        {
+          "text": "de",
+          "start": 15.085,
+          "end": 15.169
+        },
+        {
+          "text": "ovelhas",
+          "start": 15.18,
+          "end": 15.689
+        },
+        {
+          "text": "Até",
+          "start": 16.419,
+          "end": 16.727
+        }
+      ]
+    },
+    {
+      "start": 16.737,
+      "end": 19.587,
+      "text": "que um dia ele fugiu Andou andou",
+      "words": [
+        {
+          "text": "que",
+          "start": 16.737,
+          "end": 16.822
+        },
+        {
+          "text": "um",
+          "start": 16.833,
+          "end": 16.928
+        },
+        {
+          "text": "dia",
+          "start": 16.939,
+          "end": 17.214
+        },
+        {
+          "text": "ele",
+          "start": 17.309,
+          "end": 17.458
+        },
+        {
+          "text": "fugiu",
+          "start": 17.468,
+          "end": 17.86
+        },
+        {
+          "text": "Andou",
+          "start": 18.591,
+          "end": 19.015
+        },
+        {
+          "text": "andou",
+          "start": 19.195,
+          "end": 19.587
+        }
+      ]
+    },
+    {
+      "start": 19.852,
+      "end": 21.78,
+      "text": "pegou um barco e voltou para casa",
+      "words": [
+        {
+          "text": "pegou",
+          "start": 19.852,
+          "end": 20.117
+        },
+        {
+          "text": "um",
+          "start": 20.127,
+          "end": 20.233
+        },
+        {
+          "text": "barco",
+          "start": 20.244,
+          "end": 20.625
+        },
+        {
+          "text": "e",
+          "start": 20.805,
+          "end": 20.879
+        },
+        {
+          "text": "voltou",
+          "start": 20.89,
+          "end": 21.25
+        },
+        {
+          "text": "para",
+          "start": 21.261,
+          "end": 21.441
+        },
+        {
+          "text": "casa",
+          "start": 21.451,
+          "end": 21.78
+        }
+      ]
+    },
+    {
+      "start": 22.511,
+      "end": 24.64,
+      "text": "Era o final feliz Só que ele",
+      "words": [
+        {
+          "text": "Era",
+          "start": 22.511,
+          "end": 22.701
+        },
+        {
+          "text": "o",
+          "start": 22.712,
+          "end": 22.733
+        },
+        {
+          "text": "final",
+          "start": 22.744,
+          "end": 23.019
+        },
+        {
+          "text": "feliz",
+          "start": 23.03,
+          "end": 23.422
+        },
+        {
+          "text": "Só",
+          "start": 24.163,
+          "end": 24.428
+        },
+        {
+          "text": "que",
+          "start": 24.439,
+          "end": 24.513
+        },
+        {
+          "text": "ele",
+          "start": 24.523,
+          "end": 24.64
+        }
+      ]
+    },
+    {
+      "start": 24.65,
+      "end": 27.394,
+      "text": "fez uma coisa que ninguém esperava Voltou",
+      "words": [
+        {
+          "text": "fez",
+          "start": 24.65,
+          "end": 24.799
+        },
+        {
+          "text": "uma",
+          "start": 24.809,
+          "end": 25.0
+        },
+        {
+          "text": "coisa",
+          "start": 25.011,
+          "end": 25.318
+        },
+        {
+          "text": "que",
+          "start": 25.328,
+          "end": 25.424
+        },
+        {
+          "text": "ninguém",
+          "start": 25.434,
+          "end": 25.752
+        },
+        {
+          "text": "esperava",
+          "start": 25.763,
+          "end": 26.239
+        },
+        {
+          "text": "Voltou",
+          "start": 26.97,
+          "end": 27.394
+        }
+      ]
+    },
+    {
+      "start": 27.405,
+      "end": 29.576,
+      "text": "para a Irlanda agora como missionário para",
+      "words": [
+        {
+          "text": "para",
+          "start": 27.405,
+          "end": 27.532
+        },
+        {
+          "text": "a",
+          "start": 27.542,
+          "end": 27.553
+        },
+        {
+          "text": "Irlanda",
+          "start": 27.564,
+          "end": 27.924
+        },
+        {
+          "text": "agora",
+          "start": 28.146,
+          "end": 28.464
+        },
+        {
+          "text": "como",
+          "start": 28.475,
+          "end": 28.676
+        },
+        {
+          "text": "missionário",
+          "start": 28.686,
+          "end": 29.216
+        },
+        {
+          "text": "para",
+          "start": 29.428,
+          "end": 29.576
+        }
+      ]
+    },
+    {
+      "start": 29.587,
+      "end": 31.769,
+      "text": "o povo que tinha prendido ele A",
+      "words": [
+        {
+          "text": "o",
+          "start": 29.587,
+          "end": 29.629
+        },
+        {
+          "text": "povo",
+          "start": 29.64,
+          "end": 29.936
+        },
+        {
+          "text": "que",
+          "start": 29.947,
+          "end": 30.053
+        },
+        {
+          "text": "tinha",
+          "start": 30.064,
+          "end": 30.265
+        },
+        {
+          "text": "prendido",
+          "start": 30.275,
+          "end": 30.741
+        },
+        {
+          "text": "ele",
+          "start": 30.752,
+          "end": 30.953
+        },
+        {
+          "text": "A",
+          "start": 31.684,
+          "end": 31.769
+        }
+      ]
+    },
+    {
+      "start": 31.78,
+      "end": 33.157,
+      "text": "lenda diz que ele usou um trevo",
+      "words": [
+        {
+          "text": "lenda",
+          "start": 31.78,
+          "end": 32.066
+        },
+        {
+          "text": "diz",
+          "start": 32.076,
+          "end": 32.331
+        },
+        {
+          "text": "que",
+          "start": 32.341,
+          "end": 32.415
+        },
+        {
+          "text": "ele",
+          "start": 32.426,
+          "end": 32.511
+        },
+        {
+          "text": "usou",
+          "start": 32.521,
+          "end": 32.712
+        },
+        {
+          "text": "um",
+          "start": 32.722,
+          "end": 32.818
+        },
+        {
+          "text": "trevo",
+          "start": 32.828,
+          "end": 33.157
+        }
+      ]
+    },
+    {
+      "start": 33.167,
+      "end": 35.403,
+      "text": "para explicar a fé E que expulsou",
+      "words": [
+        {
+          "text": "para",
+          "start": 33.167,
+          "end": 33.294
+        },
+        {
+          "text": "explicar",
+          "start": 33.305,
+          "end": 33.708
+        },
+        {
+          "text": "a",
+          "start": 33.718,
+          "end": 33.771
+        },
+        {
+          "text": "fé",
+          "start": 33.782,
+          "end": 34.015
+        },
+        {
+          "text": "E",
+          "start": 34.746,
+          "end": 34.841
+        },
+        {
+          "text": "que",
+          "start": 34.852,
+          "end": 34.915
+        },
+        {
+          "text": "expulsou",
+          "start": 34.926,
+          "end": 35.403
+        }
+      ]
+    },
+    {
+      "start": 35.413,
+      "end": 37.807,
+      "text": "todas as cobras da ilha Essa foi",
+      "words": [
+        {
+          "text": "todas",
+          "start": 35.413,
+          "end": 35.71
+        },
+        {
+          "text": "as",
+          "start": 35.72,
+          "end": 35.9
+        },
+        {
+          "text": "cobras",
+          "start": 35.911,
+          "end": 36.25
+        },
+        {
+          "text": "da",
+          "start": 36.261,
+          "end": 36.409
+        },
+        {
+          "text": "ilha",
+          "start": 36.419,
+          "end": 36.663
+        },
+        {
+          "text": "Essa",
+          "start": 37.394,
+          "end": 37.669
+        },
+        {
+          "text": "foi",
+          "start": 37.68,
+          "end": 37.807
+        }
+      ]
+    },
+    {
+      "start": 37.818,
+      "end": 39.926,
+      "text": "fácil pelo que se sabe a Irlanda",
+      "words": [
+        {
+          "text": "fácil",
+          "start": 37.818,
+          "end": 38.22
+        },
+        {
+          "text": "pelo",
+          "start": 38.475,
+          "end": 38.644
+        },
+        {
+          "text": "que",
+          "start": 38.655,
+          "end": 38.75
+        },
+        {
+          "text": "se",
+          "start": 38.761,
+          "end": 38.877
+        },
+        {
+          "text": "sabe",
+          "start": 38.888,
+          "end": 39.248
+        },
+        {
+          "text": "a",
+          "start": 39.46,
+          "end": 39.534
+        },
+        {
+          "text": "Irlanda",
+          "start": 39.544,
+          "end": 39.926
+        }
+      ]
+    },
+    {
+      "start": 39.936,
+      "end": 43.178,
+      "text": "nunca teve cobra E o verde Nas",
+      "words": [
+        {
+          "text": "nunca",
+          "start": 39.936,
+          "end": 40.286
+        },
+        {
+          "text": "teve",
+          "start": 40.297,
+          "end": 40.53
+        },
+        {
+          "text": "cobra",
+          "start": 40.54,
+          "end": 40.89
+        },
+        {
+          "text": "E",
+          "start": 41.621,
+          "end": 41.737
+        },
+        {
+          "text": "o",
+          "start": 41.748,
+          "end": 41.811
+        },
+        {
+          "text": "verde",
+          "start": 41.822,
+          "end": 42.225
+        },
+        {
+          "text": "Nas",
+          "start": 42.956,
+          "end": 43.178
+        }
+      ]
+    },
+    {
+      "start": 43.189,
+      "end": 46.515,
+      "text": "pinturas antigas Patrício aparece de azul O",
+      "words": [
+        {
+          "text": "pinturas",
+          "start": 43.189,
+          "end": 43.57
+        },
+        {
+          "text": "antigas",
+          "start": 43.581,
+          "end": 44.153
+        },
+        {
+          "text": "Patrício",
+          "start": 44.364,
+          "end": 44.799
+        },
+        {
+          "text": "aparece",
+          "start": 44.809,
+          "end": 45.233
+        },
+        {
+          "text": "de",
+          "start": 45.244,
+          "end": 45.328
+        },
+        {
+          "text": "azul",
+          "start": 45.339,
+          "end": 45.678
+        },
+        {
+          "text": "O",
+          "start": 46.409,
+          "end": 46.515
+        }
+      ]
+    },
+    {
+      "start": 46.525,
+      "end": 48.739,
+      "text": "verde veio séculos depois como a cor",
+      "words": [
+        {
+          "text": "verde",
+          "start": 46.525,
+          "end": 46.886
+        },
+        {
+          "text": "veio",
+          "start": 46.896,
+          "end": 47.108
+        },
+        {
+          "text": "séculos",
+          "start": 47.119,
+          "end": 47.532
+        },
+        {
+          "text": "depois",
+          "start": 47.542,
+          "end": 47.977
+        },
+        {
+          "text": "como",
+          "start": 48.252,
+          "end": 48.453
+        },
+        {
+          "text": "a",
+          "start": 48.464,
+          "end": 48.517
+        },
+        {
+          "text": "cor",
+          "start": 48.528,
+          "end": 48.739
+        }
+      ]
+    },
+    {
+      "start": 48.75,
+      "end": 51.335,
+      "text": "da luta da Irlanda pela liberdade Quem",
+      "words": [
+        {
+          "text": "da",
+          "start": 48.75,
+          "end": 48.824
+        },
+        {
+          "text": "luta",
+          "start": 48.835,
+          "end": 49.121
+        },
+        {
+          "text": "da",
+          "start": 49.131,
+          "end": 49.237
+        },
+        {
+          "text": "Irlanda",
+          "start": 49.248,
+          "end": 49.629
+        },
+        {
+          "text": "pela",
+          "start": 49.64,
+          "end": 49.799
+        },
+        {
+          "text": "liberdade",
+          "start": 49.809,
+          "end": 50.392
+        },
+        {
+          "text": "Quem",
+          "start": 51.123,
+          "end": 51.335
+        }
+      ]
+    },
+    {
+      "start": 51.345,
+      "end": 53.475,
+      "text": "transformou o 17 de março em festão foram os",
+      "words": [
+        {
+          "text": "transformou",
+          "start": 51.345,
+          "end": 51.833
+        },
+        {
+          "text": "o",
+          "start": 51.843,
+          "end": 51.896
+        },
+        {
+          "text": "17 de março",
+          "start": 51.907,
+          "end": 52.765
+        },
+        {
+          "text": "em",
+          "start": 52.775,
+          "end": 52.818
+        },
+        {
+          "text": "festão",
+          "start": 52.828,
+          "end": 53.167
+        },
+        {
+          "text": "foram",
+          "start": 53.178,
+          "end": 53.422
+        },
+        {
+          "text": "os",
+          "start": 53.432,
+          "end": 53.475
+        }
+      ]
+    },
+    {
+      "start": 53.485,
+      "end": 56.843,
+      "text": "imigrantes Longe de casa nos Estados Unidos",
+      "words": [
+        {
+          "text": "imigrantes",
+          "start": 53.485,
+          "end": 54.174
+        },
+        {
+          "text": "Longe",
+          "start": 54.905,
+          "end": 55.254
+        },
+        {
+          "text": "de",
+          "start": 55.265,
+          "end": 55.381
+        },
+        {
+          "text": "casa",
+          "start": 55.392,
+          "end": 55.72
+        },
+        {
+          "text": "nos",
+          "start": 55.932,
+          "end": 56.006
+        },
+        {
+          "text": "Estados",
+          "start": 56.017,
+          "end": 56.398
+        },
+        {
+          "text": "Unidos",
+          "start": 56.409,
+          "end": 56.843
+        }
+      ]
+    },
+    {
+      "start": 57.034,
+      "end": 59.025,
+      "text": "eles desfilavam para dizer a gente está",
+      "words": [
+        {
+          "text": "eles",
+          "start": 57.034,
+          "end": 57.182
+        },
+        {
+          "text": "desfilavam",
+          "start": 57.193,
+          "end": 57.733
+        },
+        {
+          "text": "para",
+          "start": 57.744,
+          "end": 57.892
+        },
+        {
+          "text": "dizer",
+          "start": 57.903,
+          "end": 58.231
+        },
+        {
+          "text": "a",
+          "start": 58.517,
+          "end": 58.58
+        },
+        {
+          "text": "gente",
+          "start": 58.591,
+          "end": 58.845
+        },
+        {
+          "text": "está",
+          "start": 58.856,
+          "end": 59.025
+        }
+      ]
+    },
+    {
+      "start": 59.036,
+      "end": 63.04,
+      "text": "aqui E em 1962 os encanadores de Chicago",
+      "words": [
+        {
+          "text": "aqui",
+          "start": 59.036,
+          "end": 59.29
+        },
+        {
+          "text": "E",
+          "start": 60.021,
+          "end": 60.106
+        },
+        {
+          "text": "em 1962",
+          "start": 60.117,
+          "end": 61.568
+        },
+        {
+          "text": "os",
+          "start": 61.875,
+          "end": 61.928
+        },
+        {
+          "text": "encanadores",
+          "start": 61.939,
+          "end": 62.553
+        },
+        {
+          "text": "de",
+          "start": 62.564,
+          "end": 62.616
+        },
+        {
+          "text": "Chicago",
+          "start": 62.627,
+          "end": 63.04
+        }
+      ]
+    },
+    {
+      "start": 63.051,
+      "end": 65.159,
+      "text": "pintaram o rio de verde Com um",
+      "words": [
+        {
+          "text": "pintaram",
+          "start": 63.051,
+          "end": 63.506
+        },
+        {
+          "text": "o",
+          "start": 63.517,
+          "end": 63.538
+        },
+        {
+          "text": "rio",
+          "start": 63.549,
+          "end": 63.75
+        },
+        {
+          "text": "de",
+          "start": 63.761,
+          "end": 63.856
+        },
+        {
+          "text": "verde",
+          "start": 63.867,
+          "end": 64.206
+        },
+        {
+          "text": "Com",
+          "start": 64.936,
+          "end": 65.085
+        },
+        {
+          "text": "um",
+          "start": 65.095,
+          "end": 65.159
+        }
+      ]
+    },
+    {
+      "start": 65.169,
+      "end": 67.765,
+      "text": "corante que é laranja No fundo a",
+      "words": [
+        {
+          "text": "corante",
+          "start": 65.169,
+          "end": 65.614
+        },
+        {
+          "text": "que",
+          "start": 65.625,
+          "end": 65.699
+        },
+        {
+          "text": "é",
+          "start": 65.71,
+          "end": 65.742
+        },
+        {
+          "text": "laranja",
+          "start": 65.752,
+          "end": 66.25
+        },
+        {
+          "text": "No",
+          "start": 66.981,
+          "end": 67.129
+        },
+        {
+          "text": "fundo",
+          "start": 67.14,
+          "end": 67.521
+        },
+        {
+          "text": "a",
+          "start": 67.68,
+          "end": 67.765
+        }
+      ]
+    },
+    {
+      "start": 67.775,
+      "end": 70.032,
+      "text": "festa é sobre isso Gente que foi",
+      "words": [
+        {
+          "text": "festa",
+          "start": 67.775,
+          "end": 68.104
+        },
+        {
+          "text": "é",
+          "start": 68.114,
+          "end": 68.136
+        },
+        {
+          "text": "sobre",
+          "start": 68.146,
+          "end": 68.432
+        },
+        {
+          "text": "isso",
+          "start": 68.443,
+          "end": 68.729
+        },
+        {
+          "text": "Gente",
+          "start": 69.46,
+          "end": 69.788
+        },
+        {
+          "text": "que",
+          "start": 69.799,
+          "end": 69.894
+        },
+        {
+          "text": "foi",
+          "start": 69.905,
+          "end": 70.032
+        }
+      ]
+    },
+    {
+      "start": 70.042,
+      "end": 71.737,
+      "text": "para longe e não esqueceu de onde",
+      "words": [
+        {
+          "text": "para",
+          "start": 70.042,
+          "end": 70.201
+        },
+        {
+          "text": "longe",
+          "start": 70.212,
+          "end": 70.583
+        },
+        {
+          "text": "e",
+          "start": 70.784,
+          "end": 70.858
+        },
+        {
+          "text": "não",
+          "start": 70.869,
+          "end": 70.996
+        },
+        {
+          "text": "esqueceu",
+          "start": 71.006,
+          "end": 71.409
+        },
+        {
+          "text": "de",
+          "start": 71.419,
+          "end": 71.515
+        },
+        {
+          "text": "onde",
+          "start": 71.525,
+          "end": 71.737
+        }
+      ]
+    },
+    {
+      "start": 71.748,
+      "end": 73.792,
+      "text": "veio E tem um lugar onde ninguém",
+      "words": [
+        {
+          "text": "veio",
+          "start": 71.748,
+          "end": 72.034
+        },
+        {
+          "text": "E",
+          "start": 72.765,
+          "end": 72.86
+        },
+        {
+          "text": "tem",
+          "start": 72.871,
+          "end": 73.008
+        },
+        {
+          "text": "um",
+          "start": 73.019,
+          "end": 73.083
+        },
+        {
+          "text": "lugar",
+          "start": 73.093,
+          "end": 73.379
+        },
+        {
+          "text": "onde",
+          "start": 73.39,
+          "end": 73.528
+        },
+        {
+          "text": "ninguém",
+          "start": 73.538,
+          "end": 73.792
+        }
+      ]
+    },
+    {
+      "start": 73.803,
+      "end": 75.445,
+      "text": "volta para casa com a roupa limpa",
+      "words": [
+        {
+          "text": "volta",
+          "start": 73.803,
+          "end": 74.142
+        },
+        {
+          "text": "para",
+          "start": 74.153,
+          "end": 74.311
+        },
+        {
+          "text": "casa",
+          "start": 74.322,
+          "end": 74.64
+        },
+        {
+          "text": "com",
+          "start": 74.65,
+          "end": 74.799
+        },
+        {
+          "text": "a",
+          "start": 74.809,
+          "end": 74.83
+        },
+        {
+          "text": "roupa",
+          "start": 74.841,
+          "end": 75.116
+        },
+        {
+          "text": "limpa",
+          "start": 75.127,
+          "end": 75.445
+        }
+      ]
+    },
+    {
+      "start": 76.176,
+      "end": 77.542,
+      "text": "Segue que é o próximo",
+      "words": [
+        {
+          "text": "Segue",
+          "start": 76.176,
+          "end": 76.674
+        },
+        {
+          "text": "que",
+          "start": 76.833,
+          "end": 76.928
+        },
+        {
+          "text": "é",
+          "start": 76.939,
+          "end": 77.002
+        },
+        {
+          "text": "o",
+          "start": 77.013,
+          "end": 77.066
+        },
+        {
+          "text": "próximo",
+          "start": 77.076,
+          "end": 77.542
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "O",
+      "start": 0.092,
+      "end": 0.188
+    },
+    {
+      "text": "santo",
+      "start": 0.198,
+      "end": 0.537
+    },
+    {
+      "text": "mais",
+      "start": 0.548,
+      "end": 0.728
+    },
+    {
+      "text": "famoso",
+      "start": 0.739,
+      "end": 1.12
+    },
+    {
+      "text": "da",
+      "start": 1.131,
+      "end": 1.205
+    },
+    {
+      "text": "Irlanda",
+      "start": 1.215,
+      "end": 1.618
+    },
+    {
+      "text": "não",
+      "start": 1.628,
+      "end": 1.819
+    },
+    {
+      "text": "era",
+      "start": 1.83,
+      "end": 1.967
+    },
+    {
+      "text": "irlandês",
+      "start": 1.978,
+      "end": 2.561
+    },
+    {
+      "text": "E",
+      "start": 3.284,
+      "end": 3.39
+    },
+    {
+      "text": "a",
+      "start": 3.4,
+      "end": 3.485
+    },
+    {
+      "text": "cor",
+      "start": 3.496,
+      "end": 3.729
+    },
+    {
+      "text": "dele",
+      "start": 3.739,
+      "end": 3.951
+    },
+    {
+      "text": "não",
+      "start": 3.962,
+      "end": 4.131
+    },
+    {
+      "text": "era",
+      "start": 4.142,
+      "end": 4.269
+    },
+    {
+      "text": "o",
+      "start": 4.28,
+      "end": 4.311
+    },
+    {
+      "text": "verde",
+      "start": 4.322,
+      "end": 4.693
+    },
+    {
+      "text": "Patrício",
+      "start": 5.424,
+      "end": 5.869
+    },
+    {
+      "text": "nasceu",
+      "start": 5.879,
+      "end": 6.186
+    },
+    {
+      "text": "na",
+      "start": 6.197,
+      "end": 6.303
+    },
+    {
+      "text": "Grã-Bretanha",
+      "start": 6.314,
+      "end": 6.886
+    },
+    {
+      "text": "no",
+      "start": 7.055,
+      "end": 7.225
+    },
+    {
+      "text": "tempo",
+      "start": 7.235,
+      "end": 7.521
+    },
+    {
+      "text": "dos",
+      "start": 7.532,
+      "end": 7.659
+    },
+    {
+      "text": "romanos",
+      "start": 7.67,
+      "end": 8.199
+    },
+    {
+      "text": "Com",
+      "start": 8.93,
+      "end": 9.089
+    },
+    {
+      "text": "uns",
+      "start": 9.1,
+      "end": 9.174
+    },
+    {
+      "text": "16 anos",
+      "start": 9.184,
+      "end": 9.915
+    },
+    {
+      "text": "foi",
+      "start": 10.169,
+      "end": 10.307
+    },
+    {
+      "text": "sequestrado",
+      "start": 10.318,
+      "end": 10.922
+    },
+    {
+      "text": "por",
+      "start": 10.932,
+      "end": 11.049
+    },
+    {
+      "text": "irlandeses",
+      "start": 11.059,
+      "end": 11.663
+    },
+    {
+      "text": "e",
+      "start": 11.875,
+      "end": 11.917
+    },
+    {
+      "text": "virou",
+      "start": 11.928,
+      "end": 12.172
+    },
+    {
+      "text": "escravo",
+      "start": 12.182,
+      "end": 12.606
+    },
+    {
+      "text": "Passou",
+      "start": 13.337,
+      "end": 13.718
+    },
+    {
+      "text": "anos",
+      "start": 13.729,
+      "end": 13.93
+    },
+    {
+      "text": "sozinho",
+      "start": 13.941,
+      "end": 14.407
+    },
+    {
+      "text": "cuidando",
+      "start": 14.629,
+      "end": 15.074
+    },
+    {
+      "text": "de",
+      "start": 15.085,
+      "end": 15.169
+    },
+    {
+      "text": "ovelhas",
+      "start": 15.18,
+      "end": 15.689
+    },
+    {
+      "text": "Até",
+      "start": 16.419,
+      "end": 16.727
+    },
+    {
+      "text": "que",
+      "start": 16.737,
+      "end": 16.822
+    },
+    {
+      "text": "um",
+      "start": 16.833,
+      "end": 16.928
+    },
+    {
+      "text": "dia",
+      "start": 16.939,
+      "end": 17.214
+    },
+    {
+      "text": "ele",
+      "start": 17.309,
+      "end": 17.458
+    },
+    {
+      "text": "fugiu",
+      "start": 17.468,
+      "end": 17.86
+    },
+    {
+      "text": "Andou",
+      "start": 18.591,
+      "end": 19.015
+    },
+    {
+      "text": "andou",
+      "start": 19.195,
+      "end": 19.587
+    },
+    {
+      "text": "pegou",
+      "start": 19.852,
+      "end": 20.117
+    },
+    {
+      "text": "um",
+      "start": 20.127,
+      "end": 20.233
+    },
+    {
+      "text": "barco",
+      "start": 20.244,
+      "end": 20.625
+    },
+    {
+      "text": "e",
+      "start": 20.805,
+      "end": 20.879
+    },
+    {
+      "text": "voltou",
+      "start": 20.89,
+      "end": 21.25
+    },
+    {
+      "text": "para",
+      "start": 21.261,
+      "end": 21.441
+    },
+    {
+      "text": "casa",
+      "start": 21.451,
+      "end": 21.78
+    },
+    {
+      "text": "Era",
+      "start": 22.511,
+      "end": 22.701
+    },
+    {
+      "text": "o",
+      "start": 22.712,
+      "end": 22.733
+    },
+    {
+      "text": "final",
+      "start": 22.744,
+      "end": 23.019
+    },
+    {
+      "text": "feliz",
+      "start": 23.03,
+      "end": 23.422
+    },
+    {
+      "text": "Só",
+      "start": 24.163,
+      "end": 24.428
+    },
+    {
+      "text": "que",
+      "start": 24.439,
+      "end": 24.513
+    },
+    {
+      "text": "ele",
+      "start": 24.523,
+      "end": 24.64
+    },
+    {
+      "text": "fez",
+      "start": 24.65,
+      "end": 24.799
+    },
+    {
+      "text": "uma",
+      "start": 24.809,
+      "end": 25.0
+    },
+    {
+      "text": "coisa",
+      "start": 25.011,
+      "end": 25.318
+    },
+    {
+      "text": "que",
+      "start": 25.328,
+      "end": 25.424
+    },
+    {
+      "text": "ninguém",
+      "start": 25.434,
+      "end": 25.752
+    },
+    {
+      "text": "esperava",
+      "start": 25.763,
+      "end": 26.239
+    },
+    {
+      "text": "Voltou",
+      "start": 26.97,
+      "end": 27.394
+    },
+    {
+      "text": "para",
+      "start": 27.405,
+      "end": 27.532
+    },
+    {
+      "text": "a",
+      "start": 27.542,
+      "end": 27.553
+    },
+    {
+      "text": "Irlanda",
+      "start": 27.564,
+      "end": 27.924
+    },
+    {
+      "text": "agora",
+      "start": 28.146,
+      "end": 28.464
+    },
+    {
+      "text": "como",
+      "start": 28.475,
+      "end": 28.676
+    },
+    {
+      "text": "missionário",
+      "start": 28.686,
+      "end": 29.216
+    },
+    {
+      "text": "para",
+      "start": 29.428,
+      "end": 29.576
+    },
+    {
+      "text": "o",
+      "start": 29.587,
+      "end": 29.629
+    },
+    {
+      "text": "povo",
+      "start": 29.64,
+      "end": 29.936
+    },
+    {
+      "text": "que",
+      "start": 29.947,
+      "end": 30.053
+    },
+    {
+      "text": "tinha",
+      "start": 30.064,
+      "end": 30.265
+    },
+    {
+      "text": "prendido",
+      "start": 30.275,
+      "end": 30.741
+    },
+    {
+      "text": "ele",
+      "start": 30.752,
+      "end": 30.953
+    },
+    {
+      "text": "A",
+      "start": 31.684,
+      "end": 31.769
+    },
+    {
+      "text": "lenda",
+      "start": 31.78,
+      "end": 32.066
+    },
+    {
+      "text": "diz",
+      "start": 32.076,
+      "end": 32.331
+    },
+    {
+      "text": "que",
+      "start": 32.341,
+      "end": 32.415
+    },
+    {
+      "text": "ele",
+      "start": 32.426,
+      "end": 32.511
+    },
+    {
+      "text": "usou",
+      "start": 32.521,
+      "end": 32.712
+    },
+    {
+      "text": "um",
+      "start": 32.722,
+      "end": 32.818
+    },
+    {
+      "text": "trevo",
+      "start": 32.828,
+      "end": 33.157
+    },
+    {
+      "text": "para",
+      "start": 33.167,
+      "end": 33.294
+    },
+    {
+      "text": "explicar",
+      "start": 33.305,
+      "end": 33.708
+    },
+    {
+      "text": "a",
+      "start": 33.718,
+      "end": 33.771
+    },
+    {
+      "text": "fé",
+      "start": 33.782,
+      "end": 34.015
+    },
+    {
+      "text": "E",
+      "start": 34.746,
+      "end": 34.841
+    },
+    {
+      "text": "que",
+      "start": 34.852,
+      "end": 34.915
+    },
+    {
+      "text": "expulsou",
+      "start": 34.926,
+      "end": 35.403
+    },
+    {
+      "text": "todas",
+      "start": 35.413,
+      "end": 35.71
+    },
+    {
+      "text": "as",
+      "start": 35.72,
+      "end": 35.9
+    },
+    {
+      "text": "cobras",
+      "start": 35.911,
+      "end": 36.25
+    },
+    {
+      "text": "da",
+      "start": 36.261,
+      "end": 36.409
+    },
+    {
+      "text": "ilha",
+      "start": 36.419,
+      "end": 36.663
+    },
+    {
+      "text": "Essa",
+      "start": 37.394,
+      "end": 37.669
+    },
+    {
+      "text": "foi",
+      "start": 37.68,
+      "end": 37.807
+    },
+    {
+      "text": "fácil",
+      "start": 37.818,
+      "end": 38.22
+    },
+    {
+      "text": "pelo",
+      "start": 38.475,
+      "end": 38.644
+    },
+    {
+      "text": "que",
+      "start": 38.655,
+      "end": 38.75
+    },
+    {
+      "text": "se",
+      "start": 38.761,
+      "end": 38.877
+    },
+    {
+      "text": "sabe",
+      "start": 38.888,
+      "end": 39.248
+    },
+    {
+      "text": "a",
+      "start": 39.46,
+      "end": 39.534
+    },
+    {
+      "text": "Irlanda",
+      "start": 39.544,
+      "end": 39.926
+    },
+    {
+      "text": "nunca",
+      "start": 39.936,
+      "end": 40.286
+    },
+    {
+      "text": "teve",
+      "start": 40.297,
+      "end": 40.53
+    },
+    {
+      "text": "cobra",
+      "start": 40.54,
+      "end": 40.89
+    },
+    {
+      "text": "E",
+      "start": 41.621,
+      "end": 41.737
+    },
+    {
+      "text": "o",
+      "start": 41.748,
+      "end": 41.811
+    },
+    {
+      "text": "verde",
+      "start": 41.822,
+      "end": 42.225
+    },
+    {
+      "text": "Nas",
+      "start": 42.956,
+      "end": 43.178
+    },
+    {
+      "text": "pinturas",
+      "start": 43.189,
+      "end": 43.57
+    },
+    {
+      "text": "antigas",
+      "start": 43.581,
+      "end": 44.153
+    },
+    {
+      "text": "Patrício",
+      "start": 44.364,
+      "end": 44.799
+    },
+    {
+      "text": "aparece",
+      "start": 44.809,
+      "end": 45.233
+    },
+    {
+      "text": "de",
+      "start": 45.244,
+      "end": 45.328
+    },
+    {
+      "text": "azul",
+      "start": 45.339,
+      "end": 45.678
+    },
+    {
+      "text": "O",
+      "start": 46.409,
+      "end": 46.515
+    },
+    {
+      "text": "verde",
+      "start": 46.525,
+      "end": 46.886
+    },
+    {
+      "text": "veio",
+      "start": 46.896,
+      "end": 47.108
+    },
+    {
+      "text": "séculos",
+      "start": 47.119,
+      "end": 47.532
+    },
+    {
+      "text": "depois",
+      "start": 47.542,
+      "end": 47.977
+    },
+    {
+      "text": "como",
+      "start": 48.252,
+      "end": 48.453
+    },
+    {
+      "text": "a",
+      "start": 48.464,
+      "end": 48.517
+    },
+    {
+      "text": "cor",
+      "start": 48.528,
+      "end": 48.739
+    },
+    {
+      "text": "da",
+      "start": 48.75,
+      "end": 48.824
+    },
+    {
+      "text": "luta",
+      "start": 48.835,
+      "end": 49.121
+    },
+    {
+      "text": "da",
+      "start": 49.131,
+      "end": 49.237
+    },
+    {
+      "text": "Irlanda",
+      "start": 49.248,
+      "end": 49.629
+    },
+    {
+      "text": "pela",
+      "start": 49.64,
+      "end": 49.799
+    },
+    {
+      "text": "liberdade",
+      "start": 49.809,
+      "end": 50.392
+    },
+    {
+      "text": "Quem",
+      "start": 51.123,
+      "end": 51.335
+    },
+    {
+      "text": "transformou",
+      "start": 51.345,
+      "end": 51.833
+    },
+    {
+      "text": "o",
+      "start": 51.843,
+      "end": 51.896
+    },
+    {
+      "text": "17 de março",
+      "start": 51.907,
+      "end": 52.765
+    },
+    {
+      "text": "em",
+      "start": 52.775,
+      "end": 52.818
+    },
+    {
+      "text": "festão",
+      "start": 52.828,
+      "end": 53.167
+    },
+    {
+      "text": "foram",
+      "start": 53.178,
+      "end": 53.422
+    },
+    {
+      "text": "os",
+      "start": 53.432,
+      "end": 53.475
+    },
+    {
+      "text": "imigrantes",
+      "start": 53.485,
+      "end": 54.174
+    },
+    {
+      "text": "Longe",
+      "start": 54.905,
+      "end": 55.254
+    },
+    {
+      "text": "de",
+      "start": 55.265,
+      "end": 55.381
+    },
+    {
+      "text": "casa",
+      "start": 55.392,
+      "end": 55.72
+    },
+    {
+      "text": "nos",
+      "start": 55.932,
+      "end": 56.006
+    },
+    {
+      "text": "Estados",
+      "start": 56.017,
+      "end": 56.398
+    },
+    {
+      "text": "Unidos",
+      "start": 56.409,
+      "end": 56.843
+    },
+    {
+      "text": "eles",
+      "start": 57.034,
+      "end": 57.182
+    },
+    {
+      "text": "desfilavam",
+      "start": 57.193,
+      "end": 57.733
+    },
+    {
+      "text": "para",
+      "start": 57.744,
+      "end": 57.892
+    },
+    {
+      "text": "dizer",
+      "start": 57.903,
+      "end": 58.231
+    },
+    {
+      "text": "a",
+      "start": 58.517,
+      "end": 58.58
+    },
+    {
+      "text": "gente",
+      "start": 58.591,
+      "end": 58.845
+    },
+    {
+      "text": "está",
+      "start": 58.856,
+      "end": 59.025
+    },
+    {
+      "text": "aqui",
+      "start": 59.036,
+      "end": 59.29
+    },
+    {
+      "text": "E",
+      "start": 60.021,
+      "end": 60.106
+    },
+    {
+      "text": "em 1962",
+      "start": 60.117,
+      "end": 61.568
+    },
+    {
+      "text": "os",
+      "start": 61.875,
+      "end": 61.928
+    },
+    {
+      "text": "encanadores",
+      "start": 61.939,
+      "end": 62.553
+    },
+    {
+      "text": "de",
+      "start": 62.564,
+      "end": 62.616
+    },
+    {
+      "text": "Chicago",
+      "start": 62.627,
+      "end": 63.04
+    },
+    {
+      "text": "pintaram",
+      "start": 63.051,
+      "end": 63.506
+    },
+    {
+      "text": "o",
+      "start": 63.517,
+      "end": 63.538
+    },
+    {
+      "text": "rio",
+      "start": 63.549,
+      "end": 63.75
+    },
+    {
+      "text": "de",
+      "start": 63.761,
+      "end": 63.856
+    },
+    {
+      "text": "verde",
+      "start": 63.867,
+      "end": 64.206
+    },
+    {
+      "text": "Com",
+      "start": 64.936,
+      "end": 65.085
+    },
+    {
+      "text": "um",
+      "start": 65.095,
+      "end": 65.159
+    },
+    {
+      "text": "corante",
+      "start": 65.169,
+      "end": 65.614
+    },
+    {
+      "text": "que",
+      "start": 65.625,
+      "end": 65.699
+    },
+    {
+      "text": "é",
+      "start": 65.71,
+      "end": 65.742
+    },
+    {
+      "text": "laranja",
+      "start": 65.752,
+      "end": 66.25
+    },
+    {
+      "text": "No",
+      "start": 66.981,
+      "end": 67.129
+    },
+    {
+      "text": "fundo",
+      "start": 67.14,
+      "end": 67.521
+    },
+    {
+      "text": "a",
+      "start": 67.68,
+      "end": 67.765
+    },
+    {
+      "text": "festa",
+      "start": 67.775,
+      "end": 68.104
+    },
+    {
+      "text": "é",
+      "start": 68.114,
+      "end": 68.136
+    },
+    {
+      "text": "sobre",
+      "start": 68.146,
+      "end": 68.432
+    },
+    {
+      "text": "isso",
+      "start": 68.443,
+      "end": 68.729
+    },
+    {
+      "text": "Gente",
+      "start": 69.46,
+      "end": 69.788
+    },
+    {
+      "text": "que",
+      "start": 69.799,
+      "end": 69.894
+    },
+    {
+      "text": "foi",
+      "start": 69.905,
+      "end": 70.032
+    },
+    {
+      "text": "para",
+      "start": 70.042,
+      "end": 70.201
+    },
+    {
+      "text": "longe",
+      "start": 70.212,
+      "end": 70.583
+    },
+    {
+      "text": "e",
+      "start": 70.784,
+      "end": 70.858
+    },
+    {
+      "text": "não",
+      "start": 70.869,
+      "end": 70.996
+    },
+    {
+      "text": "esqueceu",
+      "start": 71.006,
+      "end": 71.409
+    },
+    {
+      "text": "de",
+      "start": 71.419,
+      "end": 71.515
+    },
+    {
+      "text": "onde",
+      "start": 71.525,
+      "end": 71.737
+    },
+    {
+      "text": "veio",
+      "start": 71.748,
+      "end": 72.034
+    },
+    {
+      "text": "E",
+      "start": 72.765,
+      "end": 72.86
+    },
+    {
+      "text": "tem",
+      "start": 72.871,
+      "end": 73.008
+    },
+    {
+      "text": "um",
+      "start": 73.019,
+      "end": 73.083
+    },
+    {
+      "text": "lugar",
+      "start": 73.093,
+      "end": 73.379
+    },
+    {
+      "text": "onde",
+      "start": 73.39,
+      "end": 73.528
+    },
+    {
+      "text": "ninguém",
+      "start": 73.538,
+      "end": 73.792
+    },
+    {
+      "text": "volta",
+      "start": 73.803,
+      "end": 74.142
+    },
+    {
+      "text": "para",
+      "start": 74.153,
+      "end": 74.311
+    },
+    {
+      "text": "casa",
+      "start": 74.322,
+      "end": 74.64
+    },
+    {
+      "text": "com",
+      "start": 74.65,
+      "end": 74.799
+    },
+    {
+      "text": "a",
+      "start": 74.809,
+      "end": 74.83
+    },
+    {
+      "text": "roupa",
+      "start": 74.841,
+      "end": 75.116
+    },
+    {
+      "text": "limpa",
+      "start": 75.127,
+      "end": 75.445
+    },
+    {
+      "text": "Segue",
+      "start": 76.176,
+      "end": 76.674
+    },
+    {
+      "text": "que",
+      "start": 76.833,
+      "end": 76.928
+    },
+    {
+      "text": "é",
+      "start": 76.939,
+      "end": 77.002
+    },
+    {
+      "text": "o",
+      "start": 77.013,
+      "end": 77.066
+    },
+    {
+      "text": "próximo",
+      "start": 77.076,
+      "end": 77.542
+    }
+  ]
+}
