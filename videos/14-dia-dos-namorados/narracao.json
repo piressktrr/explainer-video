@@ -1,0 +1,2490 @@
+{
+  "engine": "edge-tts",
+  "voice": "pt-BR-AntonioNeural",
+  "duration": 80.232,
+  "cues": [
+    {
+      "start": 0.092,
+      "end": 3.037,
+      "text": "Em 14 de fevereiro muitos países comemoram o Dia",
+      "words": [
+        {
+          "text": "Em",
+          "start": 0.092,
+          "end": 0.209
+        },
+        {
+          "text": "14 de fevereiro",
+          "start": 0.22,
+          "end": 1.289
+        },
+        {
+          "text": "muitos",
+          "start": 1.544,
+          "end": 1.893
+        },
+        {
+          "text": "países",
+          "start": 1.904,
+          "end": 2.328
+        },
+        {
+          "text": "comemoram",
+          "start": 2.338,
+          "end": 2.794
+        },
+        {
+          "text": "o",
+          "start": 2.804,
+          "end": 2.847
+        },
+        {
+          "text": "Dia",
+          "start": 2.857,
+          "end": 3.037
+        }
+      ]
+    },
+    {
+      "start": 3.048,
+      "end": 6.684,
+      "text": "dos Namorados No Brasil nada E a",
+      "words": [
+        {
+          "text": "dos",
+          "start": 3.048,
+          "end": 3.239
+        },
+        {
+          "text": "Namorados",
+          "start": 3.249,
+          "end": 3.864
+        },
+        {
+          "text": "No",
+          "start": 4.587,
+          "end": 4.735
+        },
+        {
+          "text": "Brasil",
+          "start": 4.746,
+          "end": 5.18
+        },
+        {
+          "text": "nada",
+          "start": 5.403,
+          "end": 5.773
+        },
+        {
+          "text": "E",
+          "start": 6.504,
+          "end": 6.61
+        },
+        {
+          "text": "a",
+          "start": 6.621,
+          "end": 6.684
+        }
+      ]
+    },
+    {
+      "start": 6.695,
+      "end": 8.983,
+      "text": "culpa é de uma loja Lá fora",
+      "words": [
+        {
+          "text": "culpa",
+          "start": 6.695,
+          "end": 7.013
+        },
+        {
+          "text": "é",
+          "start": 7.023,
+          "end": 7.076
+        },
+        {
+          "text": "de",
+          "start": 7.087,
+          "end": 7.172
+        },
+        {
+          "text": "uma",
+          "start": 7.182,
+          "end": 7.341
+        },
+        {
+          "text": "loja",
+          "start": 7.352,
+          "end": 7.701
+        },
+        {
+          "text": "Lá",
+          "start": 8.432,
+          "end": 8.58
+        },
+        {
+          "text": "fora",
+          "start": 8.591,
+          "end": 8.983
+        }
+      ]
+    },
+    {
+      "start": 9.121,
+      "end": 11.335,
+      "text": "a data é de São Valentim Conta",
+      "words": [
+        {
+          "text": "a",
+          "start": 9.121,
+          "end": 9.195
+        },
+        {
+          "text": "data",
+          "start": 9.206,
+          "end": 9.47
+        },
+        {
+          "text": "é",
+          "start": 9.481,
+          "end": 9.534
+        },
+        {
+          "text": "de",
+          "start": 9.544,
+          "end": 9.64
+        },
+        {
+          "text": "São",
+          "start": 9.65,
+          "end": 9.852
+        },
+        {
+          "text": "Valentim",
+          "start": 9.862,
+          "end": 10.318
+        },
+        {
+          "text": "Conta",
+          "start": 11.049,
+          "end": 11.335
+        }
+      ]
+    },
+    {
+      "start": 11.345,
+      "end": 12.436,
+      "text": "a lenda que ele foi um padre",
+      "words": [
+        {
+          "text": "a",
+          "start": 11.345,
+          "end": 11.356
+        },
+        {
+          "text": "lenda",
+          "start": 11.367,
+          "end": 11.684
+        },
+        {
+          "text": "que",
+          "start": 11.695,
+          "end": 11.79
+        },
+        {
+          "text": "ele",
+          "start": 11.801,
+          "end": 11.896
+        },
+        {
+          "text": "foi",
+          "start": 11.907,
+          "end": 12.023
+        },
+        {
+          "text": "um",
+          "start": 12.034,
+          "end": 12.129
+        },
+        {
+          "text": "padre",
+          "start": 12.14,
+          "end": 12.436
+        }
+      ]
+    },
+    {
+      "start": 12.585,
+      "end": 15.053,
+      "text": "que casava soldados escondido quando o imperador",
+      "words": [
+        {
+          "text": "que",
+          "start": 12.585,
+          "end": 12.712
+        },
+        {
+          "text": "casava",
+          "start": 12.722,
+          "end": 13.072
+        },
+        {
+          "text": "soldados",
+          "start": 13.083,
+          "end": 13.485
+        },
+        {
+          "text": "escondido",
+          "start": 13.496,
+          "end": 14.1
+        },
+        {
+          "text": "quando",
+          "start": 14.333,
+          "end": 14.544
+        },
+        {
+          "text": "o",
+          "start": 14.555,
+          "end": 14.576
+        },
+        {
+          "text": "imperador",
+          "start": 14.587,
+          "end": 15.053
+        }
+      ]
+    },
+    {
+      "start": 15.064,
+      "end": 18.294,
+      "text": "tinha proibido Não dá para provar Mas",
+      "words": [
+        {
+          "text": "tinha",
+          "start": 15.064,
+          "end": 15.265
+        },
+        {
+          "text": "proibido",
+          "start": 15.275,
+          "end": 15.72
+        },
+        {
+          "text": "Não",
+          "start": 16.451,
+          "end": 16.695
+        },
+        {
+          "text": "dá",
+          "start": 16.706,
+          "end": 16.854
+        },
+        {
+          "text": "para",
+          "start": 16.864,
+          "end": 17.034
+        },
+        {
+          "text": "provar",
+          "start": 17.044,
+          "end": 17.383
+        },
+        {
+          "text": "Mas",
+          "start": 18.114,
+          "end": 18.294
+        }
+      ]
+    },
+    {
+      "start": 18.305,
+      "end": 20.911,
+      "text": "a história pegou Aqui a história é",
+      "words": [
+        {
+          "text": "a",
+          "start": 18.305,
+          "end": 18.4
+        },
+        {
+          "text": "história",
+          "start": 18.411,
+          "end": 18.761
+        },
+        {
+          "text": "pegou",
+          "start": 18.771,
+          "end": 19.11
+        },
+        {
+          "text": "Aqui",
+          "start": 19.841,
+          "end": 20.18
+        },
+        {
+          "text": "a",
+          "start": 20.381,
+          "end": 20.456
+        },
+        {
+          "text": "história",
+          "start": 20.466,
+          "end": 20.847
+        },
+        {
+          "text": "é",
+          "start": 20.858,
+          "end": 20.911
+        }
+      ]
+    },
+    {
+      "start": 20.922,
+      "end": 23.623,
+      "text": "outra No fim dos anos quarenta uma",
+      "words": [
+        {
+          "text": "outra",
+          "start": 20.922,
+          "end": 21.261
+        },
+        {
+          "text": "No",
+          "start": 21.992,
+          "end": 22.14
+        },
+        {
+          "text": "fim",
+          "start": 22.15,
+          "end": 22.32
+        },
+        {
+          "text": "dos",
+          "start": 22.331,
+          "end": 22.447
+        },
+        {
+          "text": "anos",
+          "start": 22.458,
+          "end": 22.754
+        },
+        {
+          "text": "quarenta",
+          "start": 22.765,
+          "end": 23.22
+        },
+        {
+          "text": "uma",
+          "start": 23.453,
+          "end": 23.623
+        }
+      ]
+    },
+    {
+      "start": 23.633,
+      "end": 25.159,
+      "text": "loja de São Paulo tinha um problema",
+      "words": [
+        {
+          "text": "loja",
+          "start": 23.633,
+          "end": 23.919
+        },
+        {
+          "text": "de",
+          "start": 23.93,
+          "end": 23.994
+        },
+        {
+          "text": "São",
+          "start": 24.004,
+          "end": 24.174
+        },
+        {
+          "text": "Paulo",
+          "start": 24.184,
+          "end": 24.481
+        },
+        {
+          "text": "tinha",
+          "start": 24.492,
+          "end": 24.661
+        },
+        {
+          "text": "um",
+          "start": 24.672,
+          "end": 24.735
+        },
+        {
+          "text": "problema",
+          "start": 24.746,
+          "end": 25.159
+        }
+      ]
+    },
+    {
+      "start": 25.89,
+      "end": 28.824,
+      "text": "Junho vendia pouco Então ela chamou um",
+      "words": [
+        {
+          "text": "Junho",
+          "start": 25.89,
+          "end": 26.218
+        },
+        {
+          "text": "vendia",
+          "start": 26.229,
+          "end": 26.547
+        },
+        {
+          "text": "pouco",
+          "start": 26.557,
+          "end": 26.875
+        },
+        {
+          "text": "Então",
+          "start": 27.606,
+          "end": 28.04
+        },
+        {
+          "text": "ela",
+          "start": 28.294,
+          "end": 28.464
+        },
+        {
+          "text": "chamou",
+          "start": 28.475,
+          "end": 28.739
+        },
+        {
+          "text": "um",
+          "start": 28.75,
+          "end": 28.824
+        }
+      ]
+    },
+    {
+      "start": 28.835,
+      "end": 31.335,
+      "text": "publicitário João Doria pai do político de",
+      "words": [
+        {
+          "text": "publicitário",
+          "start": 28.835,
+          "end": 29.502
+        },
+        {
+          "text": "João",
+          "start": 29.746,
+          "end": 30.0
+        },
+        {
+          "text": "Doria",
+          "start": 30.011,
+          "end": 30.318
+        },
+        {
+          "text": "pai",
+          "start": 30.551,
+          "end": 30.72
+        },
+        {
+          "text": "do",
+          "start": 30.731,
+          "end": 30.826
+        },
+        {
+          "text": "político",
+          "start": 30.837,
+          "end": 31.25
+        },
+        {
+          "text": "de",
+          "start": 31.261,
+          "end": 31.335
+        }
+      ]
+    },
+    {
+      "start": 31.345,
+      "end": 33.411,
+      "text": "mesmo nome Ele olhou para o Dia",
+      "words": [
+        {
+          "text": "mesmo",
+          "start": 31.345,
+          "end": 31.621
+        },
+        {
+          "text": "nome",
+          "start": 31.631,
+          "end": 31.96
+        },
+        {
+          "text": "Ele",
+          "start": 32.691,
+          "end": 32.839
+        },
+        {
+          "text": "olhou",
+          "start": 32.85,
+          "end": 33.072
+        },
+        {
+          "text": "para",
+          "start": 33.083,
+          "end": 33.22
+        },
+        {
+          "text": "o",
+          "start": 33.231,
+          "end": 33.252
+        },
+        {
+          "text": "Dia",
+          "start": 33.263,
+          "end": 33.411
+        }
+      ]
+    },
+    {
+      "start": 33.422,
+      "end": 35.646,
+      "text": "das Mães que vendia muito e pensou",
+      "words": [
+        {
+          "text": "das",
+          "start": 33.422,
+          "end": 33.581
+        },
+        {
+          "text": "Mães",
+          "start": 33.591,
+          "end": 33.888
+        },
+        {
+          "text": "que",
+          "start": 34.078,
+          "end": 34.206
+        },
+        {
+          "text": "vendia",
+          "start": 34.216,
+          "end": 34.502
+        },
+        {
+          "text": "muito",
+          "start": 34.513,
+          "end": 34.905
+        },
+        {
+          "text": "e",
+          "start": 35.117,
+          "end": 35.191
+        },
+        {
+          "text": "pensou",
+          "start": 35.201,
+          "end": 35.646
+        }
+      ]
+    },
+    {
+      "start": 35.943,
+      "end": 38.178,
+      "text": "falta um dia para os casais E",
+      "words": [
+        {
+          "text": "falta",
+          "start": 35.943,
+          "end": 36.197
+        },
+        {
+          "text": "um",
+          "start": 36.208,
+          "end": 36.314
+        },
+        {
+          "text": "dia",
+          "start": 36.324,
+          "end": 36.578
+        },
+        {
+          "text": "para",
+          "start": 36.589,
+          "end": 36.727
+        },
+        {
+          "text": "os",
+          "start": 36.737,
+          "end": 36.811
+        },
+        {
+          "text": "casais",
+          "start": 36.822,
+          "end": 37.341
+        },
+        {
+          "text": "E",
+          "start": 38.072,
+          "end": 38.178
+        }
+      ]
+    },
+    {
+      "start": 38.189,
+      "end": 40.858,
+      "text": "por que 12 de junho Porque é a véspera",
+      "words": [
+        {
+          "text": "por",
+          "start": 38.189,
+          "end": 38.347
+        },
+        {
+          "text": "que",
+          "start": 38.358,
+          "end": 38.538
+        },
+        {
+          "text": "12 de junho",
+          "start": 38.549,
+          "end": 39.28
+        },
+        {
+          "text": "Porque",
+          "start": 40.011,
+          "end": 40.275
+        },
+        {
+          "text": "é",
+          "start": 40.286,
+          "end": 40.392
+        },
+        {
+          "text": "a",
+          "start": 40.403,
+          "end": 40.445
+        },
+        {
+          "text": "véspera",
+          "start": 40.456,
+          "end": 40.858
+        }
+      ]
+    },
+    {
+      "start": 40.869,
+      "end": 43.761,
+      "text": "de Santo Antônio o santo casamenteiro A",
+      "words": [
+        {
+          "text": "de",
+          "start": 40.869,
+          "end": 40.953
+        },
+        {
+          "text": "Santo",
+          "start": 40.964,
+          "end": 41.218
+        },
+        {
+          "text": "Antônio",
+          "start": 41.229,
+          "end": 41.621
+        },
+        {
+          "text": "o",
+          "start": 41.886,
+          "end": 41.949
+        },
+        {
+          "text": "santo",
+          "start": 41.96,
+          "end": 42.278
+        },
+        {
+          "text": "casamenteiro",
+          "start": 42.288,
+          "end": 42.913
+        },
+        {
+          "text": "A",
+          "start": 43.644,
+          "end": 43.761
+        }
+      ]
+    },
+    {
+      "start": 43.771,
+      "end": 46.239,
+      "text": "data já vinha com padrinho O slogan",
+      "words": [
+        {
+          "text": "data",
+          "start": 43.771,
+          "end": 44.047
+        },
+        {
+          "text": "já",
+          "start": 44.057,
+          "end": 44.174
+        },
+        {
+          "text": "vinha",
+          "start": 44.184,
+          "end": 44.417
+        },
+        {
+          "text": "com",
+          "start": 44.428,
+          "end": 44.566
+        },
+        {
+          "text": "padrinho",
+          "start": 44.576,
+          "end": 44.989
+        },
+        {
+          "text": "O",
+          "start": 45.72,
+          "end": 45.826
+        },
+        {
+          "text": "slogan",
+          "start": 45.837,
+          "end": 46.239
+        }
+      ]
+    },
+    {
+      "start": 46.25,
+      "end": 47.977,
+      "text": "foi certeiro não é só com beijos",
+      "words": [
+        {
+          "text": "foi",
+          "start": 46.25,
+          "end": 46.377
+        },
+        {
+          "text": "certeiro",
+          "start": 46.388,
+          "end": 46.801
+        },
+        {
+          "text": "não",
+          "start": 47.076,
+          "end": 47.246
+        },
+        {
+          "text": "é",
+          "start": 47.256,
+          "end": 47.299
+        },
+        {
+          "text": "só",
+          "start": 47.309,
+          "end": 47.489
+        },
+        {
+          "text": "com",
+          "start": 47.5,
+          "end": 47.627
+        },
+        {
+          "text": "beijos",
+          "start": 47.638,
+          "end": 47.977
+        }
+      ]
+    },
+    {
+      "start": 47.987,
+      "end": 50.117,
+      "text": "que se prova o amor Ou seja",
+      "words": [
+        {
+          "text": "que",
+          "start": 47.987,
+          "end": 48.072
+        },
+        {
+          "text": "se",
+          "start": 48.083,
+          "end": 48.199
+        },
+        {
+          "text": "prova",
+          "start": 48.21,
+          "end": 48.475
+        },
+        {
+          "text": "o",
+          "start": 48.485,
+          "end": 48.538
+        },
+        {
+          "text": "amor",
+          "start": 48.549,
+          "end": 48.824
+        },
+        {
+          "text": "Ou",
+          "start": 49.555,
+          "end": 49.703
+        },
+        {
+          "text": "seja",
+          "start": 49.714,
+          "end": 50.117
+        }
+      ]
+    },
+    {
+      "start": 50.328,
+      "end": 53.03,
+      "text": "compra um presente Deu tão certo que",
+      "words": [
+        {
+          "text": "compra",
+          "start": 50.328,
+          "end": 50.625
+        },
+        {
+          "text": "um",
+          "start": 50.636,
+          "end": 50.71
+        },
+        {
+          "text": "presente",
+          "start": 50.72,
+          "end": 51.208
+        },
+        {
+          "text": "Deu",
+          "start": 51.939,
+          "end": 52.161
+        },
+        {
+          "text": "tão",
+          "start": 52.172,
+          "end": 52.341
+        },
+        {
+          "text": "certo",
+          "start": 52.352,
+          "end": 52.754
+        },
+        {
+          "text": "que",
+          "start": 52.934,
+          "end": 53.03
+        }
+      ]
+    },
+    {
+      "start": 53.04,
+      "end": 55.487,
+      "text": "o Brasil inteiro adotou E a maioria",
+      "words": [
+        {
+          "text": "o",
+          "start": 53.04,
+          "end": 53.072
+        },
+        {
+          "text": "Brasil",
+          "start": 53.083,
+          "end": 53.464
+        },
+        {
+          "text": "inteiro",
+          "start": 53.475,
+          "end": 53.824
+        },
+        {
+          "text": "adotou",
+          "start": 53.835,
+          "end": 54.227
+        },
+        {
+          "text": "E",
+          "start": 54.958,
+          "end": 55.053
+        },
+        {
+          "text": "a",
+          "start": 55.064,
+          "end": 55.106
+        },
+        {
+          "text": "maioria",
+          "start": 55.117,
+          "end": 55.487
+        }
+      ]
+    },
+    {
+      "start": 55.498,
+      "end": 57.352,
+      "text": "nem sabe que começou com uma propaganda",
+      "words": [
+        {
+          "text": "nem",
+          "start": 55.498,
+          "end": 55.699
+        },
+        {
+          "text": "sabe",
+          "start": 55.71,
+          "end": 56.006
+        },
+        {
+          "text": "que",
+          "start": 56.017,
+          "end": 56.112
+        },
+        {
+          "text": "começou",
+          "start": 56.123,
+          "end": 56.515
+        },
+        {
+          "text": "com",
+          "start": 56.525,
+          "end": 56.642
+        },
+        {
+          "text": "uma",
+          "start": 56.653,
+          "end": 56.78
+        },
+        {
+          "text": "propaganda",
+          "start": 56.79,
+          "end": 57.352
+        }
+      ]
+    },
+    {
+      "start": 58.083,
+      "end": 60.561,
+      "text": "Mas olha que curioso A loja não",
+      "words": [
+        {
+          "text": "Mas",
+          "start": 58.083,
+          "end": 58.273
+        },
+        {
+          "text": "olha",
+          "start": 58.284,
+          "end": 58.623
+        },
+        {
+          "text": "que",
+          "start": 58.633,
+          "end": 58.729
+        },
+        {
+          "text": "curioso",
+          "start": 58.739,
+          "end": 59.237
+        },
+        {
+          "text": "A",
+          "start": 59.968,
+          "end": 60.053
+        },
+        {
+          "text": "loja",
+          "start": 60.064,
+          "end": 60.392
+        },
+        {
+          "text": "não",
+          "start": 60.403,
+          "end": 60.561
+        }
+      ]
+    },
+    {
+      "start": 60.572,
+      "end": 63.951,
+      "text": "existe mais A campanha acabou E o",
+      "words": [
+        {
+          "text": "existe",
+          "start": 60.572,
+          "end": 60.964
+        },
+        {
+          "text": "mais",
+          "start": 60.975,
+          "end": 61.367
+        },
+        {
+          "text": "A",
+          "start": 62.097,
+          "end": 62.203
+        },
+        {
+          "text": "campanha",
+          "start": 62.214,
+          "end": 62.669
+        },
+        {
+          "text": "acabou",
+          "start": 62.68,
+          "end": 63.061
+        },
+        {
+          "text": "E",
+          "start": 63.792,
+          "end": 63.898
+        },
+        {
+          "text": "o",
+          "start": 63.909,
+          "end": 63.951
+        }
+      ]
+    },
+    {
+      "start": 63.962,
+      "end": 65.18,
+      "text": "que sobrou foi a parte que não",
+      "words": [
+        {
+          "text": "que",
+          "start": 63.962,
+          "end": 64.068
+        },
+        {
+          "text": "sobrou",
+          "start": 64.078,
+          "end": 64.396
+        },
+        {
+          "text": "foi",
+          "start": 64.407,
+          "end": 64.544
+        },
+        {
+          "text": "a",
+          "start": 64.555,
+          "end": 64.629
+        },
+        {
+          "text": "parte",
+          "start": 64.64,
+          "end": 64.958
+        },
+        {
+          "text": "que",
+          "start": 64.968,
+          "end": 65.042
+        },
+        {
+          "text": "não",
+          "start": 65.053,
+          "end": 65.18
+        }
+      ]
+    },
+    {
+      "start": 65.191,
+      "end": 66.939,
+      "text": "estava à venda um dia para dizer",
+      "words": [
+        {
+          "text": "estava",
+          "start": 65.191,
+          "end": 65.466
+        },
+        {
+          "text": "à",
+          "start": 65.477,
+          "end": 65.498
+        },
+        {
+          "text": "venda",
+          "start": 65.508,
+          "end": 65.805
+        },
+        {
+          "text": "um",
+          "start": 66.059,
+          "end": 66.218
+        },
+        {
+          "text": "dia",
+          "start": 66.229,
+          "end": 66.483
+        },
+        {
+          "text": "para",
+          "start": 66.494,
+          "end": 66.631
+        },
+        {
+          "text": "dizer",
+          "start": 66.642,
+          "end": 66.939
+        }
+      ]
+    },
+    {
+      "start": 66.949,
+      "end": 69.364,
+      "text": "para alguém eu gosto de você E",
+      "words": [
+        {
+          "text": "para",
+          "start": 66.949,
+          "end": 67.108
+        },
+        {
+          "text": "alguém",
+          "start": 67.119,
+          "end": 67.373
+        },
+        {
+          "text": "eu",
+          "start": 67.542,
+          "end": 67.627
+        },
+        {
+          "text": "gosto",
+          "start": 67.638,
+          "end": 67.987
+        },
+        {
+          "text": "de",
+          "start": 67.998,
+          "end": 68.083
+        },
+        {
+          "text": "você",
+          "start": 68.093,
+          "end": 68.453
+        },
+        {
+          "text": "E",
+          "start": 69.184,
+          "end": 69.364
+        }
+      ]
+    },
+    {
+      "start": 69.375,
+      "end": 70.943,
+      "text": "isso não precisa de data e nem",
+      "words": [
+        {
+          "text": "isso",
+          "start": 69.375,
+          "end": 69.555
+        },
+        {
+          "text": "não",
+          "start": 69.566,
+          "end": 69.693
+        },
+        {
+          "text": "precisa",
+          "start": 69.703,
+          "end": 70.074
+        },
+        {
+          "text": "de",
+          "start": 70.085,
+          "end": 70.18
+        },
+        {
+          "text": "data",
+          "start": 70.191,
+          "end": 70.508
+        },
+        {
+          "text": "e",
+          "start": 70.646,
+          "end": 70.71
+        },
+        {
+          "text": "nem",
+          "start": 70.72,
+          "end": 70.943
+        }
+      ]
+    },
+    {
+      "start": 70.953,
+      "end": 73.623,
+      "text": "de presente Manda este vídeo para essa",
+      "words": [
+        {
+          "text": "de",
+          "start": 70.953,
+          "end": 71.059
+        },
+        {
+          "text": "presente",
+          "start": 71.07,
+          "end": 71.547
+        },
+        {
+          "text": "Manda",
+          "start": 72.278,
+          "end": 72.638
+        },
+        {
+          "text": "este",
+          "start": 72.648,
+          "end": 72.945
+        },
+        {
+          "text": "vídeo",
+          "start": 72.956,
+          "end": 73.231
+        },
+        {
+          "text": "para",
+          "start": 73.242,
+          "end": 73.4
+        },
+        {
+          "text": "essa",
+          "start": 73.411,
+          "end": 73.623
+        }
+      ]
+    },
+    {
+      "start": 73.633,
+      "end": 76.568,
+      "text": "pessoa E tem outro mistério desde quando",
+      "words": [
+        {
+          "text": "pessoa",
+          "start": 73.633,
+          "end": 74.078
+        },
+        {
+          "text": "E",
+          "start": 74.809,
+          "end": 74.915
+        },
+        {
+          "text": "tem",
+          "start": 74.926,
+          "end": 75.095
+        },
+        {
+          "text": "outro",
+          "start": 75.106,
+          "end": 75.35
+        },
+        {
+          "text": "mistério",
+          "start": 75.36,
+          "end": 75.794
+        },
+        {
+          "text": "desde",
+          "start": 76.006,
+          "end": 76.356
+        },
+        {
+          "text": "quando",
+          "start": 76.367,
+          "end": 76.568
+        }
+      ]
+    },
+    {
+      "start": 76.578,
+      "end": 79.025,
+      "text": "coelho bota ovo Segue que é o",
+      "words": [
+        {
+          "text": "coelho",
+          "start": 76.578,
+          "end": 76.864
+        },
+        {
+          "text": "bota",
+          "start": 76.875,
+          "end": 77.161
+        },
+        {
+          "text": "ovo",
+          "start": 77.172,
+          "end": 77.405
+        },
+        {
+          "text": "Segue",
+          "start": 78.136,
+          "end": 78.633
+        },
+        {
+          "text": "que",
+          "start": 78.792,
+          "end": 78.888
+        },
+        {
+          "text": "é",
+          "start": 78.898,
+          "end": 78.962
+        },
+        {
+          "text": "o",
+          "start": 78.972,
+          "end": 79.025
+        }
+      ]
+    },
+    {
+      "start": 79.036,
+      "end": 79.502,
+      "text": "próximo",
+      "words": [
+        {
+          "text": "próximo",
+          "start": 79.036,
+          "end": 79.502
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Em",
+      "start": 0.092,
+      "end": 0.209
+    },
+    {
+      "text": "14 de fevereiro",
+      "start": 0.22,
+      "end": 1.289
+    },
+    {
+      "text": "muitos",
+      "start": 1.544,
+      "end": 1.893
+    },
+    {
+      "text": "países",
+      "start": 1.904,
+      "end": 2.328
+    },
+    {
+      "text": "comemoram",
+      "start": 2.338,
+      "end": 2.794
+    },
+    {
+      "text": "o",
+      "start": 2.804,
+      "end": 2.847
+    },
+    {
+      "text": "Dia",
+      "start": 2.857,
+      "end": 3.037
+    },
+    {
+      "text": "dos",
+      "start": 3.048,
+      "end": 3.239
+    },
+    {
+      "text": "Namorados",
+      "start": 3.249,
+      "end": 3.864
+    },
+    {
+      "text": "No",
+      "start": 4.587,
+      "end": 4.735
+    },
+    {
+      "text": "Brasil",
+      "start": 4.746,
+      "end": 5.18
+    },
+    {
+      "text": "nada",
+      "start": 5.403,
+      "end": 5.773
+    },
+    {
+      "text": "E",
+      "start": 6.504,
+      "end": 6.61
+    },
+    {
+      "text": "a",
+      "start": 6.621,
+      "end": 6.684
+    },
+    {
+      "text": "culpa",
+      "start": 6.695,
+      "end": 7.013
+    },
+    {
+      "text": "é",
+      "start": 7.023,
+      "end": 7.076
+    },
+    {
+      "text": "de",
+      "start": 7.087,
+      "end": 7.172
+    },
+    {
+      "text": "uma",
+      "start": 7.182,
+      "end": 7.341
+    },
+    {
+      "text": "loja",
+      "start": 7.352,
+      "end": 7.701
+    },
+    {
+      "text": "Lá",
+      "start": 8.432,
+      "end": 8.58
+    },
+    {
+      "text": "fora",
+      "start": 8.591,
+      "end": 8.983
+    },
+    {
+      "text": "a",
+      "start": 9.121,
+      "end": 9.195
+    },
+    {
+      "text": "data",
+      "start": 9.206,
+      "end": 9.47
+    },
+    {
+      "text": "é",
+      "start": 9.481,
+      "end": 9.534
+    },
+    {
+      "text": "de",
+      "start": 9.544,
+      "end": 9.64
+    },
+    {
+      "text": "São",
+      "start": 9.65,
+      "end": 9.852
+    },
+    {
+      "text": "Valentim",
+      "start": 9.862,
+      "end": 10.318
+    },
+    {
+      "text": "Conta",
+      "start": 11.049,
+      "end": 11.335
+    },
+    {
+      "text": "a",
+      "start": 11.345,
+      "end": 11.356
+    },
+    {
+      "text": "lenda",
+      "start": 11.367,
+      "end": 11.684
+    },
+    {
+      "text": "que",
+      "start": 11.695,
+      "end": 11.79
+    },
+    {
+      "text": "ele",
+      "start": 11.801,
+      "end": 11.896
+    },
+    {
+      "text": "foi",
+      "start": 11.907,
+      "end": 12.023
+    },
+    {
+      "text": "um",
+      "start": 12.034,
+      "end": 12.129
+    },
+    {
+      "text": "padre",
+      "start": 12.14,
+      "end": 12.436
+    },
+    {
+      "text": "que",
+      "start": 12.585,
+      "end": 12.712
+    },
+    {
+      "text": "casava",
+      "start": 12.722,
+      "end": 13.072
+    },
+    {
+      "text": "soldados",
+      "start": 13.083,
+      "end": 13.485
+    },
+    {
+      "text": "escondido",
+      "start": 13.496,
+      "end": 14.1
+    },
+    {
+      "text": "quando",
+      "start": 14.333,
+      "end": 14.544
+    },
+    {
+      "text": "o",
+      "start": 14.555,
+      "end": 14.576
+    },
+    {
+      "text": "imperador",
+      "start": 14.587,
+      "end": 15.053
+    },
+    {
+      "text": "tinha",
+      "start": 15.064,
+      "end": 15.265
+    },
+    {
+      "text": "proibido",
+      "start": 15.275,
+      "end": 15.72
+    },
+    {
+      "text": "Não",
+      "start": 16.451,
+      "end": 16.695
+    },
+    {
+      "text": "dá",
+      "start": 16.706,
+      "end": 16.854
+    },
+    {
+      "text": "para",
+      "start": 16.864,
+      "end": 17.034
+    },
+    {
+      "text": "provar",
+      "start": 17.044,
+      "end": 17.383
+    },
+    {
+      "text": "Mas",
+      "start": 18.114,
+      "end": 18.294
+    },
+    {
+      "text": "a",
+      "start": 18.305,
+      "end": 18.4
+    },
+    {
+      "text": "história",
+      "start": 18.411,
+      "end": 18.761
+    },
+    {
+      "text": "pegou",
+      "start": 18.771,
+      "end": 19.11
+    },
+    {
+      "text": "Aqui",
+      "start": 19.841,
+      "end": 20.18
+    },
+    {
+      "text": "a",
+      "start": 20.381,
+      "end": 20.456
+    },
+    {
+      "text": "história",
+      "start": 20.466,
+      "end": 20.847
+    },
+    {
+      "text": "é",
+      "start": 20.858,
+      "end": 20.911
+    },
+    {
+      "text": "outra",
+      "start": 20.922,
+      "end": 21.261
+    },
+    {
+      "text": "No",
+      "start": 21.992,
+      "end": 22.14
+    },
+    {
+      "text": "fim",
+      "start": 22.15,
+      "end": 22.32
+    },
+    {
+      "text": "dos",
+      "start": 22.331,
+      "end": 22.447
+    },
+    {
+      "text": "anos",
+      "start": 22.458,
+      "end": 22.754
+    },
+    {
+      "text": "quarenta",
+      "start": 22.765,
+      "end": 23.22
+    },
+    {
+      "text": "uma",
+      "start": 23.453,
+      "end": 23.623
+    },
+    {
+      "text": "loja",
+      "start": 23.633,
+      "end": 23.919
+    },
+    {
+      "text": "de",
+      "start": 23.93,
+      "end": 23.994
+    },
+    {
+      "text": "São",
+      "start": 24.004,
+      "end": 24.174
+    },
+    {
+      "text": "Paulo",
+      "start": 24.184,
+      "end": 24.481
+    },
+    {
+      "text": "tinha",
+      "start": 24.492,
+      "end": 24.661
+    },
+    {
+      "text": "um",
+      "start": 24.672,
+      "end": 24.735
+    },
+    {
+      "text": "problema",
+      "start": 24.746,
+      "end": 25.159
+    },
+    {
+      "text": "Junho",
+      "start": 25.89,
+      "end": 26.218
+    },
+    {
+      "text": "vendia",
+      "start": 26.229,
+      "end": 26.547
+    },
+    {
+      "text": "pouco",
+      "start": 26.557,
+      "end": 26.875
+    },
+    {
+      "text": "Então",
+      "start": 27.606,
+      "end": 28.04
+    },
+    {
+      "text": "ela",
+      "start": 28.294,
+      "end": 28.464
+    },
+    {
+      "text": "chamou",
+      "start": 28.475,
+      "end": 28.739
+    },
+    {
+      "text": "um",
+      "start": 28.75,
+      "end": 28.824
+    },
+    {
+      "text": "publicitário",
+      "start": 28.835,
+      "end": 29.502
+    },
+    {
+      "text": "João",
+      "start": 29.746,
+      "end": 30.0
+    },
+    {
+      "text": "Doria",
+      "start": 30.011,
+      "end": 30.318
+    },
+    {
+      "text": "pai",
+      "start": 30.551,
+      "end": 30.72
+    },
+    {
+      "text": "do",
+      "start": 30.731,
+      "end": 30.826
+    },
+    {
+      "text": "político",
+      "start": 30.837,
+      "end": 31.25
+    },
+    {
+      "text": "de",
+      "start": 31.261,
+      "end": 31.335
+    },
+    {
+      "text": "mesmo",
+      "start": 31.345,
+      "end": 31.621
+    },
+    {
+      "text": "nome",
+      "start": 31.631,
+      "end": 31.96
+    },
+    {
+      "text": "Ele",
+      "start": 32.691,
+      "end": 32.839
+    },
+    {
+      "text": "olhou",
+      "start": 32.85,
+      "end": 33.072
+    },
+    {
+      "text": "para",
+      "start": 33.083,
+      "end": 33.22
+    },
+    {
+      "text": "o",
+      "start": 33.231,
+      "end": 33.252
+    },
+    {
+      "text": "Dia",
+      "start": 33.263,
+      "end": 33.411
+    },
+    {
+      "text": "das",
+      "start": 33.422,
+      "end": 33.581
+    },
+    {
+      "text": "Mães",
+      "start": 33.591,
+      "end": 33.888
+    },
+    {
+      "text": "que",
+      "start": 34.078,
+      "end": 34.206
+    },
+    {
+      "text": "vendia",
+      "start": 34.216,
+      "end": 34.502
+    },
+    {
+      "text": "muito",
+      "start": 34.513,
+      "end": 34.905
+    },
+    {
+      "text": "e",
+      "start": 35.117,
+      "end": 35.191
+    },
+    {
+      "text": "pensou",
+      "start": 35.201,
+      "end": 35.646
+    },
+    {
+      "text": "falta",
+      "start": 35.943,
+      "end": 36.197
+    },
+    {
+      "text": "um",
+      "start": 36.208,
+      "end": 36.314
+    },
+    {
+      "text": "dia",
+      "start": 36.324,
+      "end": 36.578
+    },
+    {
+      "text": "para",
+      "start": 36.589,
+      "end": 36.727
+    },
+    {
+      "text": "os",
+      "start": 36.737,
+      "end": 36.811
+    },
+    {
+      "text": "casais",
+      "start": 36.822,
+      "end": 37.341
+    },
+    {
+      "text": "E",
+      "start": 38.072,
+      "end": 38.178
+    },
+    {
+      "text": "por",
+      "start": 38.189,
+      "end": 38.347
+    },
+    {
+      "text": "que",
+      "start": 38.358,
+      "end": 38.538
+    },
+    {
+      "text": "12 de junho",
+      "start": 38.549,
+      "end": 39.28
+    },
+    {
+      "text": "Porque",
+      "start": 40.011,
+      "end": 40.275
+    },
+    {
+      "text": "é",
+      "start": 40.286,
+      "end": 40.392
+    },
+    {
+      "text": "a",
+      "start": 40.403,
+      "end": 40.445
+    },
+    {
+      "text": "véspera",
+      "start": 40.456,
+      "end": 40.858
+    },
+    {
+      "text": "de",
+      "start": 40.869,
+      "end": 40.953
+    },
+    {
+      "text": "Santo",
+      "start": 40.964,
+      "end": 41.218
+    },
+    {
+      "text": "Antônio",
+      "start": 41.229,
+      "end": 41.621
+    },
+    {
+      "text": "o",
+      "start": 41.886,
+      "end": 41.949
+    },
+    {
+      "text": "santo",
+      "start": 41.96,
+      "end": 42.278
+    },
+    {
+      "text": "casamenteiro",
+      "start": 42.288,
+      "end": 42.913
+    },
+    {
+      "text": "A",
+      "start": 43.644,
+      "end": 43.761
+    },
+    {
+      "text": "data",
+      "start": 43.771,
+      "end": 44.047
+    },
+    {
+      "text": "já",
+      "start": 44.057,
+      "end": 44.174
+    },
+    {
+      "text": "vinha",
+      "start": 44.184,
+      "end": 44.417
+    },
+    {
+      "text": "com",
+      "start": 44.428,
+      "end": 44.566
+    },
+    {
+      "text": "padrinho",
+      "start": 44.576,
+      "end": 44.989
+    },
+    {
+      "text": "O",
+      "start": 45.72,
+      "end": 45.826
+    },
+    {
+      "text": "slogan",
+      "start": 45.837,
+      "end": 46.239
+    },
+    {
+      "text": "foi",
+      "start": 46.25,
+      "end": 46.377
+    },
+    {
+      "text": "certeiro",
+      "start": 46.388,
+      "end": 46.801
+    },
+    {
+      "text": "não",
+      "start": 47.076,
+      "end": 47.246
+    },
+    {
+      "text": "é",
+      "start": 47.256,
+      "end": 47.299
+    },
+    {
+      "text": "só",
+      "start": 47.309,
+      "end": 47.489
+    },
+    {
+      "text": "com",
+      "start": 47.5,
+      "end": 47.627
+    },
+    {
+      "text": "beijos",
+      "start": 47.638,
+      "end": 47.977
+    },
+    {
+      "text": "que",
+      "start": 47.987,
+      "end": 48.072
+    },
+    {
+      "text": "se",
+      "start": 48.083,
+      "end": 48.199
+    },
+    {
+      "text": "prova",
+      "start": 48.21,
+      "end": 48.475
+    },
+    {
+      "text": "o",
+      "start": 48.485,
+      "end": 48.538
+    },
+    {
+      "text": "amor",
+      "start": 48.549,
+      "end": 48.824
+    },
+    {
+      "text": "Ou",
+      "start": 49.555,
+      "end": 49.703
+    },
+    {
+      "text": "seja",
+      "start": 49.714,
+      "end": 50.117
+    },
+    {
+      "text": "compra",
+      "start": 50.328,
+      "end": 50.625
+    },
+    {
+      "text": "um",
+      "start": 50.636,
+      "end": 50.71
+    },
+    {
+      "text": "presente",
+      "start": 50.72,
+      "end": 51.208
+    },
+    {
+      "text": "Deu",
+      "start": 51.939,
+      "end": 52.161
+    },
+    {
+      "text": "tão",
+      "start": 52.172,
+      "end": 52.341
+    },
+    {
+      "text": "certo",
+      "start": 52.352,
+      "end": 52.754
+    },
+    {
+      "text": "que",
+      "start": 52.934,
+      "end": 53.03
+    },
+    {
+      "text": "o",
+      "start": 53.04,
+      "end": 53.072
+    },
+    {
+      "text": "Brasil",
+      "start": 53.083,
+      "end": 53.464
+    },
+    {
+      "text": "inteiro",
+      "start": 53.475,
+      "end": 53.824
+    },
+    {
+      "text": "adotou",
+      "start": 53.835,
+      "end": 54.227
+    },
+    {
+      "text": "E",
+      "start": 54.958,
+      "end": 55.053
+    },
+    {
+      "text": "a",
+      "start": 55.064,
+      "end": 55.106
+    },
+    {
+      "text": "maioria",
+      "start": 55.117,
+      "end": 55.487
+    },
+    {
+      "text": "nem",
+      "start": 55.498,
+      "end": 55.699
+    },
+    {
+      "text": "sabe",
+      "start": 55.71,
+      "end": 56.006
+    },
+    {
+      "text": "que",
+      "start": 56.017,
+      "end": 56.112
+    },
+    {
+      "text": "começou",
+      "start": 56.123,
+      "end": 56.515
+    },
+    {
+      "text": "com",
+      "start": 56.525,
+      "end": 56.642
+    },
+    {
+      "text": "uma",
+      "start": 56.653,
+      "end": 56.78
+    },
+    {
+      "text": "propaganda",
+      "start": 56.79,
+      "end": 57.352
+    },
+    {
+      "text": "Mas",
+      "start": 58.083,
+      "end": 58.273
+    },
+    {
+      "text": "olha",
+      "start": 58.284,
+      "end": 58.623
+    },
+    {
+      "text": "que",
+      "start": 58.633,
+      "end": 58.729
+    },
+    {
+      "text": "curioso",
+      "start": 58.739,
+      "end": 59.237
+    },
+    {
+      "text": "A",
+      "start": 59.968,
+      "end": 60.053
+    },
+    {
+      "text": "loja",
+      "start": 60.064,
+      "end": 60.392
+    },
+    {
+      "text": "não",
+      "start": 60.403,
+      "end": 60.561
+    },
+    {
+      "text": "existe",
+      "start": 60.572,
+      "end": 60.964
+    },
+    {
+      "text": "mais",
+      "start": 60.975,
+      "end": 61.367
+    },
+    {
+      "text": "A",
+      "start": 62.097,
+      "end": 62.203
+    },
+    {
+      "text": "campanha",
+      "start": 62.214,
+      "end": 62.669
+    },
+    {
+      "text": "acabou",
+      "start": 62.68,
+      "end": 63.061
+    },
+    {
+      "text": "E",
+      "start": 63.792,
+      "end": 63.898
+    },
+    {
+      "text": "o",
+      "start": 63.909,
+      "end": 63.951
+    },
+    {
+      "text": "que",
+      "start": 63.962,
+      "end": 64.068
+    },
+    {
+      "text": "sobrou",
+      "start": 64.078,
+      "end": 64.396
+    },
+    {
+      "text": "foi",
+      "start": 64.407,
+      "end": 64.544
+    },
+    {
+      "text": "a",
+      "start": 64.555,
+      "end": 64.629
+    },
+    {
+      "text": "parte",
+      "start": 64.64,
+      "end": 64.958
+    },
+    {
+      "text": "que",
+      "start": 64.968,
+      "end": 65.042
+    },
+    {
+      "text": "não",
+      "start": 65.053,
+      "end": 65.18
+    },
+    {
+      "text": "estava",
+      "start": 65.191,
+      "end": 65.466
+    },
+    {
+      "text": "à",
+      "start": 65.477,
+      "end": 65.498
+    },
+    {
+      "text": "venda",
+      "start": 65.508,
+      "end": 65.805
+    },
+    {
+      "text": "um",
+      "start": 66.059,
+      "end": 66.218
+    },
+    {
+      "text": "dia",
+      "start": 66.229,
+      "end": 66.483
+    },
+    {
+      "text": "para",
+      "start": 66.494,
+      "end": 66.631
+    },
+    {
+      "text": "dizer",
+      "start": 66.642,
+      "end": 66.939
+    },
+    {
+      "text": "para",
+      "start": 66.949,
+      "end": 67.108
+    },
+    {
+      "text": "alguém",
+      "start": 67.119,
+      "end": 67.373
+    },
+    {
+      "text": "eu",
+      "start": 67.542,
+      "end": 67.627
+    },
+    {
+      "text": "gosto",
+      "start": 67.638,
+      "end": 67.987
+    },
+    {
+      "text": "de",
+      "start": 67.998,
+      "end": 68.083
+    },
+    {
+      "text": "você",
+      "start": 68.093,
+      "end": 68.453
+    },
+    {
+      "text": "E",
+      "start": 69.184,
+      "end": 69.364
+    },
+    {
+      "text": "isso",
+      "start": 69.375,
+      "end": 69.555
+    },
+    {
+      "text": "não",
+      "start": 69.566,
+      "end": 69.693
+    },
+    {
+      "text": "precisa",
+      "start": 69.703,
+      "end": 70.074
+    },
+    {
+      "text": "de",
+      "start": 70.085,
+      "end": 70.18
+    },
+    {
+      "text": "data",
+      "start": 70.191,
+      "end": 70.508
+    },
+    {
+      "text": "e",
+      "start": 70.646,
+      "end": 70.71
+    },
+    {
+      "text": "nem",
+      "start": 70.72,
+      "end": 70.943
+    },
+    {
+      "text": "de",
+      "start": 70.953,
+      "end": 71.059
+    },
+    {
+      "text": "presente",
+      "start": 71.07,
+      "end": 71.547
+    },
+    {
+      "text": "Manda",
+      "start": 72.278,
+      "end": 72.638
+    },
+    {
+      "text": "este",
+      "start": 72.648,
+      "end": 72.945
+    },
+    {
+      "text": "vídeo",
+      "start": 72.956,
+      "end": 73.231
+    },
+    {
+      "text": "para",
+      "start": 73.242,
+      "end": 73.4
+    },
+    {
+      "text": "essa",
+      "start": 73.411,
+      "end": 73.623
+    },
+    {
+      "text": "pessoa",
+      "start": 73.633,
+      "end": 74.078
+    },
+    {
+      "text": "E",
+      "start": 74.809,
+      "end": 74.915
+    },
+    {
+      "text": "tem",
+      "start": 74.926,
+      "end": 75.095
+    },
+    {
+      "text": "outro",
+      "start": 75.106,
+      "end": 75.35
+    },
+    {
+      "text": "mistério",
+      "start": 75.36,
+      "end": 75.794
+    },
+    {
+      "text": "desde",
+      "start": 76.006,
+      "end": 76.356
+    },
+    {
+      "text": "quando",
+      "start": 76.367,
+      "end": 76.568
+    },
+    {
+      "text": "coelho",
+      "start": 76.578,
+      "end": 76.864
+    },
+    {
+      "text": "bota",
+      "start": 76.875,
+      "end": 77.161
+    },
+    {
+      "text": "ovo",
+      "start": 77.172,
+      "end": 77.405
+    },
+    {
+      "text": "Segue",
+      "start": 78.136,
+      "end": 78.633
+    },
+    {
+      "text": "que",
+      "start": 78.792,
+      "end": 78.888
+    },
+    {
+      "text": "é",
+      "start": 78.898,
+      "end": 78.962
+    },
+    {
+      "text": "o",
+      "start": 78.972,
+      "end": 79.025
+    },
+    {
+      "text": "próximo",
+      "start": 79.036,
+      "end": 79.502
+    }
+  ]
+}

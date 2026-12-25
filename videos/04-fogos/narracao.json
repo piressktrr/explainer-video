@@ -1,0 +1,2212 @@
+{
+  "engine": "edge-tts",
+  "voice": "pt-BR-AntonioNeural",
+  "duration": 77.304,
+  "cues": [
+    {
+      "start": 0.092,
+      "end": 1.724,
+      "text": "O primeiro fogo de artifício da história",
+      "words": [
+        {
+          "text": "O",
+          "start": 0.092,
+          "end": 0.198
+        },
+        {
+          "text": "primeiro",
+          "start": 0.209,
+          "end": 0.516
+        },
+        {
+          "text": "fogo",
+          "start": 0.527,
+          "end": 0.792
+        },
+        {
+          "text": "de",
+          "start": 0.802,
+          "end": 0.866
+        },
+        {
+          "text": "artifício",
+          "start": 0.876,
+          "end": 1.311
+        },
+        {
+          "text": "da",
+          "start": 1.321,
+          "end": 1.385
+        },
+        {
+          "text": "história",
+          "start": 1.395,
+          "end": 1.724
+        }
+      ]
+    },
+    {
+      "start": 1.734,
+      "end": 4.078,
+      "text": "não tinha pólvora Era um pedaço de",
+      "words": [
+        {
+          "text": "não",
+          "start": 1.734,
+          "end": 1.904
+        },
+        {
+          "text": "tinha",
+          "start": 1.914,
+          "end": 2.179
+        },
+        {
+          "text": "pólvora",
+          "start": 2.19,
+          "end": 2.603
+        },
+        {
+          "text": "Era",
+          "start": 3.326,
+          "end": 3.517
+        },
+        {
+          "text": "um",
+          "start": 3.528,
+          "end": 3.58
+        },
+        {
+          "text": "pedaço",
+          "start": 3.591,
+          "end": 3.994
+        },
+        {
+          "text": "de",
+          "start": 4.004,
+          "end": 4.078
+        }
+      ]
+    },
+    {
+      "start": 4.089,
+      "end": 6.441,
+      "text": "bambu Há cerca de dois mil anos",
+      "words": [
+        {
+          "text": "bambu",
+          "start": 4.089,
+          "end": 4.47
+        },
+        {
+          "text": "Há",
+          "start": 5.201,
+          "end": 5.307
+        },
+        {
+          "text": "cerca",
+          "start": 5.318,
+          "end": 5.657
+        },
+        {
+          "text": "de",
+          "start": 5.667,
+          "end": 5.742
+        },
+        {
+          "text": "dois",
+          "start": 5.752,
+          "end": 5.9
+        },
+        {
+          "text": "mil",
+          "start": 5.911,
+          "end": 6.112
+        },
+        {
+          "text": "anos",
+          "start": 6.123,
+          "end": 6.441
+        }
+      ]
+    },
+    {
+      "start": 6.547,
+      "end": 8.697,
+      "text": "na China alguém jogou bambu numa fogueira",
+      "words": [
+        {
+          "text": "na",
+          "start": 6.547,
+          "end": 6.684
+        },
+        {
+          "text": "China",
+          "start": 6.695,
+          "end": 7.055
+        },
+        {
+          "text": "alguém",
+          "start": 7.267,
+          "end": 7.489
+        },
+        {
+          "text": "jogou",
+          "start": 7.5,
+          "end": 7.765
+        },
+        {
+          "text": "bambu",
+          "start": 7.775,
+          "end": 8.093
+        },
+        {
+          "text": "numa",
+          "start": 8.104,
+          "end": 8.273
+        },
+        {
+          "text": "fogueira",
+          "start": 8.284,
+          "end": 8.697
+        }
+      ]
+    },
+    {
+      "start": 9.428,
+      "end": 11.705,
+      "text": "O ar preso lá dentro esquentou esquentou",
+      "words": [
+        {
+          "text": "O",
+          "start": 9.428,
+          "end": 9.534
+        },
+        {
+          "text": "ar",
+          "start": 9.544,
+          "end": 9.682
+        },
+        {
+          "text": "preso",
+          "start": 9.693,
+          "end": 10.011
+        },
+        {
+          "text": "lá",
+          "start": 10.021,
+          "end": 10.127
+        },
+        {
+          "text": "dentro",
+          "start": 10.138,
+          "end": 10.424
+        },
+        {
+          "text": "esquentou",
+          "start": 10.434,
+          "end": 10.943
+        },
+        {
+          "text": "esquentou",
+          "start": 11.176,
+          "end": 11.705
+        }
+      ]
+    },
+    {
+      "start": 11.917,
+      "end": 14.65,
+      "text": "e explodiu O barulho era tão assustador",
+      "words": [
+        {
+          "text": "e",
+          "start": 11.917,
+          "end": 12.013
+        },
+        {
+          "text": "explodiu",
+          "start": 12.023,
+          "end": 12.489
+        },
+        {
+          "text": "O",
+          "start": 13.22,
+          "end": 13.316
+        },
+        {
+          "text": "barulho",
+          "start": 13.326,
+          "end": 13.729
+        },
+        {
+          "text": "era",
+          "start": 13.739,
+          "end": 13.877
+        },
+        {
+          "text": "tão",
+          "start": 13.888,
+          "end": 14.089
+        },
+        {
+          "text": "assustador",
+          "start": 14.1,
+          "end": 14.65
+        }
+      ]
+    },
+    {
+      "start": 14.852,
+      "end": 17.447,
+      "text": "que virou proteção Se assusta a gente",
+      "words": [
+        {
+          "text": "que",
+          "start": 14.852,
+          "end": 14.968
+        },
+        {
+          "text": "virou",
+          "start": 14.979,
+          "end": 15.222
+        },
+        {
+          "text": "proteção",
+          "start": 15.233,
+          "end": 15.752
+        },
+        {
+          "text": "Se",
+          "start": 16.483,
+          "end": 16.653
+        },
+        {
+          "text": "assusta",
+          "start": 16.663,
+          "end": 17.055
+        },
+        {
+          "text": "a",
+          "start": 17.066,
+          "end": 17.087
+        },
+        {
+          "text": "gente",
+          "start": 17.097,
+          "end": 17.447
+        }
+      ]
+    },
+    {
+      "start": 17.617,
+      "end": 20.71,
+      "text": "assusta também os maus espíritos Até hoje",
+      "words": [
+        {
+          "text": "assusta",
+          "start": 17.617,
+          "end": 18.019
+        },
+        {
+          "text": "também",
+          "start": 18.03,
+          "end": 18.326
+        },
+        {
+          "text": "os",
+          "start": 18.337,
+          "end": 18.443
+        },
+        {
+          "text": "maus",
+          "start": 18.453,
+          "end": 18.665
+        },
+        {
+          "text": "espíritos",
+          "start": 18.676,
+          "end": 19.333
+        },
+        {
+          "text": "Até",
+          "start": 20.064,
+          "end": 20.35
+        },
+        {
+          "text": "hoje",
+          "start": 20.36,
+          "end": 20.71
+        }
+      ]
+    },
+    {
+      "start": 20.858,
+      "end": 22.617,
+      "text": "a palavra chinesa para bombinha quer dizer",
+      "words": [
+        {
+          "text": "a",
+          "start": 20.858,
+          "end": 20.911
+        },
+        {
+          "text": "palavra",
+          "start": 20.922,
+          "end": 21.208
+        },
+        {
+          "text": "chinesa",
+          "start": 21.218,
+          "end": 21.621
+        },
+        {
+          "text": "para",
+          "start": 21.631,
+          "end": 21.758
+        },
+        {
+          "text": "bombinha",
+          "start": 21.769,
+          "end": 22.161
+        },
+        {
+          "text": "quer",
+          "start": 22.172,
+          "end": 22.341
+        },
+        {
+          "text": "dizer",
+          "start": 22.352,
+          "end": 22.617
+        }
+      ]
+    },
+    {
+      "start": 22.627,
+      "end": 26.261,
+      "text": "bambu que explode Séculos depois alquimistas chineses",
+      "words": [
+        {
+          "text": "bambu",
+          "start": 22.627,
+          "end": 22.966
+        },
+        {
+          "text": "que",
+          "start": 22.977,
+          "end": 23.072
+        },
+        {
+          "text": "explode",
+          "start": 23.083,
+          "end": 23.57
+        },
+        {
+          "text": "Séculos",
+          "start": 24.301,
+          "end": 24.735
+        },
+        {
+          "text": "depois",
+          "start": 24.746,
+          "end": 25.191
+        },
+        {
+          "text": "alquimistas",
+          "start": 25.318,
+          "end": 25.858
+        },
+        {
+          "text": "chineses",
+          "start": 25.869,
+          "end": 26.261
+        }
+      ]
+    },
+    {
+      "start": 26.271,
+      "end": 29.534,
+      "text": "misturaram salitre enxofre e carvão Conta-se que",
+      "words": [
+        {
+          "text": "misturaram",
+          "start": 26.271,
+          "end": 26.695
+        },
+        {
+          "text": "salitre",
+          "start": 26.706,
+          "end": 27.182
+        },
+        {
+          "text": "enxofre",
+          "start": 27.405,
+          "end": 27.85
+        },
+        {
+          "text": "e",
+          "start": 27.86,
+          "end": 27.892
+        },
+        {
+          "text": "carvão",
+          "start": 27.903,
+          "end": 28.294
+        },
+        {
+          "text": "Conta-se",
+          "start": 29.025,
+          "end": 29.439
+        },
+        {
+          "text": "que",
+          "start": 29.449,
+          "end": 29.534
+        }
+      ]
+    },
+    {
+      "start": 29.544,
+      "end": 31.419,
+      "text": "eles procuravam o elixir da vida eterna",
+      "words": [
+        {
+          "text": "eles",
+          "start": 29.544,
+          "end": 29.682
+        },
+        {
+          "text": "procuravam",
+          "start": 29.693,
+          "end": 30.222
+        },
+        {
+          "text": "o",
+          "start": 30.233,
+          "end": 30.297
+        },
+        {
+          "text": "elixir",
+          "start": 30.307,
+          "end": 30.646
+        },
+        {
+          "text": "da",
+          "start": 30.657,
+          "end": 30.773
+        },
+        {
+          "text": "vida",
+          "start": 30.784,
+          "end": 30.975
+        },
+        {
+          "text": "eterna",
+          "start": 30.985,
+          "end": 31.419
+        }
+      ]
+    },
+    {
+      "start": 32.15,
+      "end": 35.275,
+      "text": "Encontraram a pólvora Colocaram a pólvora dentro",
+      "words": [
+        {
+          "text": "Encontraram",
+          "start": 32.15,
+          "end": 32.786
+        },
+        {
+          "text": "a",
+          "start": 32.797,
+          "end": 32.839
+        },
+        {
+          "text": "pólvora",
+          "start": 32.85,
+          "end": 33.316
+        },
+        {
+          "text": "Colocaram",
+          "start": 34.047,
+          "end": 34.576
+        },
+        {
+          "text": "a",
+          "start": 34.587,
+          "end": 34.629
+        },
+        {
+          "text": "pólvora",
+          "start": 34.64,
+          "end": 35.021
+        },
+        {
+          "text": "dentro",
+          "start": 35.032,
+          "end": 35.275
+        }
+      ]
+    },
+    {
+      "start": 35.286,
+      "end": 37.119,
+      "text": "do bambu e a festa nunca mais",
+      "words": [
+        {
+          "text": "do",
+          "start": 35.286,
+          "end": 35.36
+        },
+        {
+          "text": "bambu",
+          "start": 35.371,
+          "end": 35.773
+        },
+        {
+          "text": "e",
+          "start": 36.091,
+          "end": 36.165
+        },
+        {
+          "text": "a",
+          "start": 36.176,
+          "end": 36.261
+        },
+        {
+          "text": "festa",
+          "start": 36.271,
+          "end": 36.568
+        },
+        {
+          "text": "nunca",
+          "start": 36.578,
+          "end": 36.886
+        },
+        {
+          "text": "mais",
+          "start": 36.896,
+          "end": 37.119
+        }
+      ]
+    },
+    {
+      "start": 37.129,
+      "end": 39.566,
+      "text": "foi a mesma Só faltava uma coisa",
+      "words": [
+        {
+          "text": "foi",
+          "start": 37.129,
+          "end": 37.267
+        },
+        {
+          "text": "a",
+          "start": 37.278,
+          "end": 37.33
+        },
+        {
+          "text": "mesma",
+          "start": 37.341,
+          "end": 37.691
+        },
+        {
+          "text": "Só",
+          "start": 38.422,
+          "end": 38.633
+        },
+        {
+          "text": "faltava",
+          "start": 38.644,
+          "end": 39.057
+        },
+        {
+          "text": "uma",
+          "start": 39.068,
+          "end": 39.216
+        },
+        {
+          "text": "coisa",
+          "start": 39.227,
+          "end": 39.566
+        }
+      ]
+    },
+    {
+      "start": 39.799,
+      "end": 42.68,
+      "text": "cor Durante séculos os fogos eram só",
+      "words": [
+        {
+          "text": "cor",
+          "start": 39.799,
+          "end": 40.011
+        },
+        {
+          "text": "Durante",
+          "start": 40.742,
+          "end": 41.112
+        },
+        {
+          "text": "séculos",
+          "start": 41.123,
+          "end": 41.568
+        },
+        {
+          "text": "os",
+          "start": 41.758,
+          "end": 41.864
+        },
+        {
+          "text": "fogos",
+          "start": 41.875,
+          "end": 42.182
+        },
+        {
+          "text": "eram",
+          "start": 42.193,
+          "end": 42.468
+        },
+        {
+          "text": "só",
+          "start": 42.479,
+          "end": 42.68
+        }
+      ]
+    },
+    {
+      "start": 42.691,
+      "end": 45.89,
+      "text": "alaranjados Foi no século 19 que os italianos",
+      "words": [
+        {
+          "text": "alaranjados",
+          "start": 42.691,
+          "end": 43.379
+        },
+        {
+          "text": "Foi",
+          "start": 44.11,
+          "end": 44.301
+        },
+        {
+          "text": "no",
+          "start": 44.311,
+          "end": 44.386
+        },
+        {
+          "text": "século",
+          "start": 44.396,
+          "end": 44.746
+        },
+        {
+          "text": "19 que",
+          "start": 44.756,
+          "end": 45.297
+        },
+        {
+          "text": "os",
+          "start": 45.307,
+          "end": 45.328
+        },
+        {
+          "text": "italianos",
+          "start": 45.339,
+          "end": 45.89
+        }
+      ]
+    },
+    {
+      "start": 45.9,
+      "end": 49.025,
+      "text": "colocaram metais na mistura Estrôncio dá vermelho",
+      "words": [
+        {
+          "text": "colocaram",
+          "start": 45.9,
+          "end": 46.282
+        },
+        {
+          "text": "metais",
+          "start": 46.292,
+          "end": 46.663
+        },
+        {
+          "text": "na",
+          "start": 46.674,
+          "end": 46.748
+        },
+        {
+          "text": "mistura",
+          "start": 46.758,
+          "end": 47.193
+        },
+        {
+          "text": "Estrôncio",
+          "start": 47.924,
+          "end": 48.432
+        },
+        {
+          "text": "dá",
+          "start": 48.443,
+          "end": 48.528
+        },
+        {
+          "text": "vermelho",
+          "start": 48.538,
+          "end": 49.025
+        }
+      ]
+    },
+    {
+      "start": 49.756,
+      "end": 52.913,
+      "text": "Bário dá verde Cobre dá azul Ou",
+      "words": [
+        {
+          "text": "Bário",
+          "start": 49.756,
+          "end": 50.021
+        },
+        {
+          "text": "dá",
+          "start": 50.032,
+          "end": 50.148
+        },
+        {
+          "text": "verde",
+          "start": 50.159,
+          "end": 50.53
+        },
+        {
+          "text": "Cobre",
+          "start": 51.261,
+          "end": 51.536
+        },
+        {
+          "text": "dá",
+          "start": 51.547,
+          "end": 51.684
+        },
+        {
+          "text": "azul",
+          "start": 51.695,
+          "end": 52.034
+        },
+        {
+          "text": "Ou",
+          "start": 52.765,
+          "end": 52.913
+        }
+      ]
+    },
+    {
+      "start": 52.924,
+      "end": 54.778,
+      "text": "seja quando o céu explode à meia-noite",
+      "words": [
+        {
+          "text": "seja",
+          "start": 52.924,
+          "end": 53.294
+        },
+        {
+          "text": "quando",
+          "start": 53.496,
+          "end": 53.655
+        },
+        {
+          "text": "o",
+          "start": 53.665,
+          "end": 53.686
+        },
+        {
+          "text": "céu",
+          "start": 53.697,
+          "end": 53.898
+        },
+        {
+          "text": "explode",
+          "start": 53.909,
+          "end": 54.258
+        },
+        {
+          "text": "à",
+          "start": 54.269,
+          "end": 54.29
+        },
+        {
+          "text": "meia-noite",
+          "start": 54.301,
+          "end": 54.778
+        }
+      ]
+    },
+    {
+      "start": 55.042,
+      "end": 56.907,
+      "text": "você está vendo química e um jeito",
+      "words": [
+        {
+          "text": "você",
+          "start": 55.042,
+          "end": 55.254
+        },
+        {
+          "text": "está",
+          "start": 55.265,
+          "end": 55.455
+        },
+        {
+          "text": "vendo",
+          "start": 55.466,
+          "end": 55.699
+        },
+        {
+          "text": "química",
+          "start": 55.71,
+          "end": 56.133
+        },
+        {
+          "text": "e",
+          "start": 56.419,
+          "end": 56.494
+        },
+        {
+          "text": "um",
+          "start": 56.504,
+          "end": 56.6
+        },
+        {
+          "text": "jeito",
+          "start": 56.61,
+          "end": 56.907
+        }
+      ]
+    },
+    {
+      "start": 56.917,
+      "end": 59.206,
+      "text": "muito antigo de dizer vai embora coisa",
+      "words": [
+        {
+          "text": "muito",
+          "start": 56.917,
+          "end": 57.246
+        },
+        {
+          "text": "antigo",
+          "start": 57.256,
+          "end": 57.564
+        },
+        {
+          "text": "de",
+          "start": 57.574,
+          "end": 57.648
+        },
+        {
+          "text": "dizer",
+          "start": 57.659,
+          "end": 57.977
+        },
+        {
+          "text": "vai",
+          "start": 58.199,
+          "end": 58.358
+        },
+        {
+          "text": "embora",
+          "start": 58.369,
+          "end": 58.739
+        },
+        {
+          "text": "coisa",
+          "start": 58.909,
+          "end": 59.206
+        }
+      ]
+    },
+    {
+      "start": 59.216,
+      "end": 62.362,
+      "text": "ruim Então na virada abraça quem está",
+      "words": [
+        {
+          "text": "ruim",
+          "start": 59.216,
+          "end": 59.513
+        },
+        {
+          "text": "Então",
+          "start": 60.244,
+          "end": 60.689
+        },
+        {
+          "text": "na",
+          "start": 60.879,
+          "end": 60.985
+        },
+        {
+          "text": "virada",
+          "start": 60.996,
+          "end": 61.398
+        },
+        {
+          "text": "abraça",
+          "start": 61.547,
+          "end": 61.96
+        },
+        {
+          "text": "quem",
+          "start": 61.97,
+          "end": 62.119
+        },
+        {
+          "text": "está",
+          "start": 62.129,
+          "end": 62.362
+        }
+      ]
+    },
+    {
+      "start": 62.373,
+      "end": 64.544,
+      "text": "com você E cuida de quem tem",
+      "words": [
+        {
+          "text": "com",
+          "start": 62.373,
+          "end": 62.489
+        },
+        {
+          "text": "você",
+          "start": 62.5,
+          "end": 62.871
+        },
+        {
+          "text": "E",
+          "start": 63.602,
+          "end": 63.697
+        },
+        {
+          "text": "cuida",
+          "start": 63.708,
+          "end": 64.047
+        },
+        {
+          "text": "de",
+          "start": 64.057,
+          "end": 64.174
+        },
+        {
+          "text": "quem",
+          "start": 64.184,
+          "end": 64.396
+        },
+        {
+          "text": "tem",
+          "start": 64.407,
+          "end": 64.544
+        }
+      ]
+    },
+    {
+      "start": 64.555,
+      "end": 66.314,
+      "text": "medo do barulho como os bichos e",
+      "words": [
+        {
+          "text": "medo",
+          "start": 64.555,
+          "end": 64.82
+        },
+        {
+          "text": "do",
+          "start": 64.831,
+          "end": 64.915
+        },
+        {
+          "text": "barulho",
+          "start": 64.926,
+          "end": 65.328
+        },
+        {
+          "text": "como",
+          "start": 65.54,
+          "end": 65.752
+        },
+        {
+          "text": "os",
+          "start": 65.763,
+          "end": 65.858
+        },
+        {
+          "text": "bichos",
+          "start": 65.869,
+          "end": 66.218
+        },
+        {
+          "text": "e",
+          "start": 66.229,
+          "end": 66.314
+        }
+      ]
+    },
+    {
+      "start": 66.324,
+      "end": 69.65,
+      "text": "os bebês Agora na Espanha à meia-noite",
+      "words": [
+        {
+          "text": "os",
+          "start": 66.324,
+          "end": 66.409
+        },
+        {
+          "text": "bebês",
+          "start": 66.419,
+          "end": 66.939
+        },
+        {
+          "text": "Agora",
+          "start": 67.669,
+          "end": 68.136
+        },
+        {
+          "text": "na",
+          "start": 68.294,
+          "end": 68.4
+        },
+        {
+          "text": "Espanha",
+          "start": 68.411,
+          "end": 68.888
+        },
+        {
+          "text": "à",
+          "start": 69.047,
+          "end": 69.11
+        },
+        {
+          "text": "meia-noite",
+          "start": 69.121,
+          "end": 69.65
+        }
+      ]
+    },
+    {
+      "start": 69.82,
+      "end": 72.203,
+      "text": "ninguém olha para o céu Está todo",
+      "words": [
+        {
+          "text": "ninguém",
+          "start": 69.82,
+          "end": 70.18
+        },
+        {
+          "text": "olha",
+          "start": 70.191,
+          "end": 70.445
+        },
+        {
+          "text": "para",
+          "start": 70.456,
+          "end": 70.593
+        },
+        {
+          "text": "o",
+          "start": 70.604,
+          "end": 70.625
+        },
+        {
+          "text": "céu",
+          "start": 70.636,
+          "end": 70.964
+        },
+        {
+          "text": "Está",
+          "start": 71.695,
+          "end": 71.949
+        },
+        {
+          "text": "todo",
+          "start": 71.96,
+          "end": 72.203
+        }
+      ]
+    },
+    {
+      "start": 72.214,
+      "end": 75.71,
+      "text": "mundo de boca cheia O motivo Segue",
+      "words": [
+        {
+          "text": "mundo",
+          "start": 72.214,
+          "end": 72.458
+        },
+        {
+          "text": "de",
+          "start": 72.468,
+          "end": 72.553
+        },
+        {
+          "text": "boca",
+          "start": 72.564,
+          "end": 72.839
+        },
+        {
+          "text": "cheia",
+          "start": 72.85,
+          "end": 73.199
+        },
+        {
+          "text": "O",
+          "start": 73.93,
+          "end": 74.004
+        },
+        {
+          "text": "motivo",
+          "start": 74.015,
+          "end": 74.481
+        },
+        {
+          "text": "Segue",
+          "start": 75.212,
+          "end": 75.71
+        }
+      ]
+    },
+    {
+      "start": 75.869,
+      "end": 76.578,
+      "text": "que é o próximo",
+      "words": [
+        {
+          "text": "que",
+          "start": 75.869,
+          "end": 75.964
+        },
+        {
+          "text": "é",
+          "start": 75.975,
+          "end": 76.038
+        },
+        {
+          "text": "o",
+          "start": 76.049,
+          "end": 76.102
+        },
+        {
+          "text": "próximo",
+          "start": 76.112,
+          "end": 76.578
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "O",
+      "start": 0.092,
+      "end": 0.198
+    },
+    {
+      "text": "primeiro",
+      "start": 0.209,
+      "end": 0.516
+    },
+    {
+      "text": "fogo",
+      "start": 0.527,
+      "end": 0.792
+    },
+    {
+      "text": "de",
+      "start": 0.802,
+      "end": 0.866
+    },
+    {
+      "text": "artifício",
+      "start": 0.876,
+      "end": 1.311
+    },
+    {
+      "text": "da",
+      "start": 1.321,
+      "end": 1.385
+    },
+    {
+      "text": "história",
+      "start": 1.395,
+      "end": 1.724
+    },
+    {
+      "text": "não",
+      "start": 1.734,
+      "end": 1.904
+    },
+    {
+      "text": "tinha",
+      "start": 1.914,
+      "end": 2.179
+    },
+    {
+      "text": "pólvora",
+      "start": 2.19,
+      "end": 2.603
+    },
+    {
+      "text": "Era",
+      "start": 3.326,
+      "end": 3.517
+    },
+    {
+      "text": "um",
+      "start": 3.528,
+      "end": 3.58
+    },
+    {
+      "text": "pedaço",
+      "start": 3.591,
+      "end": 3.994
+    },
+    {
+      "text": "de",
+      "start": 4.004,
+      "end": 4.078
+    },
+    {
+      "text": "bambu",
+      "start": 4.089,
+      "end": 4.47
+    },
+    {
+      "text": "Há",
+      "start": 5.201,
+      "end": 5.307
+    },
+    {
+      "text": "cerca",
+      "start": 5.318,
+      "end": 5.657
+    },
+    {
+      "text": "de",
+      "start": 5.667,
+      "end": 5.742
+    },
+    {
+      "text": "dois",
+      "start": 5.752,
+      "end": 5.9
+    },
+    {
+      "text": "mil",
+      "start": 5.911,
+      "end": 6.112
+    },
+    {
+      "text": "anos",
+      "start": 6.123,
+      "end": 6.441
+    },
+    {
+      "text": "na",
+      "start": 6.547,
+      "end": 6.684
+    },
+    {
+      "text": "China",
+      "start": 6.695,
+      "end": 7.055
+    },
+    {
+      "text": "alguém",
+      "start": 7.267,
+      "end": 7.489
+    },
+    {
+      "text": "jogou",
+      "start": 7.5,
+      "end": 7.765
+    },
+    {
+      "text": "bambu",
+      "start": 7.775,
+      "end": 8.093
+    },
+    {
+      "text": "numa",
+      "start": 8.104,
+      "end": 8.273
+    },
+    {
+      "text": "fogueira",
+      "start": 8.284,
+      "end": 8.697
+    },
+    {
+      "text": "O",
+      "start": 9.428,
+      "end": 9.534
+    },
+    {
+      "text": "ar",
+      "start": 9.544,
+      "end": 9.682
+    },
+    {
+      "text": "preso",
+      "start": 9.693,
+      "end": 10.011
+    },
+    {
+      "text": "lá",
+      "start": 10.021,
+      "end": 10.127
+    },
+    {
+      "text": "dentro",
+      "start": 10.138,
+      "end": 10.424
+    },
+    {
+      "text": "esquentou",
+      "start": 10.434,
+      "end": 10.943
+    },
+    {
+      "text": "esquentou",
+      "start": 11.176,
+      "end": 11.705
+    },
+    {
+      "text": "e",
+      "start": 11.917,
+      "end": 12.013
+    },
+    {
+      "text": "explodiu",
+      "start": 12.023,
+      "end": 12.489
+    },
+    {
+      "text": "O",
+      "start": 13.22,
+      "end": 13.316
+    },
+    {
+      "text": "barulho",
+      "start": 13.326,
+      "end": 13.729
+    },
+    {
+      "text": "era",
+      "start": 13.739,
+      "end": 13.877
+    },
+    {
+      "text": "tão",
+      "start": 13.888,
+      "end": 14.089
+    },
+    {
+      "text": "assustador",
+      "start": 14.1,
+      "end": 14.65
+    },
+    {
+      "text": "que",
+      "start": 14.852,
+      "end": 14.968
+    },
+    {
+      "text": "virou",
+      "start": 14.979,
+      "end": 15.222
+    },
+    {
+      "text": "proteção",
+      "start": 15.233,
+      "end": 15.752
+    },
+    {
+      "text": "Se",
+      "start": 16.483,
+      "end": 16.653
+    },
+    {
+      "text": "assusta",
+      "start": 16.663,
+      "end": 17.055
+    },
+    {
+      "text": "a",
+      "start": 17.066,
+      "end": 17.087
+    },
+    {
+      "text": "gente",
+      "start": 17.097,
+      "end": 17.447
+    },
+    {
+      "text": "assusta",
+      "start": 17.617,
+      "end": 18.019
+    },
+    {
+      "text": "também",
+      "start": 18.03,
+      "end": 18.326
+    },
+    {
+      "text": "os",
+      "start": 18.337,
+      "end": 18.443
+    },
+    {
+      "text": "maus",
+      "start": 18.453,
+      "end": 18.665
+    },
+    {
+      "text": "espíritos",
+      "start": 18.676,
+      "end": 19.333
+    },
+    {
+      "text": "Até",
+      "start": 20.064,
+      "end": 20.35
+    },
+    {
+      "text": "hoje",
+      "start": 20.36,
+      "end": 20.71
+    },
+    {
+      "text": "a",
+      "start": 20.858,
+      "end": 20.911
+    },
+    {
+      "text": "palavra",
+      "start": 20.922,
+      "end": 21.208
+    },
+    {
+      "text": "chinesa",
+      "start": 21.218,
+      "end": 21.621
+    },
+    {
+      "text": "para",
+      "start": 21.631,
+      "end": 21.758
+    },
+    {
+      "text": "bombinha",
+      "start": 21.769,
+      "end": 22.161
+    },
+    {
+      "text": "quer",
+      "start": 22.172,
+      "end": 22.341
+    },
+    {
+      "text": "dizer",
+      "start": 22.352,
+      "end": 22.617
+    },
+    {
+      "text": "bambu",
+      "start": 22.627,
+      "end": 22.966
+    },
+    {
+      "text": "que",
+      "start": 22.977,
+      "end": 23.072
+    },
+    {
+      "text": "explode",
+      "start": 23.083,
+      "end": 23.57
+    },
+    {
+      "text": "Séculos",
+      "start": 24.301,
+      "end": 24.735
+    },
+    {
+      "text": "depois",
+      "start": 24.746,
+      "end": 25.191
+    },
+    {
+      "text": "alquimistas",
+      "start": 25.318,
+      "end": 25.858
+    },
+    {
+      "text": "chineses",
+      "start": 25.869,
+      "end": 26.261
+    },
+    {
+      "text": "misturaram",
+      "start": 26.271,
+      "end": 26.695
+    },
+    {
+      "text": "salitre",
+      "start": 26.706,
+      "end": 27.182
+    },
+    {
+      "text": "enxofre",
+      "start": 27.405,
+      "end": 27.85
+    },
+    {
+      "text": "e",
+      "start": 27.86,
+      "end": 27.892
+    },
+    {
+      "text": "carvão",
+      "start": 27.903,
+      "end": 28.294
+    },
+    {
+      "text": "Conta-se",
+      "start": 29.025,
+      "end": 29.439
+    },
+    {
+      "text": "que",
+      "start": 29.449,
+      "end": 29.534
+    },
+    {
+      "text": "eles",
+      "start": 29.544,
+      "end": 29.682
+    },
+    {
+      "text": "procuravam",
+      "start": 29.693,
+      "end": 30.222
+    },
+    {
+      "text": "o",
+      "start": 30.233,
+      "end": 30.297
+    },
+    {
+      "text": "elixir",
+      "start": 30.307,
+      "end": 30.646
+    },
+    {
+      "text": "da",
+      "start": 30.657,
+      "end": 30.773
+    },
+    {
+      "text": "vida",
+      "start": 30.784,
+      "end": 30.975
+    },
+    {
+      "text": "eterna",
+      "start": 30.985,
+      "end": 31.419
+    },
+    {
+      "text": "Encontraram",
+      "start": 32.15,
+      "end": 32.786
+    },
+    {
+      "text": "a",
+      "start": 32.797,
+      "end": 32.839
+    },
+    {
+      "text": "pólvora",
+      "start": 32.85,
+      "end": 33.316
+    },
+    {
+      "text": "Colocaram",
+      "start": 34.047,
+      "end": 34.576
+    },
+    {
+      "text": "a",
+      "start": 34.587,
+      "end": 34.629
+    },
+    {
+      "text": "pólvora",
+      "start": 34.64,
+      "end": 35.021
+    },
+    {
+      "text": "dentro",
+      "start": 35.032,
+      "end": 35.275
+    },
+    {
+      "text": "do",
+      "start": 35.286,
+      "end": 35.36
+    },
+    {
+      "text": "bambu",
+      "start": 35.371,
+      "end": 35.773
+    },
+    {
+      "text": "e",
+      "start": 36.091,
+      "end": 36.165
+    },
+    {
+      "text": "a",
+      "start": 36.176,
+      "end": 36.261
+    },
+    {
+      "text": "festa",
+      "start": 36.271,
+      "end": 36.568
+    },
+    {
+      "text": "nunca",
+      "start": 36.578,
+      "end": 36.886
+    },
+    {
+      "text": "mais",
+      "start": 36.896,
+      "end": 37.119
+    },
+    {
+      "text": "foi",
+      "start": 37.129,
+      "end": 37.267
+    },
+    {
+      "text": "a",
+      "start": 37.278,
+      "end": 37.33
+    },
+    {
+      "text": "mesma",
+      "start": 37.341,
+      "end": 37.691
+    },
+    {
+      "text": "Só",
+      "start": 38.422,
+      "end": 38.633
+    },
+    {
+      "text": "faltava",
+      "start": 38.644,
+      "end": 39.057
+    },
+    {
+      "text": "uma",
+      "start": 39.068,
+      "end": 39.216
+    },
+    {
+      "text": "coisa",
+      "start": 39.227,
+      "end": 39.566
+    },
+    {
+      "text": "cor",
+      "start": 39.799,
+      "end": 40.011
+    },
+    {
+      "text": "Durante",
+      "start": 40.742,
+      "end": 41.112
+    },
+    {
+      "text": "séculos",
+      "start": 41.123,
+      "end": 41.568
+    },
+    {
+      "text": "os",
+      "start": 41.758,
+      "end": 41.864
+    },
+    {
+      "text": "fogos",
+      "start": 41.875,
+      "end": 42.182
+    },
+    {
+      "text": "eram",
+      "start": 42.193,
+      "end": 42.468
+    },
+    {
+      "text": "só",
+      "start": 42.479,
+      "end": 42.68
+    },
+    {
+      "text": "alaranjados",
+      "start": 42.691,
+      "end": 43.379
+    },
+    {
+      "text": "Foi",
+      "start": 44.11,
+      "end": 44.301
+    },
+    {
+      "text": "no",
+      "start": 44.311,
+      "end": 44.386
+    },
+    {
+      "text": "século",
+      "start": 44.396,
+      "end": 44.746
+    },
+    {
+      "text": "19 que",
+      "start": 44.756,
+      "end": 45.297
+    },
+    {
+      "text": "os",
+      "start": 45.307,
+      "end": 45.328
+    },
+    {
+      "text": "italianos",
+      "start": 45.339,
+      "end": 45.89
+    },
+    {
+      "text": "colocaram",
+      "start": 45.9,
+      "end": 46.282
+    },
+    {
+      "text": "metais",
+      "start": 46.292,
+      "end": 46.663
+    },
+    {
+      "text": "na",
+      "start": 46.674,
+      "end": 46.748
+    },
+    {
+      "text": "mistura",
+      "start": 46.758,
+      "end": 47.193
+    },
+    {
+      "text": "Estrôncio",
+      "start": 47.924,
+      "end": 48.432
+    },
+    {
+      "text": "dá",
+      "start": 48.443,
+      "end": 48.528
+    },
+    {
+      "text": "vermelho",
+      "start": 48.538,
+      "end": 49.025
+    },
+    {
+      "text": "Bário",
+      "start": 49.756,
+      "end": 50.021
+    },
+    {
+      "text": "dá",
+      "start": 50.032,
+      "end": 50.148
+    },
+    {
+      "text": "verde",
+      "start": 50.159,
+      "end": 50.53
+    },
+    {
+      "text": "Cobre",
+      "start": 51.261,
+      "end": 51.536
+    },
+    {
+      "text": "dá",
+      "start": 51.547,
+      "end": 51.684
+    },
+    {
+      "text": "azul",
+      "start": 51.695,
+      "end": 52.034
+    },
+    {
+      "text": "Ou",
+      "start": 52.765,
+      "end": 52.913
+    },
+    {
+      "text": "seja",
+      "start": 52.924,
+      "end": 53.294
+    },
+    {
+      "text": "quando",
+      "start": 53.496,
+      "end": 53.655
+    },
+    {
+      "text": "o",
+      "start": 53.665,
+      "end": 53.686
+    },
+    {
+      "text": "céu",
+      "start": 53.697,
+      "end": 53.898
+    },
+    {
+      "text": "explode",
+      "start": 53.909,
+      "end": 54.258
+    },
+    {
+      "text": "à",
+      "start": 54.269,
+      "end": 54.29
+    },
+    {
+      "text": "meia-noite",
+      "start": 54.301,
+      "end": 54.778
+    },
+    {
+      "text": "você",
+      "start": 55.042,
+      "end": 55.254
+    },
+    {
+      "text": "está",
+      "start": 55.265,
+      "end": 55.455
+    },
+    {
+      "text": "vendo",
+      "start": 55.466,
+      "end": 55.699
+    },
+    {
+      "text": "química",
+      "start": 55.71,
+      "end": 56.133
+    },
+    {
+      "text": "e",
+      "start": 56.419,
+      "end": 56.494
+    },
+    {
+      "text": "um",
+      "start": 56.504,
+      "end": 56.6
+    },
+    {
+      "text": "jeito",
+      "start": 56.61,
+      "end": 56.907
+    },
+    {
+      "text": "muito",
+      "start": 56.917,
+      "end": 57.246
+    },
+    {
+      "text": "antigo",
+      "start": 57.256,
+      "end": 57.564
+    },
+    {
+      "text": "de",
+      "start": 57.574,
+      "end": 57.648
+    },
+    {
+      "text": "dizer",
+      "start": 57.659,
+      "end": 57.977
+    },
+    {
+      "text": "vai",
+      "start": 58.199,
+      "end": 58.358
+    },
+    {
+      "text": "embora",
+      "start": 58.369,
+      "end": 58.739
+    },
+    {
+      "text": "coisa",
+      "start": 58.909,
+      "end": 59.206
+    },
+    {
+      "text": "ruim",
+      "start": 59.216,
+      "end": 59.513
+    },
+    {
+      "text": "Então",
+      "start": 60.244,
+      "end": 60.689
+    },
+    {
+      "text": "na",
+      "start": 60.879,
+      "end": 60.985
+    },
+    {
+      "text": "virada",
+      "start": 60.996,
+      "end": 61.398
+    },
+    {
+      "text": "abraça",
+      "start": 61.547,
+      "end": 61.96
+    },
+    {
+      "text": "quem",
+      "start": 61.97,
+      "end": 62.119
+    },
+    {
+      "text": "está",
+      "start": 62.129,
+      "end": 62.362
+    },
+    {
+      "text": "com",
+      "start": 62.373,
+      "end": 62.489
+    },
+    {
+      "text": "você",
+      "start": 62.5,
+      "end": 62.871
+    },
+    {
+      "text": "E",
+      "start": 63.602,
+      "end": 63.697
+    },
+    {
+      "text": "cuida",
+      "start": 63.708,
+      "end": 64.047
+    },
+    {
+      "text": "de",
+      "start": 64.057,
+      "end": 64.174
+    },
+    {
+      "text": "quem",
+      "start": 64.184,
+      "end": 64.396
+    },
+    {
+      "text": "tem",
+      "start": 64.407,
+      "end": 64.544
+    },
+    {
+      "text": "medo",
+      "start": 64.555,
+      "end": 64.82
+    },
+    {
+      "text": "do",
+      "start": 64.831,
+      "end": 64.915
+    },
+    {
+      "text": "barulho",
+      "start": 64.926,
+      "end": 65.328
+    },
+    {
+      "text": "como",
+      "start": 65.54,
+      "end": 65.752
+    },
+    {
+      "text": "os",
+      "start": 65.763,
+      "end": 65.858
+    },
+    {
+      "text": "bichos",
+      "start": 65.869,
+      "end": 66.218
+    },
+    {
+      "text": "e",
+      "start": 66.229,
+      "end": 66.314
+    },
+    {
+      "text": "os",
+      "start": 66.324,
+      "end": 66.409
+    },
+    {
+      "text": "bebês",
+      "start": 66.419,
+      "end": 66.939
+    },
+    {
+      "text": "Agora",
+      "start": 67.669,
+      "end": 68.136
+    },
+    {
+      "text": "na",
+      "start": 68.294,
+      "end": 68.4
+    },
+    {
+      "text": "Espanha",
+      "start": 68.411,
+      "end": 68.888
+    },
+    {
+      "text": "à",
+      "start": 69.047,
+      "end": 69.11
+    },
+    {
+      "text": "meia-noite",
+      "start": 69.121,
+      "end": 69.65
+    },
+    {
+      "text": "ninguém",
+      "start": 69.82,
+      "end": 70.18
+    },
+    {
+      "text": "olha",
+      "start": 70.191,
+      "end": 70.445
+    },
+    {
+      "text": "para",
+      "start": 70.456,
+      "end": 70.593
+    },
+    {
+      "text": "o",
+      "start": 70.604,
+      "end": 70.625
+    },
+    {
+      "text": "céu",
+      "start": 70.636,
+      "end": 70.964
+    },
+    {
+      "text": "Está",
+      "start": 71.695,
+      "end": 71.949
+    },
+    {
+      "text": "todo",
+      "start": 71.96,
+      "end": 72.203
+    },
+    {
+      "text": "mundo",
+      "start": 72.214,
+      "end": 72.458
+    },
+    {
+      "text": "de",
+      "start": 72.468,
+      "end": 72.553
+    },
+    {
+      "text": "boca",
+      "start": 72.564,
+      "end": 72.839
+    },
+    {
+      "text": "cheia",
+      "start": 72.85,
+      "end": 73.199
+    },
+    {
+      "text": "O",
+      "start": 73.93,
+      "end": 74.004
+    },
+    {
+      "text": "motivo",
+      "start": 74.015,
+      "end": 74.481
+    },
+    {
+      "text": "Segue",
+      "start": 75.212,
+      "end": 75.71
+    },
+    {
+      "text": "que",
+      "start": 75.869,
+      "end": 75.964
+    },
+    {
+      "text": "é",
+      "start": 75.975,
+      "end": 76.038
+    },
+    {
+      "text": "o",
+      "start": 76.049,
+      "end": 76.102
+    },
+    {
+      "text": "próximo",
+      "start": 76.112,
+      "end": 76.578
+    }
+  ]
+}

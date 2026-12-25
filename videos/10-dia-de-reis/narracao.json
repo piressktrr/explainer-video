@@ -1,0 +1,2356 @@
+{
+  "engine": "edge-tts",
+  "voice": "pt-BR-AntonioNeural",
+  "duration": 77.448,
+  "cues": [
+    {
+      "start": 0.092,
+      "end": 1.957,
+      "text": "Os três reis magos talvez não fossem",
+      "words": [
+        {
+          "text": "Os",
+          "start": 0.092,
+          "end": 0.262
+        },
+        {
+          "text": "três",
+          "start": 0.272,
+          "end": 0.505
+        },
+        {
+          "text": "reis",
+          "start": 0.516,
+          "end": 0.707
+        },
+        {
+          "text": "magos",
+          "start": 0.717,
+          "end": 1.088
+        },
+        {
+          "text": "talvez",
+          "start": 1.099,
+          "end": 1.469
+        },
+        {
+          "text": "não",
+          "start": 1.48,
+          "end": 1.639
+        },
+        {
+          "text": "fossem",
+          "start": 1.65,
+          "end": 1.957
+        }
+      ]
+    },
+    {
+      "start": 1.967,
+      "end": 5.498,
+      "text": "três E nem eram reis Pode conferir",
+      "words": [
+        {
+          "text": "três",
+          "start": 1.967,
+          "end": 2.349
+        },
+        {
+          "text": "E",
+          "start": 3.072,
+          "end": 3.167
+        },
+        {
+          "text": "nem",
+          "start": 3.178,
+          "end": 3.453
+        },
+        {
+          "text": "eram",
+          "start": 3.464,
+          "end": 3.686
+        },
+        {
+          "text": "reis",
+          "start": 3.697,
+          "end": 4.078
+        },
+        {
+          "text": "Pode",
+          "start": 4.809,
+          "end": 5.064
+        },
+        {
+          "text": "conferir",
+          "start": 5.074,
+          "end": 5.498
+        }
+      ]
+    },
+    {
+      "start": 5.508,
+      "end": 7.807,
+      "text": "na Bíblia O texto fala só de",
+      "words": [
+        {
+          "text": "na",
+          "start": 5.508,
+          "end": 5.625
+        },
+        {
+          "text": "Bíblia",
+          "start": 5.636,
+          "end": 6.017
+        },
+        {
+          "text": "O",
+          "start": 6.748,
+          "end": 6.886
+        },
+        {
+          "text": "texto",
+          "start": 6.896,
+          "end": 7.267
+        },
+        {
+          "text": "fala",
+          "start": 7.278,
+          "end": 7.521
+        },
+        {
+          "text": "só",
+          "start": 7.532,
+          "end": 7.691
+        },
+        {
+          "text": "de",
+          "start": 7.701,
+          "end": 7.807
+        }
+      ]
+    },
+    {
+      "start": 7.818,
+      "end": 10.381,
+      "text": "magos que vieram do Oriente Não diz",
+      "words": [
+        {
+          "text": "magos",
+          "start": 7.818,
+          "end": 8.199
+        },
+        {
+          "text": "que",
+          "start": 8.21,
+          "end": 8.305
+        },
+        {
+          "text": "vieram",
+          "start": 8.316,
+          "end": 8.623
+        },
+        {
+          "text": "do",
+          "start": 8.633,
+          "end": 8.708
+        },
+        {
+          "text": "Oriente",
+          "start": 8.718,
+          "end": 9.163
+        },
+        {
+          "text": "Não",
+          "start": 9.894,
+          "end": 10.138
+        },
+        {
+          "text": "diz",
+          "start": 10.148,
+          "end": 10.381
+        }
+      ]
+    },
+    {
+      "start": 10.392,
+      "end": 13.061,
+      "text": "quantos E não diz que usavam coroa",
+      "words": [
+        {
+          "text": "quantos",
+          "start": 10.392,
+          "end": 10.879
+        },
+        {
+          "text": "E",
+          "start": 11.61,
+          "end": 11.705
+        },
+        {
+          "text": "não",
+          "start": 11.716,
+          "end": 11.917
+        },
+        {
+          "text": "diz",
+          "start": 11.928,
+          "end": 12.161
+        },
+        {
+          "text": "que",
+          "start": 12.172,
+          "end": 12.246
+        },
+        {
+          "text": "usavam",
+          "start": 12.256,
+          "end": 12.659
+        },
+        {
+          "text": "coroa",
+          "start": 12.669,
+          "end": 13.061
+        }
+      ]
+    },
+    {
+      "start": 13.792,
+      "end": 16.197,
+      "text": "Então de onde saiu o três Dos",
+      "words": [
+        {
+          "text": "Então",
+          "start": 13.792,
+          "end": 14.174
+        },
+        {
+          "text": "de",
+          "start": 14.184,
+          "end": 14.29
+        },
+        {
+          "text": "onde",
+          "start": 14.301,
+          "end": 14.523
+        },
+        {
+          "text": "saiu",
+          "start": 14.534,
+          "end": 14.799
+        },
+        {
+          "text": "o",
+          "start": 14.809,
+          "end": 14.852
+        },
+        {
+          "text": "três",
+          "start": 14.862,
+          "end": 15.244
+        },
+        {
+          "text": "Dos",
+          "start": 15.975,
+          "end": 16.197
+        }
+      ]
+    },
+    {
+      "start": 16.208,
+      "end": 19.915,
+      "text": "presentes ouro incenso e mirra Três presentes",
+      "words": [
+        {
+          "text": "presentes",
+          "start": 16.208,
+          "end": 16.758
+        },
+        {
+          "text": "ouro",
+          "start": 17.002,
+          "end": 17.309
+        },
+        {
+          "text": "incenso",
+          "start": 17.479,
+          "end": 17.977
+        },
+        {
+          "text": "e",
+          "start": 17.987,
+          "end": 18.019
+        },
+        {
+          "text": "mirra",
+          "start": 18.03,
+          "end": 18.347
+        },
+        {
+          "text": "Três",
+          "start": 19.078,
+          "end": 19.333
+        },
+        {
+          "text": "presentes",
+          "start": 19.343,
+          "end": 19.915
+        }
+      ]
+    },
+    {
+      "start": 20.095,
+      "end": 23.983,
+      "text": "três pessoas Fez sentido e pegou Mas",
+      "words": [
+        {
+          "text": "três",
+          "start": 20.095,
+          "end": 20.35
+        },
+        {
+          "text": "pessoas",
+          "start": 20.36,
+          "end": 20.911
+        },
+        {
+          "text": "Fez",
+          "start": 21.642,
+          "end": 21.917
+        },
+        {
+          "text": "sentido",
+          "start": 21.928,
+          "end": 22.426
+        },
+        {
+          "text": "e",
+          "start": 22.648,
+          "end": 22.722
+        },
+        {
+          "text": "pegou",
+          "start": 22.733,
+          "end": 23.093
+        },
+        {
+          "text": "Mas",
+          "start": 23.824,
+          "end": 23.983
+        }
+      ]
+    },
+    {
+      "start": 23.994,
+      "end": 25.996,
+      "text": "em igrejas do Oriente a tradição fala",
+      "words": [
+        {
+          "text": "em",
+          "start": 23.994,
+          "end": 24.121
+        },
+        {
+          "text": "igrejas",
+          "start": 24.131,
+          "end": 24.523
+        },
+        {
+          "text": "do",
+          "start": 24.534,
+          "end": 24.597
+        },
+        {
+          "text": "Oriente",
+          "start": 24.608,
+          "end": 25.074
+        },
+        {
+          "text": "a",
+          "start": 25.233,
+          "end": 25.297
+        },
+        {
+          "text": "tradição",
+          "start": 25.307,
+          "end": 25.752
+        },
+        {
+          "text": "fala",
+          "start": 25.763,
+          "end": 25.996
+        }
+      ]
+    },
+    {
+      "start": 26.006,
+      "end": 29.078,
+      "text": "em doze E os nomes Gaspar Melchior",
+      "words": [
+        {
+          "text": "em",
+          "start": 26.006,
+          "end": 26.091
+        },
+        {
+          "text": "doze",
+          "start": 26.102,
+          "end": 26.462
+        },
+        {
+          "text": "E",
+          "start": 27.193,
+          "end": 27.299
+        },
+        {
+          "text": "os",
+          "start": 27.309,
+          "end": 27.436
+        },
+        {
+          "text": "nomes",
+          "start": 27.447,
+          "end": 27.828
+        },
+        {
+          "text": "Gaspar",
+          "start": 27.987,
+          "end": 28.422
+        },
+        {
+          "text": "Melchior",
+          "start": 28.602,
+          "end": 29.078
+        }
+      ]
+    },
+    {
+      "start": 29.089,
+      "end": 32.553,
+      "text": "e Baltazar Também não estão lá Vieram",
+      "words": [
+        {
+          "text": "e",
+          "start": 29.089,
+          "end": 29.121
+        },
+        {
+          "text": "Baltazar",
+          "start": 29.131,
+          "end": 29.597
+        },
+        {
+          "text": "Também",
+          "start": 30.328,
+          "end": 30.699
+        },
+        {
+          "text": "não",
+          "start": 30.71,
+          "end": 30.879
+        },
+        {
+          "text": "estão",
+          "start": 30.89,
+          "end": 31.155
+        },
+        {
+          "text": "lá",
+          "start": 31.165,
+          "end": 31.377
+        },
+        {
+          "text": "Vieram",
+          "start": 32.108,
+          "end": 32.553
+        }
+      ]
+    },
+    {
+      "start": 32.564,
+      "end": 36.049,
+      "text": "séculos depois Mago naquela época não era",
+      "words": [
+        {
+          "text": "séculos",
+          "start": 32.564,
+          "end": 32.987
+        },
+        {
+          "text": "depois",
+          "start": 32.998,
+          "end": 33.485
+        },
+        {
+          "text": "Mago",
+          "start": 34.216,
+          "end": 34.555
+        },
+        {
+          "text": "naquela",
+          "start": 34.746,
+          "end": 35.106
+        },
+        {
+          "text": "época",
+          "start": 35.117,
+          "end": 35.466
+        },
+        {
+          "text": "não",
+          "start": 35.689,
+          "end": 35.879
+        },
+        {
+          "text": "era",
+          "start": 35.89,
+          "end": 36.049
+        }
+      ]
+    },
+    {
+      "start": 36.059,
+      "end": 38.358,
+      "text": "quem tirava coelho da cartola Era um",
+      "words": [
+        {
+          "text": "quem",
+          "start": 36.059,
+          "end": 36.197
+        },
+        {
+          "text": "tirava",
+          "start": 36.208,
+          "end": 36.515
+        },
+        {
+          "text": "coelho",
+          "start": 36.525,
+          "end": 36.843
+        },
+        {
+          "text": "da",
+          "start": 36.854,
+          "end": 36.939
+        },
+        {
+          "text": "cartola",
+          "start": 36.949,
+          "end": 37.394
+        },
+        {
+          "text": "Era",
+          "start": 38.125,
+          "end": 38.294
+        },
+        {
+          "text": "um",
+          "start": 38.305,
+          "end": 38.358
+        }
+      ]
+    },
+    {
+      "start": 38.369,
+      "end": 41.345,
+      "text": "sábio que estudava as estrelas Por isso",
+      "words": [
+        {
+          "text": "sábio",
+          "start": 38.369,
+          "end": 38.75
+        },
+        {
+          "text": "que",
+          "start": 38.941,
+          "end": 39.025
+        },
+        {
+          "text": "estudava",
+          "start": 39.036,
+          "end": 39.481
+        },
+        {
+          "text": "as",
+          "start": 39.492,
+          "end": 39.513
+        },
+        {
+          "text": "estrelas",
+          "start": 39.523,
+          "end": 40.159
+        },
+        {
+          "text": "Por",
+          "start": 40.89,
+          "end": 41.059
+        },
+        {
+          "text": "isso",
+          "start": 41.07,
+          "end": 41.345
+        }
+      ]
+    },
+    {
+      "start": 41.568,
+      "end": 43.072,
+      "text": "a história diz que eles seguiram uma",
+      "words": [
+        {
+          "text": "a",
+          "start": 41.568,
+          "end": 41.621
+        },
+        {
+          "text": "história",
+          "start": 41.631,
+          "end": 41.981
+        },
+        {
+          "text": "diz",
+          "start": 41.992,
+          "end": 42.193
+        },
+        {
+          "text": "que",
+          "start": 42.203,
+          "end": 42.288
+        },
+        {
+          "text": "eles",
+          "start": 42.299,
+          "end": 42.436
+        },
+        {
+          "text": "seguiram",
+          "start": 42.447,
+          "end": 42.86
+        },
+        {
+          "text": "uma",
+          "start": 42.871,
+          "end": 43.072
+        }
+      ]
+    },
+    {
+      "start": 43.803,
+      "end": 46.028,
+      "text": "Aqui no Brasil essa viagem virou festa",
+      "words": [
+        {
+          "text": "Aqui",
+          "start": 43.803,
+          "end": 44.068
+        },
+        {
+          "text": "no",
+          "start": 44.078,
+          "end": 44.142
+        },
+        {
+          "text": "Brasil",
+          "start": 44.153,
+          "end": 44.587
+        },
+        {
+          "text": "essa",
+          "start": 44.756,
+          "end": 44.968
+        },
+        {
+          "text": "viagem",
+          "start": 44.979,
+          "end": 45.381
+        },
+        {
+          "text": "virou",
+          "start": 45.392,
+          "end": 45.604
+        },
+        {
+          "text": "festa",
+          "start": 45.614,
+          "end": 46.028
+        }
+      ]
+    },
+    {
+      "start": 46.186,
+      "end": 48.75,
+      "text": "a Folia de Reis Grupos com bandeira",
+      "words": [
+        {
+          "text": "a",
+          "start": 46.186,
+          "end": 46.261
+        },
+        {
+          "text": "Folia",
+          "start": 46.271,
+          "end": 46.61
+        },
+        {
+          "text": "de",
+          "start": 46.621,
+          "end": 46.716
+        },
+        {
+          "text": "Reis",
+          "start": 46.727,
+          "end": 47.108
+        },
+        {
+          "text": "Grupos",
+          "start": 47.839,
+          "end": 48.199
+        },
+        {
+          "text": "com",
+          "start": 48.21,
+          "end": 48.326
+        },
+        {
+          "text": "bandeira",
+          "start": 48.337,
+          "end": 48.75
+        }
+      ]
+    },
+    {
+      "start": 48.972,
+      "end": 50.403,
+      "text": "viola e cantoria vão de casa em",
+      "words": [
+        {
+          "text": "viola",
+          "start": 48.972,
+          "end": 49.301
+        },
+        {
+          "text": "e",
+          "start": 49.311,
+          "end": 49.343
+        },
+        {
+          "text": "cantoria",
+          "start": 49.354,
+          "end": 49.756
+        },
+        {
+          "text": "vão",
+          "start": 49.767,
+          "end": 49.926
+        },
+        {
+          "text": "de",
+          "start": 49.936,
+          "end": 50.032
+        },
+        {
+          "text": "casa",
+          "start": 50.042,
+          "end": 50.318
+        },
+        {
+          "text": "em",
+          "start": 50.328,
+          "end": 50.403
+        }
+      ]
+    },
+    {
+      "start": 50.413,
+      "end": 53.083,
+      "text": "casa Só em Minas Gerais são mais",
+      "words": [
+        {
+          "text": "casa",
+          "start": 50.413,
+          "end": 50.731
+        },
+        {
+          "text": "Só",
+          "start": 51.462,
+          "end": 51.684
+        },
+        {
+          "text": "em",
+          "start": 51.695,
+          "end": 51.78
+        },
+        {
+          "text": "Minas",
+          "start": 51.79,
+          "end": 52.044
+        },
+        {
+          "text": "Gerais",
+          "start": 52.055,
+          "end": 52.521
+        },
+        {
+          "text": "são",
+          "start": 52.712,
+          "end": 52.839
+        },
+        {
+          "text": "mais",
+          "start": 52.85,
+          "end": 53.083
+        }
+      ]
+    },
+    {
+      "start": 53.093,
+      "end": 54.989,
+      "text": "de dois mil grupos E é no",
+      "words": [
+        {
+          "text": "de",
+          "start": 53.093,
+          "end": 53.157
+        },
+        {
+          "text": "dois",
+          "start": 53.167,
+          "end": 53.369
+        },
+        {
+          "text": "mil",
+          "start": 53.379,
+          "end": 53.538
+        },
+        {
+          "text": "grupos",
+          "start": 53.549,
+          "end": 53.972
+        },
+        {
+          "text": "E",
+          "start": 54.703,
+          "end": 54.788
+        },
+        {
+          "text": "é",
+          "start": 54.799,
+          "end": 54.862
+        },
+        {
+          "text": "no",
+          "start": 54.873,
+          "end": 54.989
+        }
+      ]
+    },
+    {
+      "start": 55.0,
+      "end": 57.076,
+      "text": "dia 6 de janeiro que muita gente desmonta a",
+      "words": [
+        {
+          "text": "dia",
+          "start": 55.0,
+          "end": 55.18
+        },
+        {
+          "text": "6 de janeiro",
+          "start": 55.191,
+          "end": 55.9
+        },
+        {
+          "text": "que",
+          "start": 55.911,
+          "end": 56.017
+        },
+        {
+          "text": "muita",
+          "start": 56.028,
+          "end": 56.314
+        },
+        {
+          "text": "gente",
+          "start": 56.324,
+          "end": 56.589
+        },
+        {
+          "text": "desmonta",
+          "start": 56.6,
+          "end": 57.044
+        },
+        {
+          "text": "a",
+          "start": 57.055,
+          "end": 57.076
+        }
+      ]
+    },
+    {
+      "start": 57.087,
+      "end": 58.962,
+      "text": "árvore e guarda o Natal na caixa",
+      "words": [
+        {
+          "text": "árvore",
+          "start": 57.087,
+          "end": 57.489
+        },
+        {
+          "text": "e",
+          "start": 57.744,
+          "end": 57.828
+        },
+        {
+          "text": "guarda",
+          "start": 57.839,
+          "end": 58.125
+        },
+        {
+          "text": "o",
+          "start": 58.136,
+          "end": 58.157
+        },
+        {
+          "text": "Natal",
+          "start": 58.167,
+          "end": 58.464
+        },
+        {
+          "text": "na",
+          "start": 58.475,
+          "end": 58.58
+        },
+        {
+          "text": "caixa",
+          "start": 58.591,
+          "end": 58.962
+        }
+      ]
+    },
+    {
+      "start": 59.693,
+      "end": 61.155,
+      "text": "Mas repara no que ficou da história",
+      "words": [
+        {
+          "text": "Mas",
+          "start": 59.693,
+          "end": 59.915
+        },
+        {
+          "text": "repara",
+          "start": 59.926,
+          "end": 60.233
+        },
+        {
+          "text": "no",
+          "start": 60.244,
+          "end": 60.328
+        },
+        {
+          "text": "que",
+          "start": 60.339,
+          "end": 60.424
+        },
+        {
+          "text": "ficou",
+          "start": 60.434,
+          "end": 60.689
+        },
+        {
+          "text": "da",
+          "start": 60.699,
+          "end": 60.763
+        },
+        {
+          "text": "história",
+          "start": 60.773,
+          "end": 61.155
+        }
+      ]
+    },
+    {
+      "start": 61.419,
+      "end": 63.538,
+      "text": "gente que largou tudo atravessou o deserto",
+      "words": [
+        {
+          "text": "gente",
+          "start": 61.419,
+          "end": 61.706
+        },
+        {
+          "text": "que",
+          "start": 61.716,
+          "end": 61.78
+        },
+        {
+          "text": "largou",
+          "start": 61.79,
+          "end": 62.087
+        },
+        {
+          "text": "tudo",
+          "start": 62.097,
+          "end": 62.394
+        },
+        {
+          "text": "atravessou",
+          "start": 62.574,
+          "end": 63.03
+        },
+        {
+          "text": "o",
+          "start": 63.04,
+          "end": 63.083
+        },
+        {
+          "text": "deserto",
+          "start": 63.093,
+          "end": 63.538
+        }
+      ]
+    },
+    {
+      "start": 63.771,
+      "end": 64.968,
+      "text": "só para levar um presente a uma",
+      "words": [
+        {
+          "text": "só",
+          "start": 63.771,
+          "end": 63.888
+        },
+        {
+          "text": "para",
+          "start": 63.898,
+          "end": 64.047
+        },
+        {
+          "text": "levar",
+          "start": 64.057,
+          "end": 64.311
+        },
+        {
+          "text": "um",
+          "start": 64.322,
+          "end": 64.386
+        },
+        {
+          "text": "presente",
+          "start": 64.396,
+          "end": 64.788
+        },
+        {
+          "text": "a",
+          "start": 64.799,
+          "end": 64.82
+        },
+        {
+          "text": "uma",
+          "start": 64.831,
+          "end": 64.968
+        }
+      ]
+    },
+    {
+      "start": 64.979,
+      "end": 67.415,
+      "text": "criança Talvez isso explique por que a",
+      "words": [
+        {
+          "text": "criança",
+          "start": 64.979,
+          "end": 65.392
+        },
+        {
+          "text": "Talvez",
+          "start": 66.123,
+          "end": 66.462
+        },
+        {
+          "text": "isso",
+          "start": 66.472,
+          "end": 66.705
+        },
+        {
+          "text": "explique",
+          "start": 66.716,
+          "end": 67.097
+        },
+        {
+          "text": "por",
+          "start": 67.108,
+          "end": 67.235
+        },
+        {
+          "text": "que",
+          "start": 67.246,
+          "end": 67.341
+        },
+        {
+          "text": "a",
+          "start": 67.352,
+          "end": 67.415
+        }
+      ]
+    },
+    {
+      "start": 67.426,
+      "end": 69.799,
+      "text": "gente lembra deles até hoje E por",
+      "words": [
+        {
+          "text": "gente",
+          "start": 67.426,
+          "end": 67.669
+        },
+        {
+          "text": "lembra",
+          "start": 67.68,
+          "end": 67.945
+        },
+        {
+          "text": "deles",
+          "start": 67.956,
+          "end": 68.189
+        },
+        {
+          "text": "até",
+          "start": 68.199,
+          "end": 68.443
+        },
+        {
+          "text": "hoje",
+          "start": 68.453,
+          "end": 68.803
+        },
+        {
+          "text": "E",
+          "start": 69.534,
+          "end": 69.64
+        },
+        {
+          "text": "por",
+          "start": 69.65,
+          "end": 69.799
+        }
+      ]
+    },
+    {
+      "start": 69.809,
+      "end": 71.112,
+      "text": "falar em coisa que só a gente",
+      "words": [
+        {
+          "text": "falar",
+          "start": 69.809,
+          "end": 70.095
+        },
+        {
+          "text": "em",
+          "start": 70.106,
+          "end": 70.191
+        },
+        {
+          "text": "coisa",
+          "start": 70.201,
+          "end": 70.477
+        },
+        {
+          "text": "que",
+          "start": 70.487,
+          "end": 70.583
+        },
+        {
+          "text": "só",
+          "start": 70.593,
+          "end": 70.763
+        },
+        {
+          "text": "a",
+          "start": 70.773,
+          "end": 70.805
+        },
+        {
+          "text": "gente",
+          "start": 70.816,
+          "end": 71.112
+        }
+      ]
+    },
+    {
+      "start": 71.123,
+      "end": 72.955,
+      "text": "tem por que o português é diferente",
+      "words": [
+        {
+          "text": "tem",
+          "start": 71.123,
+          "end": 71.324
+        },
+        {
+          "text": "por",
+          "start": 71.547,
+          "end": 71.684
+        },
+        {
+          "text": "que",
+          "start": 71.695,
+          "end": 71.833
+        },
+        {
+          "text": "o",
+          "start": 71.843,
+          "end": 71.907
+        },
+        {
+          "text": "português",
+          "start": 71.917,
+          "end": 72.309
+        },
+        {
+          "text": "é",
+          "start": 72.32,
+          "end": 72.436
+        },
+        {
+          "text": "diferente",
+          "start": 72.447,
+          "end": 72.955
+        }
+      ]
+    },
+    {
+      "start": 73.146,
+      "end": 76.091,
+      "text": "e chama lunes de segunda-feira Segue que",
+      "words": [
+        {
+          "text": "e",
+          "start": 73.146,
+          "end": 73.21
+        },
+        {
+          "text": "chama",
+          "start": 73.22,
+          "end": 73.485
+        },
+        {
+          "text": "lunes",
+          "start": 73.496,
+          "end": 73.814
+        },
+        {
+          "text": "de",
+          "start": 73.824,
+          "end": 73.888
+        },
+        {
+          "text": "segunda-feira",
+          "start": 73.898,
+          "end": 74.608
+        },
+        {
+          "text": "Segue",
+          "start": 75.339,
+          "end": 75.837
+        },
+        {
+          "text": "que",
+          "start": 75.996,
+          "end": 76.091
+        }
+      ]
+    },
+    {
+      "start": 76.102,
+      "end": 76.705,
+      "text": "é o próximo",
+      "words": [
+        {
+          "text": "é",
+          "start": 76.102,
+          "end": 76.165
+        },
+        {
+          "text": "o",
+          "start": 76.176,
+          "end": 76.229
+        },
+        {
+          "text": "próximo",
+          "start": 76.239,
+          "end": 76.705
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Os",
+      "start": 0.092,
+      "end": 0.262
+    },
+    {
+      "text": "três",
+      "start": 0.272,
+      "end": 0.505
+    },
+    {
+      "text": "reis",
+      "start": 0.516,
+      "end": 0.707
+    },
+    {
+      "text": "magos",
+      "start": 0.717,
+      "end": 1.088
+    },
+    {
+      "text": "talvez",
+      "start": 1.099,
+      "end": 1.469
+    },
+    {
+      "text": "não",
+      "start": 1.48,
+      "end": 1.639
+    },
+    {
+      "text": "fossem",
+      "start": 1.65,
+      "end": 1.957
+    },
+    {
+      "text": "três",
+      "start": 1.967,
+      "end": 2.349
+    },
+    {
+      "text": "E",
+      "start": 3.072,
+      "end": 3.167
+    },
+    {
+      "text": "nem",
+      "start": 3.178,
+      "end": 3.453
+    },
+    {
+      "text": "eram",
+      "start": 3.464,
+      "end": 3.686
+    },
+    {
+      "text": "reis",
+      "start": 3.697,
+      "end": 4.078
+    },
+    {
+      "text": "Pode",
+      "start": 4.809,
+      "end": 5.064
+    },
+    {
+      "text": "conferir",
+      "start": 5.074,
+      "end": 5.498
+    },
+    {
+      "text": "na",
+      "start": 5.508,
+      "end": 5.625
+    },
+    {
+      "text": "Bíblia",
+      "start": 5.636,
+      "end": 6.017
+    },
+    {
+      "text": "O",
+      "start": 6.748,
+      "end": 6.886
+    },
+    {
+      "text": "texto",
+      "start": 6.896,
+      "end": 7.267
+    },
+    {
+      "text": "fala",
+      "start": 7.278,
+      "end": 7.521
+    },
+    {
+      "text": "só",
+      "start": 7.532,
+      "end": 7.691
+    },
+    {
+      "text": "de",
+      "start": 7.701,
+      "end": 7.807
+    },
+    {
+      "text": "magos",
+      "start": 7.818,
+      "end": 8.199
+    },
+    {
+      "text": "que",
+      "start": 8.21,
+      "end": 8.305
+    },
+    {
+      "text": "vieram",
+      "start": 8.316,
+      "end": 8.623
+    },
+    {
+      "text": "do",
+      "start": 8.633,
+      "end": 8.708
+    },
+    {
+      "text": "Oriente",
+      "start": 8.718,
+      "end": 9.163
+    },
+    {
+      "text": "Não",
+      "start": 9.894,
+      "end": 10.138
+    },
+    {
+      "text": "diz",
+      "start": 10.148,
+      "end": 10.381
+    },
+    {
+      "text": "quantos",
+      "start": 10.392,
+      "end": 10.879
+    },
+    {
+      "text": "E",
+      "start": 11.61,
+      "end": 11.705
+    },
+    {
+      "text": "não",
+      "start": 11.716,
+      "end": 11.917
+    },
+    {
+      "text": "diz",
+      "start": 11.928,
+      "end": 12.161
+    },
+    {
+      "text": "que",
+      "start": 12.172,
+      "end": 12.246
+    },
+    {
+      "text": "usavam",
+      "start": 12.256,
+      "end": 12.659
+    },
+    {
+      "text": "coroa",
+      "start": 12.669,
+      "end": 13.061
+    },
+    {
+      "text": "Então",
+      "start": 13.792,
+      "end": 14.174
+    },
+    {
+      "text": "de",
+      "start": 14.184,
+      "end": 14.29
+    },
+    {
+      "text": "onde",
+      "start": 14.301,
+      "end": 14.523
+    },
+    {
+      "text": "saiu",
+      "start": 14.534,
+      "end": 14.799
+    },
+    {
+      "text": "o",
+      "start": 14.809,
+      "end": 14.852
+    },
+    {
+      "text": "três",
+      "start": 14.862,
+      "end": 15.244
+    },
+    {
+      "text": "Dos",
+      "start": 15.975,
+      "end": 16.197
+    },
+    {
+      "text": "presentes",
+      "start": 16.208,
+      "end": 16.758
+    },
+    {
+      "text": "ouro",
+      "start": 17.002,
+      "end": 17.309
+    },
+    {
+      "text": "incenso",
+      "start": 17.479,
+      "end": 17.977
+    },
+    {
+      "text": "e",
+      "start": 17.987,
+      "end": 18.019
+    },
+    {
+      "text": "mirra",
+      "start": 18.03,
+      "end": 18.347
+    },
+    {
+      "text": "Três",
+      "start": 19.078,
+      "end": 19.333
+    },
+    {
+      "text": "presentes",
+      "start": 19.343,
+      "end": 19.915
+    },
+    {
+      "text": "três",
+      "start": 20.095,
+      "end": 20.35
+    },
+    {
+      "text": "pessoas",
+      "start": 20.36,
+      "end": 20.911
+    },
+    {
+      "text": "Fez",
+      "start": 21.642,
+      "end": 21.917
+    },
+    {
+      "text": "sentido",
+      "start": 21.928,
+      "end": 22.426
+    },
+    {
+      "text": "e",
+      "start": 22.648,
+      "end": 22.722
+    },
+    {
+      "text": "pegou",
+      "start": 22.733,
+      "end": 23.093
+    },
+    {
+      "text": "Mas",
+      "start": 23.824,
+      "end": 23.983
+    },
+    {
+      "text": "em",
+      "start": 23.994,
+      "end": 24.121
+    },
+    {
+      "text": "igrejas",
+      "start": 24.131,
+      "end": 24.523
+    },
+    {
+      "text": "do",
+      "start": 24.534,
+      "end": 24.597
+    },
+    {
+      "text": "Oriente",
+      "start": 24.608,
+      "end": 25.074
+    },
+    {
+      "text": "a",
+      "start": 25.233,
+      "end": 25.297
+    },
+    {
+      "text": "tradição",
+      "start": 25.307,
+      "end": 25.752
+    },
+    {
+      "text": "fala",
+      "start": 25.763,
+      "end": 25.996
+    },
+    {
+      "text": "em",
+      "start": 26.006,
+      "end": 26.091
+    },
+    {
+      "text": "doze",
+      "start": 26.102,
+      "end": 26.462
+    },
+    {
+      "text": "E",
+      "start": 27.193,
+      "end": 27.299
+    },
+    {
+      "text": "os",
+      "start": 27.309,
+      "end": 27.436
+    },
+    {
+      "text": "nomes",
+      "start": 27.447,
+      "end": 27.828
+    },
+    {
+      "text": "Gaspar",
+      "start": 27.987,
+      "end": 28.422
+    },
+    {
+      "text": "Melchior",
+      "start": 28.602,
+      "end": 29.078
+    },
+    {
+      "text": "e",
+      "start": 29.089,
+      "end": 29.121
+    },
+    {
+      "text": "Baltazar",
+      "start": 29.131,
+      "end": 29.597
+    },
+    {
+      "text": "Também",
+      "start": 30.328,
+      "end": 30.699
+    },
+    {
+      "text": "não",
+      "start": 30.71,
+      "end": 30.879
+    },
+    {
+      "text": "estão",
+      "start": 30.89,
+      "end": 31.155
+    },
+    {
+      "text": "lá",
+      "start": 31.165,
+      "end": 31.377
+    },
+    {
+      "text": "Vieram",
+      "start": 32.108,
+      "end": 32.553
+    },
+    {
+      "text": "séculos",
+      "start": 32.564,
+      "end": 32.987
+    },
+    {
+      "text": "depois",
+      "start": 32.998,
+      "end": 33.485
+    },
+    {
+      "text": "Mago",
+      "start": 34.216,
+      "end": 34.555
+    },
+    {
+      "text": "naquela",
+      "start": 34.746,
+      "end": 35.106
+    },
+    {
+      "text": "época",
+      "start": 35.117,
+      "end": 35.466
+    },
+    {
+      "text": "não",
+      "start": 35.689,
+      "end": 35.879
+    },
+    {
+      "text": "era",
+      "start": 35.89,
+      "end": 36.049
+    },
+    {
+      "text": "quem",
+      "start": 36.059,
+      "end": 36.197
+    },
+    {
+      "text": "tirava",
+      "start": 36.208,
+      "end": 36.515
+    },
+    {
+      "text": "coelho",
+      "start": 36.525,
+      "end": 36.843
+    },
+    {
+      "text": "da",
+      "start": 36.854,
+      "end": 36.939
+    },
+    {
+      "text": "cartola",
+      "start": 36.949,
+      "end": 37.394
+    },
+    {
+      "text": "Era",
+      "start": 38.125,
+      "end": 38.294
+    },
+    {
+      "text": "um",
+      "start": 38.305,
+      "end": 38.358
+    },
+    {
+      "text": "sábio",
+      "start": 38.369,
+      "end": 38.75
+    },
+    {
+      "text": "que",
+      "start": 38.941,
+      "end": 39.025
+    },
+    {
+      "text": "estudava",
+      "start": 39.036,
+      "end": 39.481
+    },
+    {
+      "text": "as",
+      "start": 39.492,
+      "end": 39.513
+    },
+    {
+      "text": "estrelas",
+      "start": 39.523,
+      "end": 40.159
+    },
+    {
+      "text": "Por",
+      "start": 40.89,
+      "end": 41.059
+    },
+    {
+      "text": "isso",
+      "start": 41.07,
+      "end": 41.345
+    },
+    {
+      "text": "a",
+      "start": 41.568,
+      "end": 41.621
+    },
+    {
+      "text": "história",
+      "start": 41.631,
+      "end": 41.981
+    },
+    {
+      "text": "diz",
+      "start": 41.992,
+      "end": 42.193
+    },
+    {
+      "text": "que",
+      "start": 42.203,
+      "end": 42.288
+    },
+    {
+      "text": "eles",
+      "start": 42.299,
+      "end": 42.436
+    },
+    {
+      "text": "seguiram",
+      "start": 42.447,
+      "end": 42.86
+    },
+    {
+      "text": "uma",
+      "start": 42.871,
+      "end": 43.072
+    },
+    {
+      "text": "Aqui",
+      "start": 43.803,
+      "end": 44.068
+    },
+    {
+      "text": "no",
+      "start": 44.078,
+      "end": 44.142
+    },
+    {
+      "text": "Brasil",
+      "start": 44.153,
+      "end": 44.587
+    },
+    {
+      "text": "essa",
+      "start": 44.756,
+      "end": 44.968
+    },
+    {
+      "text": "viagem",
+      "start": 44.979,
+      "end": 45.381
+    },
+    {
+      "text": "virou",
+      "start": 45.392,
+      "end": 45.604
+    },
+    {
+      "text": "festa",
+      "start": 45.614,
+      "end": 46.028
+    },
+    {
+      "text": "a",
+      "start": 46.186,
+      "end": 46.261
+    },
+    {
+      "text": "Folia",
+      "start": 46.271,
+      "end": 46.61
+    },
+    {
+      "text": "de",
+      "start": 46.621,
+      "end": 46.716
+    },
+    {
+      "text": "Reis",
+      "start": 46.727,
+      "end": 47.108
+    },
+    {
+      "text": "Grupos",
+      "start": 47.839,
+      "end": 48.199
+    },
+    {
+      "text": "com",
+      "start": 48.21,
+      "end": 48.326
+    },
+    {
+      "text": "bandeira",
+      "start": 48.337,
+      "end": 48.75
+    },
+    {
+      "text": "viola",
+      "start": 48.972,
+      "end": 49.301
+    },
+    {
+      "text": "e",
+      "start": 49.311,
+      "end": 49.343
+    },
+    {
+      "text": "cantoria",
+      "start": 49.354,
+      "end": 49.756
+    },
+    {
+      "text": "vão",
+      "start": 49.767,
+      "end": 49.926
+    },
+    {
+      "text": "de",
+      "start": 49.936,
+      "end": 50.032
+    },
+    {
+      "text": "casa",
+      "start": 50.042,
+      "end": 50.318
+    },
+    {
+      "text": "em",
+      "start": 50.328,
+      "end": 50.403
+    },
+    {
+      "text": "casa",
+      "start": 50.413,
+      "end": 50.731
+    },
+    {
+      "text": "Só",
+      "start": 51.462,
+      "end": 51.684
+    },
+    {
+      "text": "em",
+      "start": 51.695,
+      "end": 51.78
+    },
+    {
+      "text": "Minas",
+      "start": 51.79,
+      "end": 52.044
+    },
+    {
+      "text": "Gerais",
+      "start": 52.055,
+      "end": 52.521
+    },
+    {
+      "text": "são",
+      "start": 52.712,
+      "end": 52.839
+    },
+    {
+      "text": "mais",
+      "start": 52.85,
+      "end": 53.083
+    },
+    {
+      "text": "de",
+      "start": 53.093,
+      "end": 53.157
+    },
+    {
+      "text": "dois",
+      "start": 53.167,
+      "end": 53.369
+    },
+    {
+      "text": "mil",
+      "start": 53.379,
+      "end": 53.538
+    },
+    {
+      "text": "grupos",
+      "start": 53.549,
+      "end": 53.972
+    },
+    {
+      "text": "E",
+      "start": 54.703,
+      "end": 54.788
+    },
+    {
+      "text": "é",
+      "start": 54.799,
+      "end": 54.862
+    },
+    {
+      "text": "no",
+      "start": 54.873,
+      "end": 54.989
+    },
+    {
+      "text": "dia",
+      "start": 55.0,
+      "end": 55.18
+    },
+    {
+      "text": "6 de janeiro",
+      "start": 55.191,
+      "end": 55.9
+    },
+    {
+      "text": "que",
+      "start": 55.911,
+      "end": 56.017
+    },
+    {
+      "text": "muita",
+      "start": 56.028,
+      "end": 56.314
+    },
+    {
+      "text": "gente",
+      "start": 56.324,
+      "end": 56.589
+    },
+    {
+      "text": "desmonta",
+      "start": 56.6,
+      "end": 57.044
+    },
+    {
+      "text": "a",
+      "start": 57.055,
+      "end": 57.076
+    },
+    {
+      "text": "árvore",
+      "start": 57.087,
+      "end": 57.489
+    },
+    {
+      "text": "e",
+      "start": 57.744,
+      "end": 57.828
+    },
+    {
+      "text": "guarda",
+      "start": 57.839,
+      "end": 58.125
+    },
+    {
+      "text": "o",
+      "start": 58.136,
+      "end": 58.157
+    },
+    {
+      "text": "Natal",
+      "start": 58.167,
+      "end": 58.464
+    },
+    {
+      "text": "na",
+      "start": 58.475,
+      "end": 58.58
+    },
+    {
+      "text": "caixa",
+      "start": 58.591,
+      "end": 58.962
+    },
+    {
+      "text": "Mas",
+      "start": 59.693,
+      "end": 59.915
+    },
+    {
+      "text": "repara",
+      "start": 59.926,
+      "end": 60.233
+    },
+    {
+      "text": "no",
+      "start": 60.244,
+      "end": 60.328
+    },
+    {
+      "text": "que",
+      "start": 60.339,
+      "end": 60.424
+    },
+    {
+      "text": "ficou",
+      "start": 60.434,
+      "end": 60.689
+    },
+    {
+      "text": "da",
+      "start": 60.699,
+      "end": 60.763
+    },
+    {
+      "text": "história",
+      "start": 60.773,
+      "end": 61.155
+    },
+    {
+      "text": "gente",
+      "start": 61.419,
+      "end": 61.706
+    },
+    {
+      "text": "que",
+      "start": 61.716,
+      "end": 61.78
+    },
+    {
+      "text": "largou",
+      "start": 61.79,
+      "end": 62.087
+    },
+    {
+      "text": "tudo",
+      "start": 62.097,
+      "end": 62.394
+    },
+    {
+      "text": "atravessou",
+      "start": 62.574,
+      "end": 63.03
+    },
+    {
+      "text": "o",
+      "start": 63.04,
+      "end": 63.083
+    },
+    {
+      "text": "deserto",
+      "start": 63.093,
+      "end": 63.538
+    },
+    {
+      "text": "só",
+      "start": 63.771,
+      "end": 63.888
+    },
+    {
+      "text": "para",
+      "start": 63.898,
+      "end": 64.047
+    },
+    {
+      "text": "levar",
+      "start": 64.057,
+      "end": 64.311
+    },
+    {
+      "text": "um",
+      "start": 64.322,
+      "end": 64.386
+    },
+    {
+      "text": "presente",
+      "start": 64.396,
+      "end": 64.788
+    },
+    {
+      "text": "a",
+      "start": 64.799,
+      "end": 64.82
+    },
+    {
+      "text": "uma",
+      "start": 64.831,
+      "end": 64.968
+    },
+    {
+      "text": "criança",
+      "start": 64.979,
+      "end": 65.392
+    },
+    {
+      "text": "Talvez",
+      "start": 66.123,
+      "end": 66.462
+    },
+    {
+      "text": "isso",
+      "start": 66.472,
+      "end": 66.705
+    },
+    {
+      "text": "explique",
+      "start": 66.716,
+      "end": 67.097
+    },
+    {
+      "text": "por",
+      "start": 67.108,
+      "end": 67.235
+    },
+    {
+      "text": "que",
+      "start": 67.246,
+      "end": 67.341
+    },
+    {
+      "text": "a",
+      "start": 67.352,
+      "end": 67.415
+    },
+    {
+      "text": "gente",
+      "start": 67.426,
+      "end": 67.669
+    },
+    {
+      "text": "lembra",
+      "start": 67.68,
+      "end": 67.945
+    },
+    {
+      "text": "deles",
+      "start": 67.956,
+      "end": 68.189
+    },
+    {
+      "text": "até",
+      "start": 68.199,
+      "end": 68.443
+    },
+    {
+      "text": "hoje",
+      "start": 68.453,
+      "end": 68.803
+    },
+    {
+      "text": "E",
+      "start": 69.534,
+      "end": 69.64
+    },
+    {
+      "text": "por",
+      "start": 69.65,
+      "end": 69.799
+    },
+    {
+      "text": "falar",
+      "start": 69.809,
+      "end": 70.095
+    },
+    {
+      "text": "em",
+      "start": 70.106,
+      "end": 70.191
+    },
+    {
+      "text": "coisa",
+      "start": 70.201,
+      "end": 70.477
+    },
+    {
+      "text": "que",
+      "start": 70.487,
+      "end": 70.583
+    },
+    {
+      "text": "só",
+      "start": 70.593,
+      "end": 70.763
+    },
+    {
+      "text": "a",
+      "start": 70.773,
+      "end": 70.805
+    },
+    {
+      "text": "gente",
+      "start": 70.816,
+      "end": 71.112
+    },
+    {
+      "text": "tem",
+      "start": 71.123,
+      "end": 71.324
+    },
+    {
+      "text": "por",
+      "start": 71.547,
+      "end": 71.684
+    },
+    {
+      "text": "que",
+      "start": 71.695,
+      "end": 71.833
+    },
+    {
+      "text": "o",
+      "start": 71.843,
+      "end": 71.907
+    },
+    {
+      "text": "português",
+      "start": 71.917,
+      "end": 72.309
+    },
+    {
+      "text": "é",
+      "start": 72.32,
+      "end": 72.436
+    },
+    {
+      "text": "diferente",
+      "start": 72.447,
+      "end": 72.955
+    },
+    {
+      "text": "e",
+      "start": 73.146,
+      "end": 73.21
+    },
+    {
+      "text": "chama",
+      "start": 73.22,
+      "end": 73.485
+    },
+    {
+      "text": "lunes",
+      "start": 73.496,
+      "end": 73.814
+    },
+    {
+      "text": "de",
+      "start": 73.824,
+      "end": 73.888
+    },
+    {
+      "text": "segunda-feira",
+      "start": 73.898,
+      "end": 74.608
+    },
+    {
+      "text": "Segue",
+      "start": 75.339,
+      "end": 75.837
+    },
+    {
+      "text": "que",
+      "start": 75.996,
+      "end": 76.091
+    },
+    {
+      "text": "é",
+      "start": 76.102,
+      "end": 76.165
+    },
+    {
+      "text": "o",
+      "start": 76.176,
+      "end": 76.229
+    },
+    {
+      "text": "próximo",
+      "start": 76.239,
+      "end": 76.705
+    }
+  ]
+}

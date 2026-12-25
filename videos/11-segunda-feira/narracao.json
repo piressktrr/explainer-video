@@ -1,0 +1,2617 @@
+{
+  "engine": "edge-tts",
+  "voice": "pt-BR-AntonioNeural",
+  "duration": 85.68,
+  "cues": [
+    {
+      "start": 0.092,
+      "end": 2.01,
+      "text": "Você já parou para pensar que segunda-feira",
+      "words": [
+        {
+          "text": "Você",
+          "start": 0.092,
+          "end": 0.336
+        },
+        {
+          "text": "já",
+          "start": 0.347,
+          "end": 0.463
+        },
+        {
+          "text": "parou",
+          "start": 0.474,
+          "end": 0.739
+        },
+        {
+          "text": "para",
+          "start": 0.749,
+          "end": 0.908
+        },
+        {
+          "text": "pensar",
+          "start": 0.919,
+          "end": 1.289
+        },
+        {
+          "text": "que",
+          "start": 1.3,
+          "end": 1.374
+        },
+        {
+          "text": "segunda-feira",
+          "start": 1.385,
+          "end": 2.01
+        }
+      ]
+    },
+    {
+      "start": 2.02,
+      "end": 5.169,
+      "text": "não faz sentido nenhum Que feira E",
+      "words": [
+        {
+          "text": "não",
+          "start": 2.02,
+          "end": 2.158
+        },
+        {
+          "text": "faz",
+          "start": 2.169,
+          "end": 2.359
+        },
+        {
+          "text": "sentido",
+          "start": 2.37,
+          "end": 2.719
+        },
+        {
+          "text": "nenhum",
+          "start": 2.73,
+          "end": 3.09
+        },
+        {
+          "text": "Que",
+          "start": 3.814,
+          "end": 3.951
+        },
+        {
+          "text": "feira",
+          "start": 3.962,
+          "end": 4.343
+        },
+        {
+          "text": "E",
+          "start": 5.074,
+          "end": 5.169
+        }
+      ]
+    },
+    {
+      "start": 5.18,
+      "end": 8.422,
+      "text": "cadê a primeira Olha os vizinhos Em",
+      "words": [
+        {
+          "text": "cadê",
+          "start": 5.18,
+          "end": 5.434
+        },
+        {
+          "text": "a",
+          "start": 5.445,
+          "end": 5.508
+        },
+        {
+          "text": "primeira",
+          "start": 5.519,
+          "end": 5.975
+        },
+        {
+          "text": "Olha",
+          "start": 6.705,
+          "end": 6.928
+        },
+        {
+          "text": "os",
+          "start": 6.939,
+          "end": 7.023
+        },
+        {
+          "text": "vizinhos",
+          "start": 7.034,
+          "end": 7.574
+        },
+        {
+          "text": "Em",
+          "start": 8.305,
+          "end": 8.422
+        }
+      ]
+    },
+    {
+      "start": 8.432,
+      "end": 10.53,
+      "text": "espanhol segunda é lunes o dia da",
+      "words": [
+        {
+          "text": "espanhol",
+          "start": 8.432,
+          "end": 8.877
+        },
+        {
+          "text": "segunda",
+          "start": 9.068,
+          "end": 9.47
+        },
+        {
+          "text": "é",
+          "start": 9.481,
+          "end": 9.513
+        },
+        {
+          "text": "lunes",
+          "start": 9.523,
+          "end": 9.915
+        },
+        {
+          "text": "o",
+          "start": 10.148,
+          "end": 10.222
+        },
+        {
+          "text": "dia",
+          "start": 10.233,
+          "end": 10.445
+        },
+        {
+          "text": "da",
+          "start": 10.456,
+          "end": 10.53
+        }
+      ]
+    },
+    {
+      "start": 10.54,
+      "end": 12.987,
+      "text": "Lua Terça é martes o dia de",
+      "words": [
+        {
+          "text": "Lua",
+          "start": 10.54,
+          "end": 10.869
+        },
+        {
+          "text": "Terça",
+          "start": 11.6,
+          "end": 11.854
+        },
+        {
+          "text": "é",
+          "start": 11.864,
+          "end": 11.896
+        },
+        {
+          "text": "martes",
+          "start": 11.907,
+          "end": 12.341
+        },
+        {
+          "text": "o",
+          "start": 12.627,
+          "end": 12.701
+        },
+        {
+          "text": "dia",
+          "start": 12.712,
+          "end": 12.892
+        },
+        {
+          "text": "de",
+          "start": 12.903,
+          "end": 12.987
+        }
+      ]
+    },
+    {
+      "start": 12.998,
+      "end": 16.155,
+      "text": "Marte deus da guerra Quinta é jueves, o dia de",
+      "words": [
+        {
+          "text": "Marte",
+          "start": 12.998,
+          "end": 13.337
+        },
+        {
+          "text": "deus",
+          "start": 13.549,
+          "end": 13.761
+        },
+        {
+          "text": "da",
+          "start": 13.771,
+          "end": 13.888
+        },
+        {
+          "text": "guerra",
+          "start": 13.898,
+          "end": 14.227
+        },
+        {
+          "text": "Quinta é jueves, o",
+          "start": 14.958,
+          "end": 15.847
+        },
+        {
+          "text": "dia",
+          "start": 15.858,
+          "end": 16.07
+        },
+        {
+          "text": "de",
+          "start": 16.081,
+          "end": 16.155
+        }
+      ]
+    },
+    {
+      "start": 16.165,
+      "end": 18.845,
+      "text": "Júpiter E sexta é viernes o dia",
+      "words": [
+        {
+          "text": "Júpiter",
+          "start": 16.165,
+          "end": 16.6
+        },
+        {
+          "text": "E",
+          "start": 17.331,
+          "end": 17.426
+        },
+        {
+          "text": "sexta",
+          "start": 17.436,
+          "end": 17.786
+        },
+        {
+          "text": "é",
+          "start": 17.797,
+          "end": 17.839
+        },
+        {
+          "text": "viernes",
+          "start": 17.85,
+          "end": 18.316
+        },
+        {
+          "text": "o",
+          "start": 18.559,
+          "end": 18.633
+        },
+        {
+          "text": "dia",
+          "start": 18.644,
+          "end": 18.845
+        }
+      ]
+    },
+    {
+      "start": 18.856,
+      "end": 21.335,
+      "text": "de Vênus A semana deles é cheia",
+      "words": [
+        {
+          "text": "de",
+          "start": 18.856,
+          "end": 18.941
+        },
+        {
+          "text": "Vênus",
+          "start": 18.951,
+          "end": 19.354
+        },
+        {
+          "text": "A",
+          "start": 20.085,
+          "end": 20.169
+        },
+        {
+          "text": "semana",
+          "start": 20.18,
+          "end": 20.572
+        },
+        {
+          "text": "deles",
+          "start": 20.583,
+          "end": 20.879
+        },
+        {
+          "text": "é",
+          "start": 20.89,
+          "end": 21.006
+        },
+        {
+          "text": "cheia",
+          "start": 21.017,
+          "end": 21.335
+        }
+      ]
+    },
+    {
+      "start": 21.345,
+      "end": 24.47,
+      "text": "de deuses e planetas No português também",
+      "words": [
+        {
+          "text": "de",
+          "start": 21.345,
+          "end": 21.43
+        },
+        {
+          "text": "deuses",
+          "start": 21.441,
+          "end": 21.716
+        },
+        {
+          "text": "e",
+          "start": 21.727,
+          "end": 21.811
+        },
+        {
+          "text": "planetas",
+          "start": 21.822,
+          "end": 22.394
+        },
+        {
+          "text": "No",
+          "start": 23.125,
+          "end": 23.273
+        },
+        {
+          "text": "português",
+          "start": 23.284,
+          "end": 23.867
+        },
+        {
+          "text": "também",
+          "start": 24.068,
+          "end": 24.47
+        }
+      ]
+    },
+    {
+      "start": 24.481,
+      "end": 27.203,
+      "text": "era assim Até que no século seis",
+      "words": [
+        {
+          "text": "era",
+          "start": 24.481,
+          "end": 24.608
+        },
+        {
+          "text": "assim",
+          "start": 24.619,
+          "end": 24.915
+        },
+        {
+          "text": "Até",
+          "start": 25.646,
+          "end": 25.911
+        },
+        {
+          "text": "que",
+          "start": 25.922,
+          "end": 26.155
+        },
+        {
+          "text": "no",
+          "start": 26.43,
+          "end": 26.525
+        },
+        {
+          "text": "século",
+          "start": 26.536,
+          "end": 26.875
+        },
+        {
+          "text": "seis",
+          "start": 26.886,
+          "end": 27.203
+        }
+      ]
+    },
+    {
+      "start": 27.489,
+      "end": 30.032,
+      "text": "um bispo não gostou nada disso Era",
+      "words": [
+        {
+          "text": "um",
+          "start": 27.489,
+          "end": 27.617
+        },
+        {
+          "text": "bispo",
+          "start": 27.627,
+          "end": 27.956
+        },
+        {
+          "text": "não",
+          "start": 27.966,
+          "end": 28.093
+        },
+        {
+          "text": "gostou",
+          "start": 28.104,
+          "end": 28.443
+        },
+        {
+          "text": "nada",
+          "start": 28.453,
+          "end": 28.75
+        },
+        {
+          "text": "disso",
+          "start": 28.761,
+          "end": 29.1
+        },
+        {
+          "text": "Era",
+          "start": 29.831,
+          "end": 30.032
+        }
+      ]
+    },
+    {
+      "start": 30.042,
+      "end": 32.394,
+      "text": "Martinho da cidade de Braga em Portugal",
+      "words": [
+        {
+          "text": "Martinho",
+          "start": 30.042,
+          "end": 30.498
+        },
+        {
+          "text": "da",
+          "start": 30.667,
+          "end": 30.752
+        },
+        {
+          "text": "cidade",
+          "start": 30.763,
+          "end": 31.123
+        },
+        {
+          "text": "de",
+          "start": 31.133,
+          "end": 31.208
+        },
+        {
+          "text": "Braga",
+          "start": 31.218,
+          "end": 31.631
+        },
+        {
+          "text": "em",
+          "start": 31.769,
+          "end": 31.886
+        },
+        {
+          "text": "Portugal",
+          "start": 31.896,
+          "end": 32.394
+        }
+      ]
+    },
+    {
+      "start": 33.125,
+      "end": 34.841,
+      "text": "Para ele cristão não podia passar a",
+      "words": [
+        {
+          "text": "Para",
+          "start": 33.125,
+          "end": 33.358
+        },
+        {
+          "text": "ele",
+          "start": 33.369,
+          "end": 33.591
+        },
+        {
+          "text": "cristão",
+          "start": 33.761,
+          "end": 34.089
+        },
+        {
+          "text": "não",
+          "start": 34.1,
+          "end": 34.237
+        },
+        {
+          "text": "podia",
+          "start": 34.248,
+          "end": 34.502
+        },
+        {
+          "text": "passar",
+          "start": 34.513,
+          "end": 34.788
+        },
+        {
+          "text": "a",
+          "start": 34.799,
+          "end": 34.841
+        }
+      ]
+    },
+    {
+      "start": 34.852,
+      "end": 37.638,
+      "text": "semana chamando deus romano A igreja já",
+      "words": [
+        {
+          "text": "semana",
+          "start": 34.852,
+          "end": 35.222
+        },
+        {
+          "text": "chamando",
+          "start": 35.233,
+          "end": 35.614
+        },
+        {
+          "text": "deus",
+          "start": 35.625,
+          "end": 35.847
+        },
+        {
+          "text": "romano",
+          "start": 35.858,
+          "end": 36.271
+        },
+        {
+          "text": "A",
+          "start": 37.002,
+          "end": 37.108
+        },
+        {
+          "text": "igreja",
+          "start": 37.119,
+          "end": 37.521
+        },
+        {
+          "text": "já",
+          "start": 37.532,
+          "end": 37.638
+        }
+      ]
+    },
+    {
+      "start": 37.648,
+      "end": 40.445,
+      "text": "tinha outra lista Usava a palavra feria",
+      "words": [
+        {
+          "text": "tinha",
+          "start": 37.648,
+          "end": 37.945
+        },
+        {
+          "text": "outra",
+          "start": 37.956,
+          "end": 38.189
+        },
+        {
+          "text": "lista",
+          "start": 38.199,
+          "end": 38.57
+        },
+        {
+          "text": "Usava",
+          "start": 39.301,
+          "end": 39.703
+        },
+        {
+          "text": "a",
+          "start": 39.714,
+          "end": 39.735
+        },
+        {
+          "text": "palavra",
+          "start": 39.746,
+          "end": 40.074
+        },
+        {
+          "text": "feria",
+          "start": 40.085,
+          "end": 40.445
+        }
+      ]
+    },
+    {
+      "start": 40.657,
+      "end": 41.992,
+      "text": "que em latim era dia de festa",
+      "words": [
+        {
+          "text": "que",
+          "start": 40.657,
+          "end": 40.742
+        },
+        {
+          "text": "em",
+          "start": 40.752,
+          "end": 40.826
+        },
+        {
+          "text": "latim",
+          "start": 40.837,
+          "end": 41.176
+        },
+        {
+          "text": "era",
+          "start": 41.186,
+          "end": 41.324
+        },
+        {
+          "text": "dia",
+          "start": 41.335,
+          "end": 41.494
+        },
+        {
+          "text": "de",
+          "start": 41.504,
+          "end": 41.6
+        },
+        {
+          "text": "festa",
+          "start": 41.61,
+          "end": 41.992
+        }
+      ]
+    },
+    {
+      "start": 42.214,
+      "end": 44.534,
+      "text": "ou de descanso É a mesma raiz",
+      "words": [
+        {
+          "text": "ou",
+          "start": 42.214,
+          "end": 42.362
+        },
+        {
+          "text": "de",
+          "start": 42.373,
+          "end": 42.458
+        },
+        {
+          "text": "descanso",
+          "start": 42.468,
+          "end": 42.987
+        },
+        {
+          "text": "É",
+          "start": 43.718,
+          "end": 43.845
+        },
+        {
+          "text": "a",
+          "start": 43.856,
+          "end": 43.898
+        },
+        {
+          "text": "mesma",
+          "start": 43.909,
+          "end": 44.227
+        },
+        {
+          "text": "raiz",
+          "start": 44.237,
+          "end": 44.534
+        }
+      ]
+    },
+    {
+      "start": 44.544,
+      "end": 46.907,
+      "text": "de férias e de feriado O domingo",
+      "words": [
+        {
+          "text": "de",
+          "start": 44.544,
+          "end": 44.629
+        },
+        {
+          "text": "férias",
+          "start": 44.64,
+          "end": 44.947
+        },
+        {
+          "text": "e",
+          "start": 44.958,
+          "end": 45.064
+        },
+        {
+          "text": "de",
+          "start": 45.074,
+          "end": 45.148
+        },
+        {
+          "text": "feriado",
+          "start": 45.159,
+          "end": 45.646
+        },
+        {
+          "text": "O",
+          "start": 46.377,
+          "end": 46.483
+        },
+        {
+          "text": "domingo",
+          "start": 46.494,
+          "end": 46.907
+        }
+      ]
+    },
+    {
+      "start": 46.917,
+      "end": 49.301,
+      "text": "era o primeiro dia Então o seguinte",
+      "words": [
+        {
+          "text": "era",
+          "start": 46.917,
+          "end": 47.023
+        },
+        {
+          "text": "o",
+          "start": 47.034,
+          "end": 47.055
+        },
+        {
+          "text": "primeiro",
+          "start": 47.066,
+          "end": 47.394
+        },
+        {
+          "text": "dia",
+          "start": 47.405,
+          "end": 47.701
+        },
+        {
+          "text": "Então",
+          "start": 48.432,
+          "end": 48.824
+        },
+        {
+          "text": "o",
+          "start": 48.835,
+          "end": 48.877
+        },
+        {
+          "text": "seguinte",
+          "start": 48.888,
+          "end": 49.301
+        }
+      ]
+    },
+    {
+      "start": 49.311,
+      "end": 52.489,
+      "text": "virou a segunda feria Depois terça quarta",
+      "words": [
+        {
+          "text": "virou",
+          "start": 49.311,
+          "end": 49.523
+        },
+        {
+          "text": "a",
+          "start": 49.534,
+          "end": 49.566
+        },
+        {
+          "text": "segunda",
+          "start": 49.576,
+          "end": 50.0
+        },
+        {
+          "text": "feria",
+          "start": 50.011,
+          "end": 50.371
+        },
+        {
+          "text": "Depois",
+          "start": 51.102,
+          "end": 51.536
+        },
+        {
+          "text": "terça",
+          "start": 51.547,
+          "end": 51.917
+        },
+        {
+          "text": "quarta",
+          "start": 52.108,
+          "end": 52.489
+        }
+      ]
+    },
+    {
+      "start": 52.669,
+      "end": 54.989,
+      "text": "quinta e sexta Já o sábado veio",
+      "words": [
+        {
+          "text": "quinta",
+          "start": 52.669,
+          "end": 52.945
+        },
+        {
+          "text": "e",
+          "start": 52.956,
+          "end": 52.987
+        },
+        {
+          "text": "sexta",
+          "start": 52.998,
+          "end": 53.379
+        },
+        {
+          "text": "Já",
+          "start": 54.11,
+          "end": 54.301
+        },
+        {
+          "text": "o",
+          "start": 54.311,
+          "end": 54.364
+        },
+        {
+          "text": "sábado",
+          "start": 54.375,
+          "end": 54.778
+        },
+        {
+          "text": "veio",
+          "start": 54.788,
+          "end": 54.989
+        }
+      ]
+    },
+    {
+      "start": 55.0,
+      "end": 57.712,
+      "text": "do shabat o descanso dos judeus E",
+      "words": [
+        {
+          "text": "do",
+          "start": 55.0,
+          "end": 55.085
+        },
+        {
+          "text": "shabat",
+          "start": 55.095,
+          "end": 55.54
+        },
+        {
+          "text": "o",
+          "start": 55.742,
+          "end": 55.794
+        },
+        {
+          "text": "descanso",
+          "start": 55.805,
+          "end": 56.314
+        },
+        {
+          "text": "dos",
+          "start": 56.324,
+          "end": 56.451
+        },
+        {
+          "text": "judeus",
+          "start": 56.462,
+          "end": 56.896
+        },
+        {
+          "text": "E",
+          "start": 57.627,
+          "end": 57.712
+        }
+      ]
+    },
+    {
+      "start": 57.722,
+      "end": 60.201,
+      "text": "domingo é o dia do Senhor Martinho",
+      "words": [
+        {
+          "text": "domingo",
+          "start": 57.722,
+          "end": 58.146
+        },
+        {
+          "text": "é",
+          "start": 58.157,
+          "end": 58.22
+        },
+        {
+          "text": "o",
+          "start": 58.231,
+          "end": 58.305
+        },
+        {
+          "text": "dia",
+          "start": 58.316,
+          "end": 58.517
+        },
+        {
+          "text": "do",
+          "start": 58.528,
+          "end": 58.633
+        },
+        {
+          "text": "Senhor",
+          "start": 58.644,
+          "end": 58.994
+        },
+        {
+          "text": "Martinho",
+          "start": 59.725,
+          "end": 60.201
+        }
+      ]
+    },
+    {
+      "start": 60.212,
+      "end": 62.807,
+      "text": "não inventou a lista sozinho Mas foi",
+      "words": [
+        {
+          "text": "não",
+          "start": 60.212,
+          "end": 60.35
+        },
+        {
+          "text": "inventou",
+          "start": 60.36,
+          "end": 60.752
+        },
+        {
+          "text": "a",
+          "start": 60.763,
+          "end": 60.805
+        },
+        {
+          "text": "lista",
+          "start": 60.816,
+          "end": 61.133
+        },
+        {
+          "text": "sozinho",
+          "start": 61.144,
+          "end": 61.642
+        },
+        {
+          "text": "Mas",
+          "start": 62.373,
+          "end": 62.627
+        },
+        {
+          "text": "foi",
+          "start": 62.638,
+          "end": 62.807
+        }
+      ]
+    },
+    {
+      "start": 62.818,
+      "end": 64.799,
+      "text": "ali naquele canto da Europa que ela",
+      "words": [
+        {
+          "text": "ali",
+          "start": 62.818,
+          "end": 63.051
+        },
+        {
+          "text": "naquele",
+          "start": 63.242,
+          "end": 63.591
+        },
+        {
+          "text": "canto",
+          "start": 63.602,
+          "end": 63.845
+        },
+        {
+          "text": "da",
+          "start": 63.856,
+          "end": 63.909
+        },
+        {
+          "text": "Europa",
+          "start": 63.919,
+          "end": 64.311
+        },
+        {
+          "text": "que",
+          "start": 64.502,
+          "end": 64.597
+        },
+        {
+          "text": "ela",
+          "start": 64.608,
+          "end": 64.799
+        }
+      ]
+    },
+    {
+      "start": 64.809,
+      "end": 67.818,
+      "text": "pegou de vez Ou seja na segunda-feira",
+      "words": [
+        {
+          "text": "pegou",
+          "start": 64.809,
+          "end": 65.095
+        },
+        {
+          "text": "de",
+          "start": 65.106,
+          "end": 65.191
+        },
+        {
+          "text": "vez",
+          "start": 65.201,
+          "end": 65.572
+        },
+        {
+          "text": "Ou",
+          "start": 66.303,
+          "end": 66.441
+        },
+        {
+          "text": "seja",
+          "start": 66.451,
+          "end": 66.822
+        },
+        {
+          "text": "na",
+          "start": 67.076,
+          "end": 67.161
+        },
+        {
+          "text": "segunda-feira",
+          "start": 67.172,
+          "end": 67.818
+        }
+      ]
+    },
+    {
+      "start": 68.051,
+      "end": 69.82,
+      "text": "você acorda cedo num dia que tem",
+      "words": [
+        {
+          "text": "você",
+          "start": 68.051,
+          "end": 68.273
+        },
+        {
+          "text": "acorda",
+          "start": 68.284,
+          "end": 68.633
+        },
+        {
+          "text": "cedo",
+          "start": 68.644,
+          "end": 68.972
+        },
+        {
+          "text": "num",
+          "start": 69.184,
+          "end": 69.343
+        },
+        {
+          "text": "dia",
+          "start": 69.354,
+          "end": 69.566
+        },
+        {
+          "text": "que",
+          "start": 69.576,
+          "end": 69.682
+        },
+        {
+          "text": "tem",
+          "start": 69.693,
+          "end": 69.82
+        }
+      ]
+    },
+    {
+      "start": 69.831,
+      "end": 72.807,
+      "text": "nome de descanso Então da próxima vez",
+      "words": [
+        {
+          "text": "nome",
+          "start": 69.831,
+          "end": 70.106
+        },
+        {
+          "text": "de",
+          "start": 70.117,
+          "end": 70.201
+        },
+        {
+          "text": "descanso",
+          "start": 70.212,
+          "end": 70.731
+        },
+        {
+          "text": "Então",
+          "start": 71.462,
+          "end": 71.864
+        },
+        {
+          "text": "da",
+          "start": 72.066,
+          "end": 72.182
+        },
+        {
+          "text": "próxima",
+          "start": 72.193,
+          "end": 72.553
+        },
+        {
+          "text": "vez",
+          "start": 72.564,
+          "end": 72.807
+        }
+      ]
+    },
+    {
+      "start": 72.818,
+      "end": 75.0,
+      "text": "que ela chegar pesada lembra feria era",
+      "words": [
+        {
+          "text": "que",
+          "start": 72.818,
+          "end": 72.881
+        },
+        {
+          "text": "ela",
+          "start": 72.892,
+          "end": 72.987
+        },
+        {
+          "text": "chegar",
+          "start": 72.998,
+          "end": 73.294
+        },
+        {
+          "text": "pesada",
+          "start": 73.305,
+          "end": 73.75
+        },
+        {
+          "text": "lembra",
+          "start": 73.93,
+          "end": 74.237
+        },
+        {
+          "text": "feria",
+          "start": 74.523,
+          "end": 74.799
+        },
+        {
+          "text": "era",
+          "start": 74.809,
+          "end": 75.0
+        }
+      ]
+    },
+    {
+      "start": 75.011,
+      "end": 77.278,
+      "text": "dia de festa Chama um amigo para",
+      "words": [
+        {
+          "text": "dia",
+          "start": 75.011,
+          "end": 75.212
+        },
+        {
+          "text": "de",
+          "start": 75.222,
+          "end": 75.318
+        },
+        {
+          "text": "festa",
+          "start": 75.328,
+          "end": 75.71
+        },
+        {
+          "text": "Chama",
+          "start": 76.441,
+          "end": 76.705
+        },
+        {
+          "text": "um",
+          "start": 76.716,
+          "end": 76.811
+        },
+        {
+          "text": "amigo",
+          "start": 76.822,
+          "end": 77.129
+        },
+        {
+          "text": "para",
+          "start": 77.14,
+          "end": 77.278
+        }
+      ]
+    },
+    {
+      "start": 77.288,
+      "end": 78.898,
+      "text": "o café e faz valer o nome",
+      "words": [
+        {
+          "text": "o",
+          "start": 77.288,
+          "end": 77.309
+        },
+        {
+          "text": "café",
+          "start": 77.32,
+          "end": 77.659
+        },
+        {
+          "text": "e",
+          "start": 77.913,
+          "end": 77.987
+        },
+        {
+          "text": "faz",
+          "start": 77.998,
+          "end": 78.231
+        },
+        {
+          "text": "valer",
+          "start": 78.242,
+          "end": 78.506
+        },
+        {
+          "text": "o",
+          "start": 78.517,
+          "end": 78.559
+        },
+        {
+          "text": "nome",
+          "start": 78.57,
+          "end": 78.898
+        }
+      ]
+    },
+    {
+      "start": 79.629,
+      "end": 81.176,
+      "text": "E falando em festa por que a",
+      "words": [
+        {
+          "text": "E",
+          "start": 79.629,
+          "end": 79.735
+        },
+        {
+          "text": "falando",
+          "start": 79.746,
+          "end": 80.095
+        },
+        {
+          "text": "em",
+          "start": 80.106,
+          "end": 80.169
+        },
+        {
+          "text": "festa",
+          "start": 80.18,
+          "end": 80.572
+        },
+        {
+          "text": "por",
+          "start": 80.773,
+          "end": 80.932
+        },
+        {
+          "text": "que",
+          "start": 80.943,
+          "end": 81.08
+        },
+        {
+          "text": "a",
+          "start": 81.091,
+          "end": 81.176
+        }
+      ]
+    },
+    {
+      "start": 81.186,
+      "end": 82.564,
+      "text": "gente coloca fogo em cima de um",
+      "words": [
+        {
+          "text": "gente",
+          "start": 81.186,
+          "end": 81.419
+        },
+        {
+          "text": "coloca",
+          "start": 81.43,
+          "end": 81.801
+        },
+        {
+          "text": "fogo",
+          "start": 81.811,
+          "end": 82.044
+        },
+        {
+          "text": "em",
+          "start": 82.055,
+          "end": 82.129
+        },
+        {
+          "text": "cima",
+          "start": 82.14,
+          "end": 82.405
+        },
+        {
+          "text": "de",
+          "start": 82.415,
+          "end": 82.468
+        },
+        {
+          "text": "um",
+          "start": 82.479,
+          "end": 82.564
+        }
+      ]
+    },
+    {
+      "start": 82.574,
+      "end": 84.947,
+      "text": "bolo Segue que é o próximo",
+      "words": [
+        {
+          "text": "bolo",
+          "start": 82.574,
+          "end": 82.85
+        },
+        {
+          "text": "Segue",
+          "start": 83.581,
+          "end": 84.078
+        },
+        {
+          "text": "que",
+          "start": 84.237,
+          "end": 84.333
+        },
+        {
+          "text": "é",
+          "start": 84.343,
+          "end": 84.407
+        },
+        {
+          "text": "o",
+          "start": 84.417,
+          "end": 84.47
+        },
+        {
+          "text": "próximo",
+          "start": 84.481,
+          "end": 84.947
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Você",
+      "start": 0.092,
+      "end": 0.336
+    },
+    {
+      "text": "já",
+      "start": 0.347,
+      "end": 0.463
+    },
+    {
+      "text": "parou",
+      "start": 0.474,
+      "end": 0.739
+    },
+    {
+      "text": "para",
+      "start": 0.749,
+      "end": 0.908
+    },
+    {
+      "text": "pensar",
+      "start": 0.919,
+      "end": 1.289
+    },
+    {
+      "text": "que",
+      "start": 1.3,
+      "end": 1.374
+    },
+    {
+      "text": "segunda-feira",
+      "start": 1.385,
+      "end": 2.01
+    },
+    {
+      "text": "não",
+      "start": 2.02,
+      "end": 2.158
+    },
+    {
+      "text": "faz",
+      "start": 2.169,
+      "end": 2.359
+    },
+    {
+      "text": "sentido",
+      "start": 2.37,
+      "end": 2.719
+    },
+    {
+      "text": "nenhum",
+      "start": 2.73,
+      "end": 3.09
+    },
+    {
+      "text": "Que",
+      "start": 3.814,
+      "end": 3.951
+    },
+    {
+      "text": "feira",
+      "start": 3.962,
+      "end": 4.343
+    },
+    {
+      "text": "E",
+      "start": 5.074,
+      "end": 5.169
+    },
+    {
+      "text": "cadê",
+      "start": 5.18,
+      "end": 5.434
+    },
+    {
+      "text": "a",
+      "start": 5.445,
+      "end": 5.508
+    },
+    {
+      "text": "primeira",
+      "start": 5.519,
+      "end": 5.975
+    },
+    {
+      "text": "Olha",
+      "start": 6.705,
+      "end": 6.928
+    },
+    {
+      "text": "os",
+      "start": 6.939,
+      "end": 7.023
+    },
+    {
+      "text": "vizinhos",
+      "start": 7.034,
+      "end": 7.574
+    },
+    {
+      "text": "Em",
+      "start": 8.305,
+      "end": 8.422
+    },
+    {
+      "text": "espanhol",
+      "start": 8.432,
+      "end": 8.877
+    },
+    {
+      "text": "segunda",
+      "start": 9.068,
+      "end": 9.47
+    },
+    {
+      "text": "é",
+      "start": 9.481,
+      "end": 9.513
+    },
+    {
+      "text": "lunes",
+      "start": 9.523,
+      "end": 9.915
+    },
+    {
+      "text": "o",
+      "start": 10.148,
+      "end": 10.222
+    },
+    {
+      "text": "dia",
+      "start": 10.233,
+      "end": 10.445
+    },
+    {
+      "text": "da",
+      "start": 10.456,
+      "end": 10.53
+    },
+    {
+      "text": "Lua",
+      "start": 10.54,
+      "end": 10.869
+    },
+    {
+      "text": "Terça",
+      "start": 11.6,
+      "end": 11.854
+    },
+    {
+      "text": "é",
+      "start": 11.864,
+      "end": 11.896
+    },
+    {
+      "text": "martes",
+      "start": 11.907,
+      "end": 12.341
+    },
+    {
+      "text": "o",
+      "start": 12.627,
+      "end": 12.701
+    },
+    {
+      "text": "dia",
+      "start": 12.712,
+      "end": 12.892
+    },
+    {
+      "text": "de",
+      "start": 12.903,
+      "end": 12.987
+    },
+    {
+      "text": "Marte",
+      "start": 12.998,
+      "end": 13.337
+    },
+    {
+      "text": "deus",
+      "start": 13.549,
+      "end": 13.761
+    },
+    {
+      "text": "da",
+      "start": 13.771,
+      "end": 13.888
+    },
+    {
+      "text": "guerra",
+      "start": 13.898,
+      "end": 14.227
+    },
+    {
+      "text": "Quinta é jueves, o",
+      "start": 14.958,
+      "end": 15.847
+    },
+    {
+      "text": "dia",
+      "start": 15.858,
+      "end": 16.07
+    },
+    {
+      "text": "de",
+      "start": 16.081,
+      "end": 16.155
+    },
+    {
+      "text": "Júpiter",
+      "start": 16.165,
+      "end": 16.6
+    },
+    {
+      "text": "E",
+      "start": 17.331,
+      "end": 17.426
+    },
+    {
+      "text": "sexta",
+      "start": 17.436,
+      "end": 17.786
+    },
+    {
+      "text": "é",
+      "start": 17.797,
+      "end": 17.839
+    },
+    {
+      "text": "viernes",
+      "start": 17.85,
+      "end": 18.316
+    },
+    {
+      "text": "o",
+      "start": 18.559,
+      "end": 18.633
+    },
+    {
+      "text": "dia",
+      "start": 18.644,
+      "end": 18.845
+    },
+    {
+      "text": "de",
+      "start": 18.856,
+      "end": 18.941
+    },
+    {
+      "text": "Vênus",
+      "start": 18.951,
+      "end": 19.354
+    },
+    {
+      "text": "A",
+      "start": 20.085,
+      "end": 20.169
+    },
+    {
+      "text": "semana",
+      "start": 20.18,
+      "end": 20.572
+    },
+    {
+      "text": "deles",
+      "start": 20.583,
+      "end": 20.879
+    },
+    {
+      "text": "é",
+      "start": 20.89,
+      "end": 21.006
+    },
+    {
+      "text": "cheia",
+      "start": 21.017,
+      "end": 21.335
+    },
+    {
+      "text": "de",
+      "start": 21.345,
+      "end": 21.43
+    },
+    {
+      "text": "deuses",
+      "start": 21.441,
+      "end": 21.716
+    },
+    {
+      "text": "e",
+      "start": 21.727,
+      "end": 21.811
+    },
+    {
+      "text": "planetas",
+      "start": 21.822,
+      "end": 22.394
+    },
+    {
+      "text": "No",
+      "start": 23.125,
+      "end": 23.273
+    },
+    {
+      "text": "português",
+      "start": 23.284,
+      "end": 23.867
+    },
+    {
+      "text": "também",
+      "start": 24.068,
+      "end": 24.47
+    },
+    {
+      "text": "era",
+      "start": 24.481,
+      "end": 24.608
+    },
+    {
+      "text": "assim",
+      "start": 24.619,
+      "end": 24.915
+    },
+    {
+      "text": "Até",
+      "start": 25.646,
+      "end": 25.911
+    },
+    {
+      "text": "que",
+      "start": 25.922,
+      "end": 26.155
+    },
+    {
+      "text": "no",
+      "start": 26.43,
+      "end": 26.525
+    },
+    {
+      "text": "século",
+      "start": 26.536,
+      "end": 26.875
+    },
+    {
+      "text": "seis",
+      "start": 26.886,
+      "end": 27.203
+    },
+    {
+      "text": "um",
+      "start": 27.489,
+      "end": 27.617
+    },
+    {
+      "text": "bispo",
+      "start": 27.627,
+      "end": 27.956
+    },
+    {
+      "text": "não",
+      "start": 27.966,
+      "end": 28.093
+    },
+    {
+      "text": "gostou",
+      "start": 28.104,
+      "end": 28.443
+    },
+    {
+      "text": "nada",
+      "start": 28.453,
+      "end": 28.75
+    },
+    {
+      "text": "disso",
+      "start": 28.761,
+      "end": 29.1
+    },
+    {
+      "text": "Era",
+      "start": 29.831,
+      "end": 30.032
+    },
+    {
+      "text": "Martinho",
+      "start": 30.042,
+      "end": 30.498
+    },
+    {
+      "text": "da",
+      "start": 30.667,
+      "end": 30.752
+    },
+    {
+      "text": "cidade",
+      "start": 30.763,
+      "end": 31.123
+    },
+    {
+      "text": "de",
+      "start": 31.133,
+      "end": 31.208
+    },
+    {
+      "text": "Braga",
+      "start": 31.218,
+      "end": 31.631
+    },
+    {
+      "text": "em",
+      "start": 31.769,
+      "end": 31.886
+    },
+    {
+      "text": "Portugal",
+      "start": 31.896,
+      "end": 32.394
+    },
+    {
+      "text": "Para",
+      "start": 33.125,
+      "end": 33.358
+    },
+    {
+      "text": "ele",
+      "start": 33.369,
+      "end": 33.591
+    },
+    {
+      "text": "cristão",
+      "start": 33.761,
+      "end": 34.089
+    },
+    {
+      "text": "não",
+      "start": 34.1,
+      "end": 34.237
+    },
+    {
+      "text": "podia",
+      "start": 34.248,
+      "end": 34.502
+    },
+    {
+      "text": "passar",
+      "start": 34.513,
+      "end": 34.788
+    },
+    {
+      "text": "a",
+      "start": 34.799,
+      "end": 34.841
+    },
+    {
+      "text": "semana",
+      "start": 34.852,
+      "end": 35.222
+    },
+    {
+      "text": "chamando",
+      "start": 35.233,
+      "end": 35.614
+    },
+    {
+      "text": "deus",
+      "start": 35.625,
+      "end": 35.847
+    },
+    {
+      "text": "romano",
+      "start": 35.858,
+      "end": 36.271
+    },
+    {
+      "text": "A",
+      "start": 37.002,
+      "end": 37.108
+    },
+    {
+      "text": "igreja",
+      "start": 37.119,
+      "end": 37.521
+    },
+    {
+      "text": "já",
+      "start": 37.532,
+      "end": 37.638
+    },
+    {
+      "text": "tinha",
+      "start": 37.648,
+      "end": 37.945
+    },
+    {
+      "text": "outra",
+      "start": 37.956,
+      "end": 38.189
+    },
+    {
+      "text": "lista",
+      "start": 38.199,
+      "end": 38.57
+    },
+    {
+      "text": "Usava",
+      "start": 39.301,
+      "end": 39.703
+    },
+    {
+      "text": "a",
+      "start": 39.714,
+      "end": 39.735
+    },
+    {
+      "text": "palavra",
+      "start": 39.746,
+      "end": 40.074
+    },
+    {
+      "text": "feria",
+      "start": 40.085,
+      "end": 40.445
+    },
+    {
+      "text": "que",
+      "start": 40.657,
+      "end": 40.742
+    },
+    {
+      "text": "em",
+      "start": 40.752,
+      "end": 40.826
+    },
+    {
+      "text": "latim",
+      "start": 40.837,
+      "end": 41.176
+    },
+    {
+      "text": "era",
+      "start": 41.186,
+      "end": 41.324
+    },
+    {
+      "text": "dia",
+      "start": 41.335,
+      "end": 41.494
+    },
+    {
+      "text": "de",
+      "start": 41.504,
+      "end": 41.6
+    },
+    {
+      "text": "festa",
+      "start": 41.61,
+      "end": 41.992
+    },
+    {
+      "text": "ou",
+      "start": 42.214,
+      "end": 42.362
+    },
+    {
+      "text": "de",
+      "start": 42.373,
+      "end": 42.458
+    },
+    {
+      "text": "descanso",
+      "start": 42.468,
+      "end": 42.987
+    },
+    {
+      "text": "É",
+      "start": 43.718,
+      "end": 43.845
+    },
+    {
+      "text": "a",
+      "start": 43.856,
+      "end": 43.898
+    },
+    {
+      "text": "mesma",
+      "start": 43.909,
+      "end": 44.227
+    },
+    {
+      "text": "raiz",
+      "start": 44.237,
+      "end": 44.534
+    },
+    {
+      "text": "de",
+      "start": 44.544,
+      "end": 44.629
+    },
+    {
+      "text": "férias",
+      "start": 44.64,
+      "end": 44.947
+    },
+    {
+      "text": "e",
+      "start": 44.958,
+      "end": 45.064
+    },
+    {
+      "text": "de",
+      "start": 45.074,
+      "end": 45.148
+    },
+    {
+      "text": "feriado",
+      "start": 45.159,
+      "end": 45.646
+    },
+    {
+      "text": "O",
+      "start": 46.377,
+      "end": 46.483
+    },
+    {
+      "text": "domingo",
+      "start": 46.494,
+      "end": 46.907
+    },
+    {
+      "text": "era",
+      "start": 46.917,
+      "end": 47.023
+    },
+    {
+      "text": "o",
+      "start": 47.034,
+      "end": 47.055
+    },
+    {
+      "text": "primeiro",
+      "start": 47.066,
+      "end": 47.394
+    },
+    {
+      "text": "dia",
+      "start": 47.405,
+      "end": 47.701
+    },
+    {
+      "text": "Então",
+      "start": 48.432,
+      "end": 48.824
+    },
+    {
+      "text": "o",
+      "start": 48.835,
+      "end": 48.877
+    },
+    {
+      "text": "seguinte",
+      "start": 48.888,
+      "end": 49.301
+    },
+    {
+      "text": "virou",
+      "start": 49.311,
+      "end": 49.523
+    },
+    {
+      "text": "a",
+      "start": 49.534,
+      "end": 49.566
+    },
+    {
+      "text": "segunda",
+      "start": 49.576,
+      "end": 50.0
+    },
+    {
+      "text": "feria",
+      "start": 50.011,
+      "end": 50.371
+    },
+    {
+      "text": "Depois",
+      "start": 51.102,
+      "end": 51.536
+    },
+    {
+      "text": "terça",
+      "start": 51.547,
+      "end": 51.917
+    },
+    {
+      "text": "quarta",
+      "start": 52.108,
+      "end": 52.489
+    },
+    {
+      "text": "quinta",
+      "start": 52.669,
+      "end": 52.945
+    },
+    {
+      "text": "e",
+      "start": 52.956,
+      "end": 52.987
+    },
+    {
+      "text": "sexta",
+      "start": 52.998,
+      "end": 53.379
+    },
+    {
+      "text": "Já",
+      "start": 54.11,
+      "end": 54.301
+    },
+    {
+      "text": "o",
+      "start": 54.311,
+      "end": 54.364
+    },
+    {
+      "text": "sábado",
+      "start": 54.375,
+      "end": 54.778
+    },
+    {
+      "text": "veio",
+      "start": 54.788,
+      "end": 54.989
+    },
+    {
+      "text": "do",
+      "start": 55.0,
+      "end": 55.085
+    },
+    {
+      "text": "shabat",
+      "start": 55.095,
+      "end": 55.54
+    },
+    {
+      "text": "o",
+      "start": 55.742,
+      "end": 55.794
+    },
+    {
+      "text": "descanso",
+      "start": 55.805,
+      "end": 56.314
+    },
+    {
+      "text": "dos",
+      "start": 56.324,
+      "end": 56.451
+    },
+    {
+      "text": "judeus",
+      "start": 56.462,
+      "end": 56.896
+    },
+    {
+      "text": "E",
+      "start": 57.627,
+      "end": 57.712
+    },
+    {
+      "text": "domingo",
+      "start": 57.722,
+      "end": 58.146
+    },
+    {
+      "text": "é",
+      "start": 58.157,
+      "end": 58.22
+    },
+    {
+      "text": "o",
+      "start": 58.231,
+      "end": 58.305
+    },
+    {
+      "text": "dia",
+      "start": 58.316,
+      "end": 58.517
+    },
+    {
+      "text": "do",
+      "start": 58.528,
+      "end": 58.633
+    },
+    {
+      "text": "Senhor",
+      "start": 58.644,
+      "end": 58.994
+    },
+    {
+      "text": "Martinho",
+      "start": 59.725,
+      "end": 60.201
+    },
+    {
+      "text": "não",
+      "start": 60.212,
+      "end": 60.35
+    },
+    {
+      "text": "inventou",
+      "start": 60.36,
+      "end": 60.752
+    },
+    {
+      "text": "a",
+      "start": 60.763,
+      "end": 60.805
+    },
+    {
+      "text": "lista",
+      "start": 60.816,
+      "end": 61.133
+    },
+    {
+      "text": "sozinho",
+      "start": 61.144,
+      "end": 61.642
+    },
+    {
+      "text": "Mas",
+      "start": 62.373,
+      "end": 62.627
+    },
+    {
+      "text": "foi",
+      "start": 62.638,
+      "end": 62.807
+    },
+    {
+      "text": "ali",
+      "start": 62.818,
+      "end": 63.051
+    },
+    {
+      "text": "naquele",
+      "start": 63.242,
+      "end": 63.591
+    },
+    {
+      "text": "canto",
+      "start": 63.602,
+      "end": 63.845
+    },
+    {
+      "text": "da",
+      "start": 63.856,
+      "end": 63.909
+    },
+    {
+      "text": "Europa",
+      "start": 63.919,
+      "end": 64.311
+    },
+    {
+      "text": "que",
+      "start": 64.502,
+      "end": 64.597
+    },
+    {
+      "text": "ela",
+      "start": 64.608,
+      "end": 64.799
+    },
+    {
+      "text": "pegou",
+      "start": 64.809,
+      "end": 65.095
+    },
+    {
+      "text": "de",
+      "start": 65.106,
+      "end": 65.191
+    },
+    {
+      "text": "vez",
+      "start": 65.201,
+      "end": 65.572
+    },
+    {
+      "text": "Ou",
+      "start": 66.303,
+      "end": 66.441
+    },
+    {
+      "text": "seja",
+      "start": 66.451,
+      "end": 66.822
+    },
+    {
+      "text": "na",
+      "start": 67.076,
+      "end": 67.161
+    },
+    {
+      "text": "segunda-feira",
+      "start": 67.172,
+      "end": 67.818
+    },
+    {
+      "text": "você",
+      "start": 68.051,
+      "end": 68.273
+    },
+    {
+      "text": "acorda",
+      "start": 68.284,
+      "end": 68.633
+    },
+    {
+      "text": "cedo",
+      "start": 68.644,
+      "end": 68.972
+    },
+    {
+      "text": "num",
+      "start": 69.184,
+      "end": 69.343
+    },
+    {
+      "text": "dia",
+      "start": 69.354,
+      "end": 69.566
+    },
+    {
+      "text": "que",
+      "start": 69.576,
+      "end": 69.682
+    },
+    {
+      "text": "tem",
+      "start": 69.693,
+      "end": 69.82
+    },
+    {
+      "text": "nome",
+      "start": 69.831,
+      "end": 70.106
+    },
+    {
+      "text": "de",
+      "start": 70.117,
+      "end": 70.201
+    },
+    {
+      "text": "descanso",
+      "start": 70.212,
+      "end": 70.731
+    },
+    {
+      "text": "Então",
+      "start": 71.462,
+      "end": 71.864
+    },
+    {
+      "text": "da",
+      "start": 72.066,
+      "end": 72.182
+    },
+    {
+      "text": "próxima",
+      "start": 72.193,
+      "end": 72.553
+    },
+    {
+      "text": "vez",
+      "start": 72.564,
+      "end": 72.807
+    },
+    {
+      "text": "que",
+      "start": 72.818,
+      "end": 72.881
+    },
+    {
+      "text": "ela",
+      "start": 72.892,
+      "end": 72.987
+    },
+    {
+      "text": "chegar",
+      "start": 72.998,
+      "end": 73.294
+    },
+    {
+      "text": "pesada",
+      "start": 73.305,
+      "end": 73.75
+    },
+    {
+      "text": "lembra",
+      "start": 73.93,
+      "end": 74.237
+    },
+    {
+      "text": "feria",
+      "start": 74.523,
+      "end": 74.799
+    },
+    {
+      "text": "era",
+      "start": 74.809,
+      "end": 75.0
+    },
+    {
+      "text": "dia",
+      "start": 75.011,
+      "end": 75.212
+    },
+    {
+      "text": "de",
+      "start": 75.222,
+      "end": 75.318
+    },
+    {
+      "text": "festa",
+      "start": 75.328,
+      "end": 75.71
+    },
+    {
+      "text": "Chama",
+      "start": 76.441,
+      "end": 76.705
+    },
+    {
+      "text": "um",
+      "start": 76.716,
+      "end": 76.811
+    },
+    {
+      "text": "amigo",
+      "start": 76.822,
+      "end": 77.129
+    },
+    {
+      "text": "para",
+      "start": 77.14,
+      "end": 77.278
+    },
+    {
+      "text": "o",
+      "start": 77.288,
+      "end": 77.309
+    },
+    {
+      "text": "café",
+      "start": 77.32,
+      "end": 77.659
+    },
+    {
+      "text": "e",
+      "start": 77.913,
+      "end": 77.987
+    },
+    {
+      "text": "faz",
+      "start": 77.998,
+      "end": 78.231
+    },
+    {
+      "text": "valer",
+      "start": 78.242,
+      "end": 78.506
+    },
+    {
+      "text": "o",
+      "start": 78.517,
+      "end": 78.559
+    },
+    {
+      "text": "nome",
+      "start": 78.57,
+      "end": 78.898
+    },
+    {
+      "text": "E",
+      "start": 79.629,
+      "end": 79.735
+    },
+    {
+      "text": "falando",
+      "start": 79.746,
+      "end": 80.095
+    },
+    {
+      "text": "em",
+      "start": 80.106,
+      "end": 80.169
+    },
+    {
+      "text": "festa",
+      "start": 80.18,
+      "end": 80.572
+    },
+    {
+      "text": "por",
+      "start": 80.773,
+      "end": 80.932
+    },
+    {
+      "text": "que",
+      "start": 80.943,
+      "end": 81.08
+    },
+    {
+      "text": "a",
+      "start": 81.091,
+      "end": 81.176
+    },
+    {
+      "text": "gente",
+      "start": 81.186,
+      "end": 81.419
+    },
+    {
+      "text": "coloca",
+      "start": 81.43,
+      "end": 81.801
+    },
+    {
+      "text": "fogo",
+      "start": 81.811,
+      "end": 82.044
+    },
+    {
+      "text": "em",
+      "start": 82.055,
+      "end": 82.129
+    },
+    {
+      "text": "cima",
+      "start": 82.14,
+      "end": 82.405
+    },
+    {
+      "text": "de",
+      "start": 82.415,
+      "end": 82.468
+    },
+    {
+      "text": "um",
+      "start": 82.479,
+      "end": 82.564
+    },
+    {
+      "text": "bolo",
+      "start": 82.574,
+      "end": 82.85
+    },
+    {
+      "text": "Segue",
+      "start": 83.581,
+      "end": 84.078
+    },
+    {
+      "text": "que",
+      "start": 84.237,
+      "end": 84.333
+    },
+    {
+      "text": "é",
+      "start": 84.343,
+      "end": 84.407
+    },
+    {
+      "text": "o",
+      "start": 84.417,
+      "end": 84.47
+    },
+    {
+      "text": "próximo",
+      "start": 84.481,
+      "end": 84.947
+    }
+  ]
+}

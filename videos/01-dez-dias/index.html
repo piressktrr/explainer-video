@@ -6,7 +6,7 @@
 <script type="module">
 import { ExplainerStage } from "/core/runtime/stage.js";
 import { clamp, lerp, createRng, Easing, TAU, lerpColor } from "/core/runtime/motion.js";
-import { carregar, criarPapel } from "../comum/papel.js";
+import { carregar, criarDesenho } from "../comum/desenho.js";
 
 const { words, at, duration } = await carregar();
 const T = {
@@ -19,10 +19,10 @@ const T = {
   noite: at("Então quando"), meia: at("meia-noite"), inv: at("a gente que inventou"), rec: at("o recomeço"), abr: at("Abraça"),
   praia: at("E por que"), branco: at("branco"), ondas: at("sete ondas"), oceano: at("um oceano"), segue: at("Segue"), prox: at("próximo"),
 };
-const CUTS = [T.roma, T.jano, T.cesar, T.sobra, T.papa, T.esse, T.ing, T.noite, T.praia].map((t) => t - 0.12);
+const CUTS = [T.roma, T.jano, T.cesar, T.sobra, T.papa, T.esse, T.ing, T.noite, T.praia, T.segue].map((t) => t - 0.12);
 const ev = (t, sfx, gain = 0.55) => ({ t: Math.max(0, t), sfx, gain });
 const st = new ExplainerStage({
-  id: "ano-novo-calendario", title: "Os 10 dias que sumiram", duration, fps: 30, bg: "#172447", bgm: "docu_drone", lang: "pt",
+  id: "01-dez-dias", title: "Os 10 dias que sumiram", duration, fps: 30, bg: "#172447", bgm: "docu_drone", lang: "pt",
   events: [
     ev(0.02, "stamp", 0.6), ...Array.from({ length: 6 }, (_, i) => ev(T.acordou + i * 0.12, "paper_flip", 0.5)), ev(T.d15, "sub_drop", 0.7), ev(T.sumiram, "stamp", 0.7),
     ...CUTS.map((c) => ev(c - 0.2, "whoosh", 0.45)),
@@ -30,10 +30,10 @@ const st = new ExplainerStage({
     ev(T.pas, "whoosh", 0.3), ev(T.fut, "chime", 0.5), ev(T.d365, "stamp", 0.55), ev(T.extra, "pop"),
     ev(T.min, "data_tick", 0.6), ev(T.sec, "riser", 0.5), ev(T.erro, "stamp", 0.7), ev(T.corta, "marker", 0.8), ev(T.vez, "sub_drop", 0.6),
     ev(T.cel, "pop", 0.6), ev(T.m25, "stamp", 0.6), ev(T.meia, "chime", 0.7), ev(T.meia + 0.5, "pop", 0.4), ev(T.rec, "chime", 0.6), ev(T.abr, "pop"),
-    ev(T.ondas, "whoosh", 0.5), ev(T.prox, "stamp", 0.6),
+    ev(T.ondas, "whoosh", 0.5), ev(T.segue + 0.35, "chime", 0.6),
   ],
 });
-const { X, Y, A, ctx, C, rodar, pop, ease, paper, box, disc, poly, group, text, line, rays, hills, bg, snow, stars, sheet, stamp, man, sun, temple, church, art, tag } = criarPapel(st, words, CUTS);
+const { X, Y, A, ctx, C, rodar, pop, ease, paper, box, disc, poly, group, text, line, rays, hills, bg, snow, stars, sheet, stamp, man, sun, temple, church, art, tag, fim, turma, pessoa } = criarDesenho(st, words, CUTS);
 
 // 1 · dez dias somem do calendário
 function s1(t) {
@@ -49,7 +49,7 @@ function s1(t) {
     for (let k = 0; k < 11; k++) { const p = (t - start - k * gap) / 0.75; if (p <= 0 || p >= 1) continue; const e = p * p, s = k % 2 ? -1 : 1;
       ctx.save(); ctx.translate(s * 900 * e, -260 * Math.sin(p * Math.PI) + 900 * e); ctx.rotate(s * e * 1.5); page(4 + k, true); ctx.restore(); }
   }), 1 + t * 0.008);
-  if (t < T.sumiram && st.isPortrait) { text("O DIA SEGUINTE", X, 215, 92, C.cream, { shadowBlur: 18, maxWidth: 930 }); text("SUMIU", X, 322, 104, C.gold, { shadowBlur: 18 }); }
+  if (t < T.sumiram && st.isPortrait) { text("O DIA SEGUINTE", X, 215, 92, C.cream, { strokeColor: C.ink, strokeWidth: 26, maxWidth: 930 }); text("SUMIU", X, 322, 104, C.gold, { strokeColor: C.ink, strokeWidth: 26 }); }
   if (t >= T.sumiram) { tag(t < T.tudo ? "10 DIAS SUMIRAM" : "E O ANO NOVO?", t, t < T.tudo ? T.sumiram : T.tudo, t < T.tudo ? C.red : C.gold2); }
 }
 // 2 · o ano romano começava em março
@@ -178,7 +178,7 @@ function s9(t) {
       const m = lerp(-0.55, 0, ease(t, a, T.meia)) * TAU; line([[0, 0], [Math.sin(m / 12) * r * 0.5, -Math.cos(m / 12) * r * 0.5]], C.ink, 26); line([[0, 0], [Math.sin(m) * r * 0.76, -Math.cos(m) * r * 0.76]], C.red, 17); paper(C.ink, disc(0, 0, 26), 0); }); }));
   hills(Y + 350 * A, 22, 2, "#2C2654");
   if (un > 0) art(() => { const near = ease(t, T.abr, T.abr + 0.5), y = lerp(1300, 255, un), sw = Math.sin(t * 2.2) * 9, g = lerp(1.12, 0.93, near);
-    [[-335, 0.6, "#C98A5B", "#A9683F", C.ink, 1], [335, 0.6, "#E2AE84", "#C88A5E", C.cream, 1], [-172, 0.62, "#8B5434", "#6E3F25", "#2A1B18", 0], [172, 0.62, "#C98A5B", "#A9683F", C.wood, 0], [0, 0.5, "#E2AE84", "#C88A5E", C.wood2, 0]].forEach(([x, s, skin, skin2, hair, beard], i) => man(x * g + sw, y + (i === 4 ? 70 : 0), s, { t, robe: C.snow, robe2: "#E4DCCB", skin, skin2, hair, beard, look: x < 0 ? 1 : x > 0 ? -1 : 0, mood: 0.8, smile: 1 }));
+    turma(t, y - 45, { n: 5, s: 0.6, larg: 700 * g + sw, branco: true, bl: 100, br: 100 });
     const h = pop(t, T.abr + 0.2, 200, 10) * (1 + 0.06 * Math.sin(t * 6)); if (h > 0) group(0, 75, h, 0, () => paper(C.red, (c) => { c.moveTo(0, 48); c.bezierCurveTo(-85, -10, -52, -72, 0, -28); c.bezierCurveTo(52, -72, 85, -10, 0, 48); }, 12)); });
   hills(Y + 480 * A, 18, 6, "#19163A");
   if (t > T.rec) tag("RECOMEÇO", t, T.rec, C.red); 
@@ -188,12 +188,12 @@ function s10(t) {
   bg("#172447", "#3C5C96"); stars(t, 60); art(() => paper(C.cream, disc(230, -400, 120), 0));
   const jump = t > T.ondas - 0.2 ? Math.abs(Math.sin((t - T.ondas + 0.2) * 4.2)) * 120 : Math.sin(t * 2) * 6, cols = ["#2E5C8A", "#2A7090", "#2F8496", "#3E9A9F", "#5FB0AC", "#8CC7BC", "#C4E2D6"];
   const wave = (i) => { const y = Y + (40 + i * 66) * A, ph = t * (1.2 + i * 0.12) * (i % 2 ? 1 : -1);
-    const f = (x) => y + Math.sin(x * 0.011 + ph + i) * 17 * A; const p = (off, c) => paper(c, (q) => { q.moveTo(-40, st.H + 40); for (let x = -40; x <= st.W + 40; x += 20) q.lineTo(x, f(x) + off); q.lineTo(st.W + 40, st.H + 40); q.closePath(); }, off ? 0 : 14); p(0, C.snow); p(13 * A, cols[i]);
+    const f = (x) => y + Math.sin(x * 0.011 + ph + i) * 17 * A; const p = (off, c) => paper(c, (q) => { q.moveTo(-40, st.H + 40); for (let x = -40; x <= st.W + 40; x += 20) q.lineTo(x, f(x) + off); q.lineTo(st.W + 40, st.H + 40); q.closePath(); }, 8); p(1, cols[i]);
     const on = pop(t, T.ondas + i * 0.13); if (on > 0) group(X + (i % 2 ? 400 : -400) * A, y + 40 * A, on * A, 0, () => text(String(i + 1), 0, 0, 78, C.gold, { decorative: true, strokeColor: C.ink, strokeWidth: 16 })); };
   for (let i = 0; i < 4; i++) wave(i);
-  art(() => man(0, 60 - jump, 0.95, { t, robe: C.snow, robe2: "#E4DCCB", skin: "#8B5434", skin2: "#6E3F25", hair: "#2A1B18", beard: 0, look: 0, mood: 1, smile: 1, raise: t > T.branco ? pop(t, T.branco) : undefined }));
+  art(() => pessoa(0, -10 - jump, 0.95, { t, robe: C.snow, robe2: C.cream2, calca: "#EFE3CC", skin: "#8B5434", cabelo: "afro", bl: t > T.branco ? 120 : 40, br: t > T.branco ? 120 : 40, mood: 1 }));
   for (let i = 4; i < 7; i++) wave(i);
-  if (t < T.segue) tag("7 ONDAS?", t, T.ondas, C.red); else tag("PRÓXIMO VÍDEO", t, T.prox, C.gold2);
+  tag("7 ONDAS?", t, T.ondas, C.red);
 }
-rodar([s1, s2, s3, s4, s5, s6, s7, s8, s9, s10]);
+rodar([s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, (t) => fim(t, T.segue - 0.1, "SETE ONDAS", "de onde vem essa tradição?")]);
 </script>
