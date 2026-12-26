@@ -2,6 +2,7 @@
 
 - `CANAL.md`: nome, bios, calendário de posts e plano de receita
 - `FONTES.md`: de onde veio cada informação
+- `prontos/`: os vídeos 16 a 30 para baixar, uma pasta para cada, com capa e legenda
 - `marca/`: logo, capa do YouTube e mascote (`node videos/marca/gerar.mjs`)
 - `comum/`: kit padrão. `desenho.js` (2D), `tresd.js` (3D com o mesmo traço), `mundo.js` (cenários 3D: bonecos, casas, bichos, água, câmera), `video.js` (monta o vídeo)
 - `NN-tema/`: um vídeo. `roteiro.txt`, `voz.mp3`, `narracao.json` (tempo de cada palavra) e `cenas.js`
