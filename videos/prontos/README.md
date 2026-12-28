@@ -6,6 +6,28 @@ Uma pasta por vídeo. Dentro de cada uma:
 - `capa.jpg`: a imagem de capa
 - `legenda.txt`: o texto do post, com hashtags
 
+## Primeira leva: 01 a 15
+
+| # | Vídeo | Estilo | Postar em | Arquivo |
+|---|---|---|---|---|
+| 01 | [Os 10 dias que sumiram](01-dez-dias/) | 2D | sáb 26/12/2026 | [baixar](01-dez-dias/01-dez-dias.mp4?raw=true) |
+| 02 | [Por que pular sete ondas](02-sete-ondas/) | 2D | dom 27/12/2026 | [baixar](02-sete-ondas/02-sete-ondas.mp4?raw=true) |
+| 03 | [Quem criou o réveillon de Copacabana](03-copacabana/) | 2D | seg 28/12/2026 | [baixar](03-copacabana/03-copacabana.mp4?raw=true) |
+| 04 | [O primeiro fogo não tinha pólvora](04-fogos/) | 3D | ter 29/12/2026 | [baixar](04-fogos/04-fogos.mp4?raw=true) |
+| 05 | [12 uvas à meia-noite](05-uvas/) | 3D | qua 30/12/2026 | [baixar](05-uvas/05-uvas.mp4?raw=true) |
+| 06 | [Lá ainda é 2019](06-outros-anos/) | 3D | qui 31/12/2026 | [baixar](06-outros-anos/06-outros-anos.mp4?raw=true) |
+| 07 | [Ano novo chinês](07-ano-novo-chines/) | 3D | sex 01/01/2027 | [baixar](07-ano-novo-chines/07-ano-novo-chines.mp4?raw=true) |
+| 08 | [Por que fevereiro tem 28 dias](08-fevereiro/) | 2D | sáb 02/01/2027 | [baixar](08-fevereiro/08-fevereiro.mp4?raw=true) |
+| 09 | [A primeira promessa de ano novo](09-promessas/) | 2D | seg 04/01/2027 | [baixar](09-promessas/09-promessas.mp4?raw=true) |
+| 10 | [Os três reis magos eram três?](10-dia-de-reis/) | 2D | ter 05/01/2027 | [baixar](10-dia-de-reis/10-dia-de-reis.mp4?raw=true) |
+| 11 | [Que feira é essa?](11-segunda-feira/) | 2D | seg 11/01/2027 | [baixar](11-segunda-feira/11-segunda-feira.mp4?raw=true) |
+| 12 | [Por que soprar vela no bolo](12-vela-de-aniversario/) | 3D | seg 18/01/2027 | [baixar](12-vela-de-aniversario/12-vela-de-aniversario.mp4?raw=true) |
+| 13 | [Quem decide o dia do Carnaval](13-carnaval/) | 3D | ter 02/02/2027 | [baixar](13-carnaval/13-carnaval.mp4?raw=true) |
+| 14 | [Dia dos Namorados em junho](14-dia-dos-namorados/) | 2D | sex 12/02/2027 | [baixar](14-dia-dos-namorados/14-dia-dos-namorados.mp4?raw=true) |
+| 15 | [Coelho não bota ovo](15-pascoa/) | 3D | seg 22/03/2027 | [baixar](15-pascoa/15-pascoa.mp4?raw=true) |
+
+## Datas do mundo: 16 a 30
+
 | # | Vídeo | Lugar | Postar em | Arquivo |
 |---|---|---|---|---|
 | 16 | [Dia da Marmota](16-dia-da-marmota/) | EUA | seg 01/02/2027 | [baixar](16-dia-da-marmota/16-dia-da-marmota.mp4?raw=true) |
@@ -24,4 +46,11 @@ Uma pasta por vídeo. Dentro de cada uma:
 | 29 | [Festival das Lanternas](29-festival-das-lanternas/) | Tailândia | sex 12/11/2027 | [baixar](29-festival-das-lanternas/29-festival-das-lanternas.mp4?raw=true) |
 | 30 | [Ação de Graças](30-acao-de-gracas/) | EUA | qua 24/11/2027 | [baixar](30-acao-de-gracas/30-acao-de-gracas.mp4?raw=true) |
 
-São cópias mais leves, em 1080×1920. Para gerar o arquivo em qualidade máxima ou mudar uma cena, use a pasta de mesmo nome em `videos/` (veja `videos/README.md`).
+## Extras
+
+| Vídeo | Quando usar | Arquivo |
+|---|---|---|
+| [Natal: por que dia 25?](natal-25-dezembro/) | seg 20/12/2027, depois do 30 | [baixar](natal-25-dezembro/natal-25-dezembro.mp4?raw=true) |
+| [Ano novo e o calendário](ano-novo-calendario/) | Primeira versão do vídeo 01, em outro estilo. Escolha um dos dois. | [baixar](ano-novo-calendario/ano-novo-calendario.mp4?raw=true) |
+
+São cópias mais leves, em 1080×1920. Para gerar o arquivo em qualidade máxima ou mudar uma cena, use a pasta de mesmo nome em `videos/` (veja `videos/README.md`). A exceção é "Ano novo e o calendário", que foi substituído pelo 01 e não tem mais essa pasta.
