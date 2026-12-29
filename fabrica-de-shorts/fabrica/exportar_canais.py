@@ -3,6 +3,7 @@ Rode na pasta fabrica-de-shorts:  python -m fabrica.exportar_canais"""
 from __future__ import annotations
 import json
 import shutil
+import subprocess
 from pathlib import Path
 from PIL import Image
 
@@ -22,7 +23,9 @@ def main():
             slug = f"{n:02d}-" + r["id"].split(f"_{canal}_")[1]
             dst = destino / slug
             dst.mkdir(parents=True, exist_ok=True)
-            shutil.copy(d / "video.mp4", dst / f"{slug}.mp4")
+            # imagem intacta; so o volume sobe para o padrao das redes (perto de -14 LUFS)
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(d / "video.mp4"), "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",
+                            "-ar", "48000", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(dst / f"{slug}.mp4")], check=True)
             Image.open(d / "capa.png").convert("RGB").save(dst / "capa.jpg", quality=90)
             tk = r["metadados"]["tiktok"]
             (dst / "legenda.txt").write_text(tk["legenda"] + "\n\n" + " ".join("#" + h.lstrip("#") for h in tk["hashtags"]) + "\n", encoding="utf-8")
