@@ -13,10 +13,11 @@ Uma pasta por canal. Em cada uma: `prontos/` (vídeo, capa e legenda), `marca/` 
 | Dia | Por Trás da Data | Exagerópolis | A Casa do Troco |
 |---|---|---|---|
 | ter 29/12 | 01 (12h) e 02 (19h) | | |
-| qua 30/12 | 03 (12h) e 04 (19h) | | |
-| qui 31/12 | 05 (12h) e 06 (19h) | | |
-| sex 01/01 | 07 | | |
-| sáb 02/01 | 08 | | |
+| qua 30/12 | 03 | | |
+| qui 31/12 | 04 (12h) e 05 (19h) | | |
+| sex 01/01 | 06 | | |
+| sáb 02/01 | 07 | | |
+| dom 03/01 | 08 | | |
 | seg 04/01 | 09 | 01 | |
 | ter 05/01 | 10 | | 01 |
 | qui 07/01 | | 02 ou 03, o mais votado | |
@@ -30,7 +31,7 @@ Uma pasta por canal. Em cada uma: `prontos/` (vídeo, capa e legenda), `marca/` 
 | qui 21/01 | | 06 | |
 | sex 22/01 | | | 06 |
 
-Sem horário marcado, poste às 19h. Os vídeos 01 a 06 do Por Trás da Data são de ano novo: precisam sair até 31/12.
+Sem horário marcado, poste às 19h. Os vídeos 01 a 05 do Por Trás da Data precisam sair até 31/12. Os textos prontos para o YouTube estão em [YOUTUBE-SEMANA-1.md](por-tras-da-data/YOUTUBE-SEMANA-1.md).
 
 ## Para refazer
 

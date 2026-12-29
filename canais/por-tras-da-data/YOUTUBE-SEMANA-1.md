@@ -253,7 +253,7 @@ Capa: [`capa.jpg`](https://github.com/piressktrr/explainer-video/blob/main/canai
 **Título**
 
 ```
-Os três reis magos não eram três. E nem eram reis?
+Os três reis magos talvez nem fossem três
 ```
 
 **Descrição**
