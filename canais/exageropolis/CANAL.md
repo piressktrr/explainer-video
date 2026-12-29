@@ -93,6 +93,6 @@ Do 7 em diante os vídeos ainda não existem: o tema vem dos comentários do 04,
 
 ### Cuidados
 
-- **Voz.** A narração atual é uma voz gratuita da Microsoft (Antonio), provisória e sem licença comercial clara. A voz escolhida é a **Paulo Becker**, da ElevenLabs: masculina, brasileira, de narrador. Ela só funciona pela integração em plano pago. Com o plano ativo, `bash canais/comum/trocar-voz.sh canais/*/0*` troca a voz e recria os 12 vídeos (cerca de 17 mil créditos).
+- **Voz.** A narração é a voz masculina gratuita da Microsoft (Antonio). Ela não tem licença comercial clara: antes de fechar publi ou ligar a monetização, grave a sua voz ou troque por uma gratuita com licença aberta para uso comercial.
 - **Aviso de conteúdo alterado no YouTube Studio.** Nenhum dos 6 vídeos usa cena realista feita por IA: tudo é desenho 3D feito em código. Pela regra atual, animação claramente irreal não precisa da marcação. Se um episódio futuro usar cena realista de IA, marque "Sim". No TikTok e no Instagram, ative o aviso de IA se o app pedir por causa da voz.
 - **Segurança.** São situações imaginadas. Não faça desafio pedindo para o público repetir em grupo.

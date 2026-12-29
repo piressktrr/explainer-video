@@ -129,7 +129,7 @@ Próximos temas: Dia da Mulher, Tiradentes, Dia das Mães, festa junina, sexta-f
 
 ### Cuidados antes de monetizar
 
-- **Voz.** Os rascunhos usam uma voz gratuita da Microsoft, sem licença comercial clara. Antes de ganhar dinheiro com os vídeos, troque pela ElevenLabs em plano pago (confira a licença comercial do seu plano) ou grave a sua.
+- **Voz.** Os vídeos usam uma voz gratuita da Microsoft, sem licença comercial clara. Antes de ganhar dinheiro com eles, grave a sua voz ou troque por uma gratuita com licença aberta para uso comercial.
 - **Conteúdo com IA.** As redes têm regras próprias para isso, e não encontrei confirmação oficial de como o TikTok trata animação com voz sintética no Creator Rewards. Ative o aviso de conteúdo com IA quando o app pedir e confirme a regra na inscrição.
 - **Instagram.** Não confirmei se há pagamento por visualização de Reels aberto no Brasil. Conte com publi e afiliados.
 - **Publi e afiliado** precisam ser identificados no post.
