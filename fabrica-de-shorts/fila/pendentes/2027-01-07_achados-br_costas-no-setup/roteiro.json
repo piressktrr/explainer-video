@@ -1,0 +1,151 @@
+{
+  "id": "2027-01-07_achados-br_costas-no-setup",
+  "canal": "achados-br",
+  "idioma": "pt-br",
+  "provisorio": true,
+  "paleta": "roxo",
+  "titulo": "Cadeira dura x costas cansadas: 3 ajustes no setup",
+  "produtos": [
+    {
+      "nome": "Almofada de apoio lombar",
+      "busca": "almofada apoio lombar cadeira",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/1.jpg"
+    },
+    {
+      "nome": "Apoio para os pés",
+      "busca": "apoio para pes escritorio",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/2.jpg"
+    },
+    {
+      "nome": "Mouse pad com apoio de punho",
+      "busca": "mouse pad apoio punho",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/3.jpg"
+    }
+  ],
+  "cenas": [
+    {
+      "fala": "Três horas jogando ou estudando e as costas já reclamam.",
+      "texto_tela": "costas reclamando",
+      "icone": "termometro",
+      "fundo": "raios",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Muitas vezes o problema não é a cadeira, é como você fica nela.",
+      "texto_tela": "é a postura",
+      "icone": "pessoa",
+      "fundo": "pontos",
+      "movimento": "zoom"
+    },
+    {
+      "fala": "Uma almofada lombar preenche o vão entre a cadeira e as costas.",
+      "texto_tela": "apoio nas costas",
+      "icone": "coracao",
+      "fundo": "listras",
+      "imagem": "produto:1",
+      "preco": "produto:1",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Se o pé não alcança o chão direito, um apoio de pés ajuda a sentar melhor.",
+      "texto_tela": "pé apoiado",
+      "icone": "seta-baixo",
+      "fundo": "liso",
+      "movimento": "gira",
+      "imagem": "produto:2",
+      "preco": "produto:2",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "E um mouse pad com apoio de punho deixa o pulso numa posição mais reta.",
+      "texto_tela": "pulso reto",
+      "icone": "teclado",
+      "fundo": "raios",
+      "imagem": "produto:3",
+      "preco": "produto:3",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Sem trocar a cadeira, o setup fica mais confortável. Se a dor continuar, procure um profissional.",
+      "texto_tela": "se doer, médico",
+      "icone": "exclamacao",
+      "fundo": "pontos",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Links no perfil. Quantas horas por dia você passa sentado no setup?",
+      "texto_tela": "quantas horas sentado?",
+      "icone": "relogio",
+      "fundo": "listras"
+    }
+  ],
+  "miniatura": {
+    "texto": "costas ok",
+    "icone": "coracao",
+    "layout": "faixa"
+  },
+  "arco": {
+    "gancho": "costas cansadas depois de horas no setup",
+    "virada": "a dor costuma vir da postura, não da cadeira em si",
+    "fecho": "dá para ajustar o setup sem trocar a cadeira",
+    "virada_cena": 2
+  },
+  "cena_realista_ia": false,
+  "metadados": {
+    "youtube": {
+      "titulo": "Cadeira dura x costas cansadas: 3 ajustes no setup",
+      "descricao": "Almofada de apoio lombar, apoio para os pés e mouse pad com apoio de punho.\n\nLinks dos produtos no perfil. Como afiliado, posso ganhar comissão pelas compras.",
+      "tags": [
+        "setup",
+        "achadinhos",
+        "shopee",
+        "organização"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#achadinhos",
+        "#shopee"
+      ]
+    },
+    "tiktok": {
+      "legenda": "Cadeira dura x costas cansadas: 3 ajustes no setup 🏠 Links no perfil.",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "setup",
+        "casa",
+        "fy"
+      ]
+    },
+    "instagram": {
+      "legenda": "Almofada de apoio lombar, apoio para os pés e mouse pad com apoio de punho.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "setup",
+        "organizacao"
+      ]
+    },
+    "pinterest": {
+      "titulo": "Ajustes de conforto para setup",
+      "descricao": "Almofada de apoio lombar, apoio para os pés e mouse pad com apoio de punho. Contém link de afiliado."
+    },
+    "x": {
+      "texto": "Cadeira dura x costas cansadas: 3 ajustes no setup: almofada de apoio lombar, apoio para os pés e mouse pad com apoio de punho. Links no perfil."
+    },
+    "facebook": {
+      "legenda": "Almofada de apoio lombar, apoio para os pés e mouse pad com apoio de punho.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "setup"
+      ]
+    }
+  }
+}

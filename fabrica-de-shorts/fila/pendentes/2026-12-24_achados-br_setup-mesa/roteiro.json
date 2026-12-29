@@ -1,0 +1,150 @@
+{
+  "id": "2026-12-24_achados-br_setup-mesa",
+  "canal": "achados-br",
+  "idioma": "pt-br",
+  "provisorio": true,
+  "paleta": "noite",
+  "titulo": "Como deixar o setup com cara de foto gastando pouco",
+  "produtos": [
+    {
+      "nome": "Suporte de notebook ajustável",
+      "busca": "suporte notebook ajustavel aluminio",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/1.jpg"
+    },
+    {
+      "nome": "Organizador de cabos para mesa",
+      "busca": "organizador de cabos mesa clips",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/2.jpg"
+    },
+    {
+      "nome": "Mousepad grande (desk pad)",
+      "busca": "mousepad grande 90x40",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/3.jpg"
+    }
+  ],
+  "cenas": [
+    {
+      "fala": "Sabe aqueles setups de foto que parecem caríssimos? A maioria usa um truque simples.",
+      "texto_tela": "setup de foto",
+      "icone": "monitor",
+      "fundo": "raios",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Eles não compram mais coisas. Eles escondem o que é feio e alinham o resto.",
+      "texto_tela": "esconder e alinhar",
+      "icone": "lupa",
+      "fundo": "pontos"
+    },
+    {
+      "fala": "O que mais estraga a foto é o fio. Um organizador de cabos some com o ninho atrás da mesa.",
+      "texto_tela": "some com os fios",
+      "icone": "raio",
+      "fundo": "listras",
+      "imagem": "produto:2",
+      "preco": "produto:2",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Depois, a altura. Um suporte de notebook deixa a tela alinhada com o olhar.",
+      "texto_tela": "tela alinhada",
+      "icone": "olho",
+      "fundo": "liso",
+      "imagem": "produto:1",
+      "preco": "produto:1",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Por último, a base. Um mousepad grande cobre a mesa toda e faz tudo parecer uma peça só.",
+      "texto_tela": "uma peça só",
+      "icone": "teclado",
+      "fundo": "raios",
+      "imagem": "produto:3",
+      "preco": "produto:3",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Mesma mesa, mesmo computador. Só que agora parece foto de catálogo.",
+      "texto_tela": "antes e depois",
+      "icone": "alvo",
+      "fundo": "pontos",
+      "movimento": "zoom"
+    },
+    {
+      "fala": "Os links dos três estão no perfil. Me conta qual parte da sua mesa mais te incomoda.",
+      "texto_tela": "o que mais te incomoda?",
+      "icone": "interrogacao",
+      "fundo": "listras"
+    }
+  ],
+  "miniatura": {
+    "texto": "setup de foto",
+    "icone": "monitor",
+    "layout": "topo"
+  },
+  "metadados": {
+    "youtube": {
+      "titulo": "Como deixar o setup com cara de foto gastando pouco",
+      "descricao": "Suporte de notebook, organizador de cabos e mousepad grande.\n\nLinks dos produtos no perfil. Como afiliado, posso ganhar comissão pelas compras.",
+      "tags": [
+        "setup",
+        "achadinhos",
+        "home office",
+        "shopee",
+        "gamer"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#achadinhos",
+        "#shopee"
+      ]
+    },
+    "tiktok": {
+      "legenda": "Setup com cara de foto gastando pouco 🖥️ Links no perfil.",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "casa",
+        "setup",
+        "fy"
+      ]
+    },
+    "instagram": {
+      "legenda": "Suporte de notebook, organizador de cabos e desk pad.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "decoracao",
+        "setup"
+      ]
+    },
+    "pinterest": {
+      "titulo": "3 upgrades baratos para o setup",
+      "descricao": "Suporte de notebook ajustável, organizador de cabos para mesa e mousepad grande para setup. Contém link de afiliado."
+    },
+    "x": {
+      "texto": "3 upgrades baratos pro setup: suporte de notebook, organizador de cabos e mousepad grande. Links no perfil."
+    },
+    "facebook": {
+      "legenda": "Suporte de notebook, organizador de cabos e desk pad.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "decoracao"
+      ]
+    }
+  },
+  "arco": {
+    "gancho": "setups de foto parecem caríssimos",
+    "virada": "o truque é esconder o que é feio e alinhar o resto, não comprar mais",
+    "fecho": "mesma mesa com cara de catálogo",
+    "virada_cena": 2
+  },
+  "cena_realista_ia": false
+}

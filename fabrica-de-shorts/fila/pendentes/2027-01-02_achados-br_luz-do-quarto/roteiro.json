@@ -1,0 +1,151 @@
+{
+  "id": "2027-01-02_achados-br_luz-do-quarto",
+  "canal": "achados-br",
+  "idioma": "pt-br",
+  "provisorio": true,
+  "paleta": "noite",
+  "titulo": "Luz branca x luz quente: o quarto muda de clima",
+  "produtos": [
+    {
+      "nome": "Fita de LED com controle",
+      "busca": "fita led quarto controle",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/1.jpg"
+    },
+    {
+      "nome": "Luminária de mesa abajur",
+      "busca": "luminaria abajur mesa cabeceira",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/2.jpg"
+    },
+    {
+      "nome": "Lâmpada de luz quente",
+      "busca": "lampada led luz quente 2700k",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/3.jpg"
+    }
+  ],
+  "cenas": [
+    {
+      "fala": "Quarto com aquela luz branca no teto, parecendo consultório.",
+      "texto_tela": "modo consultório",
+      "icone": "lampada",
+      "fundo": "raios",
+      "movimento": "pop"
+    },
+    {
+      "fala": "O segredo das fotos de quarto bonito é luz quente vindo de lado, não de cima.",
+      "texto_tela": "luz de lado",
+      "icone": "olho",
+      "fundo": "pontos",
+      "movimento": "zoom"
+    },
+    {
+      "fala": "Uma fita de LED atrás da cama ou da mesa cria um brilho indireto.",
+      "texto_tela": "brilho atrás",
+      "icone": "raio",
+      "fundo": "listras",
+      "imagem": "produto:1",
+      "preco": "produto:1",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Um abajur na cabeceira serve para ler sem acender o teto.",
+      "texto_tela": "abajur de leitura",
+      "icone": "livro",
+      "fundo": "liso",
+      "movimento": "gira",
+      "imagem": "produto:2",
+      "preco": "produto:2",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "E trocar a lâmpada branca por uma de luz quente já muda o tom do quarto.",
+      "texto_tela": "troca a lâmpada",
+      "icone": "sol",
+      "fundo": "raios",
+      "imagem": "produto:3",
+      "preco": "produto:3",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Mesmo quarto, mesmas paredes. À noite ele vira outro lugar.",
+      "texto_tela": "virou outro lugar",
+      "icone": "lua",
+      "fundo": "pontos",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Links no perfil. Você é time luz branca ou luz quente?",
+      "texto_tela": "time branca ou quente?",
+      "icone": "interrogacao",
+      "fundo": "listras"
+    }
+  ],
+  "miniatura": {
+    "texto": "luz quente",
+    "icone": "lampada",
+    "layout": "base"
+  },
+  "arco": {
+    "gancho": "quarto com luz branca de consultório",
+    "virada": "a luz quente de lado muda o clima sem reforma",
+    "fecho": "o quarto parece outro à noite",
+    "virada_cena": 2
+  },
+  "cena_realista_ia": false,
+  "metadados": {
+    "youtube": {
+      "titulo": "Luz branca x luz quente: o quarto muda de clima",
+      "descricao": "Fita de led com controle, luminária de mesa abajur e lâmpada de luz quente.\n\nLinks dos produtos no perfil. Como afiliado, posso ganhar comissão pelas compras.",
+      "tags": [
+        "iluminação",
+        "achadinhos",
+        "shopee",
+        "organização"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#achadinhos",
+        "#shopee"
+      ]
+    },
+    "tiktok": {
+      "legenda": "Luz branca x luz quente: o quarto muda de clima 🏠 Links no perfil.",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "iluminação",
+        "casa",
+        "fy"
+      ]
+    },
+    "instagram": {
+      "legenda": "Fita de led com controle, luminária de mesa abajur e lâmpada de luz quente.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "iluminação",
+        "organizacao"
+      ]
+    },
+    "pinterest": {
+      "titulo": "Iluminação aconchegante para quarto",
+      "descricao": "Fita de led com controle, luminária de mesa abajur e lâmpada de luz quente. Contém link de afiliado."
+    },
+    "x": {
+      "texto": "Luz branca x luz quente: o quarto muda de clima: fita de led com controle, luminária de mesa abajur e lâmpada de luz quente. Links no perfil."
+    },
+    "facebook": {
+      "legenda": "Fita de led com controle, luminária de mesa abajur e lâmpada de luz quente.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "iluminação"
+      ]
+    }
+  }
+}

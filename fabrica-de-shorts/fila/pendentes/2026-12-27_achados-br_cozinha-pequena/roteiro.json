@@ -1,0 +1,149 @@
+{
+  "id": "2026-12-27_achados-br_cozinha-pequena",
+  "canal": "achados-br",
+  "idioma": "pt-br",
+  "provisorio": true,
+  "paleta": "laranja",
+  "titulo": "Armário lotado x cozinha pequena: dá para ganhar espaço",
+  "produtos": [
+    {
+      "nome": "Potes herméticos empilháveis",
+      "busca": "pote hermetico empilhavel kit",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/1.jpg"
+    },
+    {
+      "nome": "Prateleira expansível para armário",
+      "busca": "prateleira organizadora armario expansivel",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/2.jpg"
+    },
+    {
+      "nome": "Suporte de esponja e detergente para pia",
+      "busca": "suporte esponja detergente pia",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/3.jpg"
+    }
+  ],
+  "cenas": [
+    {
+      "fala": "Cozinha pequena e armário lotado. Parece que não cabe mais nada, mas tem espaço sobrando.",
+      "texto_tela": "tem espaço sobrando",
+      "icone": "casa",
+      "fundo": "raios",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Repara: quase todo armário tem um vão enorme em cima de cada pilha. É ali que o espaço se perde.",
+      "texto_tela": "o vão de cima",
+      "icone": "seta-cima",
+      "fundo": "pontos"
+    },
+    {
+      "fala": "Uma prateleira de encaixe dentro do armário transforma esse vão num segundo andar.",
+      "texto_tela": "segundo andar",
+      "icone": "montanha",
+      "fundo": "listras",
+      "imagem": "produto:2",
+      "preco": "produto:2",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Potes herméticos que empilham aproveitam a altura e ainda deixam a comida bem fechada.",
+      "texto_tela": "empilha e fecha",
+      "icone": "caixa",
+      "fundo": "liso",
+      "imagem": "produto:1",
+      "preco": "produto:1",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Falta a pia: um suporte para esponja e detergente tira tudo da beirada molhada.",
+      "texto_tela": "pia sem bagunça",
+      "icone": "gota",
+      "fundo": "raios",
+      "imagem": "produto:3",
+      "preco": "produto:3",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Mesmo armário, mesma pia. Só que agora cabe bem mais e a bancada respira.",
+      "texto_tela": "cabe bem mais",
+      "icone": "estrela",
+      "fundo": "pontos",
+      "movimento": "zoom"
+    },
+    {
+      "fala": "Links no perfil. Comenta qual armário da sua casa está pedindo socorro.",
+      "texto_tela": "qual armário pede socorro?",
+      "icone": "exclamacao",
+      "fundo": "listras"
+    }
+  ],
+  "miniatura": {
+    "texto": "cabe bem mais",
+    "icone": "caixa",
+    "layout": "diagonal"
+  },
+  "metadados": {
+    "youtube": {
+      "titulo": "Armário lotado x cozinha pequena: dá para ganhar espaço",
+      "descricao": "Potes empilháveis, prateleira de armário e suporte de pia.\n\nLinks dos produtos no perfil. Como afiliado, posso ganhar comissão pelas compras.",
+      "tags": [
+        "cozinha",
+        "organização",
+        "achadinhos",
+        "shopee"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#achadinhos",
+        "#shopee"
+      ]
+    },
+    "tiktok": {
+      "legenda": "Cozinha pequena com mais espaço 🍳 Links no perfil.",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "casa",
+        "setup",
+        "fy"
+      ]
+    },
+    "instagram": {
+      "legenda": "Potes empilháveis, prateleira de armário e suporte de pia.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "decoracao",
+        "setup"
+      ]
+    },
+    "pinterest": {
+      "titulo": "3 achados baratos para cozinha pequena",
+      "descricao": "Potes herméticos empilháveis, prateleira expansível para armário e suporte de esponja para pia. Contém link de afiliado."
+    },
+    "x": {
+      "texto": "Cozinha pequena: potes empilháveis, prateleira de armário e suporte de pia. Links no perfil."
+    },
+    "facebook": {
+      "legenda": "Potes empilháveis, prateleira de armário e suporte de pia.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "decoracao"
+      ]
+    }
+  },
+  "arco": {
+    "gancho": "cozinha pequena e armário lotado",
+    "virada": "o espaço perdido está no vão em cima de cada pilha",
+    "fecho": "cabe bem mais e a bancada respira",
+    "virada_cena": 2
+  },
+  "cena_realista_ia": false
+}

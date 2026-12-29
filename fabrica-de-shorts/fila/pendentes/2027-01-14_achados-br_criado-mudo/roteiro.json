@@ -1,0 +1,151 @@
+{
+  "id": "2027-01-14_achados-br_criado-mudo",
+  "canal": "achados-br",
+  "idioma": "pt-br",
+  "provisorio": true,
+  "paleta": "roxo",
+  "titulo": "1 bandeja e o criado-mudo para de virar depósito",
+  "produtos": [
+    {
+      "nome": "Bandeja decorativa pequena",
+      "busca": "bandeja decorativa pequena",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/1.jpg"
+    },
+    {
+      "nome": "Organizador de acrílico para cabeceira",
+      "busca": "organizador acrilico pequeno",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/2.jpg"
+    },
+    {
+      "nome": "Luminária touch de cabeceira",
+      "busca": "luminaria touch cabeceira",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/3.jpg"
+    }
+  ],
+  "cenas": [
+    {
+      "fala": "Copo, carregador, três canetas, um livro e moedas. Tudo no criado-mudo.",
+      "texto_tela": "tudo no criado-mudo",
+      "icone": "caixa",
+      "fundo": "raios",
+      "movimento": "pop"
+    },
+    {
+      "fala": "O que espalha é não ter um limite. Coisa solta pede mais coisa solta.",
+      "texto_tela": "coisa chama coisa",
+      "icone": "exclamacao",
+      "fundo": "pontos",
+      "movimento": "zoom"
+    },
+    {
+      "fala": "Uma bandeja pequena delimita o que pode ficar ali.",
+      "texto_tela": "o limite é a bandeja",
+      "icone": "alvo",
+      "fundo": "listras",
+      "imagem": "produto:1",
+      "preco": "produto:1",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Um organizador de acrílico guarda creme, óculos e controle remoto.",
+      "texto_tela": "óculos no lugar",
+      "icone": "olho",
+      "fundo": "liso",
+      "movimento": "gira",
+      "imagem": "produto:2",
+      "preco": "produto:2",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "E uma luminária de toque acende sem procurar o interruptor no escuro.",
+      "texto_tela": "acende no toque",
+      "icone": "lampada",
+      "fundo": "raios",
+      "imagem": "produto:3",
+      "preco": "produto:3",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Ficou só o que você usa à noite. O resto foi para o lugar dele.",
+      "texto_tela": "só o que usa",
+      "icone": "lua",
+      "fundo": "pontos",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Links no perfil. O que tem no seu criado-mudo que nem deveria estar lá?",
+      "texto_tela": "o que não deveria estar?",
+      "icone": "lupa",
+      "fundo": "listras"
+    }
+  ],
+  "miniatura": {
+    "texto": "criado-mudo livre",
+    "icone": "lampada",
+    "layout": "zoom"
+  },
+  "arco": {
+    "gancho": "criado-mudo cheio de coisa",
+    "virada": "sem um lugar delimitado, tudo se espalha",
+    "fecho": "fica só o que você usa à noite",
+    "virada_cena": 2
+  },
+  "cena_realista_ia": false,
+  "metadados": {
+    "youtube": {
+      "titulo": "1 bandeja e o criado-mudo para de virar depósito",
+      "descricao": "Bandeja decorativa pequena, organizador de acrílico para cabeceira e luminária touch de cabeceira.\n\nLinks dos produtos no perfil. Como afiliado, posso ganhar comissão pelas compras.",
+      "tags": [
+        "quarto",
+        "achadinhos",
+        "shopee",
+        "organização"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#achadinhos",
+        "#shopee"
+      ]
+    },
+    "tiktok": {
+      "legenda": "1 bandeja e o criado-mudo para de virar depósito 🏠 Links no perfil.",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "quarto",
+        "casa",
+        "fy"
+      ]
+    },
+    "instagram": {
+      "legenda": "Bandeja decorativa pequena, organizador de acrílico para cabeceira e luminária touch de cabeceira.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "quarto",
+        "organizacao"
+      ]
+    },
+    "pinterest": {
+      "titulo": "Organização do criado-mudo",
+      "descricao": "Bandeja decorativa pequena, organizador de acrílico para cabeceira e luminária touch de cabeceira. Contém link de afiliado."
+    },
+    "x": {
+      "texto": "1 bandeja e o criado-mudo para de virar depósito: bandeja decorativa pequena, organizador de acrílico para cabeceira e luminária touch de cabeceira. Links no perfil."
+    },
+    "facebook": {
+      "legenda": "Bandeja decorativa pequena, organizador de acrílico para cabeceira e luminária touch de cabeceira.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "quarto"
+      ]
+    }
+  }
+}

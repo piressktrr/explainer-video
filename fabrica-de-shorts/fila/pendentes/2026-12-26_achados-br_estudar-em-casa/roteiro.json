@@ -1,0 +1,149 @@
+{
+  "id": "2026-12-26_achados-br_estudar-em-casa",
+  "canal": "achados-br",
+  "idioma": "pt-br",
+  "provisorio": true,
+  "paleta": "menta",
+  "titulo": "O dia em que a cama deixou de ser mesa de estudo",
+  "produtos": [
+    {
+      "nome": "Luminária de mesa articulada",
+      "busca": "luminaria de mesa articulada led",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/1.jpg"
+    },
+    {
+      "nome": "Timer de estudo (pomodoro)",
+      "busca": "timer cozinha digital magnetico",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/2.jpg"
+    },
+    {
+      "nome": "Suporte para livro ou tablet",
+      "busca": "suporte livro tablet mesa",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/3.jpg"
+    }
+  ],
+  "cenas": [
+    {
+      "fala": "Estudar na cama parece confortável. Até a primeira hora, quando o caderno escorrega e o celular chama.",
+      "texto_tela": "a cama engana",
+      "icone": "livro",
+      "fundo": "raios",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Quase sempre o problema não é preguiça. É luz ruim, celular perto e mesa sem espaço.",
+      "texto_tela": "não é preguiça",
+      "icone": "lupa",
+      "fundo": "pontos"
+    },
+    {
+      "fala": "A luz vem primeiro: uma luminária articulada joga a claridade no caderno, sem sombra.",
+      "texto_tela": "luz no lugar certo",
+      "icone": "lampada",
+      "fundo": "listras",
+      "imagem": "produto:1",
+      "preco": "produto:1",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Depois, o celular: um timer de estudo marca vinte e cinco minutos de foco e cinco de pausa, sem precisar do telefone.",
+      "texto_tela": "celular longe",
+      "icone": "ampulheta",
+      "fundo": "liso",
+      "imagem": "produto:2",
+      "preco": "produto:2",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "E o espaço: um suporte deixa o livro ou o tablet de pé e libera a mesa para escrever.",
+      "texto_tela": "livro de pé",
+      "icone": "celular",
+      "fundo": "raios",
+      "imagem": "produto:3",
+      "preco": "produto:3",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Pronto. A cama volta a ser lugar de dormir, e a mesa vira lugar de render.",
+      "texto_tela": "cada lugar, uma função",
+      "icone": "casa",
+      "fundo": "pontos",
+      "movimento": "zoom"
+    },
+    {
+      "fala": "Os links estão no perfil. Manda para quem ainda estuda deitado e jura que rende.",
+      "texto_tela": "manda pro amigo",
+      "icone": "pessoa",
+      "fundo": "listras"
+    }
+  ],
+  "miniatura": {
+    "texto": "sai da cama",
+    "icone": "livro",
+    "layout": "zoom"
+  },
+  "metadados": {
+    "youtube": {
+      "titulo": "O dia em que a cama deixou de ser mesa de estudo",
+      "descricao": "Luminária articulada, timer de estudo e suporte para livro.\n\nLinks dos produtos no perfil. Como afiliado, posso ganhar comissão pelas compras.",
+      "tags": [
+        "estudo",
+        "achadinhos",
+        "produtividade",
+        "shopee"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#achadinhos",
+        "#shopee"
+      ]
+    },
+    "tiktok": {
+      "legenda": "Mesa de estudo melhor gastando pouco 📚 Links no perfil.",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "casa",
+        "setup",
+        "fy"
+      ]
+    },
+    "instagram": {
+      "legenda": "Luminária, timer pomodoro e suporte de livro.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "decoracao",
+        "setup"
+      ]
+    },
+    "pinterest": {
+      "titulo": "3 achados baratos para estudar em casa",
+      "descricao": "Luminária de mesa articulada, timer pomodoro e suporte para livro ou tablet. Contém link de afiliado."
+    },
+    "x": {
+      "texto": "Pra estudar em casa: luminária articulada, timer pomodoro e suporte de livro. Links no perfil."
+    },
+    "facebook": {
+      "legenda": "Luminária, timer pomodoro e suporte de livro.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "decoracao"
+      ]
+    }
+  },
+  "arco": {
+    "gancho": "estudar na cama parece confortável até a primeira hora",
+    "virada": "o problema é luz, celular perto e falta de espaço, não preguiça",
+    "fecho": "cada lugar com uma função",
+    "virada_cena": 2
+  },
+  "cena_realista_ia": false
+}

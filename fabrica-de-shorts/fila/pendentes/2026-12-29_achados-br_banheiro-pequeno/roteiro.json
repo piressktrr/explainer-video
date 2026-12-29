@@ -1,0 +1,151 @@
+{
+  "id": "2026-12-29_achados-br_banheiro-pequeno",
+  "canal": "achados-br",
+  "idioma": "pt-br",
+  "provisorio": true,
+  "paleta": "menta",
+  "titulo": "Banheiro pequeno também tem lugar para tudo",
+  "produtos": [
+    {
+      "nome": "Prateleira organizadora sobre o vaso",
+      "busca": "prateleira sobre vaso sanitario",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/1.jpg"
+    },
+    {
+      "nome": "Cesto organizador para box",
+      "busca": "cesto organizador box banheiro inox",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/2.jpg"
+    },
+    {
+      "nome": "Porta escova de dente de parede",
+      "busca": "porta escova dente parede adesivo",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/3.jpg"
+    }
+  ],
+  "cenas": [
+    {
+      "fala": "Banheiro pequeno, pia lotada e xampu caindo no chão do box.",
+      "texto_tela": "pia lotada",
+      "icone": "gota",
+      "fundo": "raios",
+      "movimento": "pop"
+    },
+    {
+      "fala": "O espaço livre está onde ninguém olha: em cima do vaso e na parede do box.",
+      "texto_tela": "onde ninguém olha",
+      "icone": "olho",
+      "fundo": "pontos",
+      "movimento": "zoom"
+    },
+    {
+      "fala": "Uma prateleira sobre o vaso guarda toalha, papel e perfume num lugar que estava vazio.",
+      "texto_tela": "em cima do vaso",
+      "icone": "casa",
+      "fundo": "listras",
+      "imagem": "produto:1",
+      "preco": "produto:1",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "No box, um cesto de pendurar segura xampu e sabonete longe do chão molhado.",
+      "texto_tela": "xampu no alto",
+      "icone": "caixa",
+      "fundo": "liso",
+      "movimento": "gira",
+      "imagem": "produto:2",
+      "preco": "produto:2",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Na pia, a escova vai para a parede e o copo sujo some da bancada.",
+      "texto_tela": "escova na parede",
+      "icone": "estrela",
+      "fundo": "raios",
+      "imagem": "produto:3",
+      "preco": "produto:3",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Mesmo banheiro, só que agora a pia tem espaço para apoiar a mão.",
+      "texto_tela": "pia livre",
+      "icone": "coracao",
+      "fundo": "pontos",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Os três estão no link do perfil. Qual canto do seu banheiro vive bagunçado?",
+      "texto_tela": "qual canto bagunça?",
+      "icone": "interrogacao",
+      "fundo": "listras"
+    }
+  ],
+  "miniatura": {
+    "texto": "pia livre",
+    "icone": "casa",
+    "layout": "faixa"
+  },
+  "arco": {
+    "gancho": "banheiro pequeno sem lugar para nada",
+    "virada": "o espaço que sobra está acima do vaso e dentro do box",
+    "fecho": "tudo tem lugar e a pia fica livre",
+    "virada_cena": 2
+  },
+  "cena_realista_ia": false,
+  "metadados": {
+    "youtube": {
+      "titulo": "Banheiro pequeno também tem lugar para tudo",
+      "descricao": "Prateleira organizadora sobre o vaso, cesto organizador para box e porta escova de dente de parede.\n\nLinks dos produtos no perfil. Como afiliado, posso ganhar comissão pelas compras.",
+      "tags": [
+        "banheiro",
+        "achadinhos",
+        "shopee",
+        "organização"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#achadinhos",
+        "#shopee"
+      ]
+    },
+    "tiktok": {
+      "legenda": "Banheiro pequeno também tem lugar para tudo 🏠 Links no perfil.",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "banheiro",
+        "casa",
+        "fy"
+      ]
+    },
+    "instagram": {
+      "legenda": "Prateleira organizadora sobre o vaso, cesto organizador para box e porta escova de dente de parede.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "banheiro",
+        "organizacao"
+      ]
+    },
+    "pinterest": {
+      "titulo": "3 achados para organizar banheiro pequeno",
+      "descricao": "Prateleira organizadora sobre o vaso, cesto organizador para box e porta escova de dente de parede. Contém link de afiliado."
+    },
+    "x": {
+      "texto": "Banheiro pequeno também tem lugar para tudo: prateleira organizadora sobre o vaso, cesto organizador para box e porta escova de dente de parede. Links no perfil."
+    },
+    "facebook": {
+      "legenda": "Prateleira organizadora sobre o vaso, cesto organizador para box e porta escova de dente de parede.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "banheiro"
+      ]
+    }
+  }
+}

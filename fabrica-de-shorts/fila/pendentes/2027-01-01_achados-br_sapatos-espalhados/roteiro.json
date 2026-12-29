@@ -1,0 +1,151 @@
+{
+  "id": "2027-01-01_achados-br_sapatos-espalhados",
+  "canal": "achados-br",
+  "idioma": "pt-br",
+  "provisorio": true,
+  "paleta": "laranja",
+  "titulo": "Sapato espalhado pela casa toda?",
+  "produtos": [
+    {
+      "nome": "Sapateira vertical estreita",
+      "busca": "sapateira vertical estreita",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/1.jpg"
+    },
+    {
+      "nome": "Organizador de sapatos para atrás da porta",
+      "busca": "sapateira porta pendurar",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/2.jpg"
+    },
+    {
+      "nome": "Caixa organizadora transparente para sapato",
+      "busca": "caixa organizadora sapato transparente empilhavel",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/3.jpg"
+    }
+  ],
+  "cenas": [
+    {
+      "fala": "Tropeçou em tênis na sala hoje? Sapato espalhado é falta de lugar, não de vontade.",
+      "texto_tela": "falta de lugar",
+      "icone": "exclamacao",
+      "fundo": "raios",
+      "movimento": "pop"
+    },
+    {
+      "fala": "A maioria das sapateiras é larga demais para casa pequena. O segredo é ir para cima.",
+      "texto_tela": "vai para cima",
+      "icone": "seta-cima",
+      "fundo": "pontos",
+      "movimento": "zoom"
+    },
+    {
+      "fala": "Uma sapateira vertical estreita cabe atrás da porta de entrada.",
+      "texto_tela": "sapateira fininha",
+      "icone": "casa",
+      "fundo": "listras",
+      "imagem": "produto:1",
+      "preco": "produto:1",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Atrás da porta do quarto, um organizador de pendurar guarda os chinelos.",
+      "texto_tela": "chinelo pendurado",
+      "icone": "chave",
+      "fundo": "liso",
+      "movimento": "gira",
+      "imagem": "produto:2",
+      "preco": "produto:2",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "E os sapatos de festa vão para caixas transparentes que empilham.",
+      "texto_tela": "caixa que empilha",
+      "icone": "caixa",
+      "fundo": "raios",
+      "imagem": "produto:3",
+      "preco": "produto:3",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "A entrada da casa ficou livre e ninguém mais tropeça.",
+      "texto_tela": "sem tropeço",
+      "icone": "coracao",
+      "fundo": "pontos",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Tem link de cada um no perfil. Quantos pares estão espalhados aí agora?",
+      "texto_tela": "conta os pares",
+      "icone": "numero:7",
+      "fundo": "listras"
+    }
+  ],
+  "miniatura": {
+    "texto": "sapato no lugar",
+    "icone": "casa",
+    "layout": "topo"
+  },
+  "arco": {
+    "gancho": "sapatos espalhados pela casa",
+    "virada": "falta um lugar que caiba no espaço que você tem",
+    "fecho": "a entrada da casa fica livre",
+    "virada_cena": 2
+  },
+  "cena_realista_ia": false,
+  "metadados": {
+    "youtube": {
+      "titulo": "Sapato espalhado pela casa toda?",
+      "descricao": "Sapateira vertical estreita, organizador de sapatos para atrás da porta e caixa organizadora transparente para sapato.\n\nLinks dos produtos no perfil. Como afiliado, posso ganhar comissão pelas compras.",
+      "tags": [
+        "sapatos",
+        "achadinhos",
+        "shopee",
+        "organização"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#achadinhos",
+        "#shopee"
+      ]
+    },
+    "tiktok": {
+      "legenda": "Sapato espalhado pela casa toda? 🏠 Links no perfil.",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "sapatos",
+        "casa",
+        "fy"
+      ]
+    },
+    "instagram": {
+      "legenda": "Sapateira vertical estreita, organizador de sapatos para atrás da porta e caixa organizadora transparente para sapato.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "sapatos",
+        "organizacao"
+      ]
+    },
+    "pinterest": {
+      "titulo": "Organização de sapatos em casa pequena",
+      "descricao": "Sapateira vertical estreita, organizador de sapatos para atrás da porta e caixa organizadora transparente para sapato. Contém link de afiliado."
+    },
+    "x": {
+      "texto": "Sapato espalhado pela casa toda?: sapateira vertical estreita, organizador de sapatos para atrás da porta e caixa organizadora transparente para sapato. Links no perfil."
+    },
+    "facebook": {
+      "legenda": "Sapateira vertical estreita, organizador de sapatos para atrás da porta e caixa organizadora transparente para sapato.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "sapatos"
+      ]
+    }
+  }
+}

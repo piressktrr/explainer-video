@@ -1,0 +1,151 @@
+{
+  "id": "2027-01-10_achados-br_porta-do-quarto",
+  "canal": "achados-br",
+  "idioma": "pt-br",
+  "provisorio": true,
+  "paleta": "menta",
+  "titulo": "Como usar a porta do quarto como armário extra",
+  "produtos": [
+    {
+      "nome": "Gancho de porta sem furo",
+      "busca": "gancho porta sem furo",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/1.jpg"
+    },
+    {
+      "nome": "Organizador de porta com bolsos",
+      "busca": "organizador porta bolsos pendurar",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/2.jpg"
+    },
+    {
+      "nome": "Cabideiro de porta",
+      "busca": "cabideiro porta",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/3.jpg"
+    }
+  ],
+  "cenas": [
+    {
+      "fala": "A cadeira do seu quarto também virou cabide de casaco?",
+      "texto_tela": "cadeira cabide",
+      "icone": "pessoa",
+      "fundo": "raios",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Atrás da porta tem quase dois metros de espaço que ninguém usa.",
+      "texto_tela": "2 metros sem uso",
+      "icone": "seta-cima",
+      "fundo": "pontos",
+      "movimento": "zoom"
+    },
+    {
+      "fala": "Um gancho de encaixar na porta segura toalha e mochila sem furar nada.",
+      "texto_tela": "sem furar",
+      "icone": "chave",
+      "fundo": "listras",
+      "imagem": "produto:1",
+      "preco": "produto:1",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Um organizador com bolsos guarda carregador, meias e remédio.",
+      "texto_tela": "bolsos na porta",
+      "icone": "caixa",
+      "fundo": "liso",
+      "movimento": "gira",
+      "imagem": "produto:2",
+      "preco": "produto:2",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "E um cabideiro com vários ganchos recebe os casacos da semana.",
+      "texto_tela": "casacos da semana",
+      "icone": "casa",
+      "fundo": "raios",
+      "imagem": "produto:3",
+      "preco": "produto:3",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "A cadeira voltou a ser cadeira. Dá até para sentar.",
+      "texto_tela": "dá para sentar",
+      "icone": "coracao",
+      "fundo": "pontos",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Links no perfil. O que está pendurado na sua cadeira agora?",
+      "texto_tela": "o que tem na cadeira?",
+      "icone": "olho",
+      "fundo": "listras"
+    }
+  ],
+  "miniatura": {
+    "texto": "porta armário",
+    "icone": "casa",
+    "layout": "diagonal"
+  },
+  "arco": {
+    "gancho": "quarto sem lugar para pendurar casaco e bolsa",
+    "virada": "a porta é um espaço vertical inteiro sem uso",
+    "fecho": "casaco, bolsa e toalha saem da cadeira",
+    "virada_cena": 2
+  },
+  "cena_realista_ia": false,
+  "metadados": {
+    "youtube": {
+      "titulo": "Como usar a porta do quarto como armário extra",
+      "descricao": "Gancho de porta sem furo, organizador de porta com bolsos e cabideiro de porta.\n\nLinks dos produtos no perfil. Como afiliado, posso ganhar comissão pelas compras.",
+      "tags": [
+        "porta",
+        "achadinhos",
+        "shopee",
+        "organização"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#achadinhos",
+        "#shopee"
+      ]
+    },
+    "tiktok": {
+      "legenda": "Como usar a porta do quarto como armário extra 🏠 Links no perfil.",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "porta",
+        "casa",
+        "fy"
+      ]
+    },
+    "instagram": {
+      "legenda": "Gancho de porta sem furo, organizador de porta com bolsos e cabideiro de porta.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "porta",
+        "organizacao"
+      ]
+    },
+    "pinterest": {
+      "titulo": "Organização atrás da porta",
+      "descricao": "Gancho de porta sem furo, organizador de porta com bolsos e cabideiro de porta. Contém link de afiliado."
+    },
+    "x": {
+      "texto": "Como usar a porta do quarto como armário extra: gancho de porta sem furo, organizador de porta com bolsos e cabideiro de porta. Links no perfil."
+    },
+    "facebook": {
+      "legenda": "Gancho de porta sem furo, organizador de porta com bolsos e cabideiro de porta.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "porta"
+      ]
+    }
+  }
+}

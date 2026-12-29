@@ -1,0 +1,57 @@
+# Copie para config/config.toml e ajuste. config.toml fica fora do git.
+# Chaves de API NUNCA vao aqui: ficam no arquivo .env (veja .env.exemplo).
+
+[ia]
+# Qual IA escreve ideias, roteiros e legendas quando voce roda os comandos
+# "python -m fabrica ideias/roteiro". Troque so esta linha para mudar de IA.
+#   manual  -> o script gera o prompt num arquivo; voce cola em QUALQUER chat
+#              (Claude, Gemini, ChatGPT, DeepSeek...) e salva a resposta.
+#   gemini  -> Google AI Studio (tem cota gratis)
+#   groq    -> Groq (cota gratis, modelos abertos)
+#   openrouter -> OpenRouter (tem modelos ":free")
+#   ollama  -> modelo local no seu PC (gratis, offline)
+#   openai  -> OpenAI (pago)
+#   claude  -> Anthropic (pago)
+provedor = "manual"
+
+# Observacao: se voce usa um AGENTE (Claude Code, Gemini CLI/Antigravity, Codex,
+# Cursor...), ele nao precisa desta secao: o agente le AGENTS.md e escreve os
+# roteiros direto, como "a IA". Esta secao e para rodar sem agente.
+
+[ia.provedores.gemini]
+base_url = "https://generativelanguage.googleapis.com/v1beta/openai/"
+modelo = "gemini-flash-latest"   # confira o nome atual em ai.google.dev
+chave_env = "GEMINI_API_KEY"
+
+[ia.provedores.groq]
+base_url = "https://api.groq.com/openai/v1/"
+modelo = "llama-3.3-70b-versatile"
+chave_env = "GROQ_API_KEY"
+
+[ia.provedores.openrouter]
+base_url = "https://openrouter.ai/api/v1/"
+modelo = "deepseek/deepseek-chat-v3-0324:free"
+chave_env = "OPENROUTER_API_KEY"
+
+[ia.provedores.ollama]
+base_url = "http://localhost:11434/v1/"
+modelo = "qwen2.5:7b"
+chave_env = ""
+
+[ia.provedores.openai]
+base_url = "https://api.openai.com/v1/"
+modelo = "gpt-4o-mini"
+chave_env = "OPENAI_API_KEY"
+
+[ia.provedores.claude]
+base_url = "https://api.anthropic.com/v1/"
+modelo = "claude-sonnet-4-5"
+chave_env = "ANTHROPIC_API_KEY"
+
+[voz]
+# kokoro (local, gratis) | edge (online, gratis, nao oficial) | espeak (so teste)
+motor = "kokoro"
+
+[fila]
+# quantos videos por dia o plano gera (cabe em ~1 h de revisao + postagem)
+videos_por_dia = 3

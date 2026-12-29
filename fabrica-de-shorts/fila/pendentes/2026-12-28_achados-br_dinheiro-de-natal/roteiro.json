@@ -1,0 +1,150 @@
+{
+  "id": "2026-12-28_achados-br_dinheiro-de-natal",
+  "canal": "achados-br",
+  "idioma": "pt-br",
+  "provisorio": true,
+  "paleta": "vermelho",
+  "titulo": "Sobrou dinheiro de Natal? Um quarto novo gastando pouco",
+  "produtos": [
+    {
+      "nome": "Luminária de lua 3D",
+      "busca": "luminaria lua 3d",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/1.jpg"
+    },
+    {
+      "nome": "Caixinha de som bluetooth compacta",
+      "busca": "caixa de som bluetooth pequena",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/2.jpg"
+    },
+    {
+      "nome": "Quadro de cortiça ou painel de fotos com LED",
+      "busca": "varal de fotos led prendedor",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/3.jpg"
+    }
+  ],
+  "cenas": [
+    {
+      "fala": "Sobrou um dinheirinho do Natal? Dá para mudar a cara do quarto sem trocar nenhum móvel.",
+      "texto_tela": "sem trocar móvel",
+      "icone": "presente",
+      "fundo": "raios",
+      "movimento": "pop"
+    },
+    {
+      "fala": "O que muda um ambiente não é o móvel. É a luz, o som e o que tem de seu na parede.",
+      "texto_tela": "luz, som e memória",
+      "icone": "coracao",
+      "fundo": "pontos"
+    },
+    {
+      "fala": "Luz: uma luminária de lua decora de dia e vira luz de cabeceira à noite.",
+      "texto_tela": "lua de cabeceira",
+      "icone": "lua",
+      "fundo": "listras",
+      "imagem": "produto:1",
+      "preco": "produto:1",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Som: uma caixinha compacta deixa a música tocando enquanto você arruma ou estuda.",
+      "texto_tela": "música no quarto",
+      "icone": "fone",
+      "fundo": "liso",
+      "imagem": "produto:2",
+      "preco": "produto:2",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Memória: um varal de fotos com LED transforma as suas fotos em decoração.",
+      "texto_tela": "suas fotos na parede",
+      "icone": "estrela",
+      "fundo": "raios",
+      "imagem": "produto:3",
+      "preco": "produto:3",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Os mesmos móveis de sempre, mas agora o quarto parece outro.",
+      "texto_tela": "parece outro quarto",
+      "icone": "casa",
+      "fundo": "pontos",
+      "movimento": "zoom"
+    },
+    {
+      "fala": "Tá tudo no link do perfil. Qual dos três entraria primeiro no seu quarto?",
+      "texto_tela": "qual vem primeiro?",
+      "icone": "interrogacao",
+      "fundo": "listras"
+    }
+  ],
+  "miniatura": {
+    "texto": "quarto novo",
+    "icone": "presente",
+    "layout": "base"
+  },
+  "metadados": {
+    "youtube": {
+      "titulo": "Sobrou dinheiro de Natal? Um quarto novo gastando pouco",
+      "descricao": "Luminária de lua, caixinha de som e varal de fotos com LED.\n\nLinks dos produtos no perfil. Como afiliado, posso ganhar comissão pelas compras.",
+      "tags": [
+        "achadinhos",
+        "decoração",
+        "quarto",
+        "natal",
+        "shopee"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#achadinhos",
+        "#shopee"
+      ]
+    },
+    "tiktok": {
+      "legenda": "Sobrou dinheiro de Natal? 🎁 Links no perfil.",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "casa",
+        "setup",
+        "fy"
+      ]
+    },
+    "instagram": {
+      "legenda": "Luminária de lua, caixinha de som e varal de fotos com LED.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "decoracao",
+        "setup"
+      ]
+    },
+    "pinterest": {
+      "titulo": "3 achados para gastar o dinheiro de Natal no quarto",
+      "descricao": "Luminária de lua 3D, caixinha de som bluetooth e varal de fotos com LED. Contém link de afiliado."
+    },
+    "x": {
+      "texto": "Sobrou dinheiro de Natal? Luminária de lua, caixinha de som e varal de fotos com LED. Links no perfil."
+    },
+    "facebook": {
+      "legenda": "Luminária de lua, caixinha de som e varal de fotos com LED.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "decoracao"
+      ]
+    }
+  },
+  "arco": {
+    "gancho": "sobrou um dinheirinho do Natal",
+    "virada": "o que muda um ambiente é luz, som e memória, não o móvel",
+    "fecho": "os mesmos móveis e o quarto parece outro",
+    "virada_cena": 2
+  },
+  "cena_realista_ia": false
+}

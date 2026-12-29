@@ -1,0 +1,151 @@
+{
+  "id": "2027-01-11_achados-br_parede-sem-furo",
+  "canal": "achados-br",
+  "idioma": "pt-br",
+  "provisorio": true,
+  "paleta": "creme",
+  "titulo": "Parede vazia e aluguel que não deixa furar?",
+  "produtos": [
+    {
+      "nome": "Ganchos adesivos para quadro",
+      "busca": "gancho adesivo quadro sem furo",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/1.jpg"
+    },
+    {
+      "nome": "Fita dupla face para quadros",
+      "busca": "fita dupla face quadro parede",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/2.jpg"
+    },
+    {
+      "nome": "Prateleira adesiva",
+      "busca": "prateleira adesiva sem furo",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/3.jpg"
+    }
+  ],
+  "cenas": [
+    {
+      "fala": "Casa alugada, parede branca e o contrato dizendo: nada de furo.",
+      "texto_tela": "nada de furo",
+      "icone": "cadeado",
+      "fundo": "raios",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Dá para decorar sem furadeira. Só precisa respeitar o peso que cada adesivo aguenta.",
+      "texto_tela": "respeita o peso",
+      "icone": "alvo",
+      "fundo": "pontos",
+      "movimento": "zoom"
+    },
+    {
+      "fala": "Ganchos adesivos seguram quadros leves e tiram sem marcar, quando usados do jeito certo.",
+      "texto_tela": "quadro sem furo",
+      "icone": "estrela",
+      "fundo": "listras",
+      "imagem": "produto:1",
+      "preco": "produto:1",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Fita dupla face própria para quadros prende pôster e moldura fina.",
+      "texto_tela": "pôster colado",
+      "icone": "nota",
+      "fundo": "liso",
+      "movimento": "gira",
+      "imagem": "produto:2",
+      "preco": "produto:2",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "E uma prateleira adesiva aguenta plantinha ou perfume.",
+      "texto_tela": "prateleira colada",
+      "icone": "arvore",
+      "fundo": "raios",
+      "imagem": "produto:3",
+      "preco": "produto:3",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "O quarto ganha cara de seu e a parede fica intacta para a vistoria.",
+      "texto_tela": "pronto pra vistoria",
+      "icone": "casa",
+      "fundo": "pontos",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Links no perfil. Leia a embalagem para ver o peso que cada um aguenta. O que você penduraria primeiro?",
+      "texto_tela": "o que pendurar primeiro?",
+      "icone": "interrogacao",
+      "fundo": "listras"
+    }
+  ],
+  "miniatura": {
+    "texto": "sem furo",
+    "icone": "cadeado",
+    "layout": "topo"
+  },
+  "arco": {
+    "gancho": "parede vazia em casa alugada",
+    "virada": "dá para decorar sem furo",
+    "fecho": "o quarto ganha cara sem perder o depósito",
+    "virada_cena": 2
+  },
+  "cena_realista_ia": false,
+  "metadados": {
+    "youtube": {
+      "titulo": "Parede vazia e aluguel que não deixa furar?",
+      "descricao": "Ganchos adesivos para quadro, fita dupla face para quadros e prateleira adesiva.\n\nLinks dos produtos no perfil. Como afiliado, posso ganhar comissão pelas compras.",
+      "tags": [
+        "decoração",
+        "achadinhos",
+        "shopee",
+        "organização"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#achadinhos",
+        "#shopee"
+      ]
+    },
+    "tiktok": {
+      "legenda": "Parede vazia e aluguel que não deixa furar? 🏠 Links no perfil.",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "decoração",
+        "casa",
+        "fy"
+      ]
+    },
+    "instagram": {
+      "legenda": "Ganchos adesivos para quadro, fita dupla face para quadros e prateleira adesiva.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "decoração",
+        "organizacao"
+      ]
+    },
+    "pinterest": {
+      "titulo": "Decoração de parede sem furo",
+      "descricao": "Ganchos adesivos para quadro, fita dupla face para quadros e prateleira adesiva. Contém link de afiliado."
+    },
+    "x": {
+      "texto": "Parede vazia e aluguel que não deixa furar?: ganchos adesivos para quadro, fita dupla face para quadros e prateleira adesiva. Links no perfil."
+    },
+    "facebook": {
+      "legenda": "Ganchos adesivos para quadro, fita dupla face para quadros e prateleira adesiva.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "decoração"
+      ]
+    }
+  }
+}
