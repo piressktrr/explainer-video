@@ -1,0 +1,16 @@
+{
+  "historico": [
+    {
+      "quando": "2026-12-26T00:24:37",
+      "evento": "criado"
+    },
+    {
+      "quando": "2026-12-26T00:53:51",
+      "evento": "renderizado"
+    },
+    {
+      "quando": "2026-12-29T01:21:04",
+      "evento": "renderizado"
+    }
+  ]
+}

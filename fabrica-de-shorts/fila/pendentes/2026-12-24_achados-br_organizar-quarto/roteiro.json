@@ -1,0 +1,149 @@
+{
+  "id": "2026-12-24_achados-br_organizar-quarto",
+  "canal": "achados-br",
+  "idioma": "pt-br",
+  "provisorio": true,
+  "titulo": "Gaveta que não fecha tem conserto barato",
+  "produtos": [
+    {
+      "nome": "Organizador de gaveta com divisórias",
+      "busca": "organizador gaveta divisória colmeia",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/1.jpg"
+    },
+    {
+      "nome": "Fita de LED para cabeceira ou mesa",
+      "busca": "fita led usb 2 metros controle",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/2.jpg"
+    },
+    {
+      "nome": "Ganchos adesivos para parede (sem furar)",
+      "busca": "gancho adesivo parede kit",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/3.jpg"
+    }
+  ],
+  "cenas": [
+    {
+      "fala": "Gaveta que não fecha, fio no chão e mochila na cadeira. Parece falta de espaço, mas não é.",
+      "texto_tela": "não é falta de espaço",
+      "icone": "casa",
+      "fundo": "raios",
+      "movimento": "pop"
+    },
+    {
+      "fala": "O que falta é um lugar fixo para cada coisa. E isso sai mais barato do que parece.",
+      "texto_tela": "um lugar pra cada coisa",
+      "icone": "pin",
+      "fundo": "pontos"
+    },
+    {
+      "fala": "Começa pela gaveta: um organizador com divisórias separa meia, cabo e carregador.",
+      "texto_tela": "começa pela gaveta",
+      "icone": "caixa",
+      "fundo": "listras",
+      "imagem": "produto:1",
+      "preco": "produto:1",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Depois, a parede: ganchos adesivos seguram fone, bolsa e mochila sem furar nada.",
+      "texto_tela": "a parede trabalha",
+      "icone": "chave",
+      "fundo": "liso",
+      "imagem": "produto:3",
+      "preco": "produto:3",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Com tudo no lugar, falta o detalhe que muda o clima: uma fita de LED ligada direto na USB.",
+      "texto_tela": "o toque final",
+      "icone": "lampada",
+      "fundo": "raios",
+      "imagem": "produto:2",
+      "preco": "produto:2",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Resultado: o quarto se arruma em dois minutos, porque cada coisa já sabe para onde volta.",
+      "texto_tela": "arruma em 2 minutos",
+      "icone": "relogio",
+      "fundo": "pontos",
+      "movimento": "zoom"
+    },
+    {
+      "fala": "Os três estão no link do perfil. Se for pegar só um, vai de organizador de gaveta.",
+      "texto_tela": "se for só um, a gaveta",
+      "icone": "estrela",
+      "fundo": "listras"
+    }
+  ],
+  "miniatura": {
+    "texto": "gaveta em paz",
+    "icone": "caixa",
+    "layout": "faixa"
+  },
+  "metadados": {
+    "youtube": {
+      "titulo": "Gaveta que não fecha tem conserto barato",
+      "descricao": "Organizador de gaveta, fita de LED e ganchos adesivos.\n\nLinks dos produtos no perfil. Como afiliado, posso ganhar comissão pelas compras.",
+      "tags": [
+        "achadinhos",
+        "organização",
+        "quarto",
+        "shopee",
+        "decoração"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#achadinhos",
+        "#shopee"
+      ]
+    },
+    "tiktok": {
+      "legenda": "Gaveta que não fecha tem conserto barato 📦 Links no perfil.",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "casa",
+        "setup",
+        "fy"
+      ]
+    },
+    "instagram": {
+      "legenda": "Gaveta em ordem, luz de LED e ganchos sem furar a parede.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "decoracao",
+        "setup"
+      ]
+    },
+    "pinterest": {
+      "titulo": "3 achados baratos para organizar o quarto",
+      "descricao": "Organizador de gaveta com divisórias, fita de LED USB e ganchos adesivos para parede. Contém link de afiliado."
+    },
+    "x": {
+      "texto": "3 achados baratos pro quarto: organizador de gaveta, fita de LED e gancho adesivo. Links no perfil."
+    },
+    "facebook": {
+      "legenda": "Gaveta em ordem, luz de LED e ganchos sem furar a parede.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "decoracao"
+      ]
+    }
+  },
+  "arco": {
+    "gancho": "gaveta que não fecha, fio no chão e mochila na cadeira",
+    "virada": "não é falta de espaço, é falta de um lugar fixo para cada coisa",
+    "fecho": "o quarto se arruma em dois minutos",
+    "virada_cena": 2
+  },
+  "cena_realista_ia": false
+}

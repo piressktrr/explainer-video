@@ -1,0 +1,151 @@
+{
+  "id": "2027-01-12_achados-br_gaveta-de-talher",
+  "canal": "achados-br",
+  "idioma": "pt-br",
+  "provisorio": true,
+  "paleta": "laranja",
+  "titulo": "Gaveta de talher bagunçada x gaveta que fecha",
+  "produtos": [
+    {
+      "nome": "Organizador de talheres expansível",
+      "busca": "organizador talheres expansivel gaveta",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/1.jpg"
+    },
+    {
+      "nome": "Porta-temperos de gaveta",
+      "busca": "porta temperos gaveta organizador",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/2.jpg"
+    },
+    {
+      "nome": "Prendedor para saco de alimentos",
+      "busca": "prendedor saco alimentos clipe",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/3.jpg"
+    }
+  ],
+  "cenas": [
+    {
+      "fala": "A gaveta de talher que só fecha se você empurrar com o quadril.",
+      "texto_tela": "fecha com o quadril",
+      "icone": "exclamacao",
+      "fundo": "raios",
+      "movimento": "pop"
+    },
+    {
+      "fala": "O culpado é a concha atravessada em cima de tudo.",
+      "texto_tela": "a concha culpada",
+      "icone": "lupa",
+      "fundo": "pontos",
+      "movimento": "zoom"
+    },
+    {
+      "fala": "Um organizador expansível se ajusta à largura da sua gaveta.",
+      "texto_tela": "se ajusta",
+      "icone": "seta-cima",
+      "fundo": "listras",
+      "imagem": "produto:1",
+      "preco": "produto:1",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Na gaveta de baixo, um porta-temperos deixa os potes deitados e com o nome à vista.",
+      "texto_tela": "tempero deitado",
+      "icone": "fogo",
+      "fundo": "liso",
+      "movimento": "gira",
+      "imagem": "produto:2",
+      "preco": "produto:2",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "E os prendedores fecham pacote aberto de arroz e biscoito.",
+      "texto_tela": "pacote fechado",
+      "icone": "cadeado",
+      "fundo": "raios",
+      "imagem": "produto:3",
+      "preco": "produto:3",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Gaveta fechando sozinha, sem ajuda do quadril.",
+      "texto_tela": "fecha sozinha",
+      "icone": "estrela",
+      "fundo": "pontos",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Links no perfil. Qual gaveta da sua cozinha é a mais rebelde?",
+      "texto_tela": "a gaveta rebelde",
+      "icone": "caixa",
+      "fundo": "listras"
+    }
+  ],
+  "miniatura": {
+    "texto": "gaveta x gaveta",
+    "icone": "caixa",
+    "layout": "base"
+  },
+  "arco": {
+    "gancho": "gaveta de talher que não fecha",
+    "virada": "sem divisão, concha e espátula atravessam tudo",
+    "fecho": "a gaveta fecha e cada coisa tem lugar",
+    "virada_cena": 2
+  },
+  "cena_realista_ia": false,
+  "metadados": {
+    "youtube": {
+      "titulo": "Gaveta de talher bagunçada x gaveta que fecha",
+      "descricao": "Organizador de talheres expansível, porta-temperos de gaveta e prendedor para saco de alimentos.\n\nLinks dos produtos no perfil. Como afiliado, posso ganhar comissão pelas compras.",
+      "tags": [
+        "cozinha",
+        "achadinhos",
+        "shopee",
+        "organização"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#achadinhos",
+        "#shopee"
+      ]
+    },
+    "tiktok": {
+      "legenda": "Gaveta de talher bagunçada x gaveta que fecha 🏠 Links no perfil.",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "cozinha",
+        "casa",
+        "fy"
+      ]
+    },
+    "instagram": {
+      "legenda": "Organizador de talheres expansível, porta-temperos de gaveta e prendedor para saco de alimentos.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "cozinha",
+        "organizacao"
+      ]
+    },
+    "pinterest": {
+      "titulo": "Organização de gaveta de cozinha",
+      "descricao": "Organizador de talheres expansível, porta-temperos de gaveta e prendedor para saco de alimentos. Contém link de afiliado."
+    },
+    "x": {
+      "texto": "Gaveta de talher bagunçada x gaveta que fecha: organizador de talheres expansível, porta-temperos de gaveta e prendedor para saco de alimentos. Links no perfil."
+    },
+    "facebook": {
+      "legenda": "Organizador de talheres expansível, porta-temperos de gaveta e prendedor para saco de alimentos.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "cozinha"
+      ]
+    }
+  }
+}

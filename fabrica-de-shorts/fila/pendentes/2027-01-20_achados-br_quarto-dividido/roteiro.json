@@ -1,0 +1,151 @@
+{
+  "id": "2027-01-20_achados-br_quarto-dividido",
+  "canal": "achados-br",
+  "idioma": "pt-br",
+  "provisorio": true,
+  "paleta": "roxo",
+  "titulo": "2 irmãos, 1 quarto e mais espaço para os dois",
+  "produtos": [
+    {
+      "nome": "Caixa organizadora para baixo da cama",
+      "busca": "caixa organizadora baixo cama",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/1.jpg"
+    },
+    {
+      "nome": "Prateleira de parede",
+      "busca": "prateleira parede quarto",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/2.jpg"
+    },
+    {
+      "nome": "Cabideiro de chão",
+      "busca": "cabideiro de chao",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/3.jpg"
+    }
+  ],
+  "cenas": [
+    {
+      "fala": "Dois irmãos, um quarto pequeno e uma briga por cada gaveta.",
+      "texto_tela": "briga por gaveta",
+      "icone": "personagem:bravo:c",
+      "fundo": "raios",
+      "movimento": "pop"
+    },
+    {
+      "fala": "O espaço que falta no chão sobra embaixo da cama e na parede.",
+      "texto_tela": "embaixo e na parede",
+      "icone": "seta-baixo",
+      "fundo": "pontos",
+      "movimento": "zoom"
+    },
+    {
+      "fala": "Caixas baixas embaixo da cama dão um estoque para cada um.",
+      "texto_tela": "caixa de cada um",
+      "icone": "caixa",
+      "fundo": "listras",
+      "imagem": "produto:1",
+      "preco": "produto:1",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Prateleiras de parede, uma de cada lado, viram o cantinho pessoal.",
+      "texto_tela": "cada um sua prateleira",
+      "icone": "seta-cima",
+      "fundo": "liso",
+      "movimento": "gira",
+      "imagem": "produto:2",
+      "preco": "produto:2",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "E um cabideiro de chão divide casacos e mochilas sem ocupar armário.",
+      "texto_tela": "cabideiro dividido",
+      "icone": "casa",
+      "fundo": "raios",
+      "imagem": "produto:3",
+      "preco": "produto:3",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Cada um tem seu lado e a briga diminui. Diminui.",
+      "texto_tela": "a briga diminui",
+      "icone": "coracao",
+      "fundo": "pontos",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Links no perfil. Você divide ou já dividiu quarto com alguém?",
+      "texto_tela": "já dividiu quarto?",
+      "icone": "pessoa",
+      "fundo": "listras"
+    }
+  ],
+  "miniatura": {
+    "texto": "2 no mesmo quarto",
+    "icone": "pessoa",
+    "layout": "topo"
+  },
+  "arco": {
+    "gancho": "dois irmãos dividindo um quarto pequeno",
+    "virada": "embaixo da cama e a parede são espaço de cada um",
+    "fecho": "cada um tem seu canto sem brigar",
+    "virada_cena": 2
+  },
+  "cena_realista_ia": false,
+  "metadados": {
+    "youtube": {
+      "titulo": "2 irmãos, 1 quarto e mais espaço para os dois",
+      "descricao": "Caixa organizadora para baixo da cama, prateleira de parede e cabideiro de chão.\n\nLinks dos produtos no perfil. Como afiliado, posso ganhar comissão pelas compras.",
+      "tags": [
+        "quarto",
+        "achadinhos",
+        "shopee",
+        "organização"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#achadinhos",
+        "#shopee"
+      ]
+    },
+    "tiktok": {
+      "legenda": "2 irmãos, 1 quarto e mais espaço para os dois 🏠 Links no perfil.",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "quarto",
+        "casa",
+        "fy"
+      ]
+    },
+    "instagram": {
+      "legenda": "Caixa organizadora para baixo da cama, prateleira de parede e cabideiro de chão.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "quarto",
+        "organizacao"
+      ]
+    },
+    "pinterest": {
+      "titulo": "Organização de quarto dividido",
+      "descricao": "Caixa organizadora para baixo da cama, prateleira de parede e cabideiro de chão. Contém link de afiliado."
+    },
+    "x": {
+      "texto": "2 irmãos, 1 quarto e mais espaço para os dois: caixa organizadora para baixo da cama, prateleira de parede e cabideiro de chão. Links no perfil."
+    },
+    "facebook": {
+      "legenda": "Caixa organizadora para baixo da cama, prateleira de parede e cabideiro de chão.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "quarto"
+      ]
+    }
+  }
+}

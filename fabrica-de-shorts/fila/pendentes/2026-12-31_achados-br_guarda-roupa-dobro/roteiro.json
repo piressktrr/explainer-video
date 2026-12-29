@@ -1,0 +1,151 @@
+{
+  "id": "2026-12-31_achados-br_guarda-roupa-dobro",
+  "canal": "achados-br",
+  "idioma": "pt-br",
+  "provisorio": true,
+  "paleta": "roxo",
+  "titulo": "Como caber o dobro de roupa no mesmo guarda-roupa",
+  "produtos": [
+    {
+      "nome": "Cabide de veludo fino antideslizante",
+      "busca": "cabide veludo fino antideslizante kit",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/1.jpg"
+    },
+    {
+      "nome": "Organizador colmeia para gaveta",
+      "busca": "organizador colmeia gaveta roupa",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/2.jpg"
+    },
+    {
+      "nome": "Divisor de prateleira para guarda-roupa",
+      "busca": "divisor prateleira guarda roupa acrilico",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/3.jpg"
+    }
+  ],
+  "cenas": [
+    {
+      "fala": "Guarda-roupa que você abre e uma pilha de camiseta pula em você.",
+      "texto_tela": "pilha pulando",
+      "icone": "caixa",
+      "fundo": "raios",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Quem rouba espaço é o cabide grosso e a pilha sem apoio, não a roupa.",
+      "texto_tela": "o ladrão de espaço",
+      "icone": "lupa",
+      "fundo": "pontos",
+      "movimento": "zoom"
+    },
+    {
+      "fala": "Cabide de veludo fino ocupa metade da largura e a roupa não escorrega.",
+      "texto_tela": "cabide fino",
+      "icone": "seta-baixo",
+      "fundo": "listras",
+      "imagem": "produto:1",
+      "preco": "produto:1",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Na gaveta, um organizador colmeia deixa cada meia e cueca no seu quadrado.",
+      "texto_tela": "cada um no quadrado",
+      "icone": "alvo",
+      "fundo": "liso",
+      "movimento": "gira",
+      "imagem": "produto:2",
+      "preco": "produto:2",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Nas prateleiras, um divisor segura as pilhas em pé.",
+      "texto_tela": "pilha em pé",
+      "icone": "seta-cima",
+      "fundo": "raios",
+      "imagem": "produto:3",
+      "preco": "produto:3",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Agora dá para ver tudo sem revirar. E ainda sobra cabide.",
+      "texto_tela": "sobra cabide",
+      "icone": "estrela",
+      "fundo": "pontos",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Links no perfil. Comenta quantos cabides seu guarda-roupa aguenta.",
+      "texto_tela": "quantos cabides?",
+      "icone": "numero:100",
+      "fundo": "listras"
+    }
+  ],
+  "miniatura": {
+    "texto": "o dobro",
+    "icone": "caixa",
+    "layout": "diagonal"
+  },
+  "arco": {
+    "gancho": "guarda-roupa lotado",
+    "virada": "o que ocupa espaço são cabides grossos e pilhas que desabam",
+    "fecho": "cabe mais roupa e dá para ver tudo",
+    "virada_cena": 2
+  },
+  "cena_realista_ia": false,
+  "metadados": {
+    "youtube": {
+      "titulo": "Como caber o dobro de roupa no mesmo guarda-roupa",
+      "descricao": "Cabide de veludo fino antideslizante, organizador colmeia para gaveta e divisor de prateleira para guarda-roupa.\n\nLinks dos produtos no perfil. Como afiliado, posso ganhar comissão pelas compras.",
+      "tags": [
+        "guarda-roupa",
+        "achadinhos",
+        "shopee",
+        "organização"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#achadinhos",
+        "#shopee"
+      ]
+    },
+    "tiktok": {
+      "legenda": "Como caber o dobro de roupa no mesmo guarda-roupa 🏠 Links no perfil.",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "guarda-roupa",
+        "casa",
+        "fy"
+      ]
+    },
+    "instagram": {
+      "legenda": "Cabide de veludo fino antideslizante, organizador colmeia para gaveta e divisor de prateleira para guarda-roupa.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "guarda-roupa",
+        "organizacao"
+      ]
+    },
+    "pinterest": {
+      "titulo": "Organização de guarda-roupa pequeno",
+      "descricao": "Cabide de veludo fino antideslizante, organizador colmeia para gaveta e divisor de prateleira para guarda-roupa. Contém link de afiliado."
+    },
+    "x": {
+      "texto": "Como caber o dobro de roupa no mesmo guarda-roupa: cabide de veludo fino antideslizante, organizador colmeia para gaveta e divisor de prateleira para guarda-roupa. Links no perfil."
+    },
+    "facebook": {
+      "legenda": "Cabide de veludo fino antideslizante, organizador colmeia para gaveta e divisor de prateleira para guarda-roupa.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "guarda-roupa"
+      ]
+    }
+  }
+}

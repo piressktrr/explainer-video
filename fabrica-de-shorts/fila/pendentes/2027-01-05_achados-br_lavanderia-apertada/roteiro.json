@@ -1,0 +1,151 @@
+{
+  "id": "2027-01-05_achados-br_lavanderia-apertada",
+  "canal": "achados-br",
+  "idioma": "pt-br",
+  "provisorio": true,
+  "paleta": "menta",
+  "titulo": "Como a lavanderia apertada ganha espaço na parede",
+  "produtos": [
+    {
+      "nome": "Varal retrátil de parede",
+      "busca": "varal retratil parede",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/1.jpg"
+    },
+    {
+      "nome": "Cesto de roupa dobrável",
+      "busca": "cesto roupa dobravel",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/2.jpg"
+    },
+    {
+      "nome": "Prateleira para cima da máquina de lavar",
+      "busca": "prateleira sobre maquina de lavar",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/3.jpg"
+    }
+  ],
+  "cenas": [
+    {
+      "fala": "Área de serviço do tamanho de um armário, roupa secando na sala.",
+      "texto_tela": "roupa na sala",
+      "icone": "nuvem",
+      "fundo": "raios",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Repara: a parede e o espaço em cima da máquina estão vazios.",
+      "texto_tela": "parede vazia",
+      "icone": "olho",
+      "fundo": "pontos",
+      "movimento": "zoom"
+    },
+    {
+      "fala": "Um varal retrátil abre quando precisa e some na parede depois.",
+      "texto_tela": "varal que some",
+      "icone": "seta-baixo",
+      "fundo": "listras",
+      "imagem": "produto:1",
+      "preco": "produto:1",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Um cesto dobrável vira uma fatia fina quando está vazio.",
+      "texto_tela": "cesto que dobra",
+      "icone": "caixa",
+      "fundo": "liso",
+      "movimento": "gira",
+      "imagem": "produto:2",
+      "preco": "produto:2",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "E uma prateleira por cima da máquina guarda sabão e amaciante.",
+      "texto_tela": "sabão no alto",
+      "icone": "seta-cima",
+      "fundo": "raios",
+      "imagem": "produto:3",
+      "preco": "produto:3",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "A roupa seca no lugar dela e a sala volta a ser sala.",
+      "texto_tela": "a sala é sala",
+      "icone": "casa",
+      "fundo": "pontos",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Links no perfil. Sua roupa seca onde hoje?",
+      "texto_tela": "onde sua roupa seca?",
+      "icone": "sol",
+      "fundo": "listras"
+    }
+  ],
+  "miniatura": {
+    "texto": "ganha parede",
+    "icone": "seta-cima",
+    "layout": "zoom"
+  },
+  "arco": {
+    "gancho": "lavanderia minúscula",
+    "virada": "a parede e o espaço acima da máquina estão sobrando",
+    "fecho": "dá para estender e guardar sem invadir a casa",
+    "virada_cena": 2
+  },
+  "cena_realista_ia": false,
+  "metadados": {
+    "youtube": {
+      "titulo": "Como a lavanderia apertada ganha espaço na parede",
+      "descricao": "Varal retrátil de parede, cesto de roupa dobrável e prateleira para cima da máquina de lavar.\n\nLinks dos produtos no perfil. Como afiliado, posso ganhar comissão pelas compras.",
+      "tags": [
+        "lavanderia",
+        "achadinhos",
+        "shopee",
+        "organização"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#achadinhos",
+        "#shopee"
+      ]
+    },
+    "tiktok": {
+      "legenda": "Como a lavanderia apertada ganha espaço na parede 🏠 Links no perfil.",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "lavanderia",
+        "casa",
+        "fy"
+      ]
+    },
+    "instagram": {
+      "legenda": "Varal retrátil de parede, cesto de roupa dobrável e prateleira para cima da máquina de lavar.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "lavanderia",
+        "organizacao"
+      ]
+    },
+    "pinterest": {
+      "titulo": "Organização de lavanderia pequena",
+      "descricao": "Varal retrátil de parede, cesto de roupa dobrável e prateleira para cima da máquina de lavar. Contém link de afiliado."
+    },
+    "x": {
+      "texto": "Como a lavanderia apertada ganha espaço na parede: varal retrátil de parede, cesto de roupa dobrável e prateleira para cima da máquina de lavar. Links no perfil."
+    },
+    "facebook": {
+      "legenda": "Varal retrátil de parede, cesto de roupa dobrável e prateleira para cima da máquina de lavar.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "lavanderia"
+      ]
+    }
+  }
+}

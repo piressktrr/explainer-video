@@ -1,0 +1,151 @@
+{
+  "id": "2027-01-18_achados-br_limpeza-sem-fim",
+  "canal": "achados-br",
+  "idioma": "pt-br",
+  "provisorio": true,
+  "paleta": "laranja",
+  "titulo": "Por que limpar a casa parece não ter fim",
+  "produtos": [
+    {
+      "nome": "Escova de limpeza elétrica",
+      "busca": "escova limpeza eletrica giratoria",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/1.jpg"
+    },
+    {
+      "nome": "Mop spray",
+      "busca": "mop spray",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/2.jpg"
+    },
+    {
+      "nome": "Rodo de pia",
+      "busca": "rodo de pia silicone",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/3.jpg"
+    }
+  ],
+  "cenas": [
+    {
+      "fala": "Você limpa o banheiro, a cozinha, e quando volta, o banheiro já precisa de novo.",
+      "texto_tela": "nunca acaba",
+      "icone": "ampulheta",
+      "fundo": "raios",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Parte do problema é usar pano e esponja para tudo. Cada tarefa demora o dobro.",
+      "texto_tela": "esponja pra tudo",
+      "icone": "gota",
+      "fundo": "pontos",
+      "movimento": "zoom"
+    },
+    {
+      "fala": "Uma escova elétrica giratória esfrega rejunte e azulejo por você.",
+      "texto_tela": "escova que gira",
+      "icone": "raio",
+      "fundo": "listras",
+      "imagem": "produto:1",
+      "preco": "produto:1",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Um mop spray lava o chão sem balde.",
+      "texto_tela": "chão sem balde",
+      "icone": "casa",
+      "fundo": "liso",
+      "movimento": "gira",
+      "imagem": "produto:2",
+      "preco": "produto:2",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "E um rodo de pia puxa a água da bancada em segundos.",
+      "texto_tela": "bancada seca",
+      "icone": "seta-baixo",
+      "fundo": "raios",
+      "imagem": "produto:3",
+      "preco": "produto:3",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "A faxina não some, mas fica mais curta e sobra o domingo.",
+      "texto_tela": "sobra o domingo",
+      "icone": "sol",
+      "fundo": "pontos",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Links no perfil. Qual parte da faxina você mais odeia?",
+      "texto_tela": "a parte mais odiada",
+      "icone": "interrogacao",
+      "fundo": "listras"
+    }
+  ],
+  "miniatura": {
+    "texto": "limpa mais rápido",
+    "icone": "raio",
+    "layout": "faixa"
+  },
+  "arco": {
+    "gancho": "limpeza que nunca termina",
+    "virada": "as ferramentas erradas fazem cada tarefa demorar mais",
+    "fecho": "a limpeza fica mais rápida e sobra tempo",
+    "virada_cena": 2
+  },
+  "cena_realista_ia": false,
+  "metadados": {
+    "youtube": {
+      "titulo": "Por que limpar a casa parece não ter fim",
+      "descricao": "Escova de limpeza elétrica, mop spray e rodo de pia.\n\nLinks dos produtos no perfil. Como afiliado, posso ganhar comissão pelas compras.",
+      "tags": [
+        "limpeza",
+        "achadinhos",
+        "shopee",
+        "organização"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#achadinhos",
+        "#shopee"
+      ]
+    },
+    "tiktok": {
+      "legenda": "Por que limpar a casa parece não ter fim 🏠 Links no perfil.",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "limpeza",
+        "casa",
+        "fy"
+      ]
+    },
+    "instagram": {
+      "legenda": "Escova de limpeza elétrica, mop spray e rodo de pia.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "limpeza",
+        "organizacao"
+      ]
+    },
+    "pinterest": {
+      "titulo": "Ferramentas para limpeza mais rápida",
+      "descricao": "Escova de limpeza elétrica, mop spray e rodo de pia. Contém link de afiliado."
+    },
+    "x": {
+      "texto": "Por que limpar a casa parece não ter fim: escova de limpeza elétrica, mop spray e rodo de pia. Links no perfil."
+    },
+    "facebook": {
+      "legenda": "Escova de limpeza elétrica, mop spray e rodo de pia.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "limpeza"
+      ]
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "id": "2027-01-19_achados-br_pia-do-banheiro",
+  "canal": "achados-br",
+  "idioma": "pt-br",
+  "provisorio": true,
+  "paleta": "menta",
+  "titulo": "A pia do banheiro pode ficar seca o dia todo",
+  "produtos": [
+    {
+      "nome": "Dispenser de sabonete líquido",
+      "busca": "dispenser sabonete liquido banheiro",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/1.jpg"
+    },
+    {
+      "nome": "Tapete secador para pia",
+      "busca": "tapete secador pia diatomita",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/2.jpg"
+    },
+    {
+      "nome": "Suporte para escova de cabelo e secador",
+      "busca": "suporte secador cabelo parede",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/3.jpg"
+    }
+  ],
+  "cenas": [
+    {
+      "fala": "A pia do banheiro tem uma poça permanente e um sabonete derretendo dentro dela.",
+      "texto_tela": "sabonete derretendo",
+      "icone": "gota",
+      "fundo": "raios",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Coisa deitada na bancada molhada nunca seca.",
+      "texto_tela": "nunca seca",
+      "icone": "nuvem",
+      "fundo": "pontos",
+      "movimento": "zoom"
+    },
+    {
+      "fala": "Um dispenser troca a barra derretida por sabonete líquido.",
+      "texto_tela": "adeus barra",
+      "icone": "estrela",
+      "fundo": "listras",
+      "imagem": "produto:1",
+      "preco": "produto:1",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Um tapete secador embaixo dos potes absorve a água que escorre.",
+      "texto_tela": "tapete que seca",
+      "icone": "casa",
+      "fundo": "liso",
+      "movimento": "gira",
+      "imagem": "produto:2",
+      "preco": "produto:2",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "E um suporte de parede tira o secador e a escova de cabelo da bancada.",
+      "texto_tela": "secador na parede",
+      "icone": "raio",
+      "fundo": "raios",
+      "imagem": "produto:3",
+      "preco": "produto:3",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Bancada seca, com três coisas em cima. Dá até para apoiar o celular.",
+      "texto_tela": "bancada seca",
+      "icone": "coracao",
+      "fundo": "pontos",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Links no perfil. Quantas coisas tem na sua pia agora?",
+      "texto_tela": "conta sua pia",
+      "icone": "numero:9",
+      "fundo": "listras"
+    }
+  ],
+  "miniatura": {
+    "texto": "pia seca",
+    "icone": "gota",
+    "layout": "zoom"
+  },
+  "arco": {
+    "gancho": "pia do banheiro sempre molhada e cheia de coisas",
+    "virada": "os objetos ficam deitados na poça",
+    "fecho": "a pia seca e com poucas coisas",
+    "virada_cena": 2
+  },
+  "cena_realista_ia": false,
+  "metadados": {
+    "youtube": {
+      "titulo": "A pia do banheiro pode ficar seca o dia todo",
+      "descricao": "Dispenser de sabonete líquido, tapete secador para pia e suporte para escova de cabelo e secador.\n\nLinks dos produtos no perfil. Como afiliado, posso ganhar comissão pelas compras.",
+      "tags": [
+        "banheiro",
+        "achadinhos",
+        "shopee",
+        "organização"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#achadinhos",
+        "#shopee"
+      ]
+    },
+    "tiktok": {
+      "legenda": "A pia do banheiro pode ficar seca o dia todo 🏠 Links no perfil.",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "banheiro",
+        "casa",
+        "fy"
+      ]
+    },
+    "instagram": {
+      "legenda": "Dispenser de sabonete líquido, tapete secador para pia e suporte para escova de cabelo e secador.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "banheiro",
+        "organizacao"
+      ]
+    },
+    "pinterest": {
+      "titulo": "Organização da pia do banheiro",
+      "descricao": "Dispenser de sabonete líquido, tapete secador para pia e suporte para escova de cabelo e secador. Contém link de afiliado."
+    },
+    "x": {
+      "texto": "A pia do banheiro pode ficar seca o dia todo: dispenser de sabonete líquido, tapete secador para pia e suporte para escova de cabelo e secador. Links no perfil."
+    },
+    "facebook": {
+      "legenda": "Dispenser de sabonete líquido, tapete secador para pia e suporte para escova de cabelo e secador.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "banheiro"
+      ]
+    }
+  }
+}

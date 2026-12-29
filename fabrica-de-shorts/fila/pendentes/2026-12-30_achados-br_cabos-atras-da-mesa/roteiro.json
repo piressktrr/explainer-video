@@ -1,0 +1,151 @@
+{
+  "id": "2026-12-30_achados-br_cabos-atras-da-mesa",
+  "canal": "achados-br",
+  "idioma": "pt-br",
+  "provisorio": true,
+  "paleta": "noite",
+  "titulo": "3 jeitos de sumir com os cabos atrás da mesa",
+  "produtos": [
+    {
+      "nome": "Canaleta organizadora de cabos para mesa",
+      "busca": "canaleta organizadora cabos mesa",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/1.jpg"
+    },
+    {
+      "nome": "Abraçadeira de velcro para cabos",
+      "busca": "abracadeira velcro cabos kit",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/2.jpg"
+    },
+    {
+      "nome": "Régua de tomadas com USB",
+      "busca": "regua tomadas usb filtro de linha",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/3.jpg"
+    }
+  ],
+  "cenas": [
+    {
+      "fala": "Olha atrás da sua mesa. Aposto que tem um ninho de fios ali.",
+      "texto_tela": "ninho de fios",
+      "icone": "raio",
+      "fundo": "raios",
+      "movimento": "pop"
+    },
+    {
+      "fala": "O problema não é ter muitos cabos. É que nenhum deles está preso.",
+      "texto_tela": "nada preso",
+      "icone": "cadeado",
+      "fundo": "pontos",
+      "movimento": "zoom"
+    },
+    {
+      "fala": "Uma canaleta embaixo do tampo esconde os fios e tira tudo do chão.",
+      "texto_tela": "fios no tampo",
+      "icone": "monitor",
+      "fundo": "listras",
+      "imagem": "produto:1",
+      "preco": "produto:1",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Abraçadeiras de velcro juntam os cabos do mesmo lado e soltam fácil quando precisa.",
+      "texto_tela": "velcro junta tudo",
+      "icone": "chave",
+      "fundo": "liso",
+      "movimento": "gira",
+      "imagem": "produto:2",
+      "preco": "produto:2",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "E uma régua com USB centraliza os carregadores numa tomada só.",
+      "texto_tela": "uma tomada só",
+      "icone": "raio",
+      "fundo": "raios",
+      "imagem": "produto:3",
+      "preco": "produto:3",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Mesma mesa, mesmos aparelhos. Só que agora o chão aparece.",
+      "texto_tela": "o chão aparece",
+      "icone": "estrela",
+      "fundo": "pontos",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Os links estão no perfil. Manda para quem tem um ninho de fios em casa.",
+      "texto_tela": "manda pro dono do ninho",
+      "icone": "seta-cima",
+      "fundo": "listras"
+    }
+  ],
+  "miniatura": {
+    "texto": "adeus fios",
+    "icone": "raio",
+    "layout": "zoom"
+  },
+  "arco": {
+    "gancho": "cabos embolados atrás da mesa",
+    "virada": "o problema não é a quantidade, é que nada está preso",
+    "fecho": "a mesa parece nova sem trocar nada",
+    "virada_cena": 2
+  },
+  "cena_realista_ia": false,
+  "metadados": {
+    "youtube": {
+      "titulo": "3 jeitos de sumir com os cabos atrás da mesa",
+      "descricao": "Canaleta organizadora de cabos para mesa, abraçadeira de velcro para cabos e régua de tomadas com usb.\n\nLinks dos produtos no perfil. Como afiliado, posso ganhar comissão pelas compras.",
+      "tags": [
+        "cabos",
+        "achadinhos",
+        "shopee",
+        "organização"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#achadinhos",
+        "#shopee"
+      ]
+    },
+    "tiktok": {
+      "legenda": "3 jeitos de sumir com os cabos atrás da mesa 🏠 Links no perfil.",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "cabos",
+        "casa",
+        "fy"
+      ]
+    },
+    "instagram": {
+      "legenda": "Canaleta organizadora de cabos para mesa, abraçadeira de velcro para cabos e régua de tomadas com usb.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "cabos",
+        "organizacao"
+      ]
+    },
+    "pinterest": {
+      "titulo": "Organização de cabos atrás da mesa",
+      "descricao": "Canaleta organizadora de cabos para mesa, abraçadeira de velcro para cabos e régua de tomadas com usb. Contém link de afiliado."
+    },
+    "x": {
+      "texto": "3 jeitos de sumir com os cabos atrás da mesa: canaleta organizadora de cabos para mesa, abraçadeira de velcro para cabos e régua de tomadas com usb. Links no perfil."
+    },
+    "facebook": {
+      "legenda": "Canaleta organizadora de cabos para mesa, abraçadeira de velcro para cabos e régua de tomadas com usb.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "cabos"
+      ]
+    }
+  }
+}

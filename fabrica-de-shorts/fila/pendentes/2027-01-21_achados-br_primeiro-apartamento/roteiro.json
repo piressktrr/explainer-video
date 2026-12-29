@@ -1,0 +1,151 @@
+{
+  "id": "2027-01-21_achados-br_primeiro-apartamento",
+  "canal": "achados-br",
+  "idioma": "pt-br",
+  "provisorio": true,
+  "paleta": "creme",
+  "titulo": "Como montar o primeiro apartamento só com o básico",
+  "produtos": [
+    {
+      "nome": "Extensão elétrica com várias tomadas",
+      "busca": "extensao eletrica 5 tomadas",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/1.jpg"
+    },
+    {
+      "nome": "Kit de ferramentas básico",
+      "busca": "kit ferramentas basico casa",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/2.jpg"
+    },
+    {
+      "nome": "Ganchos adesivos multiuso",
+      "busca": "ganchos adesivos multiuso kit",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/3.jpg"
+    }
+  ],
+  "cenas": [
+    {
+      "fala": "Mudou para o primeiro apartamento e a lista de compras tem duzentos itens.",
+      "texto_tela": "200 itens",
+      "icone": "nota",
+      "fundo": "raios",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Na primeira semana, quase todo problema é tomada, parafuso ou onde pendurar.",
+      "texto_tela": "os 3 problemas",
+      "icone": "texto:3",
+      "fundo": "pontos",
+      "movimento": "zoom"
+    },
+    {
+      "fala": "Uma extensão com várias tomadas resolve o quarto com uma tomada só.",
+      "texto_tela": "mais tomadas",
+      "icone": "raio",
+      "fundo": "listras",
+      "imagem": "produto:1",
+      "preco": "produto:1",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Um kit de ferramentas básico monta a cama e aperta o armário.",
+      "texto_tela": "monta a cama",
+      "icone": "chave",
+      "fundo": "liso",
+      "movimento": "gira",
+      "imagem": "produto:2",
+      "preco": "produto:2",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "E ganchos adesivos penduram toalha, chave e mochila sem furar.",
+      "texto_tela": "pendura sem furar",
+      "icone": "casa",
+      "fundo": "raios",
+      "imagem": "produto:3",
+      "preco": "produto:3",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "A casa funciona desde a primeira semana. O resto da lista pode esperar.",
+      "texto_tela": "o resto espera",
+      "icone": "relogio",
+      "fundo": "pontos",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Links no perfil. Qual foi a primeira coisa que faltou na sua casa nova?",
+      "texto_tela": "o que faltou primeiro?",
+      "icone": "interrogacao",
+      "fundo": "listras"
+    }
+  ],
+  "miniatura": {
+    "texto": "o básico",
+    "icone": "casa",
+    "layout": "diagonal"
+  },
+  "arco": {
+    "gancho": "primeiro apartamento e a lista infinita de compras",
+    "virada": "pouca coisa resolve os primeiros problemas",
+    "fecho": "a casa funciona desde a primeira semana",
+    "virada_cena": 2
+  },
+  "cena_realista_ia": false,
+  "metadados": {
+    "youtube": {
+      "titulo": "Como montar o primeiro apartamento só com o básico",
+      "descricao": "Extensão elétrica com várias tomadas, kit de ferramentas básico e ganchos adesivos multiuso.\n\nLinks dos produtos no perfil. Como afiliado, posso ganhar comissão pelas compras.",
+      "tags": [
+        "primeiro apartamento",
+        "achadinhos",
+        "shopee",
+        "organização"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#achadinhos",
+        "#shopee"
+      ]
+    },
+    "tiktok": {
+      "legenda": "Como montar o primeiro apartamento só com o básico 🏠 Links no perfil.",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "primeiroapartamento",
+        "casa",
+        "fy"
+      ]
+    },
+    "instagram": {
+      "legenda": "Extensão elétrica com várias tomadas, kit de ferramentas básico e ganchos adesivos multiuso.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "primeiroapartamento",
+        "organizacao"
+      ]
+    },
+    "pinterest": {
+      "titulo": "Itens básicos para o primeiro apartamento",
+      "descricao": "Extensão elétrica com várias tomadas, kit de ferramentas básico e ganchos adesivos multiuso. Contém link de afiliado."
+    },
+    "x": {
+      "texto": "Como montar o primeiro apartamento só com o básico: extensão elétrica com várias tomadas, kit de ferramentas básico e ganchos adesivos multiuso. Links no perfil."
+    },
+    "facebook": {
+      "legenda": "Extensão elétrica com várias tomadas, kit de ferramentas básico e ganchos adesivos multiuso.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "primeiroapartamento"
+      ]
+    }
+  }
+}

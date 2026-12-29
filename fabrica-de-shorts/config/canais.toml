@@ -1,0 +1,191 @@
+# Canais: um por nicho + idioma. O id do canal e o nome da tabela.
+# paleta: noite, laranja, menta, creme, roxo, vermelho, terror, dinheiro
+# tts_motor: kokoro (local) | edge (online) | espeak (teste) | elevenlabs (online, pago; chave no .env, voz em voz_elevenlabs) | chatterbox (local, gratis, MIT; voz_referencia e chatterbox_exagero)
+# vozes kokoro: pt-br -> pm_alex, pf_dora, pm_santa | es -> em_alex, ef_dora | en-us -> am_michael, af_heart...
+# Campos "publico", "tom" e "regras" entram no prompt da IA.
+
+[canais.achados-br]
+nome = "Casa Achada (BR)"
+prompt_extra = "achados"
+idioma = "pt-br"
+nicho = "achados baratos para quarto, casa e setup, com link de afiliado (Shopee/Mercado Livre)"
+publico = "jovens de 16 a 30 anos no Brasil que querem melhorar o quarto/setup gastando pouco"
+tom = "animado, direto, frases curtas, sem exagero; nunca finge que testou o produto"
+regras = """
+- Produtos REAIS escolhidos pelo Pedrao, com foto do proprio anuncio (nunca produto gerado por IA: a Shopee corta a comissao).
+- Nunca invente preco, avaliacao ou depoimento ('comprei e amei', 'mudou minha vida'). Fale do que o produto faz.
+- Faixa de preco do tema (ex.: 'abaixo de R$ 30') so vale se o Pedrao confirmar os precos.
+- Chamada final: 'link no perfil' (TikTok/Instagram) ou 'link no pin' (Pinterest). Sem 'link na descricao' no TikTok.
+"""
+paleta = "creme"
+voz = "pf_dora"                      # voz do Kokoro (reserva, usada sem a chave do ElevenLabs)
+tts_motor = "chatterbox"              # chatterbox (gratis, local) | elevenlabs (pago) | kokoro
+voz_referencia = ""                   # ex.: "assets/vozes/casa-achada.wav" (5 a 15 s, de quem autorizou); vazio = voz padrao
+chatterbox_exagero = 0.45
+voz_elevenlabs = "pqHfZKP75CvOlQylNhV4"   # Bill: masculina, confiavel (troque pelo id de outra voz se quiser)
+velocidade = 1.1
+marca = "@casaachada"
+efeitos = true
+plataformas = ["tiktok", "pinterest", "youtube", "instagram"]
+
+[canais.curiosidades-br]
+nome = "Curiosidades em Traço Forte (BR)"
+idioma = "pt-br"
+nicho = "curiosidades de ciência, natureza, história e espaço"
+publico = "brasileiros de 13 a 35 anos que gostam de fatos surpreendentes"
+tom = "curioso, rápido, com uma virada no meio; linguagem falada brasileira"
+regras = """
+- So fatos verificaveis; liste 1 a 3 fontes confiaveis em 'fontes' (enciclopedia, universidade, agencia oficial).
+- Nada de 'voce nao vai acreditar' ou clickbait que o video nao entrega.
+- Sem temas de saude, financas, politica ou conselho juridico (regra do YouTube para personas de IA).
+"""
+paleta = "noite"
+voz = "pm_alex"
+velocidade = 1.08
+marca = "@curiosidadestracoforte"
+efeitos = true
+plataformas = ["tiktok", "youtube", "instagram", "x"]
+
+[canais.curiosidades-es]
+nome = "Datos curiosos (ES, fase 2)"
+idioma = "es"
+nicho = "datos curiosos de ciencia, naturaleza, historia y espacio"
+publico = "hispanohablantes de México y Latinoamérica, 13 a 35 años"
+tom = "curioso, rápido, español neutro latinoamericano"
+regras = """
+- Mismas reglas del canal curiosidades-br. Adapte referencias culturales para México/Latinoamérica.
+"""
+paleta = "roxo"
+voz = "em_alex"
+velocidade = 1.05
+marca = "@datostrazofuerte"
+efeitos = true
+plataformas = ["tiktok", "youtube"]
+
+[canais.teste]
+nome = "Canal de teste"
+idioma = "pt-br"
+nicho = "curiosidades"
+paleta = "noite"
+voz = "pm_alex"
+velocidade = 1.08
+marca = "@seucanal"
+efeitos = true
+plataformas = ["youtube"]
+
+[canais.historinhas-br]
+nome = "Historinhas do Tico (BR)"
+prompt_extra = "historinhas"
+cor_mascote = "#5b4bff"   # o Tico tem sempre esta cor neste canal
+idioma = "pt-br"
+nicho = "historinhas curtas animadas do dia a dia com o personagem original Tico"
+publico = "brasileiros de 10 a 30 anos que gostam de histórias engraçadas e identificáveis"
+tom = "narrador contando causo, humor leve, final com virada"
+regras = """
+- Personagem original 'Tico' (icone personagem:EXPRESSAO:COR). Nunca use personagens de outros canais, desenhos ou marcas.
+- Situações do dia a dia (escola, trabalho, família, internet) com virada no final.
+- Histórias em partes (Parte 1, Parte 2) para puxar o próximo vídeo.
+"""
+paleta = "menta"
+voz = "pm_santa"                     # voz do Kokoro (reserva)
+tts_motor = "chatterbox"
+voz_referencia = ""                   # ex.: "assets/vozes/tico.wav"
+chatterbox_exagero = 0.6
+voz_elevenlabs = "nPczCjzI2devNBz1zQrb"   # Brian: masculina, grave, de narracao
+velocidade = 1.06
+marca = "@historinhasdotico"
+efeitos = true
+plataformas = ["tiktok", "youtube", "instagram"]
+
+[canais.historias-dormir-en]
+nome = "Sleepy History in Bold Lines (EN, vídeo longo)"
+idioma = "en-gb"
+formato = "longo"           # horizontal 1920x1080 para YouTube
+ritmo = "calmo"             # sem whoosh, sem flash, transicoes lentas, pausas maiores
+legendas = false            # videos para dormir costumam ir sem legenda queimada
+nicho = "calm bedtime history: daily life in past eras, told slowly"
+publico = "English-speaking adults who fall asleep to calm history narration"
+tom = "slow, gentle, second person ('imagine you...'), no cliffhangers, no violence"
+regras = """
+- Facts must be well established; list sources in 'fontes'. Gentle and accurate, never sensational.
+- Original research and script for every episode (YouTube 'inauthentic content' rule): no reading Wikipedia aloud.
+- One long episode per week (20 to 60 min) built from chapters; this queue item is a short sample.
+"""
+paleta = "noite"
+voz = "bm_george"
+velocidade = 0.88
+pausa = 0.7
+marca = "sleepy history"
+efeitos = false
+plataformas = ["youtube"]
+
+[canais.tutoriais-ia-br]
+nome = "IA na Prática (BR, tutoriais)"
+prompt_extra = "tutoriais"
+idioma = "pt-br"
+nicho = "tutoriais curtos de ferramentas de IA grátis para estudar e trabalhar"
+publico = "estudantes e profissionais brasileiros de 16 a 35 anos"
+tom = "didático, direto, passo a passo, sem exagero sobre o que a ferramenta faz"
+regras = """
+- Cada passo mostra um print REAL da tela feito pelo Pedrao (imagem 'telas/N.png', estilo_imagem 'moldura').
+- So recursos que existem e foram testados; diga se e gratis e qual o limite. Nada de 'essa IA vai substituir...'.
+- Sem conselho financeiro, juridico ou de saude.
+"""
+paleta = "menta"
+voz = "pm_alex"
+velocidade = 1.1
+marca = "@ianapratica"
+efeitos = true
+plataformas = ["youtube", "tiktok", "instagram"]
+
+[canais.fe-br]
+nome = "Uma Palavra (BR, reflexão curta de fé)"
+idioma = "pt-br"
+ritmo = "calmo"
+nicho = "reflexões curtas e acolhedoras a partir de um versículo bíblico"
+publico = "cristãos brasileiros de todas as idades"
+tom = "acolhedor, calmo, simples; nunca julgador"
+regras = """
+- O versiculo e citado pela referencia (livro capitulo:versiculo) e parafraseado; citacao literal so curta e com o nome da traducao.
+- A voz nao finge ser pastor, padre ou pessoa real. Sem promessas de cura, dinheiro ou prosperidade. Sem politica.
+- Risco: canais religiosos feitos com IA em massa foram derrubados em 2026. Cada reflexao precisa de texto proprio.
+"""
+paleta = "creme"
+voz = "pm_alex"
+velocidade = 0.98
+marca = "@umapalavra"
+efeitos = false
+plataformas = ["youtube", "tiktok", "instagram"]
+
+[canais.lofi-br]
+nome = "Lofi do Tico (compilados de música)"
+idioma = "pt-br"
+formato = "longo"
+nicho = "compilados longos de lo-fi e jazz chill para estudar, trabalhar e dormir, com música original"
+publico = "estudantes e quem trabalha ouvindo música"
+paleta = "noite"
+cor_mascote = "#5b4bff"
+marca = "lofi do tico"
+texto_miniatura = ""
+plataformas = ["youtube"]
+
+[canais.lofi-en]
+nome = "Tico Lofi (EN compilations)"
+idioma = "en"
+formato = "longo"
+nicho = "long lofi and chill jazz compilations with original music"
+publico = "students and remote workers worldwide"
+paleta = "noite"
+cor_mascote = "#5b4bff"
+marca = "tico lofi"
+plataformas = ["youtube"]
+
+[canais.taverna-en]
+nome = "Tico's Tavern (EN, medieval ambience)"
+idioma = "en"
+formato = "longo"
+nicho = "long medieval tavern music with rain and fireplace ambience (fantasy, D&D, reading, sleep)"
+publico = "fantasy fans, tabletop RPG players, readers and students worldwide"
+cor_mascote = "#5b4bff"
+marca = "tico's tavern"
+plataformas = ["youtube"]

@@ -1,0 +1,149 @@
+{
+  "id": "2026-12-25_achados-br_dormir-melhor",
+  "canal": "achados-br",
+  "idioma": "pt-br",
+  "provisorio": true,
+  "paleta": "roxo",
+  "titulo": "Luz da rua entrando no quarto à noite?",
+  "produtos": [
+    {
+      "nome": "Máscara de dormir 3D",
+      "busca": "mascara de dormir 3d",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/1.jpg"
+    },
+    {
+      "nome": "Luminária de toque com luz quente",
+      "busca": "luminaria touch luz quente recarregavel",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/2.jpg"
+    },
+    {
+      "nome": "Umidificador pequeno USB",
+      "busca": "umidificador usb pequeno",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/3.jpg"
+    }
+  ],
+  "cenas": [
+    {
+      "fala": "Luz do poste entrando pela janela e o quarto nunca fica escuro de verdade?",
+      "texto_tela": "luz da rua?",
+      "icone": "lua",
+      "fundo": "raios",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Dá para resolver sem cortina blackout cara e sem mexer na janela.",
+      "texto_tela": "sem obra",
+      "icone": "casa",
+      "fundo": "pontos"
+    },
+    {
+      "fala": "O primeiro passo é no rosto: uma máscara de dormir com formato 3D bloqueia a luz sem apertar os olhos.",
+      "texto_tela": "escuro no rosto",
+      "icone": "olho",
+      "fundo": "listras",
+      "imagem": "produto:1",
+      "preco": "produto:1",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Para ler antes de dormir, troca a luz forte do teto por uma luminária de toque com luz quente.",
+      "texto_tela": "troca a luz do teto",
+      "icone": "lampada",
+      "fundo": "liso",
+      "imagem": "produto:2",
+      "preco": "produto:2",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "E se o ar do quarto fica seco à noite, um umidificador pequeno deixa o ambiente mais confortável.",
+      "texto_tela": "ar mais confortável",
+      "icone": "nuvem",
+      "fundo": "raios",
+      "imagem": "produto:3",
+      "preco": "produto:3",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Escuro, luz baixa e ar agradável. O quarto vira lugar de descansar, não de rolar a tela.",
+      "texto_tela": "lugar de descansar",
+      "icone": "coracao",
+      "fundo": "pontos",
+      "movimento": "zoom"
+    },
+    {
+      "fala": "Deixei os três no link do perfil. Salva para montar o seu cantinho de sono aos poucos.",
+      "texto_tela": "monte aos poucos",
+      "icone": "presente",
+      "fundo": "listras"
+    }
+  ],
+  "miniatura": {
+    "texto": "luz da rua?",
+    "icone": "lua",
+    "layout": "base"
+  },
+  "metadados": {
+    "youtube": {
+      "titulo": "Luz da rua entrando no quarto à noite?",
+      "descricao": "Máscara de dormir 3D, luminária de toque e umidificador pequeno.\n\nLinks dos produtos no perfil. Como afiliado, posso ganhar comissão pelas compras.",
+      "tags": [
+        "sono",
+        "achadinhos",
+        "quarto",
+        "shopee"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#achadinhos",
+        "#shopee"
+      ]
+    },
+    "tiktok": {
+      "legenda": "Kit barato para dormir melhor 🌙 Links no perfil.",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "casa",
+        "setup",
+        "fy"
+      ]
+    },
+    "instagram": {
+      "legenda": "Máscara 3D, luz quente e umidificador pequeno.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "decoracao",
+        "setup"
+      ]
+    },
+    "pinterest": {
+      "titulo": "3 achados baratos para dormir melhor",
+      "descricao": "Máscara de dormir 3D, luminária touch com luz quente e umidificador USB para o quarto. Contém link de afiliado."
+    },
+    "x": {
+      "texto": "Kit barato pra dormir melhor: máscara 3D, luminária de luz quente e umidificador pequeno. Links no perfil."
+    },
+    "facebook": {
+      "legenda": "Máscara 3D, luz quente e umidificador pequeno.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "decoracao"
+      ]
+    }
+  },
+  "arco": {
+    "gancho": "luz do poste não deixa o quarto escurecer",
+    "virada": "dá para resolver sem cortina blackout cara nem obra",
+    "fecho": "quarto escuro, luz baixa e ar confortável",
+    "virada_cena": 2
+  },
+  "cena_realista_ia": false
+}

@@ -1,0 +1,151 @@
+{
+  "id": "2027-01-09_achados-br_cantinho-do-cafe",
+  "canal": "achados-br",
+  "idioma": "pt-br",
+  "provisorio": true,
+  "paleta": "laranja",
+  "titulo": "3 ideias para montar o cantinho do café",
+  "produtos": [
+    {
+      "nome": "Suporte para cápsulas de café",
+      "busca": "suporte capsulas cafe",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/1.jpg"
+    },
+    {
+      "nome": "Porta xícaras de parede",
+      "busca": "porta xicaras parede",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/2.jpg"
+    },
+    {
+      "nome": "Bandeja organizadora para bancada",
+      "busca": "bandeja organizadora bancada cafe",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/3.jpg"
+    }
+  ],
+  "cenas": [
+    {
+      "fala": "Pó de café num canto, xícara no outro, açúcar sumido. Todo dia de manhã.",
+      "texto_tela": "café espalhado",
+      "icone": "caneca",
+      "fundo": "raios",
+      "movimento": "pop"
+    },
+    {
+      "fala": "O truque é juntar tudo num cantinho só, perto da tomada.",
+      "texto_tela": "um cantinho só",
+      "icone": "pin",
+      "fundo": "pontos",
+      "movimento": "zoom"
+    },
+    {
+      "fala": "Um suporte para cápsulas ou sachês deixa tudo à vista.",
+      "texto_tela": "tudo à vista",
+      "icone": "olho",
+      "fundo": "listras",
+      "imagem": "produto:1",
+      "preco": "produto:1",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Um porta-xícaras de parede libera o armário.",
+      "texto_tela": "xícara na parede",
+      "icone": "seta-cima",
+      "fundo": "liso",
+      "movimento": "gira",
+      "imagem": "produto:2",
+      "preco": "produto:2",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "E uma bandeja segura açúcar, colher e filtro sem espalhar.",
+      "texto_tela": "tudo na bandeja",
+      "icone": "estrela",
+      "fundo": "raios",
+      "imagem": "produto:3",
+      "preco": "produto:3",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Agora o café sai em dois minutos, mesmo com sono.",
+      "texto_tela": "café em 2 minutos",
+      "icone": "relogio",
+      "fundo": "pontos",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Links no perfil. Seu café é coado, de cápsula ou solúvel?",
+      "texto_tela": "coado, cápsula ou solúvel?",
+      "icone": "interrogacao",
+      "fundo": "listras"
+    }
+  ],
+  "miniatura": {
+    "texto": "cantinho do café",
+    "icone": "caneca",
+    "layout": "zoom"
+  },
+  "arco": {
+    "gancho": "café espalhado pela bancada da cozinha",
+    "virada": "um cantinho só para o café junta tudo",
+    "fecho": "o café da manhã fica pronto mais rápido",
+    "virada_cena": 2
+  },
+  "cena_realista_ia": false,
+  "metadados": {
+    "youtube": {
+      "titulo": "3 ideias para montar o cantinho do café",
+      "descricao": "Suporte para cápsulas de café, porta xícaras de parede e bandeja organizadora para bancada.\n\nLinks dos produtos no perfil. Como afiliado, posso ganhar comissão pelas compras.",
+      "tags": [
+        "café",
+        "achadinhos",
+        "shopee",
+        "organização"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#achadinhos",
+        "#shopee"
+      ]
+    },
+    "tiktok": {
+      "legenda": "3 ideias para montar o cantinho do café 🏠 Links no perfil.",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "café",
+        "casa",
+        "fy"
+      ]
+    },
+    "instagram": {
+      "legenda": "Suporte para cápsulas de café, porta xícaras de parede e bandeja organizadora para bancada.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "café",
+        "organizacao"
+      ]
+    },
+    "pinterest": {
+      "titulo": "Cantinho do café na cozinha",
+      "descricao": "Suporte para cápsulas de café, porta xícaras de parede e bandeja organizadora para bancada. Contém link de afiliado."
+    },
+    "x": {
+      "texto": "3 ideias para montar o cantinho do café: suporte para cápsulas de café, porta xícaras de parede e bandeja organizadora para bancada. Links no perfil."
+    },
+    "facebook": {
+      "legenda": "Suporte para cápsulas de café, porta xícaras de parede e bandeja organizadora para bancada.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "café"
+      ]
+    }
+  }
+}

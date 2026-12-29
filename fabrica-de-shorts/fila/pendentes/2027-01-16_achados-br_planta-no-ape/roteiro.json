@@ -1,0 +1,151 @@
+{
+  "id": "2027-01-16_achados-br_planta-no-ape",
+  "canal": "achados-br",
+  "idioma": "pt-br",
+  "provisorio": true,
+  "paleta": "menta",
+  "titulo": "Planta morrendo no apartamento?",
+  "produtos": [
+    {
+      "nome": "Vaso autoirrigável",
+      "busca": "vaso autoirrigavel",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/1.jpg"
+    },
+    {
+      "nome": "Suporte de planta para janela",
+      "busca": "suporte planta janela prateleira",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/2.jpg"
+    },
+    {
+      "nome": "Borrifador de água",
+      "busca": "borrifador agua plantas",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/3.jpg"
+    }
+  ],
+  "cenas": [
+    {
+      "fala": "Comprou uma planta, deu carinho e em duas semanas ela estava triste.",
+      "texto_tela": "planta triste",
+      "icone": "arvore",
+      "fundo": "raios",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Muitas vezes é excesso de água ou pouca luz, não falta de cuidado.",
+      "texto_tela": "água demais?",
+      "icone": "gota",
+      "fundo": "pontos",
+      "movimento": "zoom"
+    },
+    {
+      "fala": "Um vaso autoirrigável puxa a água aos poucos, na medida.",
+      "texto_tela": "água na medida",
+      "icone": "gota",
+      "fundo": "listras",
+      "imagem": "produto:1",
+      "preco": "produto:1",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Um suporte perto da janela leva a planta para onde tem luz.",
+      "texto_tela": "perto da luz",
+      "icone": "sol",
+      "fundo": "liso",
+      "movimento": "gira",
+      "imagem": "produto:2",
+      "preco": "produto:2",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "E um borrifador ajuda as folhas que gostam de umidade.",
+      "texto_tela": "folha borrifada",
+      "icone": "nuvem",
+      "fundo": "raios",
+      "imagem": "produto:3",
+      "preco": "produto:3",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "A planta certa, no lugar certo, com água na medida.",
+      "texto_tela": "no lugar certo",
+      "icone": "coracao",
+      "fundo": "pontos",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Links no perfil. Pesquise o nome da sua planta antes: cada uma gosta de uma coisa. Qual é a sua?",
+      "texto_tela": "qual é a sua planta?",
+      "icone": "interrogacao",
+      "fundo": "listras"
+    }
+  ],
+  "miniatura": {
+    "texto": "planta viva",
+    "icone": "arvore",
+    "layout": "topo"
+  },
+  "arco": {
+    "gancho": "planta que morre no apartamento",
+    "virada": "o problema costuma ser água demais ou luz de menos",
+    "fecho": "a planta fica no lugar certo e com água na medida",
+    "virada_cena": 2
+  },
+  "cena_realista_ia": false,
+  "metadados": {
+    "youtube": {
+      "titulo": "Planta morrendo no apartamento?",
+      "descricao": "Vaso autoirrigável, suporte de planta para janela e borrifador de água.\n\nLinks dos produtos no perfil. Como afiliado, posso ganhar comissão pelas compras.",
+      "tags": [
+        "plantas",
+        "achadinhos",
+        "shopee",
+        "organização"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#achadinhos",
+        "#shopee"
+      ]
+    },
+    "tiktok": {
+      "legenda": "Planta morrendo no apartamento? 🏠 Links no perfil.",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "plantas",
+        "casa",
+        "fy"
+      ]
+    },
+    "instagram": {
+      "legenda": "Vaso autoirrigável, suporte de planta para janela e borrifador de água.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "plantas",
+        "organizacao"
+      ]
+    },
+    "pinterest": {
+      "titulo": "Cuidados com plantas em apartamento",
+      "descricao": "Vaso autoirrigável, suporte de planta para janela e borrifador de água. Contém link de afiliado."
+    },
+    "x": {
+      "texto": "Planta morrendo no apartamento?: vaso autoirrigável, suporte de planta para janela e borrifador de água. Links no perfil."
+    },
+    "facebook": {
+      "legenda": "Vaso autoirrigável, suporte de planta para janela e borrifador de água.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "plantas"
+      ]
+    }
+  }
+}

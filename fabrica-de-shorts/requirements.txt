@@ -1,0 +1,9 @@
+# nucleo (obrigatorio)
+pillow>=10
+numpy>=1.26
+requests>=2.31
+kokoro-onnx>=0.4
+soundfile>=0.12
+scipy>=1.11
+# opcional: voz online da Microsoft (mais idiomas)
+edge-tts>=6.1

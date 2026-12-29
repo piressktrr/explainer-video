@@ -1,0 +1,151 @@
+{
+  "id": "2027-01-03_achados-br_mesa-pequena",
+  "canal": "achados-br",
+  "idioma": "pt-br",
+  "provisorio": true,
+  "paleta": "creme",
+  "titulo": "Mesa pequena não precisa ser mesa bagunçada",
+  "produtos": [
+    {
+      "nome": "Suporte para notebook ajustável",
+      "busca": "suporte notebook ajustavel aluminio",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/1.jpg"
+    },
+    {
+      "nome": "Organizador de mesa com gavetas",
+      "busca": "organizador mesa escritorio gavetas",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/2.jpg"
+    },
+    {
+      "nome": "Luminária de mesa com garra",
+      "busca": "luminaria mesa garra led",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/3.jpg"
+    }
+  ],
+  "cenas": [
+    {
+      "fala": "Mesa de sessenta centímetros, notebook, caderno, copo e nenhum espaço para o cotovelo.",
+      "texto_tela": "sem espaço pro cotovelo",
+      "icone": "monitor",
+      "fundo": "raios",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Em mesa pequena, o espaço que sobra é para cima.",
+      "texto_tela": "o espaço é para cima",
+      "icone": "seta-cima",
+      "fundo": "pontos",
+      "movimento": "zoom"
+    },
+    {
+      "fala": "Um suporte levanta o notebook e libera a frente para o caderno.",
+      "texto_tela": "notebook no alto",
+      "icone": "monitor",
+      "fundo": "listras",
+      "imagem": "produto:1",
+      "preco": "produto:1",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Um organizador com gavetas junta caneta, carregador e fone num cantinho.",
+      "texto_tela": "tudo num cantinho",
+      "icone": "caixa",
+      "fundo": "liso",
+      "movimento": "gira",
+      "imagem": "produto:2",
+      "preco": "produto:2",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "E uma luminária de garra presa na borda não ocupa nada do tampo.",
+      "texto_tela": "luz sem ocupar",
+      "icone": "lampada",
+      "fundo": "raios",
+      "imagem": "produto:3",
+      "preco": "produto:3",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Mesma mesa. Agora cabe o caderno aberto.",
+      "texto_tela": "caderno aberto",
+      "icone": "livro",
+      "fundo": "pontos",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Links no perfil. Mede aí: quantos centímetros tem a sua mesa?",
+      "texto_tela": "mede sua mesa",
+      "icone": "numero:60",
+      "fundo": "listras"
+    }
+  ],
+  "miniatura": {
+    "texto": "cabe tudo",
+    "icone": "monitor",
+    "layout": "faixa"
+  },
+  "arco": {
+    "gancho": "mesa pequena sem espaço para estudar",
+    "virada": "a altura é o espaço que sobra",
+    "fecho": "cabe caderno, notebook e luz",
+    "virada_cena": 2
+  },
+  "cena_realista_ia": false,
+  "metadados": {
+    "youtube": {
+      "titulo": "Mesa pequena não precisa ser mesa bagunçada",
+      "descricao": "Suporte para notebook ajustável, organizador de mesa com gavetas e luminária de mesa com garra.\n\nLinks dos produtos no perfil. Como afiliado, posso ganhar comissão pelas compras.",
+      "tags": [
+        "mesa",
+        "achadinhos",
+        "shopee",
+        "organização"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#achadinhos",
+        "#shopee"
+      ]
+    },
+    "tiktok": {
+      "legenda": "Mesa pequena não precisa ser mesa bagunçada 🏠 Links no perfil.",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "mesa",
+        "casa",
+        "fy"
+      ]
+    },
+    "instagram": {
+      "legenda": "Suporte para notebook ajustável, organizador de mesa com gavetas e luminária de mesa com garra.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "mesa",
+        "organizacao"
+      ]
+    },
+    "pinterest": {
+      "titulo": "Organização de mesa pequena para estudo",
+      "descricao": "Suporte para notebook ajustável, organizador de mesa com gavetas e luminária de mesa com garra. Contém link de afiliado."
+    },
+    "x": {
+      "texto": "Mesa pequena não precisa ser mesa bagunçada: suporte para notebook ajustável, organizador de mesa com gavetas e luminária de mesa com garra. Links no perfil."
+    },
+    "facebook": {
+      "legenda": "Suporte para notebook ajustável, organizador de mesa com gavetas e luminária de mesa com garra.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "mesa"
+      ]
+    }
+  }
+}

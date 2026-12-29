@@ -1,0 +1,151 @@
+{
+  "id": "2027-01-04_achados-br_celular-na-cama",
+  "canal": "achados-br",
+  "idioma": "pt-br",
+  "provisorio": true,
+  "paleta": "menta",
+  "titulo": "1 tomada longe da cama e 3 soluções para o celular",
+  "produtos": [
+    {
+      "nome": "Cabo carregador de 2 metros",
+      "busca": "cabo carregador 2 metros reforcado",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/1.jpg"
+    },
+    {
+      "nome": "Suporte de celular para cabeceira",
+      "busca": "suporte celular cabeceira cama",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/2.jpg"
+    },
+    {
+      "nome": "Extensão com USB",
+      "busca": "extensao tomada usb",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/3.jpg"
+    }
+  ],
+  "cenas": [
+    {
+      "fala": "A tomada do quarto fica do outro lado. O celular dorme no chão, esticado no cabo curto.",
+      "texto_tela": "celular no chão",
+      "icone": "celular",
+      "fundo": "raios",
+      "movimento": "pop"
+    },
+    {
+      "fala": "O carregador funciona. O problema é a distância até a cama.",
+      "texto_tela": "é a distância",
+      "icone": "alvo",
+      "fundo": "pontos",
+      "movimento": "zoom"
+    },
+    {
+      "fala": "Um cabo de dois metros já alcança a cabeceira.",
+      "texto_tela": "cabo que alcança",
+      "icone": "raio",
+      "fundo": "listras",
+      "imagem": "produto:1",
+      "preco": "produto:1",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Um suporte preso na lateral da cama segura o celular sem cair.",
+      "texto_tela": "suporte na cama",
+      "icone": "seta-cima",
+      "fundo": "liso",
+      "movimento": "gira",
+      "imagem": "produto:2",
+      "preco": "produto:2",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "E uma extensão com USB leva a tomada para perto de você.",
+      "texto_tela": "tomada perto",
+      "icone": "casa",
+      "fundo": "raios",
+      "imagem": "produto:3",
+      "preco": "produto:3",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Agora o despertador fica do lado do travesseiro, não no chão.",
+      "texto_tela": "do lado do travesseiro",
+      "icone": "relogio",
+      "fundo": "pontos",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Links no perfil. Onde fica a tomada do seu quarto?",
+      "texto_tela": "onde fica sua tomada?",
+      "icone": "pin",
+      "fundo": "listras"
+    }
+  ],
+  "miniatura": {
+    "texto": "tomada longe",
+    "icone": "celular",
+    "layout": "diagonal"
+  },
+  "arco": {
+    "gancho": "a tomada fica longe da cama",
+    "virada": "o problema é a distância, não o carregador",
+    "fecho": "o celular carrega do lado do travesseiro",
+    "virada_cena": 2
+  },
+  "cena_realista_ia": false,
+  "metadados": {
+    "youtube": {
+      "titulo": "1 tomada longe da cama e 3 soluções para o celular",
+      "descricao": "Cabo carregador de 2 metros, suporte de celular para cabeceira e extensão com usb.\n\nLinks dos produtos no perfil. Como afiliado, posso ganhar comissão pelas compras.",
+      "tags": [
+        "celular",
+        "achadinhos",
+        "shopee",
+        "organização"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#achadinhos",
+        "#shopee"
+      ]
+    },
+    "tiktok": {
+      "legenda": "1 tomada longe da cama e 3 soluções para o celular 🏠 Links no perfil.",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "celular",
+        "casa",
+        "fy"
+      ]
+    },
+    "instagram": {
+      "legenda": "Cabo carregador de 2 metros, suporte de celular para cabeceira e extensão com usb.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "celular",
+        "organizacao"
+      ]
+    },
+    "pinterest": {
+      "titulo": "Celular carregando perto da cama",
+      "descricao": "Cabo carregador de 2 metros, suporte de celular para cabeceira e extensão com usb. Contém link de afiliado."
+    },
+    "x": {
+      "texto": "1 tomada longe da cama e 3 soluções para o celular: cabo carregador de 2 metros, suporte de celular para cabeceira e extensão com usb. Links no perfil."
+    },
+    "facebook": {
+      "legenda": "Cabo carregador de 2 metros, suporte de celular para cabeceira e extensão com usb.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "celular"
+      ]
+    }
+  }
+}

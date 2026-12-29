@@ -1,0 +1,151 @@
+{
+  "id": "2027-01-13_achados-br_fone-e-controle",
+  "canal": "achados-br",
+  "idioma": "pt-br",
+  "provisorio": true,
+  "paleta": "noite",
+  "titulo": "Fone e controle merecem um lugar só deles",
+  "produtos": [
+    {
+      "nome": "Suporte de headset para mesa",
+      "busca": "suporte headset mesa",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/1.jpg"
+    },
+    {
+      "nome": "Suporte para controle de videogame",
+      "busca": "suporte controle videogame",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/2.jpg"
+    },
+    {
+      "nome": "Bandeja organizadora para mesa gamer",
+      "busca": "organizador mesa gamer",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/3.jpg"
+    }
+  ],
+  "cenas": [
+    {
+      "fala": "Fone em cima do teclado, controle embaixo da almofada, mesa sem espaço.",
+      "texto_tela": "tudo jogado",
+      "icone": "fone",
+      "fundo": "raios",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Quando cada coisa tem lugar fixo, você guarda sem pensar.",
+      "texto_tela": "lugar fixo",
+      "icone": "pin",
+      "fundo": "pontos",
+      "movimento": "zoom"
+    },
+    {
+      "fala": "Um suporte de headset deixa o fone pendurado e livra o tampo.",
+      "texto_tela": "fone pendurado",
+      "icone": "fone",
+      "fundo": "listras",
+      "imagem": "produto:1",
+      "preco": "produto:1",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Um suporte de controle guarda o controle em pé, pronto para a próxima partida.",
+      "texto_tela": "controle em pé",
+      "icone": "trofeu",
+      "fundo": "liso",
+      "movimento": "gira",
+      "imagem": "produto:2",
+      "preco": "produto:2",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "E uma bandeja junta pilhas, cabo e pendrive num canto só.",
+      "texto_tela": "tudo num canto",
+      "icone": "caixa",
+      "fundo": "raios",
+      "imagem": "produto:3",
+      "preco": "produto:3",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "O setup parece de foto e o controle não cai mais no chão.",
+      "texto_tela": "setup de foto",
+      "icone": "estrela",
+      "fundo": "pontos",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Links no perfil. Seu fone vive em que lugar hoje?",
+      "texto_tela": "onde vive seu fone?",
+      "icone": "interrogacao",
+      "fundo": "listras"
+    }
+  ],
+  "miniatura": {
+    "texto": "lugar do fone",
+    "icone": "fone",
+    "layout": "faixa"
+  },
+  "arco": {
+    "gancho": "fone e controle jogados na mesa",
+    "virada": "cada um precisa de um lugar fixo",
+    "fecho": "a mesa fica limpa e nada cai",
+    "virada_cena": 2
+  },
+  "cena_realista_ia": false,
+  "metadados": {
+    "youtube": {
+      "titulo": "Fone e controle merecem um lugar só deles",
+      "descricao": "Suporte de headset para mesa, suporte para controle de videogame e bandeja organizadora para mesa gamer.\n\nLinks dos produtos no perfil. Como afiliado, posso ganhar comissão pelas compras.",
+      "tags": [
+        "setup gamer",
+        "achadinhos",
+        "shopee",
+        "organização"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#achadinhos",
+        "#shopee"
+      ]
+    },
+    "tiktok": {
+      "legenda": "Fone e controle merecem um lugar só deles 🏠 Links no perfil.",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "setupgamer",
+        "casa",
+        "fy"
+      ]
+    },
+    "instagram": {
+      "legenda": "Suporte de headset para mesa, suporte para controle de videogame e bandeja organizadora para mesa gamer.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "setupgamer",
+        "organizacao"
+      ]
+    },
+    "pinterest": {
+      "titulo": "Organização de setup gamer",
+      "descricao": "Suporte de headset para mesa, suporte para controle de videogame e bandeja organizadora para mesa gamer. Contém link de afiliado."
+    },
+    "x": {
+      "texto": "Fone e controle merecem um lugar só deles: suporte de headset para mesa, suporte para controle de videogame e bandeja organizadora para mesa gamer. Links no perfil."
+    },
+    "facebook": {
+      "legenda": "Suporte de headset para mesa, suporte para controle de videogame e bandeja organizadora para mesa gamer.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "setupgamer"
+      ]
+    }
+  }
+}

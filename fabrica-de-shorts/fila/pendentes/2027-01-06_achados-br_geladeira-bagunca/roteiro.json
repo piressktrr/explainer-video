@@ -1,0 +1,151 @@
+{
+  "id": "2027-01-06_achados-br_geladeira-bagunca",
+  "canal": "achados-br",
+  "idioma": "pt-br",
+  "provisorio": true,
+  "paleta": "laranja",
+  "titulo": "Geladeira que vira bagunça em dois dias?",
+  "produtos": [
+    {
+      "nome": "Organizador de geladeira em acrílico",
+      "busca": "organizador geladeira acrilico",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/1.jpg"
+    },
+    {
+      "nome": "Porta-ovos para geladeira",
+      "busca": "porta ovos geladeira",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/2.jpg"
+    },
+    {
+      "nome": "Potes com tampa para geladeira",
+      "busca": "potes geladeira tampa empilhavel",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/3.jpg"
+    }
+  ],
+  "cenas": [
+    {
+      "fala": "Arrumou a geladeira no domingo. Na terça, já não acha o requeijão.",
+      "texto_tela": "cadê o requeijão?",
+      "icone": "interrogacao",
+      "fundo": "raios",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Sem divisão, as coisas escorregam para o fundo e somem.",
+      "texto_tela": "some no fundo",
+      "icone": "seta-baixo",
+      "fundo": "pontos",
+      "movimento": "zoom"
+    },
+    {
+      "fala": "Organizadores de acrílico viram gavetas e mostram o que tem dentro.",
+      "texto_tela": "gaveta transparente",
+      "icone": "caixa",
+      "fundo": "listras",
+      "imagem": "produto:1",
+      "preco": "produto:1",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Um porta-ovos tira os ovos da caixa de papelão e libera a porta.",
+      "texto_tela": "ovo no lugar",
+      "icone": "estrela",
+      "fundo": "liso",
+      "movimento": "gira",
+      "imagem": "produto:2",
+      "preco": "produto:2",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Potes com tampa que empilham guardam sobra de comida sem ocupar tudo.",
+      "texto_tela": "pote empilha",
+      "icone": "seta-cima",
+      "fundo": "raios",
+      "imagem": "produto:3",
+      "preco": "produto:3",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Agora você abre e vê tudo de uma vez. Nada estraga esquecido.",
+      "texto_tela": "nada esquecido",
+      "icone": "olho",
+      "fundo": "pontos",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Links no perfil. O que sempre some aí no fundo da sua geladeira?",
+      "texto_tela": "o que some aí?",
+      "icone": "lupa",
+      "fundo": "listras"
+    }
+  ],
+  "miniatura": {
+    "texto": "cadê o requeijão?",
+    "icone": "interrogacao",
+    "layout": "topo"
+  },
+  "arco": {
+    "gancho": "geladeira que bagunça logo",
+    "virada": "sem divisões, tudo se mistura e escorrega para o fundo",
+    "fecho": "dá para ver tudo e nada estraga esquecido",
+    "virada_cena": 2
+  },
+  "cena_realista_ia": false,
+  "metadados": {
+    "youtube": {
+      "titulo": "Geladeira que vira bagunça em dois dias?",
+      "descricao": "Organizador de geladeira em acrílico, porta-ovos para geladeira e potes com tampa para geladeira.\n\nLinks dos produtos no perfil. Como afiliado, posso ganhar comissão pelas compras.",
+      "tags": [
+        "geladeira",
+        "achadinhos",
+        "shopee",
+        "organização"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#achadinhos",
+        "#shopee"
+      ]
+    },
+    "tiktok": {
+      "legenda": "Geladeira que vira bagunça em dois dias? 🏠 Links no perfil.",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "geladeira",
+        "casa",
+        "fy"
+      ]
+    },
+    "instagram": {
+      "legenda": "Organizador de geladeira em acrílico, porta-ovos para geladeira e potes com tampa para geladeira.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "geladeira",
+        "organizacao"
+      ]
+    },
+    "pinterest": {
+      "titulo": "Organização de geladeira",
+      "descricao": "Organizador de geladeira em acrílico, porta-ovos para geladeira e potes com tampa para geladeira. Contém link de afiliado."
+    },
+    "x": {
+      "texto": "Geladeira que vira bagunça em dois dias?: organizador de geladeira em acrílico, porta-ovos para geladeira e potes com tampa para geladeira. Links no perfil."
+    },
+    "facebook": {
+      "legenda": "Organizador de geladeira em acrílico, porta-ovos para geladeira e potes com tampa para geladeira.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "geladeira"
+      ]
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "id": "2027-01-08_achados-br_mochila-faculdade",
+  "canal": "achados-br",
+  "idioma": "pt-br",
+  "provisorio": true,
+  "paleta": "creme",
+  "titulo": "Mochila de faculdade organizada em 5 minutos",
+  "produtos": [
+    {
+      "nome": "Organizador interno de mochila",
+      "busca": "organizador interno mochila bolsa",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/1.jpg"
+    },
+    {
+      "nome": "Estojo de tecido grande",
+      "busca": "estojo tecido grande",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/2.jpg"
+    },
+    {
+      "nome": "Garrafa de água com alça",
+      "busca": "garrafa agua alca 1 litro",
+      "preco": "R$ ??",
+      "link": "COLE_SEU_LINK_DE_AFILIADO",
+      "foto": "produtos/3.jpg"
+    }
+  ],
+  "cenas": [
+    {
+      "fala": "Você enfia a mão na mochila e acha tudo, menos a caneta.",
+      "texto_tela": "menos a caneta",
+      "icone": "lupa",
+      "fundo": "raios",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Mochila sem divisão vira um buraco negro: tudo cai no fundo.",
+      "texto_tela": "buraco negro",
+      "icone": "planeta",
+      "fundo": "pontos",
+      "movimento": "zoom"
+    },
+    {
+      "fala": "Um organizador interno cria bolsos para carregador, fone e chave.",
+      "texto_tela": "bolso pra cada coisa",
+      "icone": "chave",
+      "fundo": "listras",
+      "imagem": "produto:1",
+      "preco": "produto:1",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Um estojo grande guarda canetas, marca-texto e até o pendrive.",
+      "texto_tela": "estojo grandão",
+      "icone": "livro",
+      "fundo": "liso",
+      "movimento": "gira",
+      "imagem": "produto:2",
+      "preco": "produto:2",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "E a garrafa com alça vai do lado de fora, sem molhar o caderno.",
+      "texto_tela": "garrafa do lado",
+      "icone": "gota",
+      "fundo": "raios",
+      "imagem": "produto:3",
+      "preco": "produto:3",
+      "estilo_imagem": "moldura"
+    },
+    {
+      "fala": "Cinco minutos de arrumação e a mão acha a caneta de primeira.",
+      "texto_tela": "de primeira",
+      "icone": "alvo",
+      "fundo": "pontos",
+      "movimento": "pop"
+    },
+    {
+      "fala": "Links no perfil. O que mora no fundo da sua mochila agora?",
+      "texto_tela": "o que mora aí?",
+      "icone": "caixa",
+      "fundo": "listras"
+    }
+  ],
+  "miniatura": {
+    "texto": "acha tudo",
+    "icone": "lupa",
+    "layout": "base"
+  },
+  "arco": {
+    "gancho": "mochila virou um buraco negro",
+    "virada": "tudo solto no fundo da mochila",
+    "fecho": "acha tudo sem tirar nada",
+    "virada_cena": 2
+  },
+  "cena_realista_ia": false,
+  "metadados": {
+    "youtube": {
+      "titulo": "Mochila de faculdade organizada em 5 minutos",
+      "descricao": "Organizador interno de mochila, estojo de tecido grande e garrafa de água com alça.\n\nLinks dos produtos no perfil. Como afiliado, posso ganhar comissão pelas compras.",
+      "tags": [
+        "faculdade",
+        "achadinhos",
+        "shopee",
+        "organização"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#achadinhos",
+        "#shopee"
+      ]
+    },
+    "tiktok": {
+      "legenda": "Mochila de faculdade organizada em 5 minutos 🏠 Links no perfil.",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "faculdade",
+        "casa",
+        "fy"
+      ]
+    },
+    "instagram": {
+      "legenda": "Organizador interno de mochila, estojo de tecido grande e garrafa de água com alça.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "faculdade",
+        "organizacao"
+      ]
+    },
+    "pinterest": {
+      "titulo": "Organização de mochila para faculdade",
+      "descricao": "Organizador interno de mochila, estojo de tecido grande e garrafa de água com alça. Contém link de afiliado."
+    },
+    "x": {
+      "texto": "Mochila de faculdade organizada em 5 minutos: organizador interno de mochila, estojo de tecido grande e garrafa de água com alça. Links no perfil."
+    },
+    "facebook": {
+      "legenda": "Organizador interno de mochila, estojo de tecido grande e garrafa de água com alça.\nLinks no perfil. #publi (posso ganhar comissão)",
+      "hashtags": [
+        "achadinhos",
+        "achadinhosshopee",
+        "faculdade"
+      ]
+    }
+  }
+}
