@@ -1,6 +1,6 @@
 # Canais: um por nicho + idioma. O id do canal e o nome da tabela.
 # paleta: noite, laranja, menta, creme, roxo, vermelho, terror, dinheiro
-# tts_motor: kokoro (local) | edge (online) | espeak (teste) | elevenlabs (online, pago; chave no .env, voz em voz_elevenlabs) | chatterbox (local, gratis, MIT; voz_referencia e chatterbox_exagero)
+# tts_motor: kokoro (local) | edge (online) | espeak (teste) | elevenlabs (online, pago; chave no .env, voz em voz_elevenlabs) | voxcpm (local, gratis, Apache 2.0; voz_referencia) | chatterbox (local, gratis, MIT; voz_referencia e chatterbox_exagero)
 # vozes kokoro: pt-br -> pm_alex, pf_dora, pm_santa | es -> em_alex, ef_dora | en-us -> am_michael, af_heart...
 # Campos "publico", "tom" e "regras" entram no prompt da IA.
 
@@ -19,8 +19,8 @@ regras = """
 """
 paleta = "creme"
 voz = "pf_dora"                      # voz do Kokoro (reserva, usada sem a chave do ElevenLabs)
-tts_motor = "chatterbox"              # chatterbox (gratis, local) | elevenlabs (pago) | kokoro
-voz_referencia = ""                   # ex.: "assets/vozes/casa-achada.wav" (5 a 15 s, de quem autorizou); vazio = voz padrao
+tts_motor = "voxcpm"                  # voxcpm (gratis, local) | chatterbox | elevenlabs (pago) | kokoro
+voz_referencia = "assets/vozes/casa-achada.wav"   # voz 10, escolhida pelo Pedrao (sintetica, criada no VoxCPM)
 chatterbox_exagero = 0.45
 voz_elevenlabs = "pqHfZKP75CvOlQylNhV4"   # Bill: masculina, confiavel (troque pelo id de outra voz se quiser)
 velocidade = 1.1
@@ -88,8 +88,8 @@ regras = """
 """
 paleta = "menta"
 voz = "pm_santa"                     # voz do Kokoro (reserva)
-tts_motor = "chatterbox"
-voz_referencia = ""                   # ex.: "assets/vozes/tico.wav"
+tts_motor = "voxcpm"
+voz_referencia = "assets/vozes/tico.wav"          # voz 12, escolhida pelo Pedrao (sintetica, criada no VoxCPM)
 chatterbox_exagero = 0.6
 voz_elevenlabs = "nPczCjzI2devNBz1zQrb"   # Brian: masculina, grave, de narracao
 velocidade = 1.06

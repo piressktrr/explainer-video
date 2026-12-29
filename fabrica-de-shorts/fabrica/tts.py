@@ -12,6 +12,9 @@
            Imita a voz de um audio curto em 'voz_referencia' no canal (de alguem que autorizou); sem ele usa a voz padrao.
            Instale com: pip install -r requirements-chatterbox.txt. Melhor com placa NVIDIA; no processador fica lento.
            Se nao estiver instalado, avisa e usa o Kokoro no video inteiro. Tambem usa o cache_voz/.
+- voxcpm : local, gratis, licenca Apache 2.0 (OpenBMB, github.com/OpenBMB/VoxCPM), fala portugues. Imita o wav de 'voz_referencia'
+           (obrigatorio). Instale com: pip install -r requirements-voxcpm.txt. Sem placa NVIDIA leva uns 7 s por segundo de fala.
+           Se faltar, para com erro (nunca troca a voz em silencio). Tambem usa o cache_voz/.
 
 Cada fala e sintetizada separadamente, assim sabemos o tempo exato de cada
 cena sem precisar de alinhamento por IA.
@@ -171,10 +174,54 @@ def _chatterbox_fala(texto: str, idioma: str, referencia: str | None, exagero: f
     return a
 
 
+_voxcpm = None
+_voxcpm_refs = {}
+
+
+def cache_voxcpm(texto: str, referencia: str) -> Path:
+    import hashlib
+    marca = hashlib.sha1((RAIZ / referencia).read_bytes()).hexdigest()[:12]
+    return RAIZ / "cache_voz" / (hashlib.sha1(f"voxcpm2|{marca}|{texto}".encode("utf-8")).hexdigest() + ".npy")
+
+
+def _voxcpm_fala(texto: str, referencia: str | None, semente: int = 0) -> np.ndarray:
+    global _voxcpm
+    if not referencia or not (RAIZ / referencia).exists():
+        raise FileNotFoundError(f"voxcpm precisa de voz_referencia no canal (nao achei: {referencia!r})")
+    cache = cache_voxcpm(texto, referencia)
+    if cache.exists():
+        return np.load(cache)
+    import torch
+    from scipy.signal import resample_poly
+    if _voxcpm is None:
+        from voxcpm import VoxCPM
+        _voxcpm = VoxCPM.from_pretrained("openbmb/VoxCPM2", load_denoiser=False, optimize=torch.cuda.is_available())
+        if not torch.cuda.is_available():   # memoria menor: no processador cada passo percorre o cache inteiro
+            t = _voxcpm.tts_model
+            for lm in (t.base_lm, t.residual_lm):
+                lm.setup_cache(1, 1024, t.device, t._dtype())
+    modelo = _voxcpm.tts_model
+    if referencia not in _voxcpm_refs:
+        _voxcpm_refs[referencia] = modelo.build_prompt_cache(prompt_text=None, prompt_wav_path=None,
+                                                             reference_wav_path=str(RAIZ / referencia))
+    import zlib
+    torch.manual_seed(zlib.crc32(texto.encode("utf-8")) + semente)
+    wav = next(iter(modelo._generate_with_prompt_cache(
+        target_text=" ".join(texto.split()), prompt_cache=_voxcpm_refs[referencia], inference_timesteps=10, cfg_value=2.0,
+        max_len=400, retry_badcase=True, retry_badcase_max_times=2, retry_badcase_ratio_threshold=6.0, streaming=False)))[0]
+    a = wav.squeeze().detach().float().cpu().numpy()
+    a = resample_poly(a, 1, modelo.sample_rate // TAXA).astype(np.float32)
+    cache.parent.mkdir(exist_ok=True)
+    np.save(cache, a)
+    return a
+
+
 def sintetizar(texto: str, idioma: str, motor: str = "kokoro", voz: str | None = None,
                velocidade: float = 1.05, tmp_dir: Path | None = None, voz_reserva: str | None = None) -> np.ndarray:
     global _avisou_sem_chave, _avisou_sem_chatterbox
     tmp = (tmp_dir or Path("/tmp")) / "fala_tmp"
+    if motor == "voxcpm":
+        return _voxcpm_fala(texto, voz)   # sem fallback: um video, uma voz
     if motor == "chatterbox":
         try:
             import chatterbox  # noqa: F401

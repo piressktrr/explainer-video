@@ -89,6 +89,8 @@ def montar_audio(roteiro: dict, canal: dict, pasta: Path):
     voz = canal.get("voz_elevenlabs") if motor == "elevenlabs" else canal.get("voz")
     if motor == "chatterbox":   # referencia de voz e quanto a fala sai animada (0.25 calma, 0.5 normal, 0.8 animada)
         voz = f"{canal.get('voz_referencia', '')}|{float(canal.get('chatterbox_exagero', 0.5))}"
+    if motor == "voxcpm":
+        voz = canal.get("voz_referencia")
     vel = float(canal.get("velocidade", 1.05))
     idioma = roteiro.get("idioma", canal.get("idioma", "pt-br"))
     partes, falas = [], []

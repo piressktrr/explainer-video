@@ -2,7 +2,7 @@
 
 Cada vídeo está em `prontos/NN-nome/`: o vídeo, `capa.jpg`, `legenda.txt` (texto do TikTok) e `POSTAR.md` (textos de YouTube, TikTok,
 Instagram, Facebook, Pinterest e X). Imagens do perfil em `marca/`. Os vídeos foram feitos na Fábrica de Shorts (pasta do projeto),
-com a voz Kokoro, que é grátis e permite uso comercial.
+com uma voz criada no VoxCPM, que é grátis e permite uso comercial.
 
 Um vídeo por dia a partir de ter 29/12. Mesmo vídeo nas 5 redes (TikTok, YouTube Shorts, Instagram Reels, Facebook Reels e Pinterest), no mesmo dia, às 18h.
 
