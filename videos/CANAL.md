@@ -35,6 +35,20 @@ Aqui a gente conta, em pouco mais de um minuto, a história que o calendário es
 Vídeo novo toda semana. Tem uma tradição na sua família que ninguém explica? Conta nos comentários.
 ```
 
+**Facebook** (página; deixei com menos de 100 letras)
+
+```
+📅 A história que o calendário esconde: festas, datas e tradições em 1 minuto.
+```
+
+**Pinterest empresarial** (menos de 160 letras)
+
+```
+📅 A história que o calendário esconde: de onde vêm as festas, datas e tradições que todo mundo repete. Em animação, em 1 minuto.
+```
+
+Pastas para criar no Pinterest: Ano Novo · Festas do mundo · Festas brasileiras · Calendário.
+
 Imagens em `videos/marca/`: `logo.png` (foto de perfil), `banner-youtube.png` (capa do YouTube), `mascote.png` (fundo transparente).
 
 ## Padrão dos vídeos

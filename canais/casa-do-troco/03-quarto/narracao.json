@@ -1,1445 +1,1445 @@
 {
   "engine": "edge-tts",
-  "voice": "pt-BR-FranciscaNeural",
-  "duration": 79.608,
+  "voice": "pt-BR-AntonioNeural",
+  "duration": 88.704,
   "cues": [
     {
-      "start": 0.094,
-      "end": 2.122,
+      "start": 0.087,
+      "end": 1.832,
       "text": "O guarda-roupa do Troco entrou em erupção",
       "words": [
         {
           "text": "O",
-          "start": 0.094,
+          "start": 0.087,
           "end": 0.171
         },
         {
           "text": "guarda-roupa",
-          "start": 0.182,
-          "end": 0.774
+          "start": 0.181,
+          "end": 0.731
         },
         {
           "text": "do",
-          "start": 0.785,
-          "end": 0.883
+          "start": 0.74,
+          "end": 0.824
         },
         {
           "text": "Troco",
-          "start": 0.894,
-          "end": 1.223
+          "start": 0.834,
+          "end": 1.095
         },
         {
           "text": "entrou",
-          "start": 1.234,
-          "end": 1.53
+          "start": 1.104,
+          "end": 1.319
         },
         {
           "text": "em",
-          "start": 1.541,
-          "end": 1.607
+          "start": 1.328,
+          "end": 1.403
         },
         {
           "text": "erupção",
-          "start": 1.618,
-          "end": 2.122
+          "start": 1.412,
+          "end": 1.832
         }
       ]
     },
     {
-      "start": 2.144,
-      "end": 4.846,
+      "start": 1.841,
+      "end": 5.075,
       "text": "em uma terça-feira Teve aviso Na segunda",
       "words": [
         {
           "text": "em",
-          "start": 2.144,
-          "end": 2.221
+          "start": 1.841,
+          "end": 1.906
         },
         {
           "text": "uma",
-          "start": 2.232,
-          "end": 2.375
+          "start": 1.916,
+          "end": 2.084
         },
         {
           "text": "terça-feira",
-          "start": 2.386,
-          "end": 3.054
+          "start": 2.093,
+          "end": 2.681
         },
         {
           "text": "Teve",
-          "start": 3.279,
-          "end": 3.498
+          "start": 3.312,
+          "end": 3.517
         },
         {
           "text": "aviso",
-          "start": 3.509,
-          "end": 3.958
+          "start": 3.526,
+          "end": 3.89
         },
         {
           "text": "Na",
-          "start": 4.189,
-          "end": 4.32
+          "start": 4.534,
+          "end": 4.664
         },
         {
           "text": "segunda",
-          "start": 4.331,
-          "end": 4.846
+          "start": 4.673,
+          "end": 5.075
         }
       ]
     },
     {
-      "start": 4.912,
-      "end": 6.831,
+      "start": 5.205,
+      "end": 7.323,
       "text": "a gaveta já não fechava O Troco",
       "words": [
         {
           "text": "a",
-          "start": 4.912,
-          "end": 4.956
+          "start": 5.205,
+          "end": 5.252
         },
         {
           "text": "gaveta",
-          "start": 4.967,
-          "end": 5.384
+          "start": 5.261,
+          "end": 5.606
         },
         {
           "text": "já",
-          "start": 5.395,
-          "end": 5.515
+          "start": 5.616,
+          "end": 5.709
         },
         {
           "text": "não",
-          "start": 5.526,
-          "end": 5.658
+          "start": 5.718,
+          "end": 5.821
         },
         {
           "text": "fechava",
-          "start": 5.669,
-          "end": 6.184
+          "start": 5.83,
+          "end": 6.278
         },
         {
           "text": "O",
-          "start": 6.414,
-          "end": 6.524
+          "start": 6.922,
+          "end": 7.024
         },
         {
           "text": "Troco",
-          "start": 6.535,
-          "end": 6.831
+          "start": 7.034,
+          "end": 7.323
         }
       ]
     },
     {
-      "start": 6.842,
-      "end": 8.717,
+      "start": 7.332,
+      "end": 9.011,
       "text": "fez o que todo mundo faz empurrou",
       "words": [
         {
           "text": "fez",
-          "start": 6.842,
-          "end": 7.072
+          "start": 7.332,
+          "end": 7.5
         },
         {
           "text": "o",
-          "start": 7.083,
-          "end": 7.204
+          "start": 7.509,
+          "end": 7.584
         },
         {
           "text": "que",
-          "start": 7.215,
-          "end": 7.336
+          "start": 7.593,
+          "end": 7.705
         },
         {
           "text": "todo",
-          "start": 7.346,
-          "end": 7.577
+          "start": 7.715,
+          "end": 7.929
         },
         {
           "text": "mundo",
-          "start": 7.588,
-          "end": 7.807
+          "start": 7.938,
+          "end": 8.153
         },
         {
           "text": "faz",
-          "start": 7.818,
-          "end": 8.191
+          "start": 8.162,
+          "end": 8.461
         },
         {
           "text": "empurrou",
-          "start": 8.366,
-          "end": 8.717
+          "start": 8.657,
+          "end": 9.011
         }
       ]
     },
     {
-      "start": 8.728,
-      "end": 10.932,
+      "start": 9.021,
+      "end": 11.474,
       "text": "com o joelho À noite saiu fumaça",
       "words": [
         {
           "text": "com",
-          "start": 8.728,
-          "end": 8.86
+          "start": 9.021,
+          "end": 9.142
         },
         {
           "text": "o",
-          "start": 8.871,
-          "end": 8.904
+          "start": 9.151,
+          "end": 9.179
         },
         {
           "text": "joelho",
-          "start": 8.914,
-          "end": 9.353
+          "start": 9.188,
+          "end": 9.543
         },
         {
           "text": "À",
-          "start": 9.583,
-          "end": 9.682
+          "start": 10.187,
+          "end": 10.271
         },
         {
           "text": "noite",
-          "start": 9.693,
-          "end": 10.099
+          "start": 10.28,
+          "end": 10.597
         },
         {
           "text": "saiu",
-          "start": 10.121,
-          "end": 10.395
+          "start": 10.784,
+          "end": 11.045
         },
         {
           "text": "fumaça",
-          "start": 10.406,
-          "end": 10.932
+          "start": 11.054,
+          "end": 11.474
         }
       ]
     },
     {
-      "start": 11.162,
-      "end": 13.125,
+      "start": 12.118,
+      "end": 13.815,
       "text": "De manhã voou cueca até o teto",
       "words": [
         {
           "text": "De",
-          "start": 11.162,
-          "end": 11.294
+          "start": 12.118,
+          "end": 12.257
         },
         {
           "text": "manhã",
-          "start": 11.305,
-          "end": 11.634
+          "start": 12.267,
+          "end": 12.509
         },
         {
           "text": "voou",
-          "start": 11.831,
-          "end": 12.05
+          "start": 12.752,
+          "end": 12.985
         },
         {
           "text": "cueca",
-          "start": 12.061,
-          "end": 12.467
+          "start": 12.994,
+          "end": 13.302
         },
         {
           "text": "até",
-          "start": 12.478,
-          "end": 12.643
+          "start": 13.312,
+          "end": 13.461
         },
         {
           "text": "o",
-          "start": 12.653,
-          "end": 12.719
+          "start": 13.47,
+          "end": 13.535
         },
         {
           "text": "teto",
-          "start": 12.73,
-          "end": 13.125
+          "start": 13.545,
+          "end": 13.815
         }
       ]
     },
     {
-      "start": 13.355,
-      "end": 15.998,
+      "start": 14.459,
+      "end": 17.211,
       "text": "Os cientistas foram chamados Dentro do vulcão",
       "words": [
         {
           "text": "Os",
-          "start": 13.355,
-          "end": 13.476
+          "start": 14.459,
+          "end": 14.599
         },
         {
           "text": "cientistas",
-          "start": 13.487,
-          "end": 14.046
+          "start": 14.608,
+          "end": 15.121
         },
         {
           "text": "foram",
-          "start": 14.057,
-          "end": 14.276
+          "start": 15.131,
+          "end": 15.317
         },
         {
           "text": "chamados",
-          "start": 14.287,
-          "end": 14.89
+          "start": 15.326,
+          "end": 15.812
         },
         {
           "text": "Dentro",
-          "start": 15.121,
-          "end": 15.461
+          "start": 16.455,
+          "end": 16.754
         },
         {
           "text": "do",
-          "start": 15.472,
-          "end": 15.559
+          "start": 16.763,
+          "end": 16.856
         },
         {
           "text": "vulcão",
-          "start": 15.57,
-          "end": 15.998
+          "start": 16.866,
+          "end": 17.211
         }
       ]
     },
     {
-      "start": 16.042,
-      "end": 18.322,
+      "start": 17.397,
+      "end": 19.599,
       "text": "camada por camada roupa que serve roupa",
       "words": [
         {
           "text": "camada",
-          "start": 16.042,
-          "end": 16.403
+          "start": 17.397,
+          "end": 17.724
         },
         {
           "text": "por",
-          "start": 16.414,
-          "end": 16.535
+          "start": 17.733,
+          "end": 17.836
         },
         {
           "text": "camada",
-          "start": 16.546,
-          "end": 17.018
+          "start": 17.845,
+          "end": 18.19
         },
         {
           "text": "roupa",
-          "start": 17.237,
-          "end": 17.5
+          "start": 18.405,
+          "end": 18.666
         },
         {
           "text": "que",
-          "start": 17.511,
-          "end": 17.61
+          "start": 18.675,
+          "end": 18.769
         },
         {
           "text": "serve",
-          "start": 17.621,
-          "end": 18.026
+          "start": 18.778,
+          "end": 19.123
         },
         {
           "text": "roupa",
-          "start": 18.059,
-          "end": 18.322
+          "start": 19.356,
+          "end": 19.599
         }
       ]
     },
     {
-      "start": 18.333,
-      "end": 20.022,
+      "start": 19.608,
+      "end": 21.166,
       "text": "que servia e roupa que vai servir",
       "words": [
         {
           "text": "que",
-          "start": 18.333,
-          "end": 18.41
+          "start": 19.608,
+          "end": 19.673
         },
         {
           "text": "servia",
-          "start": 18.421,
-          "end": 18.893
+          "start": 19.683,
+          "end": 20.056
         },
         {
           "text": "e",
-          "start": 19.002,
-          "end": 19.09
+          "start": 20.28,
+          "end": 20.364
         },
         {
           "text": "roupa",
-          "start": 19.101,
-          "end": 19.397
+          "start": 20.373,
+          "end": 20.644
         },
         {
           "text": "que",
-          "start": 19.408,
-          "end": 19.496
+          "start": 20.653,
+          "end": 20.728
         },
         {
           "text": "vai",
-          "start": 19.507,
-          "end": 19.627
+          "start": 20.737,
+          "end": 20.84
         },
         {
           "text": "servir",
-          "start": 19.638,
-          "end": 20.022
+          "start": 20.849,
+          "end": 21.166
         }
       ]
     },
     {
-      "start": 20.033,
-      "end": 22.719,
+      "start": 21.175,
+      "end": 23.993,
       "text": "quando ele emagrecer Moeda não emagrece Troco",
       "words": [
         {
           "text": "quando",
-          "start": 20.033,
-          "end": 20.263
+          "start": 21.175,
+          "end": 21.362
         },
         {
           "text": "ele",
-          "start": 20.274,
-          "end": 20.362
+          "start": 21.371,
+          "end": 21.465
         },
         {
           "text": "emagrecer",
-          "start": 20.373,
-          "end": 20.921
+          "start": 21.474,
+          "end": 21.903
         },
         {
           "text": "Moeda",
-          "start": 21.151,
-          "end": 21.535
+          "start": 22.547,
+          "end": 22.91
         },
         {
           "text": "não",
-          "start": 21.546,
-          "end": 21.689
+          "start": 22.92,
+          "end": 23.088
         },
         {
           "text": "emagrece",
-          "start": 21.7,
-          "end": 22.248
+          "start": 23.097,
+          "end": 23.563
         },
         {
           "text": "Troco",
-          "start": 22.336,
-          "end": 22.719
+          "start": 23.703,
+          "end": 23.993
         }
       ]
     },
     {
-      "start": 22.95,
-      "end": 25.658,
+      "start": 24.636,
+      "end": 27.491,
       "text": "Primeiro achado colmeia de gaveta Cada cueca",
       "words": [
         {
           "text": "Primeiro",
-          "start": 22.95,
-          "end": 23.257
+          "start": 24.636,
+          "end": 24.925
         },
         {
           "text": "achado",
-          "start": 23.268,
-          "end": 23.706
+          "start": 24.935,
+          "end": 25.289
         },
         {
           "text": "colmeia",
-          "start": 23.794,
-          "end": 24.178
+          "start": 25.457,
+          "end": 25.84
         },
         {
           "text": "de",
-          "start": 24.189,
-          "end": 24.265
+          "start": 25.849,
+          "end": 25.905
         },
         {
           "text": "gaveta",
-          "start": 24.276,
-          "end": 24.792
+          "start": 25.914,
+          "end": 26.306
         },
         {
           "text": "Cada",
-          "start": 25.022,
-          "end": 25.263
+          "start": 26.95,
+          "end": 27.174
         },
         {
           "text": "cueca",
-          "start": 25.274,
-          "end": 25.658
+          "start": 27.183,
+          "end": 27.491
         }
       ]
     },
     {
-      "start": 25.669,
-      "end": 27.873,
+      "start": 27.5,
+      "end": 29.72,
       "text": "ganha um quartinho Elas entraram em fila",
       "words": [
         {
           "text": "ganha",
-          "start": 25.669,
-          "end": 25.888
+          "start": 27.5,
+          "end": 27.659
         },
         {
           "text": "um",
-          "start": 25.899,
-          "end": 25.965
+          "start": 27.668,
+          "end": 27.743
         },
         {
           "text": "quartinho",
-          "start": 25.976,
-          "end": 26.524
+          "start": 27.752,
+          "end": 28.162
         },
         {
           "text": "Elas",
-          "start": 26.754,
-          "end": 26.952
+          "start": 28.806,
+          "end": 29.002
         },
         {
           "text": "entraram",
-          "start": 26.963,
-          "end": 27.434
+          "start": 29.011,
+          "end": 29.366
         },
         {
           "text": "em",
-          "start": 27.445,
-          "end": 27.511
+          "start": 29.375,
+          "end": 29.431
         },
         {
           "text": "fila",
-          "start": 27.522,
-          "end": 27.873
+          "start": 29.44,
+          "end": 29.72
         }
       ]
     },
     {
-      "start": 27.884,
-      "end": 30.471,
+      "start": 29.729,
+      "end": 32.351,
       "text": "e ainda reclamaram do vizinho Segundo achado",
       "words": [
         {
           "text": "e",
-          "start": 27.884,
-          "end": 27.961
+          "start": 29.729,
+          "end": 29.785
         },
         {
           "text": "ainda",
-          "start": 27.971,
-          "end": 28.246
+          "start": 29.795,
+          "end": 30.019
         },
         {
           "text": "reclamaram",
-          "start": 28.257,
-          "end": 28.783
+          "start": 30.028,
+          "end": 30.438
         },
         {
           "text": "do",
-          "start": 28.794,
-          "end": 28.882
+          "start": 30.448,
+          "end": 30.55
         },
         {
           "text": "vizinho",
-          "start": 28.893,
-          "end": 29.353
+          "start": 30.56,
+          "end": 30.933
         },
         {
           "text": "Segundo",
-          "start": 29.583,
-          "end": 30.011
+          "start": 31.576,
+          "end": 31.987
         },
         {
           "text": "achado",
-          "start": 30.022,
-          "end": 30.471
+          "start": 31.996,
+          "end": 32.351
         }
       ]
     },
     {
-      "start": 30.526,
-      "end": 33.333,
+      "start": 32.509,
+      "end": 35.634,
       "text": "cabide multifunção Um gancho só várias peças",
       "words": [
         {
           "text": "cabide",
-          "start": 30.526,
-          "end": 30.899
+          "start": 32.509,
+          "end": 32.845
         },
         {
           "text": "multifunção",
-          "start": 30.91,
-          "end": 31.634
+          "start": 32.854,
+          "end": 33.451
         },
         {
           "text": "Um",
-          "start": 31.864,
-          "end": 31.985
+          "start": 34.095,
+          "end": 34.226
         },
         {
           "text": "gancho",
-          "start": 31.996,
-          "end": 32.357
+          "start": 34.235,
+          "end": 34.552
         },
         {
           "text": "só",
-          "start": 32.368,
-          "end": 32.643
+          "start": 34.562,
+          "end": 34.804
         },
         {
           "text": "várias",
-          "start": 32.708,
-          "end": 33.026
+          "start": 35.056,
+          "end": 35.373
         },
         {
           "text": "peças",
-          "start": 33.037,
-          "end": 33.333
+          "start": 35.382,
+          "end": 35.634
         }
       ]
     },
     {
-      "start": 33.344,
-      "end": 35.8,
+      "start": 35.644,
+      "end": 38.405,
       "text": "penduradas Onde cabiam três coube a família",
       "words": [
         {
           "text": "penduradas",
-          "start": 33.344,
-          "end": 34.002
+          "start": 35.644,
+          "end": 36.203
         },
         {
           "text": "Onde",
-          "start": 34.232,
-          "end": 34.452
+          "start": 36.847,
+          "end": 37.071
         },
         {
           "text": "cabiam",
-          "start": 34.463,
-          "end": 34.835
+          "start": 37.08,
+          "end": 37.379
         },
         {
           "text": "três",
-          "start": 34.846,
-          "end": 35.186
+          "start": 37.388,
+          "end": 37.677
         },
         {
           "text": "coube",
-          "start": 35.23,
-          "end": 35.428
+          "start": 37.854,
+          "end": 38.041
         },
         {
           "text": "a",
-          "start": 35.439,
-          "end": 35.471
+          "start": 38.05,
+          "end": 38.088
         },
         {
           "text": "família",
-          "start": 35.482,
-          "end": 35.8
+          "start": 38.097,
+          "end": 38.405
         }
       ]
     },
     {
-      "start": 35.811,
-      "end": 38.344,
+      "start": 38.414,
+      "end": 41.735,
       "text": "inteira A erupção parou Mas atrás das",
       "words": [
         {
           "text": "inteira",
-          "start": 35.811,
-          "end": 36.239
+          "start": 38.414,
+          "end": 38.759
         },
         {
           "text": "A",
-          "start": 36.469,
-          "end": 36.59
+          "start": 39.403,
+          "end": 39.496
         },
         {
           "text": "erupção",
-          "start": 36.601,
-          "end": 37.018
+          "start": 39.506,
+          "end": 39.907
         },
         {
           "text": "parou",
-          "start": 37.029,
-          "end": 37.379
+          "start": 39.916,
+          "end": 40.205
         },
         {
           "text": "Mas",
-          "start": 37.61,
-          "end": 37.862
+          "start": 40.849,
+          "end": 41.203
         },
         {
           "text": "atrás",
-          "start": 37.895,
-          "end": 38.169
+          "start": 41.343,
+          "end": 41.604
         },
         {
           "text": "das",
-          "start": 38.18,
-          "end": 38.344
+          "start": 41.614,
+          "end": 41.735
         }
       ]
     },
     {
-      "start": 38.355,
-      "end": 40.307,
+      "start": 41.744,
+      "end": 44.272,
       "text": "roupas tinha um escuro E dentro do",
       "words": [
         {
           "text": "roupas",
-          "start": 38.355,
-          "end": 38.772
+          "start": 41.744,
+          "end": 42.08
         },
         {
           "text": "tinha",
-          "start": 38.893,
-          "end": 39.046
+          "start": 42.248,
+          "end": 42.416
         },
         {
           "text": "um",
-          "start": 39.057,
-          "end": 39.112
+          "start": 42.425,
+          "end": 42.491
         },
         {
           "text": "escuro",
-          "start": 39.123,
-          "end": 39.561
+          "start": 42.5,
+          "end": 42.854
         },
         {
           "text": "E",
-          "start": 39.792,
-          "end": 39.868
+          "start": 43.498,
+          "end": 43.675
         },
         {
           "text": "dentro",
-          "start": 39.89,
-          "end": 40.208
+          "start": 43.918,
+          "end": 44.179
         },
         {
           "text": "do",
-          "start": 40.219,
-          "end": 40.307
+          "start": 44.188,
+          "end": 44.272
         }
       ]
     },
     {
-      "start": 40.318,
-      "end": 42.851,
+      "start": 44.282,
+      "end": 46.978,
       "text": "escuro dois olhos O Troco quase pediu",
       "words": [
         {
           "text": "escuro",
-          "start": 40.318,
-          "end": 40.757
+          "start": 44.282,
+          "end": 44.636
         },
         {
           "text": "dois",
-          "start": 40.91,
-          "end": 41.096
+          "start": 44.851,
+          "end": 45.028
         },
         {
           "text": "olhos",
-          "start": 41.107,
-          "end": 41.601
+          "start": 45.037,
+          "end": 45.438
         },
         {
           "text": "O",
-          "start": 41.831,
-          "end": 41.941
+          "start": 46.082,
+          "end": 46.175
         },
         {
           "text": "Troco",
-          "start": 41.952,
-          "end": 42.259
+          "start": 46.185,
+          "end": 46.483
         },
         {
           "text": "quase",
-          "start": 42.27,
-          "end": 42.566
+          "start": 46.493,
+          "end": 46.754
         },
         {
           "text": "pediu",
-          "start": 42.577,
-          "end": 42.851
+          "start": 46.763,
+          "end": 46.978
         }
       ]
     },
     {
-      "start": 42.862,
-      "end": 43.86,
+      "start": 46.987,
+      "end": 47.78,
       "text": "um lustre de cristal.",
       "words": [
         {
           "text": "um",
-          "start": 42.862,
-          "end": 42.95
+          "start": 46.987,
+          "end": 47.071
         },
         {
           "text": "lustre",
-          "start": 42.961,
-          "end": 43.279
+          "start": 47.08,
+          "end": 47.341
         },
         {
           "text": "de",
-          "start": 43.289,
-          "end": 43.377
+          "start": 47.351,
+          "end": 47.407
         },
         {
           "text": "cristal.",
-          "start": 43.388,
-          "end": 43.86
+          "start": 47.416,
+          "end": 47.78
         }
       ]
     },
     {
-      "start": 44.09,
-      "end": 46.151,
+      "start": 48.423,
+      "end": 50.765,
       "text": "O assoalho rangeu Era a Dona Fatura",
       "words": [
         {
           "text": "O",
-          "start": 44.09,
-          "end": 44.156
+          "start": 48.423,
+          "end": 48.507
         },
         {
           "text": "assoalho",
-          "start": 44.167,
-          "end": 44.594
+          "start": 48.517,
+          "end": 48.937
         },
         {
           "text": "rangeu",
-          "start": 44.605,
-          "end": 45.033
+          "start": 48.946,
+          "end": 49.338
         },
         {
           "text": "Era",
-          "start": 45.263,
-          "end": 45.417
+          "start": 49.981,
+          "end": 50.149
         },
         {
           "text": "a",
-          "start": 45.428,
-          "end": 45.471
+          "start": 50.159,
+          "end": 50.187
         },
         {
           "text": "Dona",
-          "start": 45.482,
-          "end": 45.702
+          "start": 50.196,
+          "end": 50.42
         },
         {
           "text": "Fatura",
-          "start": 45.713,
-          "end": 46.151
+          "start": 50.429,
+          "end": 50.765
         }
       ]
     },
     {
-      "start": 46.184,
-      "end": 48.75,
+      "start": 50.979,
+      "end": 54.226,
       "text": "sentindo cheiro de parcela Ele respirou E",
       "words": [
         {
           "text": "sentindo",
-          "start": 46.184,
-          "end": 46.59
+          "start": 50.979,
+          "end": 51.39
         },
         {
           "text": "cheiro",
-          "start": 46.601,
-          "end": 46.897
+          "start": 51.399,
+          "end": 51.67
         },
         {
           "text": "de",
-          "start": 46.908,
-          "end": 46.985
+          "start": 51.679,
+          "end": 51.754
         },
         {
           "text": "parcela",
-          "start": 46.996,
-          "end": 47.522
+          "start": 51.763,
+          "end": 52.183
         },
         {
           "text": "Ele",
-          "start": 47.752,
-          "end": 47.917
+          "start": 52.827,
+          "end": 52.994
         },
         {
           "text": "respirou",
-          "start": 47.928,
-          "end": 48.443
+          "start": 53.004,
+          "end": 53.489
         },
         {
           "text": "E",
-          "start": 48.673,
-          "end": 48.75
+          "start": 54.132,
+          "end": 54.226
         }
       ]
     },
     {
-      "start": 48.761,
-      "end": 50.866,
+      "start": 54.235,
+      "end": 55.989,
       "text": "foi no terceiro achado luz com sensor",
       "words": [
         {
           "text": "foi",
-          "start": 48.761,
-          "end": 48.958
+          "start": 54.235,
+          "end": 54.394
         },
         {
           "text": "no",
-          "start": 48.969,
-          "end": 49.057
+          "start": 54.403,
+          "end": 54.478
         },
         {
           "text": "terceiro",
-          "start": 49.068,
-          "end": 49.463
+          "start": 54.487,
+          "end": 54.795
         },
         {
           "text": "achado",
-          "start": 49.474,
-          "end": 49.923
+          "start": 54.804,
+          "end": 55.14
         },
         {
           "text": "luz",
-          "start": 50.077,
-          "end": 50.263
+          "start": 55.298,
+          "end": 55.513
         },
         {
           "text": "com",
-          "start": 50.274,
-          "end": 50.417
+          "start": 55.522,
+          "end": 55.625
         },
         {
           "text": "sensor",
-          "start": 50.428,
-          "end": 50.866
+          "start": 55.634,
+          "end": 55.989
         }
       ]
     },
     {
-      "start": 51.096,
-      "end": 53.487,
+      "start": 56.632,
+      "end": 59.226,
       "text": "Abriu a porta acendeu sozinha Pilha ou",
       "words": [
         {
           "text": "Abriu",
-          "start": 51.096,
-          "end": 51.371
+          "start": 56.632,
+          "end": 56.922
         },
         {
           "text": "a",
-          "start": 51.382,
-          "end": 51.447
+          "start": 56.931,
+          "end": 56.987
         },
         {
           "text": "porta",
-          "start": 51.458,
-          "end": 51.864
+          "start": 56.996,
+          "end": 57.351
         },
         {
           "text": "acendeu",
-          "start": 51.919,
-          "end": 52.281
+          "start": 57.5,
+          "end": 57.864
         },
         {
           "text": "sozinha",
-          "start": 52.292,
-          "end": 52.84
+          "start": 57.873,
+          "end": 58.302
         },
         {
           "text": "Pilha",
-          "start": 53.07,
-          "end": 53.366
+          "start": 58.946,
+          "end": 59.16
         },
         {
           "text": "ou",
-          "start": 53.41,
-          "end": 53.487
+          "start": 59.17,
+          "end": 59.226
         }
       ]
     },
     {
-      "start": 53.498,
-      "end": 56.349,
+      "start": 59.235,
+      "end": 62.276,
       "text": "carregador sem quebrar parede Essa costuma chegar",
       "words": [
         {
           "text": "carregador",
-          "start": 53.498,
-          "end": 54.09
+          "start": 59.235,
+          "end": 59.72
         },
         {
           "text": "sem",
-          "start": 54.178,
-          "end": 54.353
+          "start": 59.953,
+          "end": 60.084
         },
         {
           "text": "quebrar",
-          "start": 54.364,
-          "end": 54.715
+          "start": 60.093,
+          "end": 60.401
         },
         {
           "text": "parede",
-          "start": 54.726,
-          "end": 55.197
+          "start": 60.41,
+          "end": 60.802
         },
         {
           "text": "Essa",
-          "start": 55.428,
-          "end": 55.658
+          "start": 61.446,
+          "end": 61.67
         },
         {
           "text": "costuma",
-          "start": 55.669,
-          "end": 56.031
+          "start": 61.679,
+          "end": 61.996
         },
         {
           "text": "chegar",
-          "start": 56.042,
-          "end": 56.349
+          "start": 62.006,
+          "end": 62.276
         }
       ]
     },
     {
-      "start": 56.36,
-      "end": 58.564,
+      "start": 62.285,
+      "end": 64.748,
       "text": "bem perto dos vinte então pesquisa A",
       "words": [
         {
           "text": "bem",
-          "start": 56.36,
-          "end": 56.59
+          "start": 62.285,
+          "end": 62.481
         },
         {
           "text": "perto",
-          "start": 56.601,
-          "end": 56.886
+          "start": 62.491,
+          "end": 62.752
         },
         {
           "text": "dos",
-          "start": 56.897,
-          "end": 57.083
+          "start": 62.761,
+          "end": 62.91
         },
         {
           "text": "vinte",
-          "start": 57.094,
-          "end": 57.423
+          "start": 62.92,
+          "end": 63.19
         },
         {
           "text": "então",
-          "start": 57.478,
-          "end": 57.697
+          "start": 63.321,
+          "end": 63.591
         },
         {
           "text": "pesquisa",
-          "start": 57.708,
-          "end": 58.246
+          "start": 63.601,
+          "end": 64.021
         },
         {
           "text": "A",
-          "start": 58.476,
-          "end": 58.564
+          "start": 64.664,
+          "end": 64.748
         }
       ]
     },
     {
-      "start": 58.575,
-      "end": 60.592,
+      "start": 64.757,
+      "end": 67.09,
       "text": "luz acendeu O monstro era uma meia",
       "words": [
         {
           "text": "luz",
-          "start": 58.575,
-          "end": 58.75
+          "start": 64.757,
+          "end": 64.916
         },
         {
           "text": "acendeu",
-          "start": 58.761,
-          "end": 59.309
+          "start": 64.925,
+          "end": 65.429
         },
         {
           "text": "O",
-          "start": 59.539,
-          "end": 59.616
+          "start": 66.073,
+          "end": 66.157
         },
         {
           "text": "monstro",
-          "start": 59.627,
-          "end": 60.0
+          "start": 66.166,
+          "end": 66.548
         },
         {
           "text": "era",
-          "start": 60.011,
-          "end": 60.099
+          "start": 66.558,
+          "end": 66.67
         },
         {
           "text": "uma",
-          "start": 60.11,
-          "end": 60.23
+          "start": 66.679,
+          "end": 66.8
         },
         {
           "text": "meia",
-          "start": 60.241,
-          "end": 60.592
+          "start": 66.81,
+          "end": 67.09
         }
       ]
     },
     {
-      "start": 60.822,
-      "end": 63.279,
+      "start": 67.733,
+      "end": 70.83,
       "text": "Sozinha Tremendo Ela disse que o par",
       "words": [
         {
           "text": "Sozinha",
-          "start": 60.822,
-          "end": 61.425
+          "start": 67.733,
+          "end": 68.293
         },
         {
           "text": "Tremendo",
-          "start": 61.656,
-          "end": 62.193
+          "start": 68.937,
+          "end": 69.394
         },
         {
           "text": "Ela",
-          "start": 62.423,
-          "end": 62.643
+          "start": 70.037,
+          "end": 70.242
         },
         {
           "text": "disse",
-          "start": 62.654,
-          "end": 62.939
+          "start": 70.252,
+          "end": 70.541
         },
         {
           "text": "que",
-          "start": 62.95,
-          "end": 63.026
+          "start": 70.55,
+          "end": 70.606
         },
         {
           "text": "o",
-          "start": 63.037,
-          "end": 63.092
+          "start": 70.616,
+          "end": 70.653
         },
         {
           "text": "par",
-          "start": 63.103,
-          "end": 63.279
+          "start": 70.662,
+          "end": 70.83
         }
       ]
     },
     {
-      "start": 63.289,
-      "end": 64.901,
+      "start": 70.84,
+      "end": 72.388,
       "text": "dela sumiu na lavanderia e que não",
       "words": [
         {
           "text": "dela",
-          "start": 63.289,
-          "end": 63.553
+          "start": 70.84,
+          "end": 71.007
         },
         {
           "text": "sumiu",
-          "start": 63.564,
-          "end": 63.827
+          "start": 71.017,
+          "end": 71.259
         },
         {
           "text": "na",
-          "start": 63.838,
-          "end": 63.925
+          "start": 71.269,
+          "end": 71.334
         },
         {
           "text": "lavanderia",
-          "start": 63.936,
-          "end": 64.529
+          "start": 71.343,
+          "end": 71.819
         },
         {
           "text": "e",
-          "start": 64.572,
-          "end": 64.638
+          "start": 72.034,
+          "end": 72.099
         },
         {
           "text": "que",
-          "start": 64.649,
-          "end": 64.737
+          "start": 72.108,
+          "end": 72.211
         },
         {
           "text": "não",
-          "start": 64.748,
-          "end": 64.901
+          "start": 72.22,
+          "end": 72.388
         }
       ]
     },
     {
-      "start": 64.912,
-      "end": 66.897,
+      "start": 72.397,
+      "end": 74.552,
       "text": "foi acidente A lista do quarto está",
       "words": [
         {
           "text": "foi",
-          "start": 64.912,
-          "end": 65.044
+          "start": 72.397,
+          "end": 72.528
         },
         {
           "text": "acidente",
-          "start": 65.055,
-          "end": 65.625
+          "start": 72.537,
+          "end": 73.013
         },
         {
           "text": "A",
-          "start": 65.855,
-          "end": 65.932
+          "start": 73.657,
+          "end": 73.731
         },
         {
           "text": "lista",
-          "start": 65.943,
-          "end": 66.25
+          "start": 73.741,
+          "end": 74.011
         },
         {
           "text": "do",
-          "start": 66.261,
-          "end": 66.36
+          "start": 74.02,
+          "end": 74.095
         },
         {
           "text": "quarto",
-          "start": 66.371,
-          "end": 66.7
+          "start": 74.104,
+          "end": 74.403
         },
         {
           "text": "está",
-          "start": 66.711,
-          "end": 66.897
+          "start": 74.412,
+          "end": 74.552
         }
       ]
     },
     {
-      "start": 66.908,
-      "end": 68.695,
+      "start": 74.562,
+      "end": 76.539,
       "text": "no link da bio Confere o preço",
       "words": [
         {
           "text": "no",
-          "start": 66.908,
-          "end": 66.996
+          "start": 74.562,
+          "end": 74.636
         },
         {
           "text": "link",
-          "start": 67.007,
-          "end": 67.27
+          "start": 74.645,
+          "end": 74.869
         },
         {
           "text": "da",
-          "start": 67.281,
-          "end": 67.401
+          "start": 74.879,
+          "end": 74.963
         },
         {
           "text": "bio",
-          "start": 67.412,
-          "end": 67.686
+          "start": 74.972,
+          "end": 75.187
         },
         {
           "text": "Confere",
-          "start": 67.917,
-          "end": 68.268
+          "start": 75.83,
+          "end": 76.194
         },
         {
           "text": "o",
-          "start": 68.278,
-          "end": 68.322
+          "start": 76.203,
+          "end": 76.231
         },
         {
           "text": "preço",
-          "start": 68.333,
-          "end": 68.695
+          "start": 76.241,
+          "end": 76.539
         }
       ]
     },
     {
-      "start": 68.717,
-      "end": 70.614,
+      "start": 76.549,
+      "end": 78.675,
       "text": "antes de comprar E a investigação é",
       "words": [
         {
           "text": "antes",
-          "start": 68.717,
-          "end": 68.98
+          "start": 76.549,
+          "end": 76.782
         },
         {
           "text": "de",
-          "start": 68.991,
-          "end": 69.068
+          "start": 76.791,
+          "end": 76.847
         },
         {
           "text": "comprar",
-          "start": 69.079,
-          "end": 69.485
+          "start": 76.856,
+          "end": 77.183
         },
         {
           "text": "E",
-          "start": 69.715,
-          "end": 69.803
+          "start": 77.826,
+          "end": 77.91
         },
         {
           "text": "a",
-          "start": 69.814,
-          "end": 69.868
+          "start": 77.92,
+          "end": 77.957
         },
         {
           "text": "investigação",
-          "start": 69.879,
-          "end": 70.57
+          "start": 77.966,
+          "end": 78.629
         },
         {
           "text": "é",
-          "start": 70.581,
-          "end": 70.614
+          "start": 78.638,
+          "end": 78.675
         }
       ]
     },
     {
-      "start": 70.625,
-      "end": 73.07,
+      "start": 78.685,
+      "end": 81.446,
       "text": "sua Letra A a lavanderia atrás da",
       "words": [
         {
           "text": "sua",
-          "start": 70.625,
-          "end": 70.998
+          "start": 78.685,
+          "end": 79.011
         },
         {
           "text": "Letra",
-          "start": 71.228,
-          "end": 71.557
+          "start": 79.655,
+          "end": 79.972
         },
         {
           "text": "A",
-          "start": 71.568,
-          "end": 71.7
+          "start": 79.981,
+          "end": 80.187
         },
         {
           "text": "a",
-          "start": 71.886,
-          "end": 71.919
+          "start": 80.364,
+          "end": 80.401
         },
         {
           "text": "lavanderia",
-          "start": 71.93,
-          "end": 72.588
+          "start": 80.41,
+          "end": 80.896
         },
         {
           "text": "atrás",
-          "start": 72.653,
-          "end": 72.971
+          "start": 81.063,
+          "end": 81.343
         },
         {
           "text": "da",
-          "start": 72.982,
-          "end": 73.07
+          "start": 81.353,
+          "end": 81.446
         }
       ]
     },
     {
-      "start": 73.081,
-      "end": 75.493,
+      "start": 81.455,
+      "end": 84.272,
       "text": "meia perdida Letra B a sala onde",
       "words": [
         {
           "text": "meia",
-          "start": 73.081,
-          "end": 73.3
+          "start": 81.455,
+          "end": 81.66
         },
         {
           "text": "perdida",
-          "start": 73.311,
-          "end": 73.849
+          "start": 81.67,
+          "end": 82.108
         },
         {
           "text": "Letra",
-          "start": 74.079,
-          "end": 74.386
+          "start": 82.752,
+          "end": 83.032
         },
         {
           "text": "B",
-          "start": 74.397,
-          "end": 74.638
+          "start": 83.041,
+          "end": 83.302
         },
         {
           "text": "a",
-          "start": 74.814,
-          "end": 74.879
+          "start": 83.526,
+          "end": 83.591
         },
         {
           "text": "sala",
-          "start": 74.89,
-          "end": 75.263
+          "start": 83.601,
+          "end": 83.927
         },
         {
           "text": "onde",
-          "start": 75.318,
-          "end": 75.493
+          "start": 84.086,
+          "end": 84.272
         }
       ]
     },
     {
-      "start": 75.504,
-      "end": 77.544,
+      "start": 84.282,
+      "end": 86.465,
       "text": "o sofá está miando Comenta a letra",
       "words": [
         {
           "text": "o",
-          "start": 75.504,
-          "end": 75.526
+          "start": 84.282,
+          "end": 84.31
         },
         {
           "text": "sofá",
-          "start": 75.537,
-          "end": 75.833
+          "start": 84.319,
+          "end": 84.552
         },
         {
           "text": "está",
-          "start": 75.844,
-          "end": 76.042
+          "start": 84.562,
+          "end": 84.729
         },
         {
           "text": "miando",
-          "start": 76.053,
-          "end": 76.48
+          "start": 84.739,
+          "end": 85.093
         },
         {
           "text": "Comenta",
-          "start": 76.711,
-          "end": 77.083
+          "start": 85.737,
+          "end": 86.101
         },
         {
           "text": "a",
-          "start": 77.094,
-          "end": 77.116
+          "start": 86.11,
+          "end": 86.119
         },
         {
           "text": "letra",
-          "start": 77.127,
-          "end": 77.544
+          "start": 86.129,
+          "end": 86.465
         }
       ]
     },
     {
-      "start": 77.776,
-      "end": 78.916,
+      "start": 87.108,
+      "end": 88.097,
       "text": "A meia está esperando",
       "words": [
         {
           "text": "A",
-          "start": 77.776,
-          "end": 77.874
+          "start": 87.108,
+          "end": 87.192
         },
         {
           "text": "meia",
-          "start": 77.885,
-          "end": 78.126
+          "start": 87.201,
+          "end": 87.444
         },
         {
           "text": "está",
-          "start": 78.138,
-          "end": 78.324
+          "start": 87.453,
+          "end": 87.631
         },
         {
           "text": "esperando",
-          "start": 78.335,
-          "end": 78.916
+          "start": 87.64,
+          "end": 88.097
         }
       ]
     }
@@ -1447,1198 +1447,1198 @@
   "words": [
     {
       "text": "O",
-      "start": 0.094,
+      "start": 0.087,
       "end": 0.171
     },
     {
       "text": "guarda-roupa",
-      "start": 0.182,
-      "end": 0.774
+      "start": 0.181,
+      "end": 0.731
     },
     {
       "text": "do",
-      "start": 0.785,
-      "end": 0.883
+      "start": 0.74,
+      "end": 0.824
     },
     {
       "text": "Troco",
-      "start": 0.894,
-      "end": 1.223
+      "start": 0.834,
+      "end": 1.095
     },
     {
       "text": "entrou",
-      "start": 1.234,
-      "end": 1.53
+      "start": 1.104,
+      "end": 1.319
     },
     {
       "text": "em",
-      "start": 1.541,
-      "end": 1.607
+      "start": 1.328,
+      "end": 1.403
     },
     {
       "text": "erupção",
-      "start": 1.618,
-      "end": 2.122
+      "start": 1.412,
+      "end": 1.832
     },
     {
       "text": "em",
-      "start": 2.144,
-      "end": 2.221
+      "start": 1.841,
+      "end": 1.906
     },
     {
       "text": "uma",
-      "start": 2.232,
-      "end": 2.375
+      "start": 1.916,
+      "end": 2.084
     },
     {
       "text": "terça-feira",
-      "start": 2.386,
-      "end": 3.054
+      "start": 2.093,
+      "end": 2.681
     },
     {
       "text": "Teve",
-      "start": 3.279,
-      "end": 3.498
+      "start": 3.312,
+      "end": 3.517
     },
     {
       "text": "aviso",
-      "start": 3.509,
-      "end": 3.958
+      "start": 3.526,
+      "end": 3.89
     },
     {
       "text": "Na",
-      "start": 4.189,
-      "end": 4.32
+      "start": 4.534,
+      "end": 4.664
     },
     {
       "text": "segunda",
-      "start": 4.331,
-      "end": 4.846
+      "start": 4.673,
+      "end": 5.075
     },
     {
       "text": "a",
-      "start": 4.912,
-      "end": 4.956
+      "start": 5.205,
+      "end": 5.252
     },
     {
       "text": "gaveta",
-      "start": 4.967,
-      "end": 5.384
+      "start": 5.261,
+      "end": 5.606
     },
     {
       "text": "já",
-      "start": 5.395,
-      "end": 5.515
+      "start": 5.616,
+      "end": 5.709
     },
     {
       "text": "não",
-      "start": 5.526,
-      "end": 5.658
+      "start": 5.718,
+      "end": 5.821
     },
     {
       "text": "fechava",
-      "start": 5.669,
-      "end": 6.184
+      "start": 5.83,
+      "end": 6.278
     },
     {
       "text": "O",
-      "start": 6.414,
-      "end": 6.524
+      "start": 6.922,
+      "end": 7.024
     },
     {
       "text": "Troco",
-      "start": 6.535,
-      "end": 6.831
+      "start": 7.034,
+      "end": 7.323
     },
     {
       "text": "fez",
-      "start": 6.842,
-      "end": 7.072
+      "start": 7.332,
+      "end": 7.5
     },
     {
       "text": "o",
-      "start": 7.083,
-      "end": 7.204
+      "start": 7.509,
+      "end": 7.584
     },
     {
       "text": "que",
-      "start": 7.215,
-      "end": 7.336
+      "start": 7.593,
+      "end": 7.705
     },
     {
       "text": "todo",
-      "start": 7.346,
-      "end": 7.577
+      "start": 7.715,
+      "end": 7.929
     },
     {
       "text": "mundo",
-      "start": 7.588,
-      "end": 7.807
+      "start": 7.938,
+      "end": 8.153
     },
     {
       "text": "faz",
-      "start": 7.818,
-      "end": 8.191
+      "start": 8.162,
+      "end": 8.461
     },
     {
       "text": "empurrou",
-      "start": 8.366,
-      "end": 8.717
+      "start": 8.657,
+      "end": 9.011
     },
     {
       "text": "com",
-      "start": 8.728,
-      "end": 8.86
+      "start": 9.021,
+      "end": 9.142
     },
     {
       "text": "o",
-      "start": 8.871,
-      "end": 8.904
+      "start": 9.151,
+      "end": 9.179
     },
     {
       "text": "joelho",
-      "start": 8.914,
-      "end": 9.353
+      "start": 9.188,
+      "end": 9.543
     },
     {
       "text": "À",
-      "start": 9.583,
-      "end": 9.682
+      "start": 10.187,
+      "end": 10.271
     },
     {
       "text": "noite",
-      "start": 9.693,
-      "end": 10.099
+      "start": 10.28,
+      "end": 10.597
     },
     {
       "text": "saiu",
-      "start": 10.121,
-      "end": 10.395
+      "start": 10.784,
+      "end": 11.045
     },
     {
       "text": "fumaça",
-      "start": 10.406,
-      "end": 10.932
+      "start": 11.054,
+      "end": 11.474
     },
     {
       "text": "De",
-      "start": 11.162,
-      "end": 11.294
+      "start": 12.118,
+      "end": 12.257
     },
     {
       "text": "manhã",
-      "start": 11.305,
-      "end": 11.634
+      "start": 12.267,
+      "end": 12.509
     },
     {
       "text": "voou",
-      "start": 11.831,
-      "end": 12.05
+      "start": 12.752,
+      "end": 12.985
     },
     {
       "text": "cueca",
-      "start": 12.061,
-      "end": 12.467
+      "start": 12.994,
+      "end": 13.302
     },
     {
       "text": "até",
-      "start": 12.478,
-      "end": 12.643
+      "start": 13.312,
+      "end": 13.461
     },
     {
       "text": "o",
-      "start": 12.653,
-      "end": 12.719
+      "start": 13.47,
+      "end": 13.535
     },
     {
       "text": "teto",
-      "start": 12.73,
-      "end": 13.125
+      "start": 13.545,
+      "end": 13.815
     },
     {
       "text": "Os",
-      "start": 13.355,
-      "end": 13.476
+      "start": 14.459,
+      "end": 14.599
     },
     {
       "text": "cientistas",
-      "start": 13.487,
-      "end": 14.046
+      "start": 14.608,
+      "end": 15.121
     },
     {
       "text": "foram",
-      "start": 14.057,
-      "end": 14.276
+      "start": 15.131,
+      "end": 15.317
     },
     {
       "text": "chamados",
-      "start": 14.287,
-      "end": 14.89
+      "start": 15.326,
+      "end": 15.812
     },
     {
       "text": "Dentro",
-      "start": 15.121,
-      "end": 15.461
+      "start": 16.455,
+      "end": 16.754
     },
     {
       "text": "do",
-      "start": 15.472,
-      "end": 15.559
+      "start": 16.763,
+      "end": 16.856
     },
     {
       "text": "vulcão",
-      "start": 15.57,
-      "end": 15.998
+      "start": 16.866,
+      "end": 17.211
     },
     {
       "text": "camada",
-      "start": 16.042,
-      "end": 16.403
+      "start": 17.397,
+      "end": 17.724
     },
     {
       "text": "por",
-      "start": 16.414,
-      "end": 16.535
+      "start": 17.733,
+      "end": 17.836
     },
     {
       "text": "camada",
-      "start": 16.546,
-      "end": 17.018
+      "start": 17.845,
+      "end": 18.19
     },
     {
       "text": "roupa",
-      "start": 17.237,
-      "end": 17.5
+      "start": 18.405,
+      "end": 18.666
     },
     {
       "text": "que",
-      "start": 17.511,
-      "end": 17.61
+      "start": 18.675,
+      "end": 18.769
     },
     {
       "text": "serve",
-      "start": 17.621,
-      "end": 18.026
+      "start": 18.778,
+      "end": 19.123
     },
     {
       "text": "roupa",
-      "start": 18.059,
-      "end": 18.322
+      "start": 19.356,
+      "end": 19.599
     },
     {
       "text": "que",
-      "start": 18.333,
-      "end": 18.41
+      "start": 19.608,
+      "end": 19.673
     },
     {
       "text": "servia",
-      "start": 18.421,
-      "end": 18.893
+      "start": 19.683,
+      "end": 20.056
     },
     {
       "text": "e",
-      "start": 19.002,
-      "end": 19.09
+      "start": 20.28,
+      "end": 20.364
     },
     {
       "text": "roupa",
-      "start": 19.101,
-      "end": 19.397
+      "start": 20.373,
+      "end": 20.644
     },
     {
       "text": "que",
-      "start": 19.408,
-      "end": 19.496
+      "start": 20.653,
+      "end": 20.728
     },
     {
       "text": "vai",
-      "start": 19.507,
-      "end": 19.627
+      "start": 20.737,
+      "end": 20.84
     },
     {
       "text": "servir",
-      "start": 19.638,
-      "end": 20.022
+      "start": 20.849,
+      "end": 21.166
     },
     {
       "text": "quando",
-      "start": 20.033,
-      "end": 20.263
+      "start": 21.175,
+      "end": 21.362
     },
     {
       "text": "ele",
-      "start": 20.274,
-      "end": 20.362
+      "start": 21.371,
+      "end": 21.465
     },
     {
       "text": "emagrecer",
-      "start": 20.373,
-      "end": 20.921
+      "start": 21.474,
+      "end": 21.903
     },
     {
       "text": "Moeda",
-      "start": 21.151,
-      "end": 21.535
+      "start": 22.547,
+      "end": 22.91
     },
     {
       "text": "não",
-      "start": 21.546,
-      "end": 21.689
+      "start": 22.92,
+      "end": 23.088
     },
     {
       "text": "emagrece",
-      "start": 21.7,
-      "end": 22.248
+      "start": 23.097,
+      "end": 23.563
     },
     {
       "text": "Troco",
-      "start": 22.336,
-      "end": 22.719
+      "start": 23.703,
+      "end": 23.993
     },
     {
       "text": "Primeiro",
-      "start": 22.95,
-      "end": 23.257
+      "start": 24.636,
+      "end": 24.925
     },
     {
       "text": "achado",
-      "start": 23.268,
-      "end": 23.706
+      "start": 24.935,
+      "end": 25.289
     },
     {
       "text": "colmeia",
-      "start": 23.794,
-      "end": 24.178
+      "start": 25.457,
+      "end": 25.84
     },
     {
       "text": "de",
-      "start": 24.189,
-      "end": 24.265
+      "start": 25.849,
+      "end": 25.905
     },
     {
       "text": "gaveta",
-      "start": 24.276,
-      "end": 24.792
+      "start": 25.914,
+      "end": 26.306
     },
     {
       "text": "Cada",
-      "start": 25.022,
-      "end": 25.263
+      "start": 26.95,
+      "end": 27.174
     },
     {
       "text": "cueca",
-      "start": 25.274,
-      "end": 25.658
+      "start": 27.183,
+      "end": 27.491
     },
     {
       "text": "ganha",
-      "start": 25.669,
-      "end": 25.888
+      "start": 27.5,
+      "end": 27.659
     },
     {
       "text": "um",
-      "start": 25.899,
-      "end": 25.965
+      "start": 27.668,
+      "end": 27.743
     },
     {
       "text": "quartinho",
-      "start": 25.976,
-      "end": 26.524
+      "start": 27.752,
+      "end": 28.162
     },
     {
       "text": "Elas",
-      "start": 26.754,
-      "end": 26.952
+      "start": 28.806,
+      "end": 29.002
     },
     {
       "text": "entraram",
-      "start": 26.963,
-      "end": 27.434
+      "start": 29.011,
+      "end": 29.366
     },
     {
       "text": "em",
-      "start": 27.445,
-      "end": 27.511
+      "start": 29.375,
+      "end": 29.431
     },
     {
       "text": "fila",
-      "start": 27.522,
-      "end": 27.873
+      "start": 29.44,
+      "end": 29.72
     },
     {
       "text": "e",
-      "start": 27.884,
-      "end": 27.961
+      "start": 29.729,
+      "end": 29.785
     },
     {
       "text": "ainda",
-      "start": 27.971,
-      "end": 28.246
+      "start": 29.795,
+      "end": 30.019
     },
     {
       "text": "reclamaram",
-      "start": 28.257,
-      "end": 28.783
+      "start": 30.028,
+      "end": 30.438
     },
     {
       "text": "do",
-      "start": 28.794,
-      "end": 28.882
+      "start": 30.448,
+      "end": 30.55
     },
     {
       "text": "vizinho",
-      "start": 28.893,
-      "end": 29.353
+      "start": 30.56,
+      "end": 30.933
     },
     {
       "text": "Segundo",
-      "start": 29.583,
-      "end": 30.011
+      "start": 31.576,
+      "end": 31.987
     },
     {
       "text": "achado",
-      "start": 30.022,
-      "end": 30.471
+      "start": 31.996,
+      "end": 32.351
     },
     {
       "text": "cabide",
-      "start": 30.526,
-      "end": 30.899
+      "start": 32.509,
+      "end": 32.845
     },
     {
       "text": "multifunção",
-      "start": 30.91,
-      "end": 31.634
+      "start": 32.854,
+      "end": 33.451
     },
     {
       "text": "Um",
-      "start": 31.864,
-      "end": 31.985
+      "start": 34.095,
+      "end": 34.226
     },
     {
       "text": "gancho",
-      "start": 31.996,
-      "end": 32.357
+      "start": 34.235,
+      "end": 34.552
     },
     {
       "text": "só",
-      "start": 32.368,
-      "end": 32.643
+      "start": 34.562,
+      "end": 34.804
     },
     {
       "text": "várias",
-      "start": 32.708,
-      "end": 33.026
+      "start": 35.056,
+      "end": 35.373
     },
     {
       "text": "peças",
-      "start": 33.037,
-      "end": 33.333
+      "start": 35.382,
+      "end": 35.634
     },
     {
       "text": "penduradas",
-      "start": 33.344,
-      "end": 34.002
+      "start": 35.644,
+      "end": 36.203
     },
     {
       "text": "Onde",
-      "start": 34.232,
-      "end": 34.452
+      "start": 36.847,
+      "end": 37.071
     },
     {
       "text": "cabiam",
-      "start": 34.463,
-      "end": 34.835
-    },
-    {
-      "text": "três",
-      "start": 34.846,
-      "end": 35.186
-    },
-    {
-      "text": "coube",
-      "start": 35.23,
-      "end": 35.428
-    },
-    {
-      "text": "a",
-      "start": 35.439,
-      "end": 35.471
-    },
-    {
-      "text": "família",
-      "start": 35.482,
-      "end": 35.8
-    },
-    {
-      "text": "inteira",
-      "start": 35.811,
-      "end": 36.239
-    },
-    {
-      "text": "A",
-      "start": 36.469,
-      "end": 36.59
-    },
-    {
-      "text": "erupção",
-      "start": 36.601,
-      "end": 37.018
-    },
-    {
-      "text": "parou",
-      "start": 37.029,
+      "start": 37.08,
       "end": 37.379
     },
     {
+      "text": "três",
+      "start": 37.388,
+      "end": 37.677
+    },
+    {
+      "text": "coube",
+      "start": 37.854,
+      "end": 38.041
+    },
+    {
+      "text": "a",
+      "start": 38.05,
+      "end": 38.088
+    },
+    {
+      "text": "família",
+      "start": 38.097,
+      "end": 38.405
+    },
+    {
+      "text": "inteira",
+      "start": 38.414,
+      "end": 38.759
+    },
+    {
+      "text": "A",
+      "start": 39.403,
+      "end": 39.496
+    },
+    {
+      "text": "erupção",
+      "start": 39.506,
+      "end": 39.907
+    },
+    {
+      "text": "parou",
+      "start": 39.916,
+      "end": 40.205
+    },
+    {
       "text": "Mas",
-      "start": 37.61,
-      "end": 37.862
+      "start": 40.849,
+      "end": 41.203
     },
     {
       "text": "atrás",
-      "start": 37.895,
-      "end": 38.169
+      "start": 41.343,
+      "end": 41.604
     },
     {
       "text": "das",
-      "start": 38.18,
-      "end": 38.344
+      "start": 41.614,
+      "end": 41.735
     },
     {
       "text": "roupas",
-      "start": 38.355,
-      "end": 38.772
+      "start": 41.744,
+      "end": 42.08
     },
     {
       "text": "tinha",
-      "start": 38.893,
-      "end": 39.046
+      "start": 42.248,
+      "end": 42.416
     },
     {
       "text": "um",
-      "start": 39.057,
-      "end": 39.112
+      "start": 42.425,
+      "end": 42.491
     },
     {
       "text": "escuro",
-      "start": 39.123,
-      "end": 39.561
+      "start": 42.5,
+      "end": 42.854
     },
     {
       "text": "E",
-      "start": 39.792,
-      "end": 39.868
+      "start": 43.498,
+      "end": 43.675
     },
     {
       "text": "dentro",
-      "start": 39.89,
-      "end": 40.208
+      "start": 43.918,
+      "end": 44.179
     },
     {
       "text": "do",
-      "start": 40.219,
-      "end": 40.307
+      "start": 44.188,
+      "end": 44.272
     },
     {
       "text": "escuro",
-      "start": 40.318,
-      "end": 40.757
+      "start": 44.282,
+      "end": 44.636
     },
     {
       "text": "dois",
-      "start": 40.91,
-      "end": 41.096
+      "start": 44.851,
+      "end": 45.028
     },
     {
       "text": "olhos",
-      "start": 41.107,
-      "end": 41.601
+      "start": 45.037,
+      "end": 45.438
     },
     {
       "text": "O",
-      "start": 41.831,
-      "end": 41.941
+      "start": 46.082,
+      "end": 46.175
     },
     {
       "text": "Troco",
-      "start": 41.952,
-      "end": 42.259
+      "start": 46.185,
+      "end": 46.483
     },
     {
       "text": "quase",
-      "start": 42.27,
-      "end": 42.566
+      "start": 46.493,
+      "end": 46.754
     },
     {
       "text": "pediu",
-      "start": 42.577,
-      "end": 42.851
+      "start": 46.763,
+      "end": 46.978
     },
     {
       "text": "um",
-      "start": 42.862,
-      "end": 42.95
+      "start": 46.987,
+      "end": 47.071
     },
     {
       "text": "lustre",
-      "start": 42.961,
-      "end": 43.279
+      "start": 47.08,
+      "end": 47.341
     },
     {
       "text": "de",
-      "start": 43.289,
-      "end": 43.377
+      "start": 47.351,
+      "end": 47.407
     },
     {
       "text": "cristal.",
-      "start": 43.388,
-      "end": 43.86
+      "start": 47.416,
+      "end": 47.78
     },
     {
       "text": "O",
-      "start": 44.09,
-      "end": 44.156
+      "start": 48.423,
+      "end": 48.507
     },
     {
       "text": "assoalho",
-      "start": 44.167,
-      "end": 44.594
+      "start": 48.517,
+      "end": 48.937
     },
     {
       "text": "rangeu",
-      "start": 44.605,
-      "end": 45.033
+      "start": 48.946,
+      "end": 49.338
     },
     {
       "text": "Era",
-      "start": 45.263,
-      "end": 45.417
+      "start": 49.981,
+      "end": 50.149
     },
     {
       "text": "a",
-      "start": 45.428,
-      "end": 45.471
+      "start": 50.159,
+      "end": 50.187
     },
     {
       "text": "Dona",
-      "start": 45.482,
-      "end": 45.702
+      "start": 50.196,
+      "end": 50.42
     },
     {
       "text": "Fatura",
-      "start": 45.713,
-      "end": 46.151
+      "start": 50.429,
+      "end": 50.765
     },
     {
       "text": "sentindo",
-      "start": 46.184,
-      "end": 46.59
+      "start": 50.979,
+      "end": 51.39
     },
     {
       "text": "cheiro",
-      "start": 46.601,
-      "end": 46.897
+      "start": 51.399,
+      "end": 51.67
     },
     {
       "text": "de",
-      "start": 46.908,
-      "end": 46.985
+      "start": 51.679,
+      "end": 51.754
     },
     {
       "text": "parcela",
-      "start": 46.996,
-      "end": 47.522
+      "start": 51.763,
+      "end": 52.183
     },
     {
       "text": "Ele",
-      "start": 47.752,
-      "end": 47.917
+      "start": 52.827,
+      "end": 52.994
     },
     {
       "text": "respirou",
-      "start": 47.928,
-      "end": 48.443
+      "start": 53.004,
+      "end": 53.489
     },
     {
       "text": "E",
-      "start": 48.673,
-      "end": 48.75
+      "start": 54.132,
+      "end": 54.226
     },
     {
       "text": "foi",
-      "start": 48.761,
-      "end": 48.958
+      "start": 54.235,
+      "end": 54.394
     },
     {
       "text": "no",
-      "start": 48.969,
-      "end": 49.057
+      "start": 54.403,
+      "end": 54.478
     },
     {
       "text": "terceiro",
-      "start": 49.068,
-      "end": 49.463
+      "start": 54.487,
+      "end": 54.795
     },
     {
       "text": "achado",
-      "start": 49.474,
-      "end": 49.923
+      "start": 54.804,
+      "end": 55.14
     },
     {
       "text": "luz",
-      "start": 50.077,
-      "end": 50.263
+      "start": 55.298,
+      "end": 55.513
     },
     {
       "text": "com",
-      "start": 50.274,
-      "end": 50.417
+      "start": 55.522,
+      "end": 55.625
     },
     {
       "text": "sensor",
-      "start": 50.428,
-      "end": 50.866
+      "start": 55.634,
+      "end": 55.989
     },
     {
       "text": "Abriu",
-      "start": 51.096,
-      "end": 51.371
+      "start": 56.632,
+      "end": 56.922
     },
     {
       "text": "a",
-      "start": 51.382,
-      "end": 51.447
+      "start": 56.931,
+      "end": 56.987
     },
     {
       "text": "porta",
-      "start": 51.458,
-      "end": 51.864
+      "start": 56.996,
+      "end": 57.351
     },
     {
       "text": "acendeu",
-      "start": 51.919,
-      "end": 52.281
+      "start": 57.5,
+      "end": 57.864
     },
     {
       "text": "sozinha",
-      "start": 52.292,
-      "end": 52.84
+      "start": 57.873,
+      "end": 58.302
     },
     {
       "text": "Pilha",
-      "start": 53.07,
-      "end": 53.366
+      "start": 58.946,
+      "end": 59.16
     },
     {
       "text": "ou",
-      "start": 53.41,
-      "end": 53.487
+      "start": 59.17,
+      "end": 59.226
     },
     {
       "text": "carregador",
-      "start": 53.498,
-      "end": 54.09
+      "start": 59.235,
+      "end": 59.72
     },
     {
       "text": "sem",
-      "start": 54.178,
-      "end": 54.353
+      "start": 59.953,
+      "end": 60.084
     },
     {
       "text": "quebrar",
-      "start": 54.364,
-      "end": 54.715
+      "start": 60.093,
+      "end": 60.401
     },
     {
       "text": "parede",
-      "start": 54.726,
-      "end": 55.197
+      "start": 60.41,
+      "end": 60.802
     },
     {
       "text": "Essa",
-      "start": 55.428,
-      "end": 55.658
+      "start": 61.446,
+      "end": 61.67
     },
     {
       "text": "costuma",
-      "start": 55.669,
-      "end": 56.031
+      "start": 61.679,
+      "end": 61.996
     },
     {
       "text": "chegar",
-      "start": 56.042,
-      "end": 56.349
+      "start": 62.006,
+      "end": 62.276
     },
     {
       "text": "bem",
-      "start": 56.36,
-      "end": 56.59
+      "start": 62.285,
+      "end": 62.481
     },
     {
       "text": "perto",
-      "start": 56.601,
-      "end": 56.886
+      "start": 62.491,
+      "end": 62.752
     },
     {
       "text": "dos",
-      "start": 56.897,
-      "end": 57.083
+      "start": 62.761,
+      "end": 62.91
     },
     {
       "text": "vinte",
-      "start": 57.094,
-      "end": 57.423
+      "start": 62.92,
+      "end": 63.19
     },
     {
       "text": "então",
-      "start": 57.478,
-      "end": 57.697
+      "start": 63.321,
+      "end": 63.591
     },
     {
       "text": "pesquisa",
-      "start": 57.708,
-      "end": 58.246
+      "start": 63.601,
+      "end": 64.021
     },
     {
       "text": "A",
-      "start": 58.476,
-      "end": 58.564
+      "start": 64.664,
+      "end": 64.748
     },
     {
       "text": "luz",
-      "start": 58.575,
-      "end": 58.75
+      "start": 64.757,
+      "end": 64.916
     },
     {
       "text": "acendeu",
-      "start": 58.761,
-      "end": 59.309
+      "start": 64.925,
+      "end": 65.429
     },
     {
       "text": "O",
-      "start": 59.539,
-      "end": 59.616
+      "start": 66.073,
+      "end": 66.157
     },
     {
       "text": "monstro",
-      "start": 59.627,
-      "end": 60.0
+      "start": 66.166,
+      "end": 66.548
     },
     {
       "text": "era",
-      "start": 60.011,
-      "end": 60.099
+      "start": 66.558,
+      "end": 66.67
     },
     {
       "text": "uma",
-      "start": 60.11,
-      "end": 60.23
+      "start": 66.679,
+      "end": 66.8
     },
     {
       "text": "meia",
-      "start": 60.241,
-      "end": 60.592
+      "start": 66.81,
+      "end": 67.09
     },
     {
       "text": "Sozinha",
-      "start": 60.822,
-      "end": 61.425
+      "start": 67.733,
+      "end": 68.293
     },
     {
       "text": "Tremendo",
-      "start": 61.656,
-      "end": 62.193
+      "start": 68.937,
+      "end": 69.394
     },
     {
       "text": "Ela",
-      "start": 62.423,
-      "end": 62.643
+      "start": 70.037,
+      "end": 70.242
     },
     {
       "text": "disse",
-      "start": 62.654,
-      "end": 62.939
+      "start": 70.252,
+      "end": 70.541
     },
     {
       "text": "que",
-      "start": 62.95,
-      "end": 63.026
+      "start": 70.55,
+      "end": 70.606
     },
     {
       "text": "o",
-      "start": 63.037,
-      "end": 63.092
+      "start": 70.616,
+      "end": 70.653
     },
     {
       "text": "par",
-      "start": 63.103,
-      "end": 63.279
+      "start": 70.662,
+      "end": 70.83
     },
     {
       "text": "dela",
-      "start": 63.289,
-      "end": 63.553
+      "start": 70.84,
+      "end": 71.007
     },
     {
       "text": "sumiu",
-      "start": 63.564,
-      "end": 63.827
+      "start": 71.017,
+      "end": 71.259
     },
     {
       "text": "na",
-      "start": 63.838,
-      "end": 63.925
+      "start": 71.269,
+      "end": 71.334
     },
     {
       "text": "lavanderia",
-      "start": 63.936,
-      "end": 64.529
+      "start": 71.343,
+      "end": 71.819
     },
     {
       "text": "e",
-      "start": 64.572,
-      "end": 64.638
+      "start": 72.034,
+      "end": 72.099
     },
     {
       "text": "que",
-      "start": 64.649,
-      "end": 64.737
+      "start": 72.108,
+      "end": 72.211
     },
     {
       "text": "não",
-      "start": 64.748,
-      "end": 64.901
+      "start": 72.22,
+      "end": 72.388
     },
     {
       "text": "foi",
-      "start": 64.912,
-      "end": 65.044
+      "start": 72.397,
+      "end": 72.528
     },
     {
       "text": "acidente",
-      "start": 65.055,
-      "end": 65.625
+      "start": 72.537,
+      "end": 73.013
     },
     {
       "text": "A",
-      "start": 65.855,
-      "end": 65.932
+      "start": 73.657,
+      "end": 73.731
     },
     {
       "text": "lista",
-      "start": 65.943,
-      "end": 66.25
+      "start": 73.741,
+      "end": 74.011
     },
     {
       "text": "do",
-      "start": 66.261,
-      "end": 66.36
+      "start": 74.02,
+      "end": 74.095
     },
     {
       "text": "quarto",
-      "start": 66.371,
-      "end": 66.7
+      "start": 74.104,
+      "end": 74.403
     },
     {
       "text": "está",
-      "start": 66.711,
-      "end": 66.897
+      "start": 74.412,
+      "end": 74.552
     },
     {
       "text": "no",
-      "start": 66.908,
-      "end": 66.996
+      "start": 74.562,
+      "end": 74.636
     },
     {
       "text": "link",
-      "start": 67.007,
-      "end": 67.27
+      "start": 74.645,
+      "end": 74.869
     },
     {
       "text": "da",
-      "start": 67.281,
-      "end": 67.401
+      "start": 74.879,
+      "end": 74.963
     },
     {
       "text": "bio",
-      "start": 67.412,
-      "end": 67.686
+      "start": 74.972,
+      "end": 75.187
     },
     {
       "text": "Confere",
-      "start": 67.917,
-      "end": 68.268
+      "start": 75.83,
+      "end": 76.194
     },
     {
       "text": "o",
-      "start": 68.278,
-      "end": 68.322
+      "start": 76.203,
+      "end": 76.231
     },
     {
       "text": "preço",
-      "start": 68.333,
-      "end": 68.695
+      "start": 76.241,
+      "end": 76.539
     },
     {
       "text": "antes",
-      "start": 68.717,
-      "end": 68.98
+      "start": 76.549,
+      "end": 76.782
     },
     {
       "text": "de",
-      "start": 68.991,
-      "end": 69.068
+      "start": 76.791,
+      "end": 76.847
     },
     {
       "text": "comprar",
-      "start": 69.079,
-      "end": 69.485
+      "start": 76.856,
+      "end": 77.183
     },
     {
       "text": "E",
-      "start": 69.715,
-      "end": 69.803
+      "start": 77.826,
+      "end": 77.91
     },
     {
       "text": "a",
-      "start": 69.814,
-      "end": 69.868
+      "start": 77.92,
+      "end": 77.957
     },
     {
       "text": "investigação",
-      "start": 69.879,
-      "end": 70.57
+      "start": 77.966,
+      "end": 78.629
     },
     {
       "text": "é",
-      "start": 70.581,
-      "end": 70.614
+      "start": 78.638,
+      "end": 78.675
     },
     {
       "text": "sua",
-      "start": 70.625,
-      "end": 70.998
+      "start": 78.685,
+      "end": 79.011
     },
     {
       "text": "Letra",
-      "start": 71.228,
-      "end": 71.557
+      "start": 79.655,
+      "end": 79.972
     },
     {
       "text": "A",
-      "start": 71.568,
-      "end": 71.7
+      "start": 79.981,
+      "end": 80.187
     },
     {
       "text": "a",
-      "start": 71.886,
-      "end": 71.919
+      "start": 80.364,
+      "end": 80.401
     },
     {
       "text": "lavanderia",
-      "start": 71.93,
-      "end": 72.588
+      "start": 80.41,
+      "end": 80.896
     },
     {
       "text": "atrás",
-      "start": 72.653,
-      "end": 72.971
+      "start": 81.063,
+      "end": 81.343
     },
     {
       "text": "da",
-      "start": 72.982,
-      "end": 73.07
+      "start": 81.353,
+      "end": 81.446
     },
     {
       "text": "meia",
-      "start": 73.081,
-      "end": 73.3
+      "start": 81.455,
+      "end": 81.66
     },
     {
       "text": "perdida",
-      "start": 73.311,
-      "end": 73.849
+      "start": 81.67,
+      "end": 82.108
     },
     {
       "text": "Letra",
-      "start": 74.079,
-      "end": 74.386
+      "start": 82.752,
+      "end": 83.032
     },
     {
       "text": "B",
-      "start": 74.397,
-      "end": 74.638
+      "start": 83.041,
+      "end": 83.302
     },
     {
       "text": "a",
-      "start": 74.814,
-      "end": 74.879
+      "start": 83.526,
+      "end": 83.591
     },
     {
       "text": "sala",
-      "start": 74.89,
-      "end": 75.263
+      "start": 83.601,
+      "end": 83.927
     },
     {
       "text": "onde",
-      "start": 75.318,
-      "end": 75.493
+      "start": 84.086,
+      "end": 84.272
     },
     {
       "text": "o",
-      "start": 75.504,
-      "end": 75.526
+      "start": 84.282,
+      "end": 84.31
     },
     {
       "text": "sofá",
-      "start": 75.537,
-      "end": 75.833
+      "start": 84.319,
+      "end": 84.552
     },
     {
       "text": "está",
-      "start": 75.844,
-      "end": 76.042
+      "start": 84.562,
+      "end": 84.729
     },
     {
       "text": "miando",
-      "start": 76.053,
-      "end": 76.48
+      "start": 84.739,
+      "end": 85.093
     },
     {
       "text": "Comenta",
-      "start": 76.711,
-      "end": 77.083
+      "start": 85.737,
+      "end": 86.101
     },
     {
       "text": "a",
-      "start": 77.094,
-      "end": 77.116
+      "start": 86.11,
+      "end": 86.119
     },
     {
       "text": "letra",
-      "start": 77.127,
-      "end": 77.544
+      "start": 86.129,
+      "end": 86.465
     },
     {
       "text": "A",
-      "start": 77.776,
-      "end": 77.874
+      "start": 87.108,
+      "end": 87.192
     },
     {
       "text": "meia",
-      "start": 77.885,
-      "end": 78.126
+      "start": 87.201,
+      "end": 87.444
     },
     {
       "text": "está",
-      "start": 78.138,
-      "end": 78.324
+      "start": 87.453,
+      "end": 87.631
     },
     {
       "text": "esperando",
-      "start": 78.335,
-      "end": 78.916
+      "start": 87.64,
+      "end": 88.097
     }
   ]
 }

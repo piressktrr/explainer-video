@@ -137,7 +137,11 @@ def characters_to_words(alignment: dict) -> list:
 
 def synthesize_elevenlabs(text: str, voice: str, model: str, out_mp3: str) -> list:
     """Paid audio is cached, so rendering the same narration again costs nothing."""
-    digest = hashlib.sha256(json.dumps([text, voice, model]).encode("utf-8")).hexdigest()
+    speed = float(os.environ.get("ELEVENLABS_SPEED", "").strip() or 1)
+    if not 0.7 <= speed <= 1.2:
+        raise ValueError("ELEVENLABS_SPEED must be between 0.7 and 1.2.")
+    request_key = [text, voice, model] + ([speed] if speed != 1 else [])
+    digest = hashlib.sha256(json.dumps(request_key).encode("utf-8")).hexdigest()
     cache_root = os.environ.get("XDG_CACHE_HOME") or os.path.join(os.path.expanduser("~"), ".cache")
     cached = os.path.join(cache_root, "explainer-video", "elevenlabs", f"{digest}.json")
     if os.path.exists(cached):
@@ -146,7 +150,7 @@ def synthesize_elevenlabs(text: str, voice: str, model: str, out_mp3: str) -> li
     else:
         data = elevenlabs_request(
             f"/v1/text-to-speech/{urllib.parse.quote(voice, safe='')}/with-timestamps?output_format=mp3_44100_128",
-            {"text": text, "model_id": model},
+            {"text": text, "model_id": model, **({"voice_settings": {"speed": speed}} if speed != 1 else {})},
         )
         if not data.get("audio_base64") or not data.get("alignment"):
             raise RuntimeError("ElevenLabs returned no audio or no timestamps")

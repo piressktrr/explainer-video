@@ -8,7 +8,7 @@ Junta duas das suas ideias: a casa que vira vitrine de achados e o voto nos come
 
 ## Nome e usuário
 
-Nome de exibição: **A Casa do Troco**. Usuário: `@acasadotroco` nas três redes.
+Nome de exibição: **A Casa do Troco**. Usuário: `@acasadotroco` em todas as redes.
 Uma busca na web não achou canal com esse nome, mas isso não garante que o usuário esteja livre: confira no cadastro de cada app antes de criar tudo.
 Se estiver ocupado: `@acasadotroco.br` (no YouTube e no TikTok também vale `@acasadotrocobr`).
 
@@ -41,11 +41,26 @@ Você escolhe a próxima porta nos comentários.
 Os links são de afiliado: comprando por eles, o canal pode ganhar uma comissão, sem custo a mais para você. Preços mudam, confira na loja.
 ```
 
+**Facebook** (página; deixei com menos de 100 letras)
+
+```
+🚪 A casa onde nada passa de R$ 20. Achados do Troco, cômodo por cômodo.
+```
+
+**Pinterest empresarial** (menos de 160 letras)
+
+```
+🚪 Achados de até R$ 20 para cozinha, banheiro, quarto, sala e lavanderia. Organização barata com história. Links de afiliado.
+```
+
+Pastas para criar no Pinterest: Cozinha até R$ 20 · Banheiro até R$ 20 · Quarto organizado · Sala · Lavanderia · Entrada.
+No Pinterest, o link de afiliado pode ir direto no pin do vídeo. Avise na descrição que é afiliado.
+
 Imagens em `marca/`: `logo.png` (foto de perfil), `banner-youtube.png` (capa do YouTube), `mascote.png` (fundo transparente).
 
 ## Padrão dos vídeos
 
-1. Vertical 9:16, entre 1min20 e 1min30.
+1. Vertical 9:16, entre 1min25 e 1min40.
 2. Estrutura: mistério no cômodo, achado, achado, tentação cara, Dona Fatura, achado, virada, voto.
 3. O produto entra porque resolve a cena. A história tem que funcionar sem ele.
 4. Etiqueta de preço na tela sempre com "preço muda: confira no link". A tela da lista avisa "link de afiliado".
@@ -54,7 +69,7 @@ Imagens em `marca/`: `logo.png` (foto de perfil), `banner-youtube.png` (capa do 
 
 ## Calendário e voto
 
-Mesmo vídeo nas três redes, no mesmo dia, às 19h.
+Mesmo vídeo em todas as redes, no mesmo dia, às 19h.
 
 | Data | O que postar |
 |---|---|
@@ -108,5 +123,5 @@ Escolha um produto de cada, com boa nota e muitas avaliações, e gere o seu lin
 
 - **Afiliado precisa ser avisado.** As legendas já vêm com `#publi` e a explicação. Ligue também o aviso de conteúdo comercial de cada app.
 - **Nada de avaliação falsa.** O vídeo diz para que o item serve, não que você testou. Se testar algum, melhor ainda: mostre nos stories.
-- **Voz.** É uma voz gratuita da Microsoft, sem licença comercial clara. Antes de ganhar dinheiro com os vídeos, troque por ElevenLabs em plano pago (confira a licença do seu plano) ou grave a sua.
+- **Voz.** A narração atual é uma voz gratuita da Microsoft (Antonio), provisória e sem licença comercial clara. A voz escolhida é a **Paulo Becker**, da ElevenLabs: masculina, brasileira, de narrador. Ela só funciona pela integração em plano pago. Com o plano ativo, `bash canais/comum/trocar-voz.sh canais/*/0*` troca a voz e recria os 12 vídeos (cerca de 17 mil créditos).
 - **Aviso de conteúdo alterado no YouTube Studio.** Nenhum dos 6 vídeos usa cena realista feita por IA: tudo é desenho 3D feito em código. Pela regra atual, animação claramente irreal não precisa da marcação. Se um episódio futuro usar cena realista de IA, marque "Sim". No TikTok e no Instagram, ative o aviso de IA se o app pedir por causa da voz.

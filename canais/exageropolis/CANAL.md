@@ -8,7 +8,7 @@ Junta três das suas ideias: a cidade absurda com mascote, o "o que acontece se"
 
 ## Nome e usuário
 
-Nome de exibição: **Exagerópolis**. Usuário: `@exageropolis` nas três redes.
+Nome de exibição: **Exagerópolis**. Usuário: `@exageropolis` em todas as redes.
 Uma busca na web não achou canal com esse nome, mas isso não garante que o usuário esteja livre: confira no cadastro de cada app antes de criar tudo.
 Se estiver ocupado: `@exageropolis.br` (no YouTube e no TikTok também vale `@exageropolisbr`).
 
@@ -38,6 +38,20 @@ O prefeito Tampinha tem um metro de altura (contando o chapéu) e uma ideia pior
 O próximo decreto quem escolhe é você: vote nos comentários.
 ```
 
+**Facebook** (página; deixei com menos de 100 letras)
+
+```
+🏙️ E se 1 milhão de pessoas fizessem tudo junto? Você vota, a cidade obedece.
+```
+
+**Pinterest empresarial** (menos de 160 letras)
+
+```
+🏙️ E se 1 milhão de pessoas fizessem a mesma coisa ao mesmo tempo? Curiosidades em animação 3D. O próximo decreto é seu.
+```
+
+Pastas para criar no Pinterest: E se...? · Ciência do dia a dia · Curiosidades em 1 minuto.
+
 Imagens em `marca/`: `logo.png` (foto de perfil), `banner-youtube.png` (capa do YouTube), `mascote.png` (fundo transparente).
 
 ## Padrão dos vídeos
@@ -51,7 +65,7 @@ Imagens em `marca/`: `logo.png` (foto de perfil), `banner-youtube.png` (capa do 
 
 ## Calendário e voto
 
-Mesmo vídeo nas três redes, no mesmo dia, às 19h. Depois de 2 semanas, use o horário que as estatísticas mostrarem.
+Mesmo vídeo em todas as redes, no mesmo dia, às 19h. Depois de 2 semanas, use o horário que as estatísticas mostrarem.
 
 | Data | O que postar |
 |---|---|
@@ -79,6 +93,6 @@ Do 7 em diante os vídeos ainda não existem: o tema vem dos comentários do 04,
 
 ### Cuidados
 
-- **Voz.** É uma voz gratuita da Microsoft, sem licença comercial clara. Antes de ganhar dinheiro com os vídeos, troque por ElevenLabs em plano pago (confira a licença do seu plano) ou grave a sua.
+- **Voz.** A narração atual é uma voz gratuita da Microsoft (Antonio), provisória e sem licença comercial clara. A voz escolhida é a **Paulo Becker**, da ElevenLabs: masculina, brasileira, de narrador. Ela só funciona pela integração em plano pago. Com o plano ativo, `bash canais/comum/trocar-voz.sh canais/*/0*` troca a voz e recria os 12 vídeos (cerca de 17 mil créditos).
 - **Aviso de conteúdo alterado no YouTube Studio.** Nenhum dos 6 vídeos usa cena realista feita por IA: tudo é desenho 3D feito em código. Pela regra atual, animação claramente irreal não precisa da marcação. Se um episódio futuro usar cena realista de IA, marque "Sim". No TikTok e no Instagram, ative o aviso de IA se o app pedir por causa da voz.
 - **Segurança.** São situações imaginadas. Não faça desafio pedindo para o público repetir em grupo.
