@@ -117,7 +117,7 @@ Escolha um produto de cada, com boa nota e muitas avaliações, e gere o seu lin
 | 1. Desde o primeiro vídeo | Afiliado na bio. É a renda principal deste canal |
 | 2. Cerca de 5 mil seguidores | Publi com loja de utilidades, organização e limpeza |
 | 3. 10 mil no TikTok | Creator Rewards (pede 18 anos ou mais e vídeo original com mais de 1 minuto) e loja dentro do app, se estiver liberada para você |
-| 4. YouTube | Anúncios nos Shorts. A exigência sobe em 1º/02/2027: detalhes no [guia do Por Trás da Data](../../videos/CANAL.md) |
+| 4. YouTube | Anúncios nos Shorts. A exigência sobe em 1º/02/2027: detalhes no [guia do Por Trás da Data](../por-tras-da-data/CANAL.md) |
 
 ### Cuidados
 

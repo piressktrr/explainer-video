@@ -88,7 +88,7 @@ Do 7 em diante os vídeos ainda não existem: o tema vem dos comentários do 04,
 | 1. Começo | Crescer. Link na bio com livros de ciência e curiosidades (afiliado) |
 | 2. Cerca de 5 mil seguidores | Marcas que queiram um episódio: energia, água, mobilidade, app de entrega |
 | 3. 10 mil no TikTok | Creator Rewards (pede 18 anos ou mais e vídeo original com mais de 1 minuto) |
-| 4. YouTube | Anúncios nos Shorts. A exigência sobe em 1º/02/2027: detalhes no [guia do Por Trás da Data](../../videos/CANAL.md) |
+| 4. YouTube | Anúncios nos Shorts. A exigência sobe em 1º/02/2027: detalhes no [guia do Por Trás da Data](../por-tras-da-data/CANAL.md) |
 | 5. Público fiel | Produto do Tampinha: figurinhas, caderno de decretos, pelúcia |
 
 ### Cuidados

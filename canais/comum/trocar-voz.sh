@@ -17,7 +17,7 @@ for d in "$@"; do
   cp "$tmp/narracao.json" "$tmp/voz.mp3" "$d/"; rm -f "$d/voz.wav"
   echo "voz ok: $d"
   if [ $SO_VOZ = 0 ]; then
-    mkdir -p out "$(dirname "$d")/prontos/$e"; p="$(dirname "$d")/prontos/$e"
+    p="$(dirname "$d")/prontos/$e"; [[ $d == videos/* ]] && p="canais/por-tras-da-data/prontos/$e"; mkdir -p out "$p"
     node core/build-film.mjs "$d/index.html" --aspect 9:16 --voice-file "$tmp/voz.wav" --out "out/$e.mp4" > "out/$e.log" 2>&1 || { echo "vídeo falhou: veja out/$e.log"; exit 1; }
     ffmpeg -v error -y -i "out/$e.mp4" -c:v libx264 -preset fast -crf 27 -pix_fmt yuv420p -c:a copy -movflags +faststart "$p/$e.mp4"
     ffmpeg -v error -y -ss 1 -i "out/$e.mp4" -frames:v 1 -q:v 3 "$p/capa.jpg"

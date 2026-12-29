@@ -5,7 +5,7 @@
 
 ## Nome e usuário
 
-Nome de exibição: **Por Trás da Data**. Usuário: `@portrasdadata` nas três redes.
+Nome de exibição: **Por Trás da Data**. Usuário: `@portrasdadata` em todas as redes.
 Uma busca na web não achou canal com esse nome, mas isso não garante que o usuário esteja livre: confira no cadastro de cada app antes de criar tudo.
 Se estiver ocupado: `@portrasdadata.br` (no YouTube e no TikTok também vale `@portrasdadatabr`).
 
@@ -49,7 +49,7 @@ Vídeo novo toda semana. Tem uma tradição na sua família que ninguém explica
 
 Pastas para criar no Pinterest: Ano Novo · Festas do mundo · Festas brasileiras · Calendário.
 
-Imagens em `videos/marca/`: `logo.png` (foto de perfil), `banner-youtube.png` (capa do YouTube), `mascote.png` (fundo transparente).
+Imagens em `marca/`: `logo.png` (foto de perfil), `banner-youtube.png` (capa do YouTube), `mascote.png` (fundo transparente).
 
 ## Padrão dos vídeos
 
@@ -62,16 +62,16 @@ Imagens em `videos/marca/`: `logo.png` (foto de perfil), `banner-youtube.png` (c
 
 ## Calendário dos 15 primeiros posts
 
-Mesmo vídeo nas três redes, no mesmo dia. Horário inicial: 19h; depois de 2 semanas, use o horário que as estatísticas mostrarem.
+Mesmo vídeo em todas as redes, no mesmo dia. Horário inicial: 19h (quando houver dois no dia, 12h e 19h); depois de 2 semanas, use o horário que as estatísticas mostrarem.
 
 | # | Data | Vídeo | Estilo | Legenda |
 |---|---|---|---|---|
-| 1 | sáb 26/12 | Os 10 dias que sumiram | 2D | Teve gente que dormiu dia 4 e acordou dia 15. Você sabia? |
-| 2 | dom 27/12 | Por que pular sete ondas | 2D | Você pula sete ondas sem saber de quem é a tradição? |
-| 3 | seg 28/12 | Quem criou o réveillon de Copacabana | 2D | A maior festa do Brasil tem um criador. E quase ninguém sabe o nome dele. |
-| 4 | ter 29/12 | O primeiro fogo não tinha pólvora | 3D | O primeiro "fogo de artifício" era um bambu. |
-| 5 | qua 30/12 | 12 uvas à meia-noite | 3D | Você consegue comer 12 uvas em 36 segundos? Marca quem vai tentar. |
-| 6 | qui 31/12 | Lá ainda é 2019 | 3D | Feliz ano novo... menos para eles. |
+| 1 | ter 29/12, 12h | Os 10 dias que sumiram | 2D | Teve gente que dormiu dia 4 e acordou dia 15. Você sabia? |
+| 2 | ter 29/12, 19h | Por que pular sete ondas | 2D | Você pula sete ondas sem saber de quem é a tradição? |
+| 3 | qua 30/12, 12h | Quem criou o réveillon de Copacabana | 2D | A maior festa do Brasil tem um criador. E quase ninguém sabe o nome dele. |
+| 4 | qua 30/12, 19h | O primeiro fogo não tinha pólvora | 3D | O primeiro "fogo de artifício" era um bambu. |
+| 5 | qui 31/12, 12h | 12 uvas à meia-noite | 3D | Você consegue comer 12 uvas em 36 segundos? Marca quem vai tentar. |
+| 6 | qui 31/12, 19h | Lá ainda é 2019 | 3D | Feliz ano novo... menos para eles. |
 | 7 | sex 01/01 | Ano novo chinês | 3D | Por que esse ano novo nunca para quieto? |
 | 8 | sáb 02/01 | Por que fevereiro tem 28 dias | 2D | A culpa é de um rei com medo de número par. |
 | 9 | seg 04/01 | A primeira promessa de ano novo | 2D | Qual é a sua promessa? Comenta aqui para não ter desculpa. |

@@ -1,9 +1,8 @@
 # Vídeos do canal
 
-- `CANAL.md`: nome, bios, calendário de posts e plano de receita
-- `FONTES.md`: de onde veio cada informação
-- `prontos/`: todos os vídeos para baixar, uma pasta para cada, com capa e legenda
-- `marca/`: logo, capa do YouTube e mascote (`node videos/marca/gerar.mjs`)
+Aqui fica só o código que gera os vídeos do Por Trás da Data. **Para postar, use [`canais/por-tras-da-data/`](../canais/por-tras-da-data/)**: vídeos prontos, logo, banner, guia e fontes.
+
+- `marca/`: código do logo, da capa do YouTube e do mascote (`node videos/marca/gerar.mjs`)
 - `comum/`: kit padrão. `desenho.js` (2D), `tresd.js` (3D com o mesmo traço), `mundo.js` (cenários 3D: bonecos, casas, bichos, água, câmera), `video.js` (monta o vídeo)
 - `NN-tema/`: um vídeo. `roteiro.txt`, `voz.mp3`, `narracao.json` (tempo de cada palavra) e `cenas.js`
 

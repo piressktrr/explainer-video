@@ -1,10 +1,39 @@
-# Canais novos
+# Canais: tudo pronto para postar
 
-| Canal | Ideia | Guia | Vídeos prontos | Marca |
-|---|---|---|---|---|
-| **Exagerópolis** | Cidade absurda: e se 1 milhão de pessoas fizessem tudo junto? | [CANAL.md](exageropolis/CANAL.md) | [6 vídeos](exageropolis/prontos/) | [logo, banner, mascote](exageropolis/marca/) |
-| **A Casa do Troco** | Casa absurda onde nada passa de R$ 20 | [CANAL.md](casa-do-troco/CANAL.md) | [6 vídeos](casa-do-troco/prontos/) | [logo, banner, mascote](casa-do-troco/marca/) |
+Uma pasta por canal. Em cada uma: `prontos/` (vídeo, capa e legenda), `marca/` (logo, banner e mascote), `CANAL.md` (nome, bios e calendário) e `FONTES.md`.
 
-De onde veio cada fato e preço: [FONTES.md](FONTES.md).
+| Canal | Vídeos | Marca | Guia |
+|---|---|---|---|
+| **Por Trás da Data** | [30 vídeos + 2 extras](por-tras-da-data/prontos/) | [logo, banner, mascote](por-tras-da-data/marca/) | [CANAL.md](por-tras-da-data/CANAL.md) |
+| **Exagerópolis** | [6 vídeos](exageropolis/prontos/) | [logo, banner, mascote](exageropolis/marca/) | [CANAL.md](exageropolis/CANAL.md) |
+| **A Casa do Troco** | [6 vídeos](casa-do-troco/prontos/) | [logo, banner, mascote](casa-do-troco/marca/) | [CANAL.md](casa-do-troco/CANAL.md) |
 
-Para refazer: `node canais/comum/gerar-marca.mjs` (imagens) e `node core/build-film.mjs canais/<canal>/<vídeo>/index.html --aspect 9:16 --voice-file canais/<canal>/<vídeo>/voz.mp3 --out out/<vídeo>.mp4` (vídeo).
+## Primeiras semanas
+
+| Dia | Por Trás da Data | Exagerópolis | A Casa do Troco |
+|---|---|---|---|
+| ter 29/12 | 01 (12h) e 02 (19h) | | |
+| qua 30/12 | 03 (12h) e 04 (19h) | | |
+| qui 31/12 | 05 (12h) e 06 (19h) | | |
+| sex 01/01 | 07 | | |
+| sáb 02/01 | 08 | | |
+| seg 04/01 | 09 | 01 | |
+| ter 05/01 | 10 | | 01 |
+| qui 07/01 | | 02 ou 03, o mais votado | |
+| sex 08/01 | | | 02 ou 03, o mais votado |
+| seg 11/01 | 11 | o outro | |
+| ter 12/01 | | | o outro |
+| qui 14/01 | | 04 ou 05, o mais votado | |
+| sex 15/01 | | | 04 ou 05, o mais votado |
+| seg 18/01 | 12 | o outro | |
+| ter 19/01 | | | o outro |
+| qui 21/01 | | 06 | |
+| sex 22/01 | | | 06 |
+
+Sem horário marcado, poste às 19h. Os vídeos 01 a 06 do Por Trás da Data são de ano novo: precisam sair até 31/12.
+
+## Para refazer
+
+- `node canais/comum/gerar-marca.mjs`: imagens de Exagerópolis e da Casa do Troco
+- `node core/build-film.mjs canais/<canal>/<vídeo>/index.html --aspect 9:16 --voice-file canais/<canal>/<vídeo>/voz.mp3 --out out/<vídeo>.mp4`: um vídeo
+- As pastas numeradas fora de `prontos/` são o código de cada episódio. O código do Por Trás da Data fica em `videos/`.

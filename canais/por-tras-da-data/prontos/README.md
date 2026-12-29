@@ -1,4 +1,4 @@
-# Vídeos prontos para postar
+# Por Trás da Data: vídeos prontos para postar
 
 Uma pasta por vídeo. Dentro de cada uma:
 
@@ -10,12 +10,12 @@ Uma pasta por vídeo. Dentro de cada uma:
 
 | # | Vídeo | Estilo | Postar em | Arquivo |
 |---|---|---|---|---|
-| 01 | [Os 10 dias que sumiram](01-dez-dias/) | 2D | sáb 26/12/2026 | [baixar](01-dez-dias/01-dez-dias.mp4?raw=true) |
-| 02 | [Por que pular sete ondas](02-sete-ondas/) | 2D | dom 27/12/2026 | [baixar](02-sete-ondas/02-sete-ondas.mp4?raw=true) |
-| 03 | [Quem criou o réveillon de Copacabana](03-copacabana/) | 2D | seg 28/12/2026 | [baixar](03-copacabana/03-copacabana.mp4?raw=true) |
-| 04 | [O primeiro fogo não tinha pólvora](04-fogos/) | 3D | ter 29/12/2026 | [baixar](04-fogos/04-fogos.mp4?raw=true) |
-| 05 | [12 uvas à meia-noite](05-uvas/) | 3D | qua 30/12/2026 | [baixar](05-uvas/05-uvas.mp4?raw=true) |
-| 06 | [Lá ainda é 2019](06-outros-anos/) | 3D | qui 31/12/2026 | [baixar](06-outros-anos/06-outros-anos.mp4?raw=true) |
+| 01 | [Os 10 dias que sumiram](01-dez-dias/) | 2D | ter 29/12/2026, 12h | [baixar](01-dez-dias/01-dez-dias.mp4?raw=true) |
+| 02 | [Por que pular sete ondas](02-sete-ondas/) | 2D | ter 29/12/2026, 19h | [baixar](02-sete-ondas/02-sete-ondas.mp4?raw=true) |
+| 03 | [Quem criou o réveillon de Copacabana](03-copacabana/) | 2D | qua 30/12/2026, 12h | [baixar](03-copacabana/03-copacabana.mp4?raw=true) |
+| 04 | [O primeiro fogo não tinha pólvora](04-fogos/) | 3D | qua 30/12/2026, 19h | [baixar](04-fogos/04-fogos.mp4?raw=true) |
+| 05 | [12 uvas à meia-noite](05-uvas/) | 3D | qui 31/12/2026, 12h | [baixar](05-uvas/05-uvas.mp4?raw=true) |
+| 06 | [Lá ainda é 2019](06-outros-anos/) | 3D | qui 31/12/2026, 19h | [baixar](06-outros-anos/06-outros-anos.mp4?raw=true) |
 | 07 | [Ano novo chinês](07-ano-novo-chines/) | 3D | sex 01/01/2027 | [baixar](07-ano-novo-chines/07-ano-novo-chines.mp4?raw=true) |
 | 08 | [Por que fevereiro tem 28 dias](08-fevereiro/) | 2D | sáb 02/01/2027 | [baixar](08-fevereiro/08-fevereiro.mp4?raw=true) |
 | 09 | [A primeira promessa de ano novo](09-promessas/) | 2D | seg 04/01/2027 | [baixar](09-promessas/09-promessas.mp4?raw=true) |
