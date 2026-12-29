@@ -1,0 +1,2828 @@
+{
+  "engine": "edge-tts",
+  "voice": "pt-BR-FranciscaNeural",
+  "duration": 82.824,
+  "cues": [
+    {
+      "start": 0.094,
+      "end": 1.75,
+      "text": "O sofá do Troco está criando pelo",
+      "words": [
+        {
+          "text": "O",
+          "start": 0.094,
+          "end": 0.171
+        },
+        {
+          "text": "sofá",
+          "start": 0.182,
+          "end": 0.467
+        },
+        {
+          "text": "do",
+          "start": 0.478,
+          "end": 0.609
+        },
+        {
+          "text": "Troco",
+          "start": 0.62,
+          "end": 0.916
+        },
+        {
+          "text": "está",
+          "start": 0.927,
+          "end": 1.114
+        },
+        {
+          "text": "criando",
+          "start": 1.125,
+          "end": 1.453
+        },
+        {
+          "text": "pelo",
+          "start": 1.464,
+          "end": 1.75
+        }
+      ]
+    },
+    {
+      "start": 1.974,
+      "end": 3.487,
+      "text": "E o Troco não tem gato Que",
+      "words": [
+        {
+          "text": "E",
+          "start": 1.974,
+          "end": 2.072
+        },
+        {
+          "text": "o",
+          "start": 2.083,
+          "end": 2.149
+        },
+        {
+          "text": "Troco",
+          "start": 2.16,
+          "end": 2.467
+        },
+        {
+          "text": "não",
+          "start": 2.478,
+          "end": 2.632
+        },
+        {
+          "text": "tem",
+          "start": 2.643,
+          "end": 2.785
+        },
+        {
+          "text": "gato",
+          "start": 2.796,
+          "end": 3.18
+        },
+        {
+          "text": "Que",
+          "start": 3.41,
+          "end": 3.487
+        }
+      ]
+    },
+    {
+      "start": 3.498,
+      "end": 5.406,
+      "text": "ele saiba Ele passou a mão saiu",
+      "words": [
+        {
+          "text": "ele",
+          "start": 3.498,
+          "end": 3.64
+        },
+        {
+          "text": "saiba",
+          "start": 3.651,
+          "end": 4.101
+        },
+        {
+          "text": "Ele",
+          "start": 4.331,
+          "end": 4.485
+        },
+        {
+          "text": "passou",
+          "start": 4.496,
+          "end": 4.803
+        },
+        {
+          "text": "a",
+          "start": 4.814,
+          "end": 4.857
+        },
+        {
+          "text": "mão",
+          "start": 4.868,
+          "end": 5.11
+        },
+        {
+          "text": "saiu",
+          "start": 5.143,
+          "end": 5.406
+        }
+      ]
+    },
+    {
+      "start": 5.417,
+      "end": 7.741,
+      "text": "peludo Passou o aspirador e o aspirador",
+      "words": [
+        {
+          "text": "peludo",
+          "start": 5.417,
+          "end": 5.877
+        },
+        {
+          "text": "Passou",
+          "start": 6.107,
+          "end": 6.425
+        },
+        {
+          "text": "o",
+          "start": 6.436,
+          "end": 6.469
+        },
+        {
+          "text": "aspirador",
+          "start": 6.48,
+          "end": 7.061
+        },
+        {
+          "text": "e",
+          "start": 7.127,
+          "end": 7.171
+        },
+        {
+          "text": "o",
+          "start": 7.182,
+          "end": 7.226
+        },
+        {
+          "text": "aspirador",
+          "start": 7.237,
+          "end": 7.741
+        }
+      ]
+    },
+    {
+      "start": 7.752,
+      "end": 10.789,
+      "text": "espirrou Primeiro achado rolo tira-pelo Vai e",
+      "words": [
+        {
+          "text": "espirrou",
+          "start": 7.752,
+          "end": 8.268
+        },
+        {
+          "text": "Primeiro",
+          "start": 8.498,
+          "end": 8.827
+        },
+        {
+          "text": "achado",
+          "start": 8.838,
+          "end": 9.287
+        },
+        {
+          "text": "rolo",
+          "start": 9.485,
+          "end": 9.704
+        },
+        {
+          "text": "tira-pelo",
+          "start": 9.715,
+          "end": 10.307
+        },
+        {
+          "text": "Vai",
+          "start": 10.537,
+          "end": 10.713
+        },
+        {
+          "text": "e",
+          "start": 10.724,
+          "end": 10.789
+        }
+      ]
+    },
+    {
+      "start": 10.8,
+      "end": 12.796,
+      "text": "volta vai e volta e embaixo daquilo",
+      "words": [
+        {
+          "text": "volta",
+          "start": 10.8,
+          "end": 11.206
+        },
+        {
+          "text": "vai",
+          "start": 11.228,
+          "end": 11.382
+        },
+        {
+          "text": "e",
+          "start": 11.393,
+          "end": 11.447
+        },
+        {
+          "text": "volta",
+          "start": 11.458,
+          "end": 11.853
+        },
+        {
+          "text": "e",
+          "start": 11.941,
+          "end": 11.985
+        },
+        {
+          "text": "embaixo",
+          "start": 11.996,
+          "end": 12.412
+        },
+        {
+          "text": "daquilo",
+          "start": 12.423,
+          "end": 12.796
+        }
+      ]
+    },
+    {
+      "start": 12.818,
+      "end": 14.989,
+      "text": "tudo o sofá era azul Ninguém lembrava",
+      "words": [
+        {
+          "text": "tudo",
+          "start": 12.818,
+          "end": 13.048
+        },
+        {
+          "text": "o",
+          "start": 13.059,
+          "end": 13.081
+        },
+        {
+          "text": "sofá",
+          "start": 13.092,
+          "end": 13.399
+        },
+        {
+          "text": "era",
+          "start": 13.41,
+          "end": 13.52
+        },
+        {
+          "text": "azul",
+          "start": 13.531,
+          "end": 13.849
+        },
+        {
+          "text": "Ninguém",
+          "start": 14.079,
+          "end": 14.419
+        },
+        {
+          "text": "lembrava",
+          "start": 14.43,
+          "end": 14.989
+        }
+      ]
+    },
+    {
+      "start": 15.219,
+      "end": 17.337,
+      "text": "Aí a TV piscou Atrás do móvel",
+      "words": [
+        {
+          "text": "Aí",
+          "start": 15.219,
+          "end": 15.439
+        },
+        {
+          "text": "a",
+          "start": 15.45,
+          "end": 15.504
+        },
+        {
+          "text": "TV",
+          "start": 15.515,
+          "end": 15.789
+        },
+        {
+          "text": "piscou",
+          "start": 15.8,
+          "end": 16.25
+        },
+        {
+          "text": "Atrás",
+          "start": 16.482,
+          "end": 16.833
+        },
+        {
+          "text": "do",
+          "start": 16.844,
+          "end": 16.931
+        },
+        {
+          "text": "móvel",
+          "start": 16.942,
+          "end": 17.337
+        }
+      ]
+    },
+    {
+      "start": 17.392,
+      "end": 19.057,
+      "text": "os cabos tinham virado um ninho Um",
+      "words": [
+        {
+          "text": "os",
+          "start": 17.392,
+          "end": 17.48
+        },
+        {
+          "text": "cabos",
+          "start": 17.491,
+          "end": 17.82
+        },
+        {
+          "text": "tinham",
+          "start": 17.831,
+          "end": 18.028
+        },
+        {
+          "text": "virado",
+          "start": 18.039,
+          "end": 18.346
+        },
+        {
+          "text": "um",
+          "start": 18.357,
+          "end": 18.401
+        },
+        {
+          "text": "ninho",
+          "start": 18.412,
+          "end": 18.719
+        },
+        {
+          "text": "Um",
+          "start": 18.947,
+          "end": 19.057
+        }
+      ]
+    },
+    {
+      "start": 19.068,
+      "end": 21.59,
+      "text": "deles até mostrou a língua Segundo achado",
+      "words": [
+        {
+          "text": "deles",
+          "start": 19.068,
+          "end": 19.364
+        },
+        {
+          "text": "até",
+          "start": 19.375,
+          "end": 19.616
+        },
+        {
+          "text": "mostrou",
+          "start": 19.627,
+          "end": 20.0
+        },
+        {
+          "text": "a",
+          "start": 20.011,
+          "end": 20.044
+        },
+        {
+          "text": "língua",
+          "start": 20.055,
+          "end": 20.471
+        },
+        {
+          "text": "Segundo",
+          "start": 20.702,
+          "end": 21.14
+        },
+        {
+          "text": "achado",
+          "start": 21.151,
+          "end": 21.59
+        }
+      ]
+    },
+    {
+      "start": 21.754,
+      "end": 23.662,
+      "text": "fita de velcro para cabo Tira da",
+      "words": [
+        {
+          "text": "fita",
+          "start": 21.754,
+          "end": 22.029
+        },
+        {
+          "text": "de",
+          "start": 22.039,
+          "end": 22.138
+        },
+        {
+          "text": "velcro",
+          "start": 22.149,
+          "end": 22.489
+        },
+        {
+          "text": "para",
+          "start": 22.5,
+          "end": 22.686
+        },
+        {
+          "text": "cabo",
+          "start": 22.697,
+          "end": 23.081
+        },
+        {
+          "text": "Tira",
+          "start": 23.311,
+          "end": 23.542
+        },
+        {
+          "text": "da",
+          "start": 23.553,
+          "end": 23.662
+        }
+      ]
+    },
+    {
+      "start": 23.673,
+      "end": 26.831,
+      "text": "tomada primeiro junta abraça prende As cobras",
+      "words": [
+        {
+          "text": "tomada",
+          "start": 23.673,
+          "end": 24.024
+        },
+        {
+          "text": "primeiro",
+          "start": 24.035,
+          "end": 24.452
+        },
+        {
+          "text": "junta",
+          "start": 24.561,
+          "end": 24.967
+        },
+        {
+          "text": "abraça",
+          "start": 25.055,
+          "end": 25.537
+        },
+        {
+          "text": "prende",
+          "start": 25.581,
+          "end": 26.031
+        },
+        {
+          "text": "As",
+          "start": 26.261,
+          "end": 26.414
+        },
+        {
+          "text": "cobras",
+          "start": 26.425,
+          "end": 26.831
+        }
+      ]
+    },
+    {
+      "start": 26.842,
+      "end": 29.715,
+      "text": "viraram uma trança muito educada Faltava descobrir",
+      "words": [
+        {
+          "text": "viraram",
+          "start": 26.842,
+          "end": 27.215
+        },
+        {
+          "text": "uma",
+          "start": 27.226,
+          "end": 27.357
+        },
+        {
+          "text": "trança",
+          "start": 27.368,
+          "end": 27.719
+        },
+        {
+          "text": "muito",
+          "start": 27.73,
+          "end": 27.982
+        },
+        {
+          "text": "educada",
+          "start": 27.993,
+          "end": 28.52
+        },
+        {
+          "text": "Faltava",
+          "start": 28.75,
+          "end": 29.2
+        },
+        {
+          "text": "descobrir",
+          "start": 29.211,
+          "end": 29.715
+        }
+      ]
+    },
+    {
+      "start": 29.737,
+      "end": 32.204,
+      "text": "quem gritava à meia-noite Eram as cadeiras",
+      "words": [
+        {
+          "text": "quem",
+          "start": 29.737,
+          "end": 29.879
+        },
+        {
+          "text": "gritava",
+          "start": 29.89,
+          "end": 30.318
+        },
+        {
+          "text": "à",
+          "start": 30.329,
+          "end": 30.351
+        },
+        {
+          "text": "meia-noite",
+          "start": 30.362,
+          "end": 31.042
+        },
+        {
+          "text": "Eram",
+          "start": 31.272,
+          "end": 31.513
+        },
+        {
+          "text": "as",
+          "start": 31.524,
+          "end": 31.623
+        },
+        {
+          "text": "cadeiras",
+          "start": 31.634,
+          "end": 32.204
+        }
+      ]
+    },
+    {
+      "start": 32.434,
+      "end": 34.331,
+      "text": "Cada uma que arrastava soltava um berro",
+      "words": [
+        {
+          "text": "Cada",
+          "start": 32.434,
+          "end": 32.73
+        },
+        {
+          "text": "uma",
+          "start": 32.741,
+          "end": 32.971
+        },
+        {
+          "text": "que",
+          "start": 32.982,
+          "end": 33.059
+        },
+        {
+          "text": "arrastava",
+          "start": 33.07,
+          "end": 33.487
+        },
+        {
+          "text": "soltava",
+          "start": 33.498,
+          "end": 33.903
+        },
+        {
+          "text": "um",
+          "start": 33.914,
+          "end": 33.98
+        },
+        {
+          "text": "berro",
+          "start": 33.991,
+          "end": 34.331
+        }
+      ]
+    },
+    {
+      "start": 34.518,
+      "end": 35.921,
+      "text": "e o vizinho de baixo berrava de",
+      "words": [
+        {
+          "text": "e",
+          "start": 34.518,
+          "end": 34.572
+        },
+        {
+          "text": "o",
+          "start": 34.583,
+          "end": 34.616
+        },
+        {
+          "text": "vizinho",
+          "start": 34.627,
+          "end": 34.989
+        },
+        {
+          "text": "de",
+          "start": 35.0,
+          "end": 35.088
+        },
+        {
+          "text": "baixo",
+          "start": 35.099,
+          "end": 35.439
+        },
+        {
+          "text": "berrava",
+          "start": 35.45,
+          "end": 35.811
+        },
+        {
+          "text": "de",
+          "start": 35.822,
+          "end": 35.921
+        }
+      ]
+    },
+    {
+      "start": 35.932,
+      "end": 38.684,
+      "text": "volta Terceiro achado feltro adesivo no pé",
+      "words": [
+        {
+          "text": "volta",
+          "start": 35.932,
+          "end": 36.349
+        },
+        {
+          "text": "Terceiro",
+          "start": 36.579,
+          "end": 36.974
+        },
+        {
+          "text": "achado",
+          "start": 36.985,
+          "end": 37.412
+        },
+        {
+          "text": "feltro",
+          "start": 37.555,
+          "end": 37.851
+        },
+        {
+          "text": "adesivo",
+          "start": 37.862,
+          "end": 38.322
+        },
+        {
+          "text": "no",
+          "start": 38.333,
+          "end": 38.432
+        },
+        {
+          "text": "pé",
+          "start": 38.443,
+          "end": 38.684
+        }
+      ]
+    },
+    {
+      "start": 38.914,
+      "end": 41.195,
+      "text": "Ficaram de pantufa O vizinho mandou até",
+      "words": [
+        {
+          "text": "Ficaram",
+          "start": 38.914,
+          "end": 39.309
+        },
+        {
+          "text": "de",
+          "start": 39.32,
+          "end": 39.408
+        },
+        {
+          "text": "pantufa",
+          "start": 39.419,
+          "end": 39.967
+        },
+        {
+          "text": "O",
+          "start": 40.197,
+          "end": 40.296
+        },
+        {
+          "text": "vizinho",
+          "start": 40.307,
+          "end": 40.691
+        },
+        {
+          "text": "mandou",
+          "start": 40.702,
+          "end": 40.998
+        },
+        {
+          "text": "até",
+          "start": 41.009,
+          "end": 41.195
+        }
+      ]
+    },
+    {
+      "start": 41.206,
+      "end": 44.101,
+      "text": "bolo Sala resolvida Troco no sofá E",
+      "words": [
+        {
+          "text": "bolo",
+          "start": 41.206,
+          "end": 41.557
+        },
+        {
+          "text": "Sala",
+          "start": 41.787,
+          "end": 42.116
+        },
+        {
+          "text": "resolvida",
+          "start": 42.127,
+          "end": 42.73
+        },
+        {
+          "text": "Troco",
+          "start": 42.961,
+          "end": 43.246
+        },
+        {
+          "text": "no",
+          "start": 43.257,
+          "end": 43.344
+        },
+        {
+          "text": "sofá",
+          "start": 43.355,
+          "end": 43.761
+        },
+        {
+          "text": "E",
+          "start": 43.991,
+          "end": 44.101
+        }
+      ]
+    },
+    {
+      "start": 44.112,
+      "end": 47.018,
+      "text": "o sofá ronronou Embaixo da almofada morando",
+      "words": [
+        {
+          "text": "o",
+          "start": 44.112,
+          "end": 44.167
+        },
+        {
+          "text": "sofá",
+          "start": 44.178,
+          "end": 44.539
+        },
+        {
+          "text": "ronronou",
+          "start": 44.836,
+          "end": 45.362
+        },
+        {
+          "text": "Embaixo",
+          "start": 45.592,
+          "end": 46.009
+        },
+        {
+          "text": "da",
+          "start": 46.02,
+          "end": 46.086
+        },
+        {
+          "text": "almofada",
+          "start": 46.096,
+          "end": 46.678
+        },
+        {
+          "text": "morando",
+          "start": 46.7,
+          "end": 47.018
+        }
+      ]
+    },
+    {
+      "start": 47.029,
+      "end": 48.991,
+      "text": "ali há meses tinha um gato Gordo",
+      "words": [
+        {
+          "text": "ali",
+          "start": 47.029,
+          "end": 47.204
+        },
+        {
+          "text": "há",
+          "start": 47.215,
+          "end": 47.27
+        },
+        {
+          "text": "meses",
+          "start": 47.281,
+          "end": 47.697
+        },
+        {
+          "text": "tinha",
+          "start": 47.741,
+          "end": 47.906
+        },
+        {
+          "text": "um",
+          "start": 47.917,
+          "end": 47.982
+        },
+        {
+          "text": "gato",
+          "start": 47.993,
+          "end": 48.366
+        },
+        {
+          "text": "Gordo",
+          "start": 48.596,
+          "end": 48.991
+        }
+      ]
+    },
+    {
+      "start": 49.013,
+      "end": 51.042,
+      "text": "tranquilo e dono de tudo O Troco",
+      "words": [
+        {
+          "text": "tranquilo",
+          "start": 49.013,
+          "end": 49.539
+        },
+        {
+          "text": "e",
+          "start": 49.594,
+          "end": 49.671
+        },
+        {
+          "text": "dono",
+          "start": 49.682,
+          "end": 49.945
+        },
+        {
+          "text": "de",
+          "start": 49.956,
+          "end": 50.077
+        },
+        {
+          "text": "tudo",
+          "start": 50.088,
+          "end": 50.406
+        },
+        {
+          "text": "O",
+          "start": 50.636,
+          "end": 50.746
+        },
+        {
+          "text": "Troco",
+          "start": 50.757,
+          "end": 51.042
+        }
+      ]
+    },
+    {
+      "start": 51.053,
+      "end": 53.311,
+      "text": "batizou de Centavo E quis comprar para",
+      "words": [
+        {
+          "text": "batizou",
+          "start": 51.053,
+          "end": 51.502
+        },
+        {
+          "text": "de",
+          "start": 51.513,
+          "end": 51.59
+        },
+        {
+          "text": "Centavo",
+          "start": 51.601,
+          "end": 52.127
+        },
+        {
+          "text": "E",
+          "start": 52.357,
+          "end": 52.445
+        },
+        {
+          "text": "quis",
+          "start": 52.456,
+          "end": 52.664
+        },
+        {
+          "text": "comprar",
+          "start": 52.675,
+          "end": 53.07
+        },
+        {
+          "text": "para",
+          "start": 53.081,
+          "end": 53.311
+        }
+      ]
+    },
+    {
+      "start": 53.322,
+      "end": 55.844,
+      "text": "ele um castelo de três andares Quatrocentos",
+      "words": [
+        {
+          "text": "ele",
+          "start": 53.322,
+          "end": 53.52
+        },
+        {
+          "text": "um",
+          "start": 53.531,
+          "end": 53.596
+        },
+        {
+          "text": "castelo",
+          "start": 53.607,
+          "end": 54.057
+        },
+        {
+          "text": "de",
+          "start": 54.068,
+          "end": 54.178
+        },
+        {
+          "text": "três",
+          "start": 54.189,
+          "end": 54.375
+        },
+        {
+          "text": "andares",
+          "start": 54.386,
+          "end": 55.011
+        },
+        {
+          "text": "Quatrocentos",
+          "start": 55.241,
+          "end": 55.844
+        }
+      ]
+    },
+    {
+      "start": 55.855,
+      "end": 58.629,
+      "text": "reais A luz caiu No tapete apareceu",
+      "words": [
+        {
+          "text": "reais",
+          "start": 55.855,
+          "end": 56.338
+        },
+        {
+          "text": "A",
+          "start": 56.568,
+          "end": 56.656
+        },
+        {
+          "text": "luz",
+          "start": 56.667,
+          "end": 56.897
+        },
+        {
+          "text": "caiu",
+          "start": 56.908,
+          "end": 57.325
+        },
+        {
+          "text": "No",
+          "start": 57.555,
+          "end": 57.664
+        },
+        {
+          "text": "tapete",
+          "start": 57.675,
+          "end": 58.169
+        },
+        {
+          "text": "apareceu",
+          "start": 58.202,
+          "end": 58.629
+        }
+      ]
+    },
+    {
+      "start": 58.64,
+      "end": 59.594,
+      "text": "uma ponta de papel.",
+      "words": [
+        {
+          "text": "uma",
+          "start": 58.64,
+          "end": 58.794
+        },
+        {
+          "text": "ponta",
+          "start": 58.838,
+          "end": 59.101
+        },
+        {
+          "text": "de",
+          "start": 59.112,
+          "end": 59.189
+        },
+        {
+          "text": "papel.",
+          "start": 59.2,
+          "end": 59.594
+        }
+      ]
+    },
+    {
+      "start": 59.825,
+      "end": 61.491,
+      "text": "A Dona Fatura já estava na sala",
+      "words": [
+        {
+          "text": "A",
+          "start": 59.825,
+          "end": 59.923
+        },
+        {
+          "text": "Dona",
+          "start": 59.934,
+          "end": 60.175
+        },
+        {
+          "text": "Fatura",
+          "start": 60.186,
+          "end": 60.603
+        },
+        {
+          "text": "já",
+          "start": 60.614,
+          "end": 60.713
+        },
+        {
+          "text": "estava",
+          "start": 60.724,
+          "end": 61.031
+        },
+        {
+          "text": "na",
+          "start": 61.042,
+          "end": 61.14
+        },
+        {
+          "text": "sala",
+          "start": 61.151,
+          "end": 61.491
+        }
+      ]
+    },
+    {
+      "start": 61.721,
+      "end": 63.465,
+      "text": "O Centavo olhou o castelo na tela",
+      "words": [
+        {
+          "text": "O",
+          "start": 61.721,
+          "end": 61.798
+        },
+        {
+          "text": "Centavo",
+          "start": 61.809,
+          "end": 62.259
+        },
+        {
+          "text": "olhou",
+          "start": 62.27,
+          "end": 62.456
+        },
+        {
+          "text": "o",
+          "start": 62.467,
+          "end": 62.5
+        },
+        {
+          "text": "castelo",
+          "start": 62.511,
+          "end": 62.939
+        },
+        {
+          "text": "na",
+          "start": 62.95,
+          "end": 63.081
+        },
+        {
+          "text": "tela",
+          "start": 63.092,
+          "end": 63.465
+        }
+      ]
+    },
+    {
+      "start": 63.695,
+      "end": 65.559,
+      "text": "Olhou a caixa de papelão E entrou",
+      "words": [
+        {
+          "text": "Olhou",
+          "start": 63.695,
+          "end": 63.958
+        },
+        {
+          "text": "a",
+          "start": 63.969,
+          "end": 64.035
+        },
+        {
+          "text": "caixa",
+          "start": 64.046,
+          "end": 64.386
+        },
+        {
+          "text": "de",
+          "start": 64.397,
+          "end": 64.474
+        },
+        {
+          "text": "papelão",
+          "start": 64.485,
+          "end": 64.967
+        },
+        {
+          "text": "E",
+          "start": 65.197,
+          "end": 65.307
+        },
+        {
+          "text": "entrou",
+          "start": 65.318,
+          "end": 65.559
+        }
+      ]
+    },
+    {
+      "start": 65.57,
+      "end": 67.906,
+      "text": "na caixa De graça Ela foi embora",
+      "words": [
+        {
+          "text": "na",
+          "start": 65.57,
+          "end": 65.691
+        },
+        {
+          "text": "caixa",
+          "start": 65.702,
+          "end": 66.162
+        },
+        {
+          "text": "De",
+          "start": 66.393,
+          "end": 66.557
+        },
+        {
+          "text": "graça",
+          "start": 66.568,
+          "end": 67.029
+        },
+        {
+          "text": "Ela",
+          "start": 67.259,
+          "end": 67.467
+        },
+        {
+          "text": "foi",
+          "start": 67.478,
+          "end": 67.61
+        },
+        {
+          "text": "embora",
+          "start": 67.621,
+          "end": 67.906
+        }
+      ]
+    },
+    {
+      "start": 67.917,
+      "end": 70.143,
+      "text": "ofendida Os três achados estão no link",
+      "words": [
+        {
+          "text": "ofendida",
+          "start": 67.917,
+          "end": 68.476
+        },
+        {
+          "text": "Os",
+          "start": 68.706,
+          "end": 68.838
+        },
+        {
+          "text": "três",
+          "start": 68.849,
+          "end": 69.024
+        },
+        {
+          "text": "achados",
+          "start": 69.035,
+          "end": 69.485
+        },
+        {
+          "text": "estão",
+          "start": 69.496,
+          "end": 69.781
+        },
+        {
+          "text": "no",
+          "start": 69.792,
+          "end": 69.868
+        },
+        {
+          "text": "link",
+          "start": 69.879,
+          "end": 70.143
+        }
+      ]
+    },
+    {
+      "start": 70.153,
+      "end": 71.711,
+      "text": "da bio e preço muda dá uma",
+      "words": [
+        {
+          "text": "da",
+          "start": 70.153,
+          "end": 70.274
+        },
+        {
+          "text": "bio",
+          "start": 70.285,
+          "end": 70.559
+        },
+        {
+          "text": "e",
+          "start": 70.746,
+          "end": 70.811
+        },
+        {
+          "text": "preço",
+          "start": 70.822,
+          "end": 71.107
+        },
+        {
+          "text": "muda",
+          "start": 71.118,
+          "end": 71.436
+        },
+        {
+          "text": "dá",
+          "start": 71.458,
+          "end": 71.568
+        },
+        {
+          "text": "uma",
+          "start": 71.579,
+          "end": 71.711
+        }
+      ]
+    },
+    {
+      "start": 71.722,
+      "end": 74.112,
+      "text": "conferida Falta pouco para fechar a casa",
+      "words": [
+        {
+          "text": "conferida",
+          "start": 71.722,
+          "end": 72.281
+        },
+        {
+          "text": "Falta",
+          "start": 72.511,
+          "end": 72.851
+        },
+        {
+          "text": "pouco",
+          "start": 72.873,
+          "end": 73.169
+        },
+        {
+          "text": "para",
+          "start": 73.18,
+          "end": 73.344
+        },
+        {
+          "text": "fechar",
+          "start": 73.355,
+          "end": 73.64
+        },
+        {
+          "text": "a",
+          "start": 73.651,
+          "end": 73.706
+        },
+        {
+          "text": "casa",
+          "start": 73.717,
+          "end": 74.112
+        }
+      ]
+    },
+    {
+      "start": 74.342,
+      "end": 75.943,
+      "text": "Letra A a porta da frente onde",
+      "words": [
+        {
+          "text": "Letra",
+          "start": 74.342,
+          "end": 74.649
+        },
+        {
+          "text": "A",
+          "start": 74.66,
+          "end": 74.781
+        },
+        {
+          "text": "a",
+          "start": 74.857,
+          "end": 74.912
+        },
+        {
+          "text": "porta",
+          "start": 74.923,
+          "end": 75.208
+        },
+        {
+          "text": "da",
+          "start": 75.219,
+          "end": 75.34
+        },
+        {
+          "text": "frente",
+          "start": 75.351,
+          "end": 75.746
+        },
+        {
+          "text": "onde",
+          "start": 75.778,
+          "end": 75.943
+        }
+      ]
+    },
+    {
+      "start": 75.954,
+      "end": 78.059,
+      "text": "alguém bate por baixo Letra B o",
+      "words": [
+        {
+          "text": "alguém",
+          "start": 75.954,
+          "end": 76.184
+        },
+        {
+          "text": "bate",
+          "start": 76.195,
+          "end": 76.458
+        },
+        {
+          "text": "por",
+          "start": 76.469,
+          "end": 76.601
+        },
+        {
+          "text": "baixo",
+          "start": 76.612,
+          "end": 77.061
+        },
+        {
+          "text": "Letra",
+          "start": 77.292,
+          "end": 77.61
+        },
+        {
+          "text": "B",
+          "start": 77.621,
+          "end": 77.829
+        },
+        {
+          "text": "o",
+          "start": 77.993,
+          "end": 78.059
+        }
+      ]
+    },
+    {
+      "start": 78.07,
+      "end": 79.934,
+      "text": "cômodo que você mandar Comenta aí e",
+      "words": [
+        {
+          "text": "cômodo",
+          "start": 78.07,
+          "end": 78.41
+        },
+        {
+          "text": "que",
+          "start": 78.421,
+          "end": 78.498
+        },
+        {
+          "text": "você",
+          "start": 78.509,
+          "end": 78.739
+        },
+        {
+          "text": "mandar",
+          "start": 78.75,
+          "end": 79.123
+        },
+        {
+          "text": "Comenta",
+          "start": 79.353,
+          "end": 79.682
+        },
+        {
+          "text": "aí",
+          "start": 79.693,
+          "end": 79.836
+        },
+        {
+          "text": "e",
+          "start": 79.857,
+          "end": 79.934
+        }
+      ]
+    },
+    {
+      "start": 79.945,
+      "end": 82.138,
+      "text": "conta seu bicho também prefere a caixa",
+      "words": [
+        {
+          "text": "conta",
+          "start": 79.945,
+          "end": 80.318
+        },
+        {
+          "text": "seu",
+          "start": 80.482,
+          "end": 80.647
+        },
+        {
+          "text": "bicho",
+          "start": 80.658,
+          "end": 80.921
+        },
+        {
+          "text": "também",
+          "start": 80.932,
+          "end": 81.228
+        },
+        {
+          "text": "prefere",
+          "start": 81.239,
+          "end": 81.59
+        },
+        {
+          "text": "a",
+          "start": 81.601,
+          "end": 81.656
+        },
+        {
+          "text": "caixa",
+          "start": 81.667,
+          "end": 82.138
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "O",
+      "start": 0.094,
+      "end": 0.171
+    },
+    {
+      "text": "sofá",
+      "start": 0.182,
+      "end": 0.467
+    },
+    {
+      "text": "do",
+      "start": 0.478,
+      "end": 0.609
+    },
+    {
+      "text": "Troco",
+      "start": 0.62,
+      "end": 0.916
+    },
+    {
+      "text": "está",
+      "start": 0.927,
+      "end": 1.114
+    },
+    {
+      "text": "criando",
+      "start": 1.125,
+      "end": 1.453
+    },
+    {
+      "text": "pelo",
+      "start": 1.464,
+      "end": 1.75
+    },
+    {
+      "text": "E",
+      "start": 1.974,
+      "end": 2.072
+    },
+    {
+      "text": "o",
+      "start": 2.083,
+      "end": 2.149
+    },
+    {
+      "text": "Troco",
+      "start": 2.16,
+      "end": 2.467
+    },
+    {
+      "text": "não",
+      "start": 2.478,
+      "end": 2.632
+    },
+    {
+      "text": "tem",
+      "start": 2.643,
+      "end": 2.785
+    },
+    {
+      "text": "gato",
+      "start": 2.796,
+      "end": 3.18
+    },
+    {
+      "text": "Que",
+      "start": 3.41,
+      "end": 3.487
+    },
+    {
+      "text": "ele",
+      "start": 3.498,
+      "end": 3.64
+    },
+    {
+      "text": "saiba",
+      "start": 3.651,
+      "end": 4.101
+    },
+    {
+      "text": "Ele",
+      "start": 4.331,
+      "end": 4.485
+    },
+    {
+      "text": "passou",
+      "start": 4.496,
+      "end": 4.803
+    },
+    {
+      "text": "a",
+      "start": 4.814,
+      "end": 4.857
+    },
+    {
+      "text": "mão",
+      "start": 4.868,
+      "end": 5.11
+    },
+    {
+      "text": "saiu",
+      "start": 5.143,
+      "end": 5.406
+    },
+    {
+      "text": "peludo",
+      "start": 5.417,
+      "end": 5.877
+    },
+    {
+      "text": "Passou",
+      "start": 6.107,
+      "end": 6.425
+    },
+    {
+      "text": "o",
+      "start": 6.436,
+      "end": 6.469
+    },
+    {
+      "text": "aspirador",
+      "start": 6.48,
+      "end": 7.061
+    },
+    {
+      "text": "e",
+      "start": 7.127,
+      "end": 7.171
+    },
+    {
+      "text": "o",
+      "start": 7.182,
+      "end": 7.226
+    },
+    {
+      "text": "aspirador",
+      "start": 7.237,
+      "end": 7.741
+    },
+    {
+      "text": "espirrou",
+      "start": 7.752,
+      "end": 8.268
+    },
+    {
+      "text": "Primeiro",
+      "start": 8.498,
+      "end": 8.827
+    },
+    {
+      "text": "achado",
+      "start": 8.838,
+      "end": 9.287
+    },
+    {
+      "text": "rolo",
+      "start": 9.485,
+      "end": 9.704
+    },
+    {
+      "text": "tira-pelo",
+      "start": 9.715,
+      "end": 10.307
+    },
+    {
+      "text": "Vai",
+      "start": 10.537,
+      "end": 10.713
+    },
+    {
+      "text": "e",
+      "start": 10.724,
+      "end": 10.789
+    },
+    {
+      "text": "volta",
+      "start": 10.8,
+      "end": 11.206
+    },
+    {
+      "text": "vai",
+      "start": 11.228,
+      "end": 11.382
+    },
+    {
+      "text": "e",
+      "start": 11.393,
+      "end": 11.447
+    },
+    {
+      "text": "volta",
+      "start": 11.458,
+      "end": 11.853
+    },
+    {
+      "text": "e",
+      "start": 11.941,
+      "end": 11.985
+    },
+    {
+      "text": "embaixo",
+      "start": 11.996,
+      "end": 12.412
+    },
+    {
+      "text": "daquilo",
+      "start": 12.423,
+      "end": 12.796
+    },
+    {
+      "text": "tudo",
+      "start": 12.818,
+      "end": 13.048
+    },
+    {
+      "text": "o",
+      "start": 13.059,
+      "end": 13.081
+    },
+    {
+      "text": "sofá",
+      "start": 13.092,
+      "end": 13.399
+    },
+    {
+      "text": "era",
+      "start": 13.41,
+      "end": 13.52
+    },
+    {
+      "text": "azul",
+      "start": 13.531,
+      "end": 13.849
+    },
+    {
+      "text": "Ninguém",
+      "start": 14.079,
+      "end": 14.419
+    },
+    {
+      "text": "lembrava",
+      "start": 14.43,
+      "end": 14.989
+    },
+    {
+      "text": "Aí",
+      "start": 15.219,
+      "end": 15.439
+    },
+    {
+      "text": "a",
+      "start": 15.45,
+      "end": 15.504
+    },
+    {
+      "text": "TV",
+      "start": 15.515,
+      "end": 15.789
+    },
+    {
+      "text": "piscou",
+      "start": 15.8,
+      "end": 16.25
+    },
+    {
+      "text": "Atrás",
+      "start": 16.482,
+      "end": 16.833
+    },
+    {
+      "text": "do",
+      "start": 16.844,
+      "end": 16.931
+    },
+    {
+      "text": "móvel",
+      "start": 16.942,
+      "end": 17.337
+    },
+    {
+      "text": "os",
+      "start": 17.392,
+      "end": 17.48
+    },
+    {
+      "text": "cabos",
+      "start": 17.491,
+      "end": 17.82
+    },
+    {
+      "text": "tinham",
+      "start": 17.831,
+      "end": 18.028
+    },
+    {
+      "text": "virado",
+      "start": 18.039,
+      "end": 18.346
+    },
+    {
+      "text": "um",
+      "start": 18.357,
+      "end": 18.401
+    },
+    {
+      "text": "ninho",
+      "start": 18.412,
+      "end": 18.719
+    },
+    {
+      "text": "Um",
+      "start": 18.947,
+      "end": 19.057
+    },
+    {
+      "text": "deles",
+      "start": 19.068,
+      "end": 19.364
+    },
+    {
+      "text": "até",
+      "start": 19.375,
+      "end": 19.616
+    },
+    {
+      "text": "mostrou",
+      "start": 19.627,
+      "end": 20.0
+    },
+    {
+      "text": "a",
+      "start": 20.011,
+      "end": 20.044
+    },
+    {
+      "text": "língua",
+      "start": 20.055,
+      "end": 20.471
+    },
+    {
+      "text": "Segundo",
+      "start": 20.702,
+      "end": 21.14
+    },
+    {
+      "text": "achado",
+      "start": 21.151,
+      "end": 21.59
+    },
+    {
+      "text": "fita",
+      "start": 21.754,
+      "end": 22.029
+    },
+    {
+      "text": "de",
+      "start": 22.039,
+      "end": 22.138
+    },
+    {
+      "text": "velcro",
+      "start": 22.149,
+      "end": 22.489
+    },
+    {
+      "text": "para",
+      "start": 22.5,
+      "end": 22.686
+    },
+    {
+      "text": "cabo",
+      "start": 22.697,
+      "end": 23.081
+    },
+    {
+      "text": "Tira",
+      "start": 23.311,
+      "end": 23.542
+    },
+    {
+      "text": "da",
+      "start": 23.553,
+      "end": 23.662
+    },
+    {
+      "text": "tomada",
+      "start": 23.673,
+      "end": 24.024
+    },
+    {
+      "text": "primeiro",
+      "start": 24.035,
+      "end": 24.452
+    },
+    {
+      "text": "junta",
+      "start": 24.561,
+      "end": 24.967
+    },
+    {
+      "text": "abraça",
+      "start": 25.055,
+      "end": 25.537
+    },
+    {
+      "text": "prende",
+      "start": 25.581,
+      "end": 26.031
+    },
+    {
+      "text": "As",
+      "start": 26.261,
+      "end": 26.414
+    },
+    {
+      "text": "cobras",
+      "start": 26.425,
+      "end": 26.831
+    },
+    {
+      "text": "viraram",
+      "start": 26.842,
+      "end": 27.215
+    },
+    {
+      "text": "uma",
+      "start": 27.226,
+      "end": 27.357
+    },
+    {
+      "text": "trança",
+      "start": 27.368,
+      "end": 27.719
+    },
+    {
+      "text": "muito",
+      "start": 27.73,
+      "end": 27.982
+    },
+    {
+      "text": "educada",
+      "start": 27.993,
+      "end": 28.52
+    },
+    {
+      "text": "Faltava",
+      "start": 28.75,
+      "end": 29.2
+    },
+    {
+      "text": "descobrir",
+      "start": 29.211,
+      "end": 29.715
+    },
+    {
+      "text": "quem",
+      "start": 29.737,
+      "end": 29.879
+    },
+    {
+      "text": "gritava",
+      "start": 29.89,
+      "end": 30.318
+    },
+    {
+      "text": "à",
+      "start": 30.329,
+      "end": 30.351
+    },
+    {
+      "text": "meia-noite",
+      "start": 30.362,
+      "end": 31.042
+    },
+    {
+      "text": "Eram",
+      "start": 31.272,
+      "end": 31.513
+    },
+    {
+      "text": "as",
+      "start": 31.524,
+      "end": 31.623
+    },
+    {
+      "text": "cadeiras",
+      "start": 31.634,
+      "end": 32.204
+    },
+    {
+      "text": "Cada",
+      "start": 32.434,
+      "end": 32.73
+    },
+    {
+      "text": "uma",
+      "start": 32.741,
+      "end": 32.971
+    },
+    {
+      "text": "que",
+      "start": 32.982,
+      "end": 33.059
+    },
+    {
+      "text": "arrastava",
+      "start": 33.07,
+      "end": 33.487
+    },
+    {
+      "text": "soltava",
+      "start": 33.498,
+      "end": 33.903
+    },
+    {
+      "text": "um",
+      "start": 33.914,
+      "end": 33.98
+    },
+    {
+      "text": "berro",
+      "start": 33.991,
+      "end": 34.331
+    },
+    {
+      "text": "e",
+      "start": 34.518,
+      "end": 34.572
+    },
+    {
+      "text": "o",
+      "start": 34.583,
+      "end": 34.616
+    },
+    {
+      "text": "vizinho",
+      "start": 34.627,
+      "end": 34.989
+    },
+    {
+      "text": "de",
+      "start": 35.0,
+      "end": 35.088
+    },
+    {
+      "text": "baixo",
+      "start": 35.099,
+      "end": 35.439
+    },
+    {
+      "text": "berrava",
+      "start": 35.45,
+      "end": 35.811
+    },
+    {
+      "text": "de",
+      "start": 35.822,
+      "end": 35.921
+    },
+    {
+      "text": "volta",
+      "start": 35.932,
+      "end": 36.349
+    },
+    {
+      "text": "Terceiro",
+      "start": 36.579,
+      "end": 36.974
+    },
+    {
+      "text": "achado",
+      "start": 36.985,
+      "end": 37.412
+    },
+    {
+      "text": "feltro",
+      "start": 37.555,
+      "end": 37.851
+    },
+    {
+      "text": "adesivo",
+      "start": 37.862,
+      "end": 38.322
+    },
+    {
+      "text": "no",
+      "start": 38.333,
+      "end": 38.432
+    },
+    {
+      "text": "pé",
+      "start": 38.443,
+      "end": 38.684
+    },
+    {
+      "text": "Ficaram",
+      "start": 38.914,
+      "end": 39.309
+    },
+    {
+      "text": "de",
+      "start": 39.32,
+      "end": 39.408
+    },
+    {
+      "text": "pantufa",
+      "start": 39.419,
+      "end": 39.967
+    },
+    {
+      "text": "O",
+      "start": 40.197,
+      "end": 40.296
+    },
+    {
+      "text": "vizinho",
+      "start": 40.307,
+      "end": 40.691
+    },
+    {
+      "text": "mandou",
+      "start": 40.702,
+      "end": 40.998
+    },
+    {
+      "text": "até",
+      "start": 41.009,
+      "end": 41.195
+    },
+    {
+      "text": "bolo",
+      "start": 41.206,
+      "end": 41.557
+    },
+    {
+      "text": "Sala",
+      "start": 41.787,
+      "end": 42.116
+    },
+    {
+      "text": "resolvida",
+      "start": 42.127,
+      "end": 42.73
+    },
+    {
+      "text": "Troco",
+      "start": 42.961,
+      "end": 43.246
+    },
+    {
+      "text": "no",
+      "start": 43.257,
+      "end": 43.344
+    },
+    {
+      "text": "sofá",
+      "start": 43.355,
+      "end": 43.761
+    },
+    {
+      "text": "E",
+      "start": 43.991,
+      "end": 44.101
+    },
+    {
+      "text": "o",
+      "start": 44.112,
+      "end": 44.167
+    },
+    {
+      "text": "sofá",
+      "start": 44.178,
+      "end": 44.539
+    },
+    {
+      "text": "ronronou",
+      "start": 44.836,
+      "end": 45.362
+    },
+    {
+      "text": "Embaixo",
+      "start": 45.592,
+      "end": 46.009
+    },
+    {
+      "text": "da",
+      "start": 46.02,
+      "end": 46.086
+    },
+    {
+      "text": "almofada",
+      "start": 46.096,
+      "end": 46.678
+    },
+    {
+      "text": "morando",
+      "start": 46.7,
+      "end": 47.018
+    },
+    {
+      "text": "ali",
+      "start": 47.029,
+      "end": 47.204
+    },
+    {
+      "text": "há",
+      "start": 47.215,
+      "end": 47.27
+    },
+    {
+      "text": "meses",
+      "start": 47.281,
+      "end": 47.697
+    },
+    {
+      "text": "tinha",
+      "start": 47.741,
+      "end": 47.906
+    },
+    {
+      "text": "um",
+      "start": 47.917,
+      "end": 47.982
+    },
+    {
+      "text": "gato",
+      "start": 47.993,
+      "end": 48.366
+    },
+    {
+      "text": "Gordo",
+      "start": 48.596,
+      "end": 48.991
+    },
+    {
+      "text": "tranquilo",
+      "start": 49.013,
+      "end": 49.539
+    },
+    {
+      "text": "e",
+      "start": 49.594,
+      "end": 49.671
+    },
+    {
+      "text": "dono",
+      "start": 49.682,
+      "end": 49.945
+    },
+    {
+      "text": "de",
+      "start": 49.956,
+      "end": 50.077
+    },
+    {
+      "text": "tudo",
+      "start": 50.088,
+      "end": 50.406
+    },
+    {
+      "text": "O",
+      "start": 50.636,
+      "end": 50.746
+    },
+    {
+      "text": "Troco",
+      "start": 50.757,
+      "end": 51.042
+    },
+    {
+      "text": "batizou",
+      "start": 51.053,
+      "end": 51.502
+    },
+    {
+      "text": "de",
+      "start": 51.513,
+      "end": 51.59
+    },
+    {
+      "text": "Centavo",
+      "start": 51.601,
+      "end": 52.127
+    },
+    {
+      "text": "E",
+      "start": 52.357,
+      "end": 52.445
+    },
+    {
+      "text": "quis",
+      "start": 52.456,
+      "end": 52.664
+    },
+    {
+      "text": "comprar",
+      "start": 52.675,
+      "end": 53.07
+    },
+    {
+      "text": "para",
+      "start": 53.081,
+      "end": 53.311
+    },
+    {
+      "text": "ele",
+      "start": 53.322,
+      "end": 53.52
+    },
+    {
+      "text": "um",
+      "start": 53.531,
+      "end": 53.596
+    },
+    {
+      "text": "castelo",
+      "start": 53.607,
+      "end": 54.057
+    },
+    {
+      "text": "de",
+      "start": 54.068,
+      "end": 54.178
+    },
+    {
+      "text": "três",
+      "start": 54.189,
+      "end": 54.375
+    },
+    {
+      "text": "andares",
+      "start": 54.386,
+      "end": 55.011
+    },
+    {
+      "text": "Quatrocentos",
+      "start": 55.241,
+      "end": 55.844
+    },
+    {
+      "text": "reais",
+      "start": 55.855,
+      "end": 56.338
+    },
+    {
+      "text": "A",
+      "start": 56.568,
+      "end": 56.656
+    },
+    {
+      "text": "luz",
+      "start": 56.667,
+      "end": 56.897
+    },
+    {
+      "text": "caiu",
+      "start": 56.908,
+      "end": 57.325
+    },
+    {
+      "text": "No",
+      "start": 57.555,
+      "end": 57.664
+    },
+    {
+      "text": "tapete",
+      "start": 57.675,
+      "end": 58.169
+    },
+    {
+      "text": "apareceu",
+      "start": 58.202,
+      "end": 58.629
+    },
+    {
+      "text": "uma",
+      "start": 58.64,
+      "end": 58.794
+    },
+    {
+      "text": "ponta",
+      "start": 58.838,
+      "end": 59.101
+    },
+    {
+      "text": "de",
+      "start": 59.112,
+      "end": 59.189
+    },
+    {
+      "text": "papel.",
+      "start": 59.2,
+      "end": 59.594
+    },
+    {
+      "text": "A",
+      "start": 59.825,
+      "end": 59.923
+    },
+    {
+      "text": "Dona",
+      "start": 59.934,
+      "end": 60.175
+    },
+    {
+      "text": "Fatura",
+      "start": 60.186,
+      "end": 60.603
+    },
+    {
+      "text": "já",
+      "start": 60.614,
+      "end": 60.713
+    },
+    {
+      "text": "estava",
+      "start": 60.724,
+      "end": 61.031
+    },
+    {
+      "text": "na",
+      "start": 61.042,
+      "end": 61.14
+    },
+    {
+      "text": "sala",
+      "start": 61.151,
+      "end": 61.491
+    },
+    {
+      "text": "O",
+      "start": 61.721,
+      "end": 61.798
+    },
+    {
+      "text": "Centavo",
+      "start": 61.809,
+      "end": 62.259
+    },
+    {
+      "text": "olhou",
+      "start": 62.27,
+      "end": 62.456
+    },
+    {
+      "text": "o",
+      "start": 62.467,
+      "end": 62.5
+    },
+    {
+      "text": "castelo",
+      "start": 62.511,
+      "end": 62.939
+    },
+    {
+      "text": "na",
+      "start": 62.95,
+      "end": 63.081
+    },
+    {
+      "text": "tela",
+      "start": 63.092,
+      "end": 63.465
+    },
+    {
+      "text": "Olhou",
+      "start": 63.695,
+      "end": 63.958
+    },
+    {
+      "text": "a",
+      "start": 63.969,
+      "end": 64.035
+    },
+    {
+      "text": "caixa",
+      "start": 64.046,
+      "end": 64.386
+    },
+    {
+      "text": "de",
+      "start": 64.397,
+      "end": 64.474
+    },
+    {
+      "text": "papelão",
+      "start": 64.485,
+      "end": 64.967
+    },
+    {
+      "text": "E",
+      "start": 65.197,
+      "end": 65.307
+    },
+    {
+      "text": "entrou",
+      "start": 65.318,
+      "end": 65.559
+    },
+    {
+      "text": "na",
+      "start": 65.57,
+      "end": 65.691
+    },
+    {
+      "text": "caixa",
+      "start": 65.702,
+      "end": 66.162
+    },
+    {
+      "text": "De",
+      "start": 66.393,
+      "end": 66.557
+    },
+    {
+      "text": "graça",
+      "start": 66.568,
+      "end": 67.029
+    },
+    {
+      "text": "Ela",
+      "start": 67.259,
+      "end": 67.467
+    },
+    {
+      "text": "foi",
+      "start": 67.478,
+      "end": 67.61
+    },
+    {
+      "text": "embora",
+      "start": 67.621,
+      "end": 67.906
+    },
+    {
+      "text": "ofendida",
+      "start": 67.917,
+      "end": 68.476
+    },
+    {
+      "text": "Os",
+      "start": 68.706,
+      "end": 68.838
+    },
+    {
+      "text": "três",
+      "start": 68.849,
+      "end": 69.024
+    },
+    {
+      "text": "achados",
+      "start": 69.035,
+      "end": 69.485
+    },
+    {
+      "text": "estão",
+      "start": 69.496,
+      "end": 69.781
+    },
+    {
+      "text": "no",
+      "start": 69.792,
+      "end": 69.868
+    },
+    {
+      "text": "link",
+      "start": 69.879,
+      "end": 70.143
+    },
+    {
+      "text": "da",
+      "start": 70.153,
+      "end": 70.274
+    },
+    {
+      "text": "bio",
+      "start": 70.285,
+      "end": 70.559
+    },
+    {
+      "text": "e",
+      "start": 70.746,
+      "end": 70.811
+    },
+    {
+      "text": "preço",
+      "start": 70.822,
+      "end": 71.107
+    },
+    {
+      "text": "muda",
+      "start": 71.118,
+      "end": 71.436
+    },
+    {
+      "text": "dá",
+      "start": 71.458,
+      "end": 71.568
+    },
+    {
+      "text": "uma",
+      "start": 71.579,
+      "end": 71.711
+    },
+    {
+      "text": "conferida",
+      "start": 71.722,
+      "end": 72.281
+    },
+    {
+      "text": "Falta",
+      "start": 72.511,
+      "end": 72.851
+    },
+    {
+      "text": "pouco",
+      "start": 72.873,
+      "end": 73.169
+    },
+    {
+      "text": "para",
+      "start": 73.18,
+      "end": 73.344
+    },
+    {
+      "text": "fechar",
+      "start": 73.355,
+      "end": 73.64
+    },
+    {
+      "text": "a",
+      "start": 73.651,
+      "end": 73.706
+    },
+    {
+      "text": "casa",
+      "start": 73.717,
+      "end": 74.112
+    },
+    {
+      "text": "Letra",
+      "start": 74.342,
+      "end": 74.649
+    },
+    {
+      "text": "A",
+      "start": 74.66,
+      "end": 74.781
+    },
+    {
+      "text": "a",
+      "start": 74.857,
+      "end": 74.912
+    },
+    {
+      "text": "porta",
+      "start": 74.923,
+      "end": 75.208
+    },
+    {
+      "text": "da",
+      "start": 75.219,
+      "end": 75.34
+    },
+    {
+      "text": "frente",
+      "start": 75.351,
+      "end": 75.746
+    },
+    {
+      "text": "onde",
+      "start": 75.778,
+      "end": 75.943
+    },
+    {
+      "text": "alguém",
+      "start": 75.954,
+      "end": 76.184
+    },
+    {
+      "text": "bate",
+      "start": 76.195,
+      "end": 76.458
+    },
+    {
+      "text": "por",
+      "start": 76.469,
+      "end": 76.601
+    },
+    {
+      "text": "baixo",
+      "start": 76.612,
+      "end": 77.061
+    },
+    {
+      "text": "Letra",
+      "start": 77.292,
+      "end": 77.61
+    },
+    {
+      "text": "B",
+      "start": 77.621,
+      "end": 77.829
+    },
+    {
+      "text": "o",
+      "start": 77.993,
+      "end": 78.059
+    },
+    {
+      "text": "cômodo",
+      "start": 78.07,
+      "end": 78.41
+    },
+    {
+      "text": "que",
+      "start": 78.421,
+      "end": 78.498
+    },
+    {
+      "text": "você",
+      "start": 78.509,
+      "end": 78.739
+    },
+    {
+      "text": "mandar",
+      "start": 78.75,
+      "end": 79.123
+    },
+    {
+      "text": "Comenta",
+      "start": 79.353,
+      "end": 79.682
+    },
+    {
+      "text": "aí",
+      "start": 79.693,
+      "end": 79.836
+    },
+    {
+      "text": "e",
+      "start": 79.857,
+      "end": 79.934
+    },
+    {
+      "text": "conta",
+      "start": 79.945,
+      "end": 80.318
+    },
+    {
+      "text": "seu",
+      "start": 80.482,
+      "end": 80.647
+    },
+    {
+      "text": "bicho",
+      "start": 80.658,
+      "end": 80.921
+    },
+    {
+      "text": "também",
+      "start": 80.932,
+      "end": 81.228
+    },
+    {
+      "text": "prefere",
+      "start": 81.239,
+      "end": 81.59
+    },
+    {
+      "text": "a",
+      "start": 81.601,
+      "end": 81.656
+    },
+    {
+      "text": "caixa",
+      "start": 81.667,
+      "end": 82.138
+    }
+  ]
+}

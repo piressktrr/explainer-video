@@ -1,0 +1,2510 @@
+{
+  "engine": "edge-tts",
+  "voice": "pt-BR-AntonioNeural",
+  "duration": 87.024,
+  "cues": [
+    {
+      "start": 0.088,
+      "end": 1.723,
+      "text": "O prefeito mandou a cidade inteira pular",
+      "words": [
+        {
+          "text": "O",
+          "start": 0.088,
+          "end": 0.185
+        },
+        {
+          "text": "prefeito",
+          "start": 0.194,
+          "end": 0.569
+        },
+        {
+          "text": "mandou",
+          "start": 0.579,
+          "end": 0.81
+        },
+        {
+          "text": "a",
+          "start": 0.819,
+          "end": 0.858
+        },
+        {
+          "text": "cidade",
+          "start": 0.867,
+          "end": 1.185
+        },
+        {
+          "text": "inteira",
+          "start": 1.194,
+          "end": 1.473
+        },
+        {
+          "text": "pular",
+          "start": 1.483,
+          "end": 1.723
+        }
+      ]
+    },
+    {
+      "start": 1.733,
+      "end": 4.106,
+      "text": "ao mesmo tempo Um milhão de pessoas",
+      "words": [
+        {
+          "text": "ao",
+          "start": 1.733,
+          "end": 1.8
+        },
+        {
+          "text": "mesmo",
+          "start": 1.81,
+          "end": 2.117
+        },
+        {
+          "text": "tempo",
+          "start": 2.127,
+          "end": 2.415
+        },
+        {
+          "text": "Um",
+          "start": 3.067,
+          "end": 3.163
+        },
+        {
+          "text": "milhão",
+          "start": 3.173,
+          "end": 3.481
+        },
+        {
+          "text": "de",
+          "start": 3.49,
+          "end": 3.567
+        },
+        {
+          "text": "pessoas",
+          "start": 3.577,
+          "end": 4.106
+        }
+      ]
+    },
+    {
+      "start": 4.769,
+      "end": 8.692,
+      "text": "Três dois um Calma Primeiro você precisa",
+      "words": [
+        {
+          "text": "Três",
+          "start": 4.769,
+          "end": 5.096
+        },
+        {
+          "text": "dois",
+          "start": 5.26,
+          "end": 5.587
+        },
+        {
+          "text": "um",
+          "start": 5.885,
+          "end": 6.106
+        },
+        {
+          "text": "Calma",
+          "start": 6.769,
+          "end": 7.144
+        },
+        {
+          "text": "Primeiro",
+          "start": 7.808,
+          "end": 8.125
+        },
+        {
+          "text": "você",
+          "start": 8.135,
+          "end": 8.327
+        },
+        {
+          "text": "precisa",
+          "start": 8.337,
+          "end": 8.692
+        }
+      ]
+    },
+    {
+      "start": 8.702,
+      "end": 11.308,
+      "text": "saber o motivo Aqui é Exagerópolis a",
+      "words": [
+        {
+          "text": "saber",
+          "start": 8.702,
+          "end": 8.971
+        },
+        {
+          "text": "o",
+          "start": 8.981,
+          "end": 9.01
+        },
+        {
+          "text": "motivo",
+          "start": 9.019,
+          "end": 9.433
+        },
+        {
+          "text": "Aqui",
+          "start": 10.096,
+          "end": 10.346
+        },
+        {
+          "text": "é",
+          "start": 10.356,
+          "end": 10.442
+        },
+        {
+          "text": "Exagerópolis",
+          "start": 10.452,
+          "end": 11.067
+        },
+        {
+          "text": "a",
+          "start": 11.25,
+          "end": 11.308
+        }
+      ]
+    },
+    {
+      "start": 11.317,
+      "end": 13.096,
+      "text": "cidade onde tudo acontece com todo mundo",
+      "words": [
+        {
+          "text": "cidade",
+          "start": 11.317,
+          "end": 11.673
+        },
+        {
+          "text": "onde",
+          "start": 11.683,
+          "end": 11.827
+        },
+        {
+          "text": "tudo",
+          "start": 11.837,
+          "end": 12.019
+        },
+        {
+          "text": "acontece",
+          "start": 12.029,
+          "end": 12.471
+        },
+        {
+          "text": "com",
+          "start": 12.481,
+          "end": 12.644
+        },
+        {
+          "text": "todo",
+          "start": 12.654,
+          "end": 12.875
+        },
+        {
+          "text": "mundo",
+          "start": 12.885,
+          "end": 13.096
+        }
+      ]
+    },
+    {
+      "start": 13.106,
+      "end": 15.298,
+      "text": "junto E esse é o prefeito Tampinha",
+      "words": [
+        {
+          "text": "junto",
+          "start": 13.106,
+          "end": 13.404
+        },
+        {
+          "text": "E",
+          "start": 14.067,
+          "end": 14.202
+        },
+        {
+          "text": "esse",
+          "start": 14.212,
+          "end": 14.404
+        },
+        {
+          "text": "é",
+          "start": 14.413,
+          "end": 14.442
+        },
+        {
+          "text": "o",
+          "start": 14.452,
+          "end": 14.481
+        },
+        {
+          "text": "prefeito",
+          "start": 14.49,
+          "end": 14.846
+        },
+        {
+          "text": "Tampinha",
+          "start": 14.856,
+          "end": 15.298
+        }
+      ]
+    },
+    {
+      "start": 15.962,
+      "end": 17.596,
+      "text": "Um metro de altura já contando o",
+      "words": [
+        {
+          "text": "Um",
+          "start": 15.962,
+          "end": 16.087
+        },
+        {
+          "text": "metro",
+          "start": 16.096,
+          "end": 16.394
+        },
+        {
+          "text": "de",
+          "start": 16.404,
+          "end": 16.452
+        },
+        {
+          "text": "altura",
+          "start": 16.462,
+          "end": 16.798
+        },
+        {
+          "text": "já",
+          "start": 17.038,
+          "end": 17.202
+        },
+        {
+          "text": "contando",
+          "start": 17.212,
+          "end": 17.577
+        },
+        {
+          "text": "o",
+          "start": 17.587,
+          "end": 17.596
+        }
+      ]
+    },
+    {
+      "start": 17.606,
+      "end": 20.577,
+      "text": "chapéu Na praça tem uma mangueira Na",
+      "words": [
+        {
+          "text": "chapéu",
+          "start": 17.606,
+          "end": 17.981
+        },
+        {
+          "text": "Na",
+          "start": 18.644,
+          "end": 18.798
+        },
+        {
+          "text": "praça",
+          "start": 18.808,
+          "end": 19.115
+        },
+        {
+          "text": "tem",
+          "start": 19.125,
+          "end": 19.25
+        },
+        {
+          "text": "uma",
+          "start": 19.26,
+          "end": 19.365
+        },
+        {
+          "text": "mangueira",
+          "start": 19.375,
+          "end": 19.798
+        },
+        {
+          "text": "Na",
+          "start": 20.462,
+          "end": 20.577
+        }
+      ]
+    },
+    {
+      "start": 20.587,
+      "end": 22.952,
+      "text": "mangueira uma manga só E ele não",
+      "words": [
+        {
+          "text": "mangueira",
+          "start": 20.587,
+          "end": 21.0
+        },
+        {
+          "text": "uma",
+          "start": 21.183,
+          "end": 21.317
+        },
+        {
+          "text": "manga",
+          "start": 21.327,
+          "end": 21.596
+        },
+        {
+          "text": "só",
+          "start": 21.606,
+          "end": 21.856
+        },
+        {
+          "text": "E",
+          "start": 22.519,
+          "end": 22.615
+        },
+        {
+          "text": "ele",
+          "start": 22.625,
+          "end": 22.75
+        },
+        {
+          "text": "não",
+          "start": 22.76,
+          "end": 22.952
+        }
+      ]
+    },
+    {
+      "start": 22.962,
+      "end": 26.587,
+      "text": "alcança Pedir escada seria humilhação Então ele",
+      "words": [
+        {
+          "text": "alcança",
+          "start": 22.962,
+          "end": 23.385
+        },
+        {
+          "text": "Pedir",
+          "start": 24.048,
+          "end": 24.308
+        },
+        {
+          "text": "escada",
+          "start": 24.317,
+          "end": 24.712
+        },
+        {
+          "text": "seria",
+          "start": 24.721,
+          "end": 24.923
+        },
+        {
+          "text": "humilhação",
+          "start": 24.933,
+          "end": 25.423
+        },
+        {
+          "text": "Então",
+          "start": 26.087,
+          "end": 26.471
+        },
+        {
+          "text": "ele",
+          "start": 26.481,
+          "end": 26.587
+        }
+      ]
+    },
+    {
+      "start": 26.596,
+      "end": 30.76,
+      "text": "decretou um terremoto Agora sim Pula Dois",
+      "words": [
+        {
+          "text": "decretou",
+          "start": 26.596,
+          "end": 26.962
+        },
+        {
+          "text": "um",
+          "start": 26.971,
+          "end": 27.067
+        },
+        {
+          "text": "terremoto",
+          "start": 27.077,
+          "end": 27.519
+        },
+        {
+          "text": "Agora",
+          "start": 28.183,
+          "end": 28.529
+        },
+        {
+          "text": "sim",
+          "start": 28.538,
+          "end": 28.798
+        },
+        {
+          "text": "Pula",
+          "start": 29.462,
+          "end": 29.837
+        },
+        {
+          "text": "Dois",
+          "start": 30.5,
+          "end": 30.76
+        }
+      ]
+    },
+    {
+      "start": 30.769,
+      "end": 32.846,
+      "text": "milhões de pés bateram no chão A",
+      "words": [
+        {
+          "text": "milhões",
+          "start": 30.769,
+          "end": 31.106
+        },
+        {
+          "text": "de",
+          "start": 31.115,
+          "end": 31.183
+        },
+        {
+          "text": "pés",
+          "start": 31.192,
+          "end": 31.375
+        },
+        {
+          "text": "bateram",
+          "start": 31.385,
+          "end": 31.721
+        },
+        {
+          "text": "no",
+          "start": 31.731,
+          "end": 31.798
+        },
+        {
+          "text": "chão",
+          "start": 31.808,
+          "end": 32.087
+        },
+        {
+          "text": "A",
+          "start": 32.75,
+          "end": 32.846
+        }
+      ]
+    },
+    {
+      "start": 32.856,
+      "end": 35.981,
+      "text": "xícara tremeu O cachorro latiu E a",
+      "words": [
+        {
+          "text": "xícara",
+          "start": 32.856,
+          "end": 33.231
+        },
+        {
+          "text": "tremeu",
+          "start": 33.24,
+          "end": 33.596
+        },
+        {
+          "text": "O",
+          "start": 34.26,
+          "end": 34.346
+        },
+        {
+          "text": "cachorro",
+          "start": 34.356,
+          "end": 34.769
+        },
+        {
+          "text": "latiu",
+          "start": 34.779,
+          "end": 35.154
+        },
+        {
+          "text": "E",
+          "start": 35.817,
+          "end": 35.913
+        },
+        {
+          "text": "a",
+          "start": 35.923,
+          "end": 35.981
+        }
+      ]
+    },
+    {
+      "start": 35.99,
+      "end": 39.288,
+      "text": "manga Nem balançou Vem ver por baixo",
+      "words": [
+        {
+          "text": "manga",
+          "start": 35.99,
+          "end": 36.356
+        },
+        {
+          "text": "Nem",
+          "start": 37.019,
+          "end": 37.212
+        },
+        {
+          "text": "balançou",
+          "start": 37.221,
+          "end": 37.721
+        },
+        {
+          "text": "Vem",
+          "start": 38.385,
+          "end": 38.596
+        },
+        {
+          "text": "ver",
+          "start": 38.606,
+          "end": 38.788
+        },
+        {
+          "text": "por",
+          "start": 38.798,
+          "end": 38.933
+        },
+        {
+          "text": "baixo",
+          "start": 38.942,
+          "end": 39.288
+        }
+      ]
+    },
+    {
+      "start": 39.952,
+      "end": 41.577,
+      "text": "A pancada entra na terra se espalha",
+      "words": [
+        {
+          "text": "A",
+          "start": 39.952,
+          "end": 40.048
+        },
+        {
+          "text": "pancada",
+          "start": 40.058,
+          "end": 40.433
+        },
+        {
+          "text": "entra",
+          "start": 40.442,
+          "end": 40.596
+        },
+        {
+          "text": "na",
+          "start": 40.606,
+          "end": 40.702
+        },
+        {
+          "text": "terra",
+          "start": 40.712,
+          "end": 40.981
+        },
+        {
+          "text": "se",
+          "start": 41.154,
+          "end": 41.221
+        },
+        {
+          "text": "espalha",
+          "start": 41.231,
+          "end": 41.577
+        }
+      ]
+    },
+    {
+      "start": 41.587,
+      "end": 43.404,
+      "text": "para todo lado e vai ficando fraquinha",
+      "words": [
+        {
+          "text": "para",
+          "start": 41.587,
+          "end": 41.76
+        },
+        {
+          "text": "todo",
+          "start": 41.769,
+          "end": 41.99
+        },
+        {
+          "text": "lado",
+          "start": 42.0,
+          "end": 42.298
+        },
+        {
+          "text": "e",
+          "start": 42.462,
+          "end": 42.529
+        },
+        {
+          "text": "vai",
+          "start": 42.538,
+          "end": 42.692
+        },
+        {
+          "text": "ficando",
+          "start": 42.702,
+          "end": 42.981
+        },
+        {
+          "text": "fraquinha",
+          "start": 42.99,
+          "end": 43.404
+        }
+      ]
+    },
+    {
+      "start": 44.067,
+      "end": 45.5,
+      "text": "O chão engoliu a cidade inteira sem",
+      "words": [
+        {
+          "text": "O",
+          "start": 44.067,
+          "end": 44.154
+        },
+        {
+          "text": "chão",
+          "start": 44.163,
+          "end": 44.346
+        },
+        {
+          "text": "engoliu",
+          "start": 44.356,
+          "end": 44.654
+        },
+        {
+          "text": "a",
+          "start": 44.663,
+          "end": 44.702
+        },
+        {
+          "text": "cidade",
+          "start": 44.712,
+          "end": 45.029
+        },
+        {
+          "text": "inteira",
+          "start": 45.038,
+          "end": 45.327
+        },
+        {
+          "text": "sem",
+          "start": 45.337,
+          "end": 45.5
+        }
+      ]
+    },
+    {
+      "start": 45.51,
+      "end": 47.673,
+      "text": "mastigar E isso já foi testado de",
+      "words": [
+        {
+          "text": "mastigar",
+          "start": 45.51,
+          "end": 45.952
+        },
+        {
+          "text": "E",
+          "start": 46.615,
+          "end": 46.798
+        },
+        {
+          "text": "isso",
+          "start": 46.808,
+          "end": 46.962
+        },
+        {
+          "text": "já",
+          "start": 46.971,
+          "end": 47.077
+        },
+        {
+          "text": "foi",
+          "start": 47.087,
+          "end": 47.221
+        },
+        {
+          "text": "testado",
+          "start": 47.231,
+          "end": 47.596
+        },
+        {
+          "text": "de",
+          "start": 47.606,
+          "end": 47.673
+        }
+      ]
+    },
+    {
+      "start": 47.683,
+      "end": 50.702,
+      "text": "verdade Em 2001 no Reino Unido perto de",
+      "words": [
+        {
+          "text": "verdade",
+          "start": 47.683,
+          "end": 48.106
+        },
+        {
+          "text": "Em 2001",
+          "start": 48.769,
+          "end": 49.385
+        },
+        {
+          "text": "no",
+          "start": 49.587,
+          "end": 49.683
+        },
+        {
+          "text": "Reino",
+          "start": 49.692,
+          "end": 49.865
+        },
+        {
+          "text": "Unido",
+          "start": 49.875,
+          "end": 50.154
+        },
+        {
+          "text": "perto",
+          "start": 50.346,
+          "end": 50.587
+        },
+        {
+          "text": "de",
+          "start": 50.596,
+          "end": 50.702
+        }
+      ]
+    },
+    {
+      "start": 50.712,
+      "end": 52.673,
+      "text": "um milhão de crianças pularam juntas durante",
+      "words": [
+        {
+          "text": "um",
+          "start": 50.712,
+          "end": 50.769
+        },
+        {
+          "text": "milhão",
+          "start": 50.779,
+          "end": 51.0
+        },
+        {
+          "text": "de",
+          "start": 51.01,
+          "end": 51.077
+        },
+        {
+          "text": "crianças",
+          "start": 51.087,
+          "end": 51.49
+        },
+        {
+          "text": "pularam",
+          "start": 51.5,
+          "end": 51.798
+        },
+        {
+          "text": "juntas",
+          "start": 51.808,
+          "end": 52.202
+        },
+        {
+          "text": "durante",
+          "start": 52.365,
+          "end": 52.673
+        }
+      ]
+    },
+    {
+      "start": 52.683,
+      "end": 55.029,
+      "text": "um minuto Os aparelhos de medir terremoto",
+      "words": [
+        {
+          "text": "um",
+          "start": 52.683,
+          "end": 52.74
+        },
+        {
+          "text": "minuto",
+          "start": 52.75,
+          "end": 53.087
+        },
+        {
+          "text": "Os",
+          "start": 53.75,
+          "end": 53.837
+        },
+        {
+          "text": "aparelhos",
+          "start": 53.846,
+          "end": 54.288
+        },
+        {
+          "text": "de",
+          "start": 54.298,
+          "end": 54.365
+        },
+        {
+          "text": "medir",
+          "start": 54.375,
+          "end": 54.596
+        },
+        {
+          "text": "terremoto",
+          "start": 54.606,
+          "end": 55.029
+        }
+      ]
+    },
+    {
+      "start": 55.038,
+      "end": 59.231,
+      "text": "registraram alguma coisa Prédio caído Nenhum O",
+      "words": [
+        {
+          "text": "registraram",
+          "start": 55.038,
+          "end": 55.481
+        },
+        {
+          "text": "alguma",
+          "start": 55.49,
+          "end": 55.769
+        },
+        {
+          "text": "coisa",
+          "start": 55.779,
+          "end": 56.096
+        },
+        {
+          "text": "Prédio",
+          "start": 56.76,
+          "end": 57.038
+        },
+        {
+          "text": "caído",
+          "start": 57.048,
+          "end": 57.404
+        },
+        {
+          "text": "Nenhum",
+          "start": 58.067,
+          "end": 58.471
+        },
+        {
+          "text": "O",
+          "start": 59.135,
+          "end": 59.231
+        }
+      ]
+    },
+    {
+      "start": 59.24,
+      "end": 62.115,
+      "text": "desastre em Exagerópolis veio depois Um milhão",
+      "words": [
+        {
+          "text": "desastre",
+          "start": 59.24,
+          "end": 59.692
+        },
+        {
+          "text": "em",
+          "start": 59.702,
+          "end": 59.779
+        },
+        {
+          "text": "Exagerópolis",
+          "start": 59.788,
+          "end": 60.394
+        },
+        {
+          "text": "veio",
+          "start": 60.404,
+          "end": 60.596
+        },
+        {
+          "text": "depois",
+          "start": 60.606,
+          "end": 61.077
+        },
+        {
+          "text": "Um",
+          "start": 61.74,
+          "end": 61.846
+        },
+        {
+          "text": "milhão",
+          "start": 61.856,
+          "end": 62.115
+        }
+      ]
+    },
+    {
+      "start": 62.125,
+      "end": 63.827,
+      "text": "de pessoas na mesma praça querendo ir",
+      "words": [
+        {
+          "text": "de",
+          "start": 62.125,
+          "end": 62.202
+        },
+        {
+          "text": "pessoas",
+          "start": 62.212,
+          "end": 62.567
+        },
+        {
+          "text": "na",
+          "start": 62.577,
+          "end": 62.654
+        },
+        {
+          "text": "mesma",
+          "start": 62.663,
+          "end": 62.923
+        },
+        {
+          "text": "praça",
+          "start": 62.933,
+          "end": 63.26
+        },
+        {
+          "text": "querendo",
+          "start": 63.423,
+          "end": 63.731
+        },
+        {
+          "text": "ir",
+          "start": 63.74,
+          "end": 63.827
+        }
+      ]
+    },
+    {
+      "start": 63.837,
+      "end": 65.769,
+      "text": "embora na mesma hora pela mesma rua",
+      "words": [
+        {
+          "text": "embora",
+          "start": 63.837,
+          "end": 64.183
+        },
+        {
+          "text": "na",
+          "start": 64.192,
+          "end": 64.279
+        },
+        {
+          "text": "mesma",
+          "start": 64.288,
+          "end": 64.558
+        },
+        {
+          "text": "hora",
+          "start": 64.567,
+          "end": 64.779
+        },
+        {
+          "text": "pela",
+          "start": 64.971,
+          "end": 65.163
+        },
+        {
+          "text": "mesma",
+          "start": 65.173,
+          "end": 65.471
+        },
+        {
+          "text": "rua",
+          "start": 65.481,
+          "end": 65.769
+        }
+      ]
+    },
+    {
+      "start": 66.433,
+      "end": 69.202,
+      "text": "Engarrafou até quinta-feira E foi aí no",
+      "words": [
+        {
+          "text": "Engarrafou",
+          "start": 66.433,
+          "end": 66.952
+        },
+        {
+          "text": "até",
+          "start": 66.962,
+          "end": 67.144
+        },
+        {
+          "text": "quinta-feira",
+          "start": 67.154,
+          "end": 67.798
+        },
+        {
+          "text": "E",
+          "start": 68.462,
+          "end": 68.558
+        },
+        {
+          "text": "foi",
+          "start": 68.567,
+          "end": 68.74
+        },
+        {
+          "text": "aí",
+          "start": 68.75,
+          "end": 68.971
+        },
+        {
+          "text": "no",
+          "start": 69.115,
+          "end": 69.202
+        }
+      ]
+    },
+    {
+      "start": 69.212,
+      "end": 71.077,
+      "text": "silêncio que um passarinho pousou no galho",
+      "words": [
+        {
+          "text": "silêncio",
+          "start": 69.212,
+          "end": 69.654
+        },
+        {
+          "text": "que",
+          "start": 69.808,
+          "end": 69.894
+        },
+        {
+          "text": "um",
+          "start": 69.904,
+          "end": 69.981
+        },
+        {
+          "text": "passarinho",
+          "start": 69.99,
+          "end": 70.375
+        },
+        {
+          "text": "pousou",
+          "start": 70.385,
+          "end": 70.712
+        },
+        {
+          "text": "no",
+          "start": 70.721,
+          "end": 70.798
+        },
+        {
+          "text": "galho",
+          "start": 70.808,
+          "end": 71.077
+        }
+      ]
+    },
+    {
+      "start": 71.74,
+      "end": 74.183,
+      "text": "A manga caiu Na cabeça do prefeito",
+      "words": [
+        {
+          "text": "A",
+          "start": 71.74,
+          "end": 71.817
+        },
+        {
+          "text": "manga",
+          "start": 71.827,
+          "end": 72.135
+        },
+        {
+          "text": "caiu",
+          "start": 72.144,
+          "end": 72.462
+        },
+        {
+          "text": "Na",
+          "start": 73.125,
+          "end": 73.269
+        },
+        {
+          "text": "cabeça",
+          "start": 73.279,
+          "end": 73.673
+        },
+        {
+          "text": "do",
+          "start": 73.683,
+          "end": 73.76
+        },
+        {
+          "text": "prefeito",
+          "start": 73.769,
+          "end": 74.183
+        }
+      ]
+    },
+    {
+      "start": 74.846,
+      "end": 76.952,
+      "text": "Ele acordou com uma ideia pior Qual",
+      "words": [
+        {
+          "text": "Ele",
+          "start": 74.846,
+          "end": 74.971
+        },
+        {
+          "text": "acordou",
+          "start": 74.981,
+          "end": 75.346
+        },
+        {
+          "text": "com",
+          "start": 75.356,
+          "end": 75.481
+        },
+        {
+          "text": "uma",
+          "start": 75.49,
+          "end": 75.548
+        },
+        {
+          "text": "ideia",
+          "start": 75.558,
+          "end": 75.817
+        },
+        {
+          "text": "pior",
+          "start": 75.827,
+          "end": 76.087
+        },
+        {
+          "text": "Qual",
+          "start": 76.75,
+          "end": 76.952
+        }
+      ]
+    },
+    {
+      "start": 76.962,
+      "end": 79.692,
+      "text": "vira decreto amanhã Letra A todo mundo",
+      "words": [
+        {
+          "text": "vira",
+          "start": 76.962,
+          "end": 77.183
+        },
+        {
+          "text": "decreto",
+          "start": 77.192,
+          "end": 77.529
+        },
+        {
+          "text": "amanhã",
+          "start": 77.538,
+          "end": 77.837
+        },
+        {
+          "text": "Letra",
+          "start": 78.5,
+          "end": 78.788
+        },
+        {
+          "text": "A",
+          "start": 78.798,
+          "end": 78.952
+        },
+        {
+          "text": "todo",
+          "start": 79.154,
+          "end": 79.385
+        },
+        {
+          "text": "mundo",
+          "start": 79.394,
+          "end": 79.692
+        }
+      ]
+    },
+    {
+      "start": 79.702,
+      "end": 82.433,
+      "text": "dá descarga junto Letra B todo mundo",
+      "words": [
+        {
+          "text": "dá",
+          "start": 79.702,
+          "end": 79.788
+        },
+        {
+          "text": "descarga",
+          "start": 79.798,
+          "end": 80.231
+        },
+        {
+          "text": "junto",
+          "start": 80.24,
+          "end": 80.538
+        },
+        {
+          "text": "Letra",
+          "start": 81.202,
+          "end": 81.481
+        },
+        {
+          "text": "B",
+          "start": 81.49,
+          "end": 81.74
+        },
+        {
+          "text": "todo",
+          "start": 81.962,
+          "end": 82.173
+        },
+        {
+          "text": "mundo",
+          "start": 82.183,
+          "end": 82.433
+        }
+      ]
+    },
+    {
+      "start": 82.442,
+      "end": 84.798,
+      "text": "liga o chuveiro junto Comenta a letra",
+      "words": [
+        {
+          "text": "liga",
+          "start": 82.442,
+          "end": 82.663
+        },
+        {
+          "text": "o",
+          "start": 82.673,
+          "end": 82.692
+        },
+        {
+          "text": "chuveiro",
+          "start": 82.702,
+          "end": 83.058
+        },
+        {
+          "text": "junto",
+          "start": 83.067,
+          "end": 83.385
+        },
+        {
+          "text": "Comenta",
+          "start": 84.048,
+          "end": 84.423
+        },
+        {
+          "text": "a",
+          "start": 84.433,
+          "end": 84.442
+        },
+        {
+          "text": "letra",
+          "start": 84.452,
+          "end": 84.798
+        }
+      ]
+    },
+    {
+      "start": 85.462,
+      "end": 86.375,
+      "text": "A cidade obedece",
+      "words": [
+        {
+          "text": "A",
+          "start": 85.462,
+          "end": 85.538
+        },
+        {
+          "text": "cidade",
+          "start": 85.548,
+          "end": 85.904
+        },
+        {
+          "text": "obedece",
+          "start": 85.913,
+          "end": 86.375
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "O",
+      "start": 0.088,
+      "end": 0.185
+    },
+    {
+      "text": "prefeito",
+      "start": 0.194,
+      "end": 0.569
+    },
+    {
+      "text": "mandou",
+      "start": 0.579,
+      "end": 0.81
+    },
+    {
+      "text": "a",
+      "start": 0.819,
+      "end": 0.858
+    },
+    {
+      "text": "cidade",
+      "start": 0.867,
+      "end": 1.185
+    },
+    {
+      "text": "inteira",
+      "start": 1.194,
+      "end": 1.473
+    },
+    {
+      "text": "pular",
+      "start": 1.483,
+      "end": 1.723
+    },
+    {
+      "text": "ao",
+      "start": 1.733,
+      "end": 1.8
+    },
+    {
+      "text": "mesmo",
+      "start": 1.81,
+      "end": 2.117
+    },
+    {
+      "text": "tempo",
+      "start": 2.127,
+      "end": 2.415
+    },
+    {
+      "text": "Um",
+      "start": 3.067,
+      "end": 3.163
+    },
+    {
+      "text": "milhão",
+      "start": 3.173,
+      "end": 3.481
+    },
+    {
+      "text": "de",
+      "start": 3.49,
+      "end": 3.567
+    },
+    {
+      "text": "pessoas",
+      "start": 3.577,
+      "end": 4.106
+    },
+    {
+      "text": "Três",
+      "start": 4.769,
+      "end": 5.096
+    },
+    {
+      "text": "dois",
+      "start": 5.26,
+      "end": 5.587
+    },
+    {
+      "text": "um",
+      "start": 5.885,
+      "end": 6.106
+    },
+    {
+      "text": "Calma",
+      "start": 6.769,
+      "end": 7.144
+    },
+    {
+      "text": "Primeiro",
+      "start": 7.808,
+      "end": 8.125
+    },
+    {
+      "text": "você",
+      "start": 8.135,
+      "end": 8.327
+    },
+    {
+      "text": "precisa",
+      "start": 8.337,
+      "end": 8.692
+    },
+    {
+      "text": "saber",
+      "start": 8.702,
+      "end": 8.971
+    },
+    {
+      "text": "o",
+      "start": 8.981,
+      "end": 9.01
+    },
+    {
+      "text": "motivo",
+      "start": 9.019,
+      "end": 9.433
+    },
+    {
+      "text": "Aqui",
+      "start": 10.096,
+      "end": 10.346
+    },
+    {
+      "text": "é",
+      "start": 10.356,
+      "end": 10.442
+    },
+    {
+      "text": "Exagerópolis",
+      "start": 10.452,
+      "end": 11.067
+    },
+    {
+      "text": "a",
+      "start": 11.25,
+      "end": 11.308
+    },
+    {
+      "text": "cidade",
+      "start": 11.317,
+      "end": 11.673
+    },
+    {
+      "text": "onde",
+      "start": 11.683,
+      "end": 11.827
+    },
+    {
+      "text": "tudo",
+      "start": 11.837,
+      "end": 12.019
+    },
+    {
+      "text": "acontece",
+      "start": 12.029,
+      "end": 12.471
+    },
+    {
+      "text": "com",
+      "start": 12.481,
+      "end": 12.644
+    },
+    {
+      "text": "todo",
+      "start": 12.654,
+      "end": 12.875
+    },
+    {
+      "text": "mundo",
+      "start": 12.885,
+      "end": 13.096
+    },
+    {
+      "text": "junto",
+      "start": 13.106,
+      "end": 13.404
+    },
+    {
+      "text": "E",
+      "start": 14.067,
+      "end": 14.202
+    },
+    {
+      "text": "esse",
+      "start": 14.212,
+      "end": 14.404
+    },
+    {
+      "text": "é",
+      "start": 14.413,
+      "end": 14.442
+    },
+    {
+      "text": "o",
+      "start": 14.452,
+      "end": 14.481
+    },
+    {
+      "text": "prefeito",
+      "start": 14.49,
+      "end": 14.846
+    },
+    {
+      "text": "Tampinha",
+      "start": 14.856,
+      "end": 15.298
+    },
+    {
+      "text": "Um",
+      "start": 15.962,
+      "end": 16.087
+    },
+    {
+      "text": "metro",
+      "start": 16.096,
+      "end": 16.394
+    },
+    {
+      "text": "de",
+      "start": 16.404,
+      "end": 16.452
+    },
+    {
+      "text": "altura",
+      "start": 16.462,
+      "end": 16.798
+    },
+    {
+      "text": "já",
+      "start": 17.038,
+      "end": 17.202
+    },
+    {
+      "text": "contando",
+      "start": 17.212,
+      "end": 17.577
+    },
+    {
+      "text": "o",
+      "start": 17.587,
+      "end": 17.596
+    },
+    {
+      "text": "chapéu",
+      "start": 17.606,
+      "end": 17.981
+    },
+    {
+      "text": "Na",
+      "start": 18.644,
+      "end": 18.798
+    },
+    {
+      "text": "praça",
+      "start": 18.808,
+      "end": 19.115
+    },
+    {
+      "text": "tem",
+      "start": 19.125,
+      "end": 19.25
+    },
+    {
+      "text": "uma",
+      "start": 19.26,
+      "end": 19.365
+    },
+    {
+      "text": "mangueira",
+      "start": 19.375,
+      "end": 19.798
+    },
+    {
+      "text": "Na",
+      "start": 20.462,
+      "end": 20.577
+    },
+    {
+      "text": "mangueira",
+      "start": 20.587,
+      "end": 21.0
+    },
+    {
+      "text": "uma",
+      "start": 21.183,
+      "end": 21.317
+    },
+    {
+      "text": "manga",
+      "start": 21.327,
+      "end": 21.596
+    },
+    {
+      "text": "só",
+      "start": 21.606,
+      "end": 21.856
+    },
+    {
+      "text": "E",
+      "start": 22.519,
+      "end": 22.615
+    },
+    {
+      "text": "ele",
+      "start": 22.625,
+      "end": 22.75
+    },
+    {
+      "text": "não",
+      "start": 22.76,
+      "end": 22.952
+    },
+    {
+      "text": "alcança",
+      "start": 22.962,
+      "end": 23.385
+    },
+    {
+      "text": "Pedir",
+      "start": 24.048,
+      "end": 24.308
+    },
+    {
+      "text": "escada",
+      "start": 24.317,
+      "end": 24.712
+    },
+    {
+      "text": "seria",
+      "start": 24.721,
+      "end": 24.923
+    },
+    {
+      "text": "humilhação",
+      "start": 24.933,
+      "end": 25.423
+    },
+    {
+      "text": "Então",
+      "start": 26.087,
+      "end": 26.471
+    },
+    {
+      "text": "ele",
+      "start": 26.481,
+      "end": 26.587
+    },
+    {
+      "text": "decretou",
+      "start": 26.596,
+      "end": 26.962
+    },
+    {
+      "text": "um",
+      "start": 26.971,
+      "end": 27.067
+    },
+    {
+      "text": "terremoto",
+      "start": 27.077,
+      "end": 27.519
+    },
+    {
+      "text": "Agora",
+      "start": 28.183,
+      "end": 28.529
+    },
+    {
+      "text": "sim",
+      "start": 28.538,
+      "end": 28.798
+    },
+    {
+      "text": "Pula",
+      "start": 29.462,
+      "end": 29.837
+    },
+    {
+      "text": "Dois",
+      "start": 30.5,
+      "end": 30.76
+    },
+    {
+      "text": "milhões",
+      "start": 30.769,
+      "end": 31.106
+    },
+    {
+      "text": "de",
+      "start": 31.115,
+      "end": 31.183
+    },
+    {
+      "text": "pés",
+      "start": 31.192,
+      "end": 31.375
+    },
+    {
+      "text": "bateram",
+      "start": 31.385,
+      "end": 31.721
+    },
+    {
+      "text": "no",
+      "start": 31.731,
+      "end": 31.798
+    },
+    {
+      "text": "chão",
+      "start": 31.808,
+      "end": 32.087
+    },
+    {
+      "text": "A",
+      "start": 32.75,
+      "end": 32.846
+    },
+    {
+      "text": "xícara",
+      "start": 32.856,
+      "end": 33.231
+    },
+    {
+      "text": "tremeu",
+      "start": 33.24,
+      "end": 33.596
+    },
+    {
+      "text": "O",
+      "start": 34.26,
+      "end": 34.346
+    },
+    {
+      "text": "cachorro",
+      "start": 34.356,
+      "end": 34.769
+    },
+    {
+      "text": "latiu",
+      "start": 34.779,
+      "end": 35.154
+    },
+    {
+      "text": "E",
+      "start": 35.817,
+      "end": 35.913
+    },
+    {
+      "text": "a",
+      "start": 35.923,
+      "end": 35.981
+    },
+    {
+      "text": "manga",
+      "start": 35.99,
+      "end": 36.356
+    },
+    {
+      "text": "Nem",
+      "start": 37.019,
+      "end": 37.212
+    },
+    {
+      "text": "balançou",
+      "start": 37.221,
+      "end": 37.721
+    },
+    {
+      "text": "Vem",
+      "start": 38.385,
+      "end": 38.596
+    },
+    {
+      "text": "ver",
+      "start": 38.606,
+      "end": 38.788
+    },
+    {
+      "text": "por",
+      "start": 38.798,
+      "end": 38.933
+    },
+    {
+      "text": "baixo",
+      "start": 38.942,
+      "end": 39.288
+    },
+    {
+      "text": "A",
+      "start": 39.952,
+      "end": 40.048
+    },
+    {
+      "text": "pancada",
+      "start": 40.058,
+      "end": 40.433
+    },
+    {
+      "text": "entra",
+      "start": 40.442,
+      "end": 40.596
+    },
+    {
+      "text": "na",
+      "start": 40.606,
+      "end": 40.702
+    },
+    {
+      "text": "terra",
+      "start": 40.712,
+      "end": 40.981
+    },
+    {
+      "text": "se",
+      "start": 41.154,
+      "end": 41.221
+    },
+    {
+      "text": "espalha",
+      "start": 41.231,
+      "end": 41.577
+    },
+    {
+      "text": "para",
+      "start": 41.587,
+      "end": 41.76
+    },
+    {
+      "text": "todo",
+      "start": 41.769,
+      "end": 41.99
+    },
+    {
+      "text": "lado",
+      "start": 42.0,
+      "end": 42.298
+    },
+    {
+      "text": "e",
+      "start": 42.462,
+      "end": 42.529
+    },
+    {
+      "text": "vai",
+      "start": 42.538,
+      "end": 42.692
+    },
+    {
+      "text": "ficando",
+      "start": 42.702,
+      "end": 42.981
+    },
+    {
+      "text": "fraquinha",
+      "start": 42.99,
+      "end": 43.404
+    },
+    {
+      "text": "O",
+      "start": 44.067,
+      "end": 44.154
+    },
+    {
+      "text": "chão",
+      "start": 44.163,
+      "end": 44.346
+    },
+    {
+      "text": "engoliu",
+      "start": 44.356,
+      "end": 44.654
+    },
+    {
+      "text": "a",
+      "start": 44.663,
+      "end": 44.702
+    },
+    {
+      "text": "cidade",
+      "start": 44.712,
+      "end": 45.029
+    },
+    {
+      "text": "inteira",
+      "start": 45.038,
+      "end": 45.327
+    },
+    {
+      "text": "sem",
+      "start": 45.337,
+      "end": 45.5
+    },
+    {
+      "text": "mastigar",
+      "start": 45.51,
+      "end": 45.952
+    },
+    {
+      "text": "E",
+      "start": 46.615,
+      "end": 46.798
+    },
+    {
+      "text": "isso",
+      "start": 46.808,
+      "end": 46.962
+    },
+    {
+      "text": "já",
+      "start": 46.971,
+      "end": 47.077
+    },
+    {
+      "text": "foi",
+      "start": 47.087,
+      "end": 47.221
+    },
+    {
+      "text": "testado",
+      "start": 47.231,
+      "end": 47.596
+    },
+    {
+      "text": "de",
+      "start": 47.606,
+      "end": 47.673
+    },
+    {
+      "text": "verdade",
+      "start": 47.683,
+      "end": 48.106
+    },
+    {
+      "text": "Em 2001",
+      "start": 48.769,
+      "end": 49.385
+    },
+    {
+      "text": "no",
+      "start": 49.587,
+      "end": 49.683
+    },
+    {
+      "text": "Reino",
+      "start": 49.692,
+      "end": 49.865
+    },
+    {
+      "text": "Unido",
+      "start": 49.875,
+      "end": 50.154
+    },
+    {
+      "text": "perto",
+      "start": 50.346,
+      "end": 50.587
+    },
+    {
+      "text": "de",
+      "start": 50.596,
+      "end": 50.702
+    },
+    {
+      "text": "um",
+      "start": 50.712,
+      "end": 50.769
+    },
+    {
+      "text": "milhão",
+      "start": 50.779,
+      "end": 51.0
+    },
+    {
+      "text": "de",
+      "start": 51.01,
+      "end": 51.077
+    },
+    {
+      "text": "crianças",
+      "start": 51.087,
+      "end": 51.49
+    },
+    {
+      "text": "pularam",
+      "start": 51.5,
+      "end": 51.798
+    },
+    {
+      "text": "juntas",
+      "start": 51.808,
+      "end": 52.202
+    },
+    {
+      "text": "durante",
+      "start": 52.365,
+      "end": 52.673
+    },
+    {
+      "text": "um",
+      "start": 52.683,
+      "end": 52.74
+    },
+    {
+      "text": "minuto",
+      "start": 52.75,
+      "end": 53.087
+    },
+    {
+      "text": "Os",
+      "start": 53.75,
+      "end": 53.837
+    },
+    {
+      "text": "aparelhos",
+      "start": 53.846,
+      "end": 54.288
+    },
+    {
+      "text": "de",
+      "start": 54.298,
+      "end": 54.365
+    },
+    {
+      "text": "medir",
+      "start": 54.375,
+      "end": 54.596
+    },
+    {
+      "text": "terremoto",
+      "start": 54.606,
+      "end": 55.029
+    },
+    {
+      "text": "registraram",
+      "start": 55.038,
+      "end": 55.481
+    },
+    {
+      "text": "alguma",
+      "start": 55.49,
+      "end": 55.769
+    },
+    {
+      "text": "coisa",
+      "start": 55.779,
+      "end": 56.096
+    },
+    {
+      "text": "Prédio",
+      "start": 56.76,
+      "end": 57.038
+    },
+    {
+      "text": "caído",
+      "start": 57.048,
+      "end": 57.404
+    },
+    {
+      "text": "Nenhum",
+      "start": 58.067,
+      "end": 58.471
+    },
+    {
+      "text": "O",
+      "start": 59.135,
+      "end": 59.231
+    },
+    {
+      "text": "desastre",
+      "start": 59.24,
+      "end": 59.692
+    },
+    {
+      "text": "em",
+      "start": 59.702,
+      "end": 59.779
+    },
+    {
+      "text": "Exagerópolis",
+      "start": 59.788,
+      "end": 60.394
+    },
+    {
+      "text": "veio",
+      "start": 60.404,
+      "end": 60.596
+    },
+    {
+      "text": "depois",
+      "start": 60.606,
+      "end": 61.077
+    },
+    {
+      "text": "Um",
+      "start": 61.74,
+      "end": 61.846
+    },
+    {
+      "text": "milhão",
+      "start": 61.856,
+      "end": 62.115
+    },
+    {
+      "text": "de",
+      "start": 62.125,
+      "end": 62.202
+    },
+    {
+      "text": "pessoas",
+      "start": 62.212,
+      "end": 62.567
+    },
+    {
+      "text": "na",
+      "start": 62.577,
+      "end": 62.654
+    },
+    {
+      "text": "mesma",
+      "start": 62.663,
+      "end": 62.923
+    },
+    {
+      "text": "praça",
+      "start": 62.933,
+      "end": 63.26
+    },
+    {
+      "text": "querendo",
+      "start": 63.423,
+      "end": 63.731
+    },
+    {
+      "text": "ir",
+      "start": 63.74,
+      "end": 63.827
+    },
+    {
+      "text": "embora",
+      "start": 63.837,
+      "end": 64.183
+    },
+    {
+      "text": "na",
+      "start": 64.192,
+      "end": 64.279
+    },
+    {
+      "text": "mesma",
+      "start": 64.288,
+      "end": 64.558
+    },
+    {
+      "text": "hora",
+      "start": 64.567,
+      "end": 64.779
+    },
+    {
+      "text": "pela",
+      "start": 64.971,
+      "end": 65.163
+    },
+    {
+      "text": "mesma",
+      "start": 65.173,
+      "end": 65.471
+    },
+    {
+      "text": "rua",
+      "start": 65.481,
+      "end": 65.769
+    },
+    {
+      "text": "Engarrafou",
+      "start": 66.433,
+      "end": 66.952
+    },
+    {
+      "text": "até",
+      "start": 66.962,
+      "end": 67.144
+    },
+    {
+      "text": "quinta-feira",
+      "start": 67.154,
+      "end": 67.798
+    },
+    {
+      "text": "E",
+      "start": 68.462,
+      "end": 68.558
+    },
+    {
+      "text": "foi",
+      "start": 68.567,
+      "end": 68.74
+    },
+    {
+      "text": "aí",
+      "start": 68.75,
+      "end": 68.971
+    },
+    {
+      "text": "no",
+      "start": 69.115,
+      "end": 69.202
+    },
+    {
+      "text": "silêncio",
+      "start": 69.212,
+      "end": 69.654
+    },
+    {
+      "text": "que",
+      "start": 69.808,
+      "end": 69.894
+    },
+    {
+      "text": "um",
+      "start": 69.904,
+      "end": 69.981
+    },
+    {
+      "text": "passarinho",
+      "start": 69.99,
+      "end": 70.375
+    },
+    {
+      "text": "pousou",
+      "start": 70.385,
+      "end": 70.712
+    },
+    {
+      "text": "no",
+      "start": 70.721,
+      "end": 70.798
+    },
+    {
+      "text": "galho",
+      "start": 70.808,
+      "end": 71.077
+    },
+    {
+      "text": "A",
+      "start": 71.74,
+      "end": 71.817
+    },
+    {
+      "text": "manga",
+      "start": 71.827,
+      "end": 72.135
+    },
+    {
+      "text": "caiu",
+      "start": 72.144,
+      "end": 72.462
+    },
+    {
+      "text": "Na",
+      "start": 73.125,
+      "end": 73.269
+    },
+    {
+      "text": "cabeça",
+      "start": 73.279,
+      "end": 73.673
+    },
+    {
+      "text": "do",
+      "start": 73.683,
+      "end": 73.76
+    },
+    {
+      "text": "prefeito",
+      "start": 73.769,
+      "end": 74.183
+    },
+    {
+      "text": "Ele",
+      "start": 74.846,
+      "end": 74.971
+    },
+    {
+      "text": "acordou",
+      "start": 74.981,
+      "end": 75.346
+    },
+    {
+      "text": "com",
+      "start": 75.356,
+      "end": 75.481
+    },
+    {
+      "text": "uma",
+      "start": 75.49,
+      "end": 75.548
+    },
+    {
+      "text": "ideia",
+      "start": 75.558,
+      "end": 75.817
+    },
+    {
+      "text": "pior",
+      "start": 75.827,
+      "end": 76.087
+    },
+    {
+      "text": "Qual",
+      "start": 76.75,
+      "end": 76.952
+    },
+    {
+      "text": "vira",
+      "start": 76.962,
+      "end": 77.183
+    },
+    {
+      "text": "decreto",
+      "start": 77.192,
+      "end": 77.529
+    },
+    {
+      "text": "amanhã",
+      "start": 77.538,
+      "end": 77.837
+    },
+    {
+      "text": "Letra",
+      "start": 78.5,
+      "end": 78.788
+    },
+    {
+      "text": "A",
+      "start": 78.798,
+      "end": 78.952
+    },
+    {
+      "text": "todo",
+      "start": 79.154,
+      "end": 79.385
+    },
+    {
+      "text": "mundo",
+      "start": 79.394,
+      "end": 79.692
+    },
+    {
+      "text": "dá",
+      "start": 79.702,
+      "end": 79.788
+    },
+    {
+      "text": "descarga",
+      "start": 79.798,
+      "end": 80.231
+    },
+    {
+      "text": "junto",
+      "start": 80.24,
+      "end": 80.538
+    },
+    {
+      "text": "Letra",
+      "start": 81.202,
+      "end": 81.481
+    },
+    {
+      "text": "B",
+      "start": 81.49,
+      "end": 81.74
+    },
+    {
+      "text": "todo",
+      "start": 81.962,
+      "end": 82.173
+    },
+    {
+      "text": "mundo",
+      "start": 82.183,
+      "end": 82.433
+    },
+    {
+      "text": "liga",
+      "start": 82.442,
+      "end": 82.663
+    },
+    {
+      "text": "o",
+      "start": 82.673,
+      "end": 82.692
+    },
+    {
+      "text": "chuveiro",
+      "start": 82.702,
+      "end": 83.058
+    },
+    {
+      "text": "junto",
+      "start": 83.067,
+      "end": 83.385
+    },
+    {
+      "text": "Comenta",
+      "start": 84.048,
+      "end": 84.423
+    },
+    {
+      "text": "a",
+      "start": 84.433,
+      "end": 84.442
+    },
+    {
+      "text": "letra",
+      "start": 84.452,
+      "end": 84.798
+    },
+    {
+      "text": "A",
+      "start": 85.462,
+      "end": 85.538
+    },
+    {
+      "text": "cidade",
+      "start": 85.548,
+      "end": 85.904
+    },
+    {
+      "text": "obedece",
+      "start": 85.913,
+      "end": 86.375
+    }
+  ]
+}

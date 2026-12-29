@@ -1,0 +1,2654 @@
+{
+  "engine": "edge-tts",
+  "voice": "pt-BR-AntonioNeural",
+  "duration": 87.24,
+  "cues": [
+    {
+      "start": 0.088,
+      "end": 2.712,
+      "text": "Um milhão de descargas No mesmo segundo",
+      "words": [
+        {
+          "text": "Um",
+          "start": 0.088,
+          "end": 0.165
+        },
+        {
+          "text": "milhão",
+          "start": 0.175,
+          "end": 0.512
+        },
+        {
+          "text": "de",
+          "start": 0.521,
+          "end": 0.588
+        },
+        {
+          "text": "descargas",
+          "start": 0.598,
+          "end": 1.213
+        },
+        {
+          "text": "No",
+          "start": 1.865,
+          "end": 1.981
+        },
+        {
+          "text": "mesmo",
+          "start": 1.99,
+          "end": 2.298
+        },
+        {
+          "text": "segundo",
+          "start": 2.308,
+          "end": 2.712
+        }
+      ]
+    },
+    {
+      "start": 3.375,
+      "end": 5.827,
+      "text": "A culpa foi da novela Último capítulo",
+      "words": [
+        {
+          "text": "A",
+          "start": 3.375,
+          "end": 3.471
+        },
+        {
+          "text": "culpa",
+          "start": 3.481,
+          "end": 3.798
+        },
+        {
+          "text": "foi",
+          "start": 3.808,
+          "end": 3.933
+        },
+        {
+          "text": "da",
+          "start": 3.942,
+          "end": 4.0
+        },
+        {
+          "text": "novela",
+          "start": 4.01,
+          "end": 4.404
+        },
+        {
+          "text": "Último",
+          "start": 5.067,
+          "end": 5.385
+        },
+        {
+          "text": "capítulo",
+          "start": 5.394,
+          "end": 5.827
+        }
+      ]
+    },
+    {
+      "start": 5.837,
+      "end": 8.404,
+      "text": "em Exagerópolis A cidade inteira segurando o",
+      "words": [
+        {
+          "text": "em",
+          "start": 5.837,
+          "end": 5.933
+        },
+        {
+          "text": "Exagerópolis",
+          "start": 5.942,
+          "end": 6.615
+        },
+        {
+          "text": "A",
+          "start": 7.279,
+          "end": 7.365
+        },
+        {
+          "text": "cidade",
+          "start": 7.375,
+          "end": 7.731
+        },
+        {
+          "text": "inteira",
+          "start": 7.74,
+          "end": 8.0
+        },
+        {
+          "text": "segurando",
+          "start": 8.01,
+          "end": 8.375
+        },
+        {
+          "text": "o",
+          "start": 8.385,
+          "end": 8.404
+        }
+      ]
+    },
+    {
+      "start": 8.413,
+      "end": 10.769,
+      "text": "xixi desde as oito da noite Ninguém",
+      "words": [
+        {
+          "text": "xixi",
+          "start": 8.413,
+          "end": 8.712
+        },
+        {
+          "text": "desde",
+          "start": 8.721,
+          "end": 8.962
+        },
+        {
+          "text": "as",
+          "start": 8.971,
+          "end": 9.01
+        },
+        {
+          "text": "oito",
+          "start": 9.019,
+          "end": 9.308
+        },
+        {
+          "text": "da",
+          "start": 9.317,
+          "end": 9.394
+        },
+        {
+          "text": "noite",
+          "start": 9.404,
+          "end": 9.731
+        },
+        {
+          "text": "Ninguém",
+          "start": 10.394,
+          "end": 10.769
+        }
+      ]
+    },
+    {
+      "start": 10.779,
+      "end": 13.413,
+      "text": "piscava Aí apareceu a palavra fim e",
+      "words": [
+        {
+          "text": "piscava",
+          "start": 10.779,
+          "end": 11.24
+        },
+        {
+          "text": "Aí",
+          "start": 11.904,
+          "end": 12.135
+        },
+        {
+          "text": "apareceu",
+          "start": 12.144,
+          "end": 12.538
+        },
+        {
+          "text": "a",
+          "start": 12.548,
+          "end": 12.587
+        },
+        {
+          "text": "palavra",
+          "start": 12.596,
+          "end": 12.913
+        },
+        {
+          "text": "fim",
+          "start": 12.923,
+          "end": 13.125
+        },
+        {
+          "text": "e",
+          "start": 13.337,
+          "end": 13.413
+        }
+      ]
+    },
+    {
+      "start": 13.423,
+      "end": 14.875,
+      "text": "um milhão de portas de banheiro bateram",
+      "words": [
+        {
+          "text": "um",
+          "start": 13.423,
+          "end": 13.51
+        },
+        {
+          "text": "milhão",
+          "start": 13.519,
+          "end": 13.74
+        },
+        {
+          "text": "de",
+          "start": 13.75,
+          "end": 13.837
+        },
+        {
+          "text": "portas",
+          "start": 13.846,
+          "end": 14.135
+        },
+        {
+          "text": "de",
+          "start": 14.144,
+          "end": 14.202
+        },
+        {
+          "text": "banheiro",
+          "start": 14.212,
+          "end": 14.529
+        },
+        {
+          "text": "bateram",
+          "start": 14.538,
+          "end": 14.875
+        }
+      ]
+    },
+    {
+      "start": 14.885,
+      "end": 18.279,
+      "text": "juntas Agora segue a água Cada descarga",
+      "words": [
+        {
+          "text": "juntas",
+          "start": 14.885,
+          "end": 15.308
+        },
+        {
+          "text": "Agora",
+          "start": 15.971,
+          "end": 16.298
+        },
+        {
+          "text": "segue",
+          "start": 16.308,
+          "end": 16.567
+        },
+        {
+          "text": "a",
+          "start": 16.577,
+          "end": 16.615
+        },
+        {
+          "text": "água",
+          "start": 16.625,
+          "end": 16.933
+        },
+        {
+          "text": "Cada",
+          "start": 17.596,
+          "end": 17.798
+        },
+        {
+          "text": "descarga",
+          "start": 17.808,
+          "end": 18.279
+        }
+      ]
+    },
+    {
+      "start": 18.288,
+      "end": 20.788,
+      "text": "gasta uns seis litros Vezes um milhão",
+      "words": [
+        {
+          "text": "gasta",
+          "start": 18.288,
+          "end": 18.567
+        },
+        {
+          "text": "uns",
+          "start": 18.577,
+          "end": 18.712
+        },
+        {
+          "text": "seis",
+          "start": 18.721,
+          "end": 18.933
+        },
+        {
+          "text": "litros",
+          "start": 18.942,
+          "end": 19.346
+        },
+        {
+          "text": "Vezes",
+          "start": 20.01,
+          "end": 20.327
+        },
+        {
+          "text": "um",
+          "start": 20.337,
+          "end": 20.481
+        },
+        {
+          "text": "milhão",
+          "start": 20.49,
+          "end": 20.788
+        }
+      ]
+    },
+    {
+      "start": 21.0,
+      "end": 23.269,
+      "text": "seis milhões de litros São mais de",
+      "words": [
+        {
+          "text": "seis",
+          "start": 21.0,
+          "end": 21.25
+        },
+        {
+          "text": "milhões",
+          "start": 21.26,
+          "end": 21.654
+        },
+        {
+          "text": "de",
+          "start": 21.663,
+          "end": 21.74
+        },
+        {
+          "text": "litros",
+          "start": 21.75,
+          "end": 22.106
+        },
+        {
+          "text": "São",
+          "start": 22.769,
+          "end": 22.99
+        },
+        {
+          "text": "mais",
+          "start": 23.0,
+          "end": 23.183
+        },
+        {
+          "text": "de",
+          "start": 23.192,
+          "end": 23.269
+        }
+      ]
+    },
+    {
+      "start": 23.279,
+      "end": 25.577,
+      "text": "duas piscinas olímpicas descendo pelo mesmo cano",
+      "words": [
+        {
+          "text": "duas",
+          "start": 23.279,
+          "end": 23.538
+        },
+        {
+          "text": "piscinas",
+          "start": 23.548,
+          "end": 23.846
+        },
+        {
+          "text": "olímpicas",
+          "start": 23.856,
+          "end": 24.375
+        },
+        {
+          "text": "descendo",
+          "start": 24.529,
+          "end": 24.865
+        },
+        {
+          "text": "pelo",
+          "start": 24.875,
+          "end": 25.038
+        },
+        {
+          "text": "mesmo",
+          "start": 25.048,
+          "end": 25.308
+        },
+        {
+          "text": "cano",
+          "start": 25.317,
+          "end": 25.577
+        }
+      ]
+    },
+    {
+      "start": 25.731,
+      "end": 28.221,
+      "text": "na mesma hora Primeiro faltou água em",
+      "words": [
+        {
+          "text": "na",
+          "start": 25.731,
+          "end": 25.827
+        },
+        {
+          "text": "mesma",
+          "start": 25.837,
+          "end": 26.115
+        },
+        {
+          "text": "hora",
+          "start": 26.125,
+          "end": 26.346
+        },
+        {
+          "text": "Primeiro",
+          "start": 27.01,
+          "end": 27.365
+        },
+        {
+          "text": "faltou",
+          "start": 27.567,
+          "end": 27.942
+        },
+        {
+          "text": "água",
+          "start": 27.952,
+          "end": 28.144
+        },
+        {
+          "text": "em",
+          "start": 28.154,
+          "end": 28.221
+        }
+      ]
+    },
+    {
+      "start": 28.231,
+      "end": 30.346,
+      "text": "cima Quem estava no banho ficou de",
+      "words": [
+        {
+          "text": "cima",
+          "start": 28.231,
+          "end": 28.558
+        },
+        {
+          "text": "Quem",
+          "start": 29.221,
+          "end": 29.375
+        },
+        {
+          "text": "estava",
+          "start": 29.385,
+          "end": 29.663
+        },
+        {
+          "text": "no",
+          "start": 29.673,
+          "end": 29.76
+        },
+        {
+          "text": "banho",
+          "start": 29.769,
+          "end": 29.99
+        },
+        {
+          "text": "ficou",
+          "start": 30.0,
+          "end": 30.269
+        },
+        {
+          "text": "de",
+          "start": 30.279,
+          "end": 30.346
+        }
+      ]
+    },
+    {
+      "start": 30.356,
+      "end": 33.375,
+      "text": "espuma e sem explicação Depois sobrou água",
+      "words": [
+        {
+          "text": "espuma",
+          "start": 30.356,
+          "end": 30.673
+        },
+        {
+          "text": "e",
+          "start": 30.683,
+          "end": 30.712
+        },
+        {
+          "text": "sem",
+          "start": 30.721,
+          "end": 30.933
+        },
+        {
+          "text": "explicação",
+          "start": 30.942,
+          "end": 31.49
+        },
+        {
+          "text": "Depois",
+          "start": 32.154,
+          "end": 32.654
+        },
+        {
+          "text": "sobrou",
+          "start": 32.846,
+          "end": 33.183
+        },
+        {
+          "text": "água",
+          "start": 33.192,
+          "end": 33.375
+        }
+      ]
+    },
+    {
+      "start": 33.385,
+      "end": 36.606,
+      "text": "embaixo E cano cheio não discute Ele",
+      "words": [
+        {
+          "text": "embaixo",
+          "start": 33.385,
+          "end": 33.788
+        },
+        {
+          "text": "E",
+          "start": 34.452,
+          "end": 34.567
+        },
+        {
+          "text": "cano",
+          "start": 34.577,
+          "end": 34.817
+        },
+        {
+          "text": "cheio",
+          "start": 34.827,
+          "end": 35.115
+        },
+        {
+          "text": "não",
+          "start": 35.125,
+          "end": 35.279
+        },
+        {
+          "text": "discute",
+          "start": 35.288,
+          "end": 35.75
+        },
+        {
+          "text": "Ele",
+          "start": 36.413,
+          "end": 36.606
+        }
+      ]
+    },
+    {
+      "start": 36.615,
+      "end": 39.865,
+      "text": "devolve As tampas dos bueiros subiram O",
+      "words": [
+        {
+          "text": "devolve",
+          "start": 36.615,
+          "end": 37.067
+        },
+        {
+          "text": "As",
+          "start": 37.731,
+          "end": 37.904
+        },
+        {
+          "text": "tampas",
+          "start": 37.913,
+          "end": 38.231
+        },
+        {
+          "text": "dos",
+          "start": 38.24,
+          "end": 38.365
+        },
+        {
+          "text": "bueiros",
+          "start": 38.375,
+          "end": 38.712
+        },
+        {
+          "text": "subiram",
+          "start": 38.721,
+          "end": 39.106
+        },
+        {
+          "text": "O",
+          "start": 39.769,
+          "end": 39.865
+        }
+      ]
+    },
+    {
+      "start": 39.875,
+      "end": 42.962,
+      "text": "prefeito Tampinha subiu junto Parece mentira mas",
+      "words": [
+        {
+          "text": "prefeito",
+          "start": 39.875,
+          "end": 40.298
+        },
+        {
+          "text": "Tampinha",
+          "start": 40.308,
+          "end": 40.692
+        },
+        {
+          "text": "subiu",
+          "start": 40.702,
+          "end": 40.99
+        },
+        {
+          "text": "junto",
+          "start": 41.0,
+          "end": 41.298
+        },
+        {
+          "text": "Parece",
+          "start": 41.962,
+          "end": 42.288
+        },
+        {
+          "text": "mentira",
+          "start": 42.298,
+          "end": 42.663
+        },
+        {
+          "text": "mas",
+          "start": 42.875,
+          "end": 42.962
+        }
+      ]
+    },
+    {
+      "start": 42.971,
+      "end": 45.962,
+      "text": "uma cidade de verdade chegou perto Em 2010",
+      "words": [
+        {
+          "text": "uma",
+          "start": 42.971,
+          "end": 43.154
+        },
+        {
+          "text": "cidade",
+          "start": 43.163,
+          "end": 43.5
+        },
+        {
+          "text": "de",
+          "start": 43.51,
+          "end": 43.567
+        },
+        {
+          "text": "verdade",
+          "start": 43.577,
+          "end": 43.933
+        },
+        {
+          "text": "chegou",
+          "start": 43.942,
+          "end": 44.212
+        },
+        {
+          "text": "perto",
+          "start": 44.221,
+          "end": 44.538
+        },
+        {
+          "text": "Em 2010",
+          "start": 45.202,
+          "end": 45.962
+        }
+      ]
+    },
+    {
+      "start": 46.106,
+      "end": 48.202,
+      "text": "na final olímpica de hóquei Edmonton no",
+      "words": [
+        {
+          "text": "na",
+          "start": 46.106,
+          "end": 46.25
+        },
+        {
+          "text": "final",
+          "start": 46.26,
+          "end": 46.481
+        },
+        {
+          "text": "olímpica",
+          "start": 46.49,
+          "end": 46.817
+        },
+        {
+          "text": "de",
+          "start": 46.827,
+          "end": 46.894
+        },
+        {
+          "text": "hóquei",
+          "start": 46.904,
+          "end": 47.24
+        },
+        {
+          "text": "Edmonton",
+          "start": 47.394,
+          "end": 47.904
+        },
+        {
+          "text": "no",
+          "start": 48.125,
+          "end": 48.202
+        }
+      ]
+    },
+    {
+      "start": 48.212,
+      "end": 50.981,
+      "text": "Canadá grudou na televisão A companhia de",
+      "words": [
+        {
+          "text": "Canadá",
+          "start": 48.212,
+          "end": 48.596
+        },
+        {
+          "text": "grudou",
+          "start": 48.837,
+          "end": 49.135
+        },
+        {
+          "text": "na",
+          "start": 49.144,
+          "end": 49.24
+        },
+        {
+          "text": "televisão",
+          "start": 49.25,
+          "end": 49.702
+        },
+        {
+          "text": "A",
+          "start": 50.365,
+          "end": 50.462
+        },
+        {
+          "text": "companhia",
+          "start": 50.471,
+          "end": 50.865
+        },
+        {
+          "text": "de",
+          "start": 50.875,
+          "end": 50.981
+        }
+      ]
+    },
+    {
+      "start": 50.99,
+      "end": 53.413,
+      "text": "água mediu tudo minuto a minuto Com",
+      "words": [
+        {
+          "text": "água",
+          "start": 50.99,
+          "end": 51.212
+        },
+        {
+          "text": "mediu",
+          "start": 51.221,
+          "end": 51.462
+        },
+        {
+          "text": "tudo",
+          "start": 51.471,
+          "end": 51.74
+        },
+        {
+          "text": "minuto",
+          "start": 51.913,
+          "end": 52.221
+        },
+        {
+          "text": "a",
+          "start": 52.231,
+          "end": 52.26
+        },
+        {
+          "text": "minuto",
+          "start": 52.269,
+          "end": 52.577
+        },
+        {
+          "text": "Com",
+          "start": 53.24,
+          "end": 53.413
+        }
+      ]
+    },
+    {
+      "start": 53.423,
+      "end": 55.894,
+      "text": "o jogo rolando o consumo caía No",
+      "words": [
+        {
+          "text": "o",
+          "start": 53.423,
+          "end": 53.452
+        },
+        {
+          "text": "jogo",
+          "start": 53.462,
+          "end": 53.692
+        },
+        {
+          "text": "rolando",
+          "start": 53.702,
+          "end": 54.087
+        },
+        {
+          "text": "o",
+          "start": 54.269,
+          "end": 54.327
+        },
+        {
+          "text": "consumo",
+          "start": 54.337,
+          "end": 54.76
+        },
+        {
+          "text": "caía",
+          "start": 54.769,
+          "end": 55.125
+        },
+        {
+          "text": "No",
+          "start": 55.788,
+          "end": 55.894
+        }
+      ]
+    },
+    {
+      "start": 55.904,
+      "end": 58.837,
+      "text": "intervalo disparava Dá para ver no gráfico",
+      "words": [
+        {
+          "text": "intervalo",
+          "start": 55.904,
+          "end": 56.442
+        },
+        {
+          "text": "disparava",
+          "start": 56.635,
+          "end": 57.221
+        },
+        {
+          "text": "Dá",
+          "start": 57.885,
+          "end": 58.029
+        },
+        {
+          "text": "para",
+          "start": 58.038,
+          "end": 58.202
+        },
+        {
+          "text": "ver",
+          "start": 58.212,
+          "end": 58.356
+        },
+        {
+          "text": "no",
+          "start": 58.365,
+          "end": 58.433
+        },
+        {
+          "text": "gráfico",
+          "start": 58.442,
+          "end": 58.837
+        }
+      ]
+    },
+    {
+      "start": 58.846,
+      "end": 59.779,
+      "text": "a hora em que a cidade foi",
+      "words": [
+        {
+          "text": "a",
+          "start": 58.846,
+          "end": 58.894
+        },
+        {
+          "text": "hora",
+          "start": 58.904,
+          "end": 59.077
+        },
+        {
+          "text": "em",
+          "start": 59.087,
+          "end": 59.135
+        },
+        {
+          "text": "que",
+          "start": 59.144,
+          "end": 59.192
+        },
+        {
+          "text": "a",
+          "start": 59.202,
+          "end": 59.231
+        },
+        {
+          "text": "cidade",
+          "start": 59.24,
+          "end": 59.615
+        },
+        {
+          "text": "foi",
+          "start": 59.625,
+          "end": 59.779
+        }
+      ]
+    },
+    {
+      "start": 59.788,
+      "end": 61.577,
+      "text": "ao banheiro E por que lá não",
+      "words": [
+        {
+          "text": "ao",
+          "start": 59.788,
+          "end": 59.856
+        },
+        {
+          "text": "banheiro",
+          "start": 59.865,
+          "end": 60.221
+        },
+        {
+          "text": "E",
+          "start": 60.885,
+          "end": 60.981
+        },
+        {
+          "text": "por",
+          "start": 60.99,
+          "end": 61.144
+        },
+        {
+          "text": "que",
+          "start": 61.154,
+          "end": 61.288
+        },
+        {
+          "text": "lá",
+          "start": 61.298,
+          "end": 61.404
+        },
+        {
+          "text": "não",
+          "start": 61.413,
+          "end": 61.577
+        }
+      ]
+    },
+    {
+      "start": 61.587,
+      "end": 64.558,
+      "text": "explodiu Porque reservatório existe para isso e",
+      "words": [
+        {
+          "text": "explodiu",
+          "start": 61.587,
+          "end": 62.029
+        },
+        {
+          "text": "Porque",
+          "start": 62.692,
+          "end": 62.952
+        },
+        {
+          "text": "reservatório",
+          "start": 62.962,
+          "end": 63.51
+        },
+        {
+          "text": "existe",
+          "start": 63.519,
+          "end": 63.837
+        },
+        {
+          "text": "para",
+          "start": 63.846,
+          "end": 64.019
+        },
+        {
+          "text": "isso",
+          "start": 64.029,
+          "end": 64.279
+        },
+        {
+          "text": "e",
+          "start": 64.49,
+          "end": 64.558
+        }
+      ]
+    },
+    {
+      "start": 64.567,
+      "end": 66.048,
+      "text": "porque gente de verdade nunca é tão",
+      "words": [
+        {
+          "text": "porque",
+          "start": 64.567,
+          "end": 64.798
+        },
+        {
+          "text": "gente",
+          "start": 64.808,
+          "end": 65.038
+        },
+        {
+          "text": "de",
+          "start": 65.048,
+          "end": 65.106
+        },
+        {
+          "text": "verdade",
+          "start": 65.115,
+          "end": 65.538
+        },
+        {
+          "text": "nunca",
+          "start": 65.548,
+          "end": 65.817
+        },
+        {
+          "text": "é",
+          "start": 65.827,
+          "end": 65.856
+        },
+        {
+          "text": "tão",
+          "start": 65.865,
+          "end": 66.048
+        }
+      ]
+    },
+    {
+      "start": 66.058,
+      "end": 68.49,
+      "text": "pontual Já o Tampinha resolveu do jeito",
+      "words": [
+        {
+          "text": "pontual",
+          "start": 66.058,
+          "end": 66.452
+        },
+        {
+          "text": "Já",
+          "start": 67.115,
+          "end": 67.308
+        },
+        {
+          "text": "o",
+          "start": 67.317,
+          "end": 67.365
+        },
+        {
+          "text": "Tampinha",
+          "start": 67.375,
+          "end": 67.75
+        },
+        {
+          "text": "resolveu",
+          "start": 67.76,
+          "end": 68.125
+        },
+        {
+          "text": "do",
+          "start": 68.135,
+          "end": 68.231
+        },
+        {
+          "text": "jeito",
+          "start": 68.24,
+          "end": 68.49
+        }
+      ]
+    },
+    {
+      "start": 68.5,
+      "end": 72.01,
+      "text": "dele Decretou fila Um banheiro um minuto",
+      "words": [
+        {
+          "text": "dele",
+          "start": 68.5,
+          "end": 68.779
+        },
+        {
+          "text": "Decretou",
+          "start": 69.442,
+          "end": 69.913
+        },
+        {
+          "text": "fila",
+          "start": 69.923,
+          "end": 70.25
+        },
+        {
+          "text": "Um",
+          "start": 70.913,
+          "end": 71.01
+        },
+        {
+          "text": "banheiro",
+          "start": 71.019,
+          "end": 71.404
+        },
+        {
+          "text": "um",
+          "start": 71.587,
+          "end": 71.673
+        },
+        {
+          "text": "minuto",
+          "start": 71.683,
+          "end": 72.01
+        }
+      ]
+    },
+    {
+      "start": 72.019,
+      "end": 74.115,
+      "text": "para cada um O último entra daqui",
+      "words": [
+        {
+          "text": "para",
+          "start": 72.019,
+          "end": 72.183
+        },
+        {
+          "text": "cada",
+          "start": 72.192,
+          "end": 72.385
+        },
+        {
+          "text": "um",
+          "start": 72.394,
+          "end": 72.577
+        },
+        {
+          "text": "O",
+          "start": 73.24,
+          "end": 73.385
+        },
+        {
+          "text": "último",
+          "start": 73.394,
+          "end": 73.74
+        },
+        {
+          "text": "entra",
+          "start": 73.75,
+          "end": 73.904
+        },
+        {
+          "text": "daqui",
+          "start": 73.913,
+          "end": 74.115
+        }
+      ]
+    },
+    {
+      "start": 74.125,
+      "end": 76.673,
+      "text": "a quase dois anos Enquanto isso a",
+      "words": [
+        {
+          "text": "a",
+          "start": 74.125,
+          "end": 74.192
+        },
+        {
+          "text": "quase",
+          "start": 74.202,
+          "end": 74.5
+        },
+        {
+          "text": "dois",
+          "start": 74.51,
+          "end": 74.702
+        },
+        {
+          "text": "anos",
+          "start": 74.712,
+          "end": 75.087
+        },
+        {
+          "text": "Enquanto",
+          "start": 75.75,
+          "end": 76.183
+        },
+        {
+          "text": "isso",
+          "start": 76.192,
+          "end": 76.442
+        },
+        {
+          "text": "a",
+          "start": 76.606,
+          "end": 76.673
+        }
+      ]
+    },
+    {
+      "start": 76.683,
+      "end": 79.51,
+      "text": "votação continua Letra A cavar um buraco",
+      "words": [
+        {
+          "text": "votação",
+          "start": 76.683,
+          "end": 77.077
+        },
+        {
+          "text": "continua",
+          "start": 77.087,
+          "end": 77.567
+        },
+        {
+          "text": "Letra",
+          "start": 78.231,
+          "end": 78.5
+        },
+        {
+          "text": "A",
+          "start": 78.51,
+          "end": 78.615
+        },
+        {
+          "text": "cavar",
+          "start": 78.788,
+          "end": 79.038
+        },
+        {
+          "text": "um",
+          "start": 79.048,
+          "end": 79.106
+        },
+        {
+          "text": "buraco",
+          "start": 79.115,
+          "end": 79.51
+        }
+      ]
+    },
+    {
+      "start": 79.519,
+      "end": 81.558,
+      "text": "até o outro lado do mundo Letra",
+      "words": [
+        {
+          "text": "até",
+          "start": 79.519,
+          "end": 79.683
+        },
+        {
+          "text": "o",
+          "start": 79.692,
+          "end": 79.769
+        },
+        {
+          "text": "outro",
+          "start": 79.779,
+          "end": 80.01
+        },
+        {
+          "text": "lado",
+          "start": 80.019,
+          "end": 80.221
+        },
+        {
+          "text": "do",
+          "start": 80.231,
+          "end": 80.308
+        },
+        {
+          "text": "mundo",
+          "start": 80.317,
+          "end": 80.596
+        },
+        {
+          "text": "Letra",
+          "start": 81.26,
+          "end": 81.558
+        }
+      ]
+    },
+    {
+      "start": 81.567,
+      "end": 83.154,
+      "text": "B passar um ano sem recolher o",
+      "words": [
+        {
+          "text": "B",
+          "start": 81.567,
+          "end": 81.798
+        },
+        {
+          "text": "passar",
+          "start": 82.029,
+          "end": 82.327
+        },
+        {
+          "text": "um",
+          "start": 82.337,
+          "end": 82.433
+        },
+        {
+          "text": "ano",
+          "start": 82.442,
+          "end": 82.615
+        },
+        {
+          "text": "sem",
+          "start": 82.625,
+          "end": 82.769
+        },
+        {
+          "text": "recolher",
+          "start": 82.779,
+          "end": 83.125
+        },
+        {
+          "text": "o",
+          "start": 83.135,
+          "end": 83.154
+        }
+      ]
+    },
+    {
+      "start": 83.163,
+      "end": 85.865,
+      "text": "lixo Comenta a letra E vai ao",
+      "words": [
+        {
+          "text": "lixo",
+          "start": 83.163,
+          "end": 83.481
+        },
+        {
+          "text": "Comenta",
+          "start": 84.144,
+          "end": 84.519
+        },
+        {
+          "text": "a",
+          "start": 84.529,
+          "end": 84.538
+        },
+        {
+          "text": "letra",
+          "start": 84.548,
+          "end": 84.894
+        },
+        {
+          "text": "E",
+          "start": 85.558,
+          "end": 85.644
+        },
+        {
+          "text": "vai",
+          "start": 85.654,
+          "end": 85.788
+        },
+        {
+          "text": "ao",
+          "start": 85.798,
+          "end": 85.865
+        }
+      ]
+    },
+    {
+      "start": 85.875,
+      "end": 86.587,
+      "text": "banheiro antes",
+      "words": [
+        {
+          "text": "banheiro",
+          "start": 85.875,
+          "end": 86.231
+        },
+        {
+          "text": "antes",
+          "start": 86.24,
+          "end": 86.587
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Um",
+      "start": 0.088,
+      "end": 0.165
+    },
+    {
+      "text": "milhão",
+      "start": 0.175,
+      "end": 0.512
+    },
+    {
+      "text": "de",
+      "start": 0.521,
+      "end": 0.588
+    },
+    {
+      "text": "descargas",
+      "start": 0.598,
+      "end": 1.213
+    },
+    {
+      "text": "No",
+      "start": 1.865,
+      "end": 1.981
+    },
+    {
+      "text": "mesmo",
+      "start": 1.99,
+      "end": 2.298
+    },
+    {
+      "text": "segundo",
+      "start": 2.308,
+      "end": 2.712
+    },
+    {
+      "text": "A",
+      "start": 3.375,
+      "end": 3.471
+    },
+    {
+      "text": "culpa",
+      "start": 3.481,
+      "end": 3.798
+    },
+    {
+      "text": "foi",
+      "start": 3.808,
+      "end": 3.933
+    },
+    {
+      "text": "da",
+      "start": 3.942,
+      "end": 4.0
+    },
+    {
+      "text": "novela",
+      "start": 4.01,
+      "end": 4.404
+    },
+    {
+      "text": "Último",
+      "start": 5.067,
+      "end": 5.385
+    },
+    {
+      "text": "capítulo",
+      "start": 5.394,
+      "end": 5.827
+    },
+    {
+      "text": "em",
+      "start": 5.837,
+      "end": 5.933
+    },
+    {
+      "text": "Exagerópolis",
+      "start": 5.942,
+      "end": 6.615
+    },
+    {
+      "text": "A",
+      "start": 7.279,
+      "end": 7.365
+    },
+    {
+      "text": "cidade",
+      "start": 7.375,
+      "end": 7.731
+    },
+    {
+      "text": "inteira",
+      "start": 7.74,
+      "end": 8.0
+    },
+    {
+      "text": "segurando",
+      "start": 8.01,
+      "end": 8.375
+    },
+    {
+      "text": "o",
+      "start": 8.385,
+      "end": 8.404
+    },
+    {
+      "text": "xixi",
+      "start": 8.413,
+      "end": 8.712
+    },
+    {
+      "text": "desde",
+      "start": 8.721,
+      "end": 8.962
+    },
+    {
+      "text": "as",
+      "start": 8.971,
+      "end": 9.01
+    },
+    {
+      "text": "oito",
+      "start": 9.019,
+      "end": 9.308
+    },
+    {
+      "text": "da",
+      "start": 9.317,
+      "end": 9.394
+    },
+    {
+      "text": "noite",
+      "start": 9.404,
+      "end": 9.731
+    },
+    {
+      "text": "Ninguém",
+      "start": 10.394,
+      "end": 10.769
+    },
+    {
+      "text": "piscava",
+      "start": 10.779,
+      "end": 11.24
+    },
+    {
+      "text": "Aí",
+      "start": 11.904,
+      "end": 12.135
+    },
+    {
+      "text": "apareceu",
+      "start": 12.144,
+      "end": 12.538
+    },
+    {
+      "text": "a",
+      "start": 12.548,
+      "end": 12.587
+    },
+    {
+      "text": "palavra",
+      "start": 12.596,
+      "end": 12.913
+    },
+    {
+      "text": "fim",
+      "start": 12.923,
+      "end": 13.125
+    },
+    {
+      "text": "e",
+      "start": 13.337,
+      "end": 13.413
+    },
+    {
+      "text": "um",
+      "start": 13.423,
+      "end": 13.51
+    },
+    {
+      "text": "milhão",
+      "start": 13.519,
+      "end": 13.74
+    },
+    {
+      "text": "de",
+      "start": 13.75,
+      "end": 13.837
+    },
+    {
+      "text": "portas",
+      "start": 13.846,
+      "end": 14.135
+    },
+    {
+      "text": "de",
+      "start": 14.144,
+      "end": 14.202
+    },
+    {
+      "text": "banheiro",
+      "start": 14.212,
+      "end": 14.529
+    },
+    {
+      "text": "bateram",
+      "start": 14.538,
+      "end": 14.875
+    },
+    {
+      "text": "juntas",
+      "start": 14.885,
+      "end": 15.308
+    },
+    {
+      "text": "Agora",
+      "start": 15.971,
+      "end": 16.298
+    },
+    {
+      "text": "segue",
+      "start": 16.308,
+      "end": 16.567
+    },
+    {
+      "text": "a",
+      "start": 16.577,
+      "end": 16.615
+    },
+    {
+      "text": "água",
+      "start": 16.625,
+      "end": 16.933
+    },
+    {
+      "text": "Cada",
+      "start": 17.596,
+      "end": 17.798
+    },
+    {
+      "text": "descarga",
+      "start": 17.808,
+      "end": 18.279
+    },
+    {
+      "text": "gasta",
+      "start": 18.288,
+      "end": 18.567
+    },
+    {
+      "text": "uns",
+      "start": 18.577,
+      "end": 18.712
+    },
+    {
+      "text": "seis",
+      "start": 18.721,
+      "end": 18.933
+    },
+    {
+      "text": "litros",
+      "start": 18.942,
+      "end": 19.346
+    },
+    {
+      "text": "Vezes",
+      "start": 20.01,
+      "end": 20.327
+    },
+    {
+      "text": "um",
+      "start": 20.337,
+      "end": 20.481
+    },
+    {
+      "text": "milhão",
+      "start": 20.49,
+      "end": 20.788
+    },
+    {
+      "text": "seis",
+      "start": 21.0,
+      "end": 21.25
+    },
+    {
+      "text": "milhões",
+      "start": 21.26,
+      "end": 21.654
+    },
+    {
+      "text": "de",
+      "start": 21.663,
+      "end": 21.74
+    },
+    {
+      "text": "litros",
+      "start": 21.75,
+      "end": 22.106
+    },
+    {
+      "text": "São",
+      "start": 22.769,
+      "end": 22.99
+    },
+    {
+      "text": "mais",
+      "start": 23.0,
+      "end": 23.183
+    },
+    {
+      "text": "de",
+      "start": 23.192,
+      "end": 23.269
+    },
+    {
+      "text": "duas",
+      "start": 23.279,
+      "end": 23.538
+    },
+    {
+      "text": "piscinas",
+      "start": 23.548,
+      "end": 23.846
+    },
+    {
+      "text": "olímpicas",
+      "start": 23.856,
+      "end": 24.375
+    },
+    {
+      "text": "descendo",
+      "start": 24.529,
+      "end": 24.865
+    },
+    {
+      "text": "pelo",
+      "start": 24.875,
+      "end": 25.038
+    },
+    {
+      "text": "mesmo",
+      "start": 25.048,
+      "end": 25.308
+    },
+    {
+      "text": "cano",
+      "start": 25.317,
+      "end": 25.577
+    },
+    {
+      "text": "na",
+      "start": 25.731,
+      "end": 25.827
+    },
+    {
+      "text": "mesma",
+      "start": 25.837,
+      "end": 26.115
+    },
+    {
+      "text": "hora",
+      "start": 26.125,
+      "end": 26.346
+    },
+    {
+      "text": "Primeiro",
+      "start": 27.01,
+      "end": 27.365
+    },
+    {
+      "text": "faltou",
+      "start": 27.567,
+      "end": 27.942
+    },
+    {
+      "text": "água",
+      "start": 27.952,
+      "end": 28.144
+    },
+    {
+      "text": "em",
+      "start": 28.154,
+      "end": 28.221
+    },
+    {
+      "text": "cima",
+      "start": 28.231,
+      "end": 28.558
+    },
+    {
+      "text": "Quem",
+      "start": 29.221,
+      "end": 29.375
+    },
+    {
+      "text": "estava",
+      "start": 29.385,
+      "end": 29.663
+    },
+    {
+      "text": "no",
+      "start": 29.673,
+      "end": 29.76
+    },
+    {
+      "text": "banho",
+      "start": 29.769,
+      "end": 29.99
+    },
+    {
+      "text": "ficou",
+      "start": 30.0,
+      "end": 30.269
+    },
+    {
+      "text": "de",
+      "start": 30.279,
+      "end": 30.346
+    },
+    {
+      "text": "espuma",
+      "start": 30.356,
+      "end": 30.673
+    },
+    {
+      "text": "e",
+      "start": 30.683,
+      "end": 30.712
+    },
+    {
+      "text": "sem",
+      "start": 30.721,
+      "end": 30.933
+    },
+    {
+      "text": "explicação",
+      "start": 30.942,
+      "end": 31.49
+    },
+    {
+      "text": "Depois",
+      "start": 32.154,
+      "end": 32.654
+    },
+    {
+      "text": "sobrou",
+      "start": 32.846,
+      "end": 33.183
+    },
+    {
+      "text": "água",
+      "start": 33.192,
+      "end": 33.375
+    },
+    {
+      "text": "embaixo",
+      "start": 33.385,
+      "end": 33.788
+    },
+    {
+      "text": "E",
+      "start": 34.452,
+      "end": 34.567
+    },
+    {
+      "text": "cano",
+      "start": 34.577,
+      "end": 34.817
+    },
+    {
+      "text": "cheio",
+      "start": 34.827,
+      "end": 35.115
+    },
+    {
+      "text": "não",
+      "start": 35.125,
+      "end": 35.279
+    },
+    {
+      "text": "discute",
+      "start": 35.288,
+      "end": 35.75
+    },
+    {
+      "text": "Ele",
+      "start": 36.413,
+      "end": 36.606
+    },
+    {
+      "text": "devolve",
+      "start": 36.615,
+      "end": 37.067
+    },
+    {
+      "text": "As",
+      "start": 37.731,
+      "end": 37.904
+    },
+    {
+      "text": "tampas",
+      "start": 37.913,
+      "end": 38.231
+    },
+    {
+      "text": "dos",
+      "start": 38.24,
+      "end": 38.365
+    },
+    {
+      "text": "bueiros",
+      "start": 38.375,
+      "end": 38.712
+    },
+    {
+      "text": "subiram",
+      "start": 38.721,
+      "end": 39.106
+    },
+    {
+      "text": "O",
+      "start": 39.769,
+      "end": 39.865
+    },
+    {
+      "text": "prefeito",
+      "start": 39.875,
+      "end": 40.298
+    },
+    {
+      "text": "Tampinha",
+      "start": 40.308,
+      "end": 40.692
+    },
+    {
+      "text": "subiu",
+      "start": 40.702,
+      "end": 40.99
+    },
+    {
+      "text": "junto",
+      "start": 41.0,
+      "end": 41.298
+    },
+    {
+      "text": "Parece",
+      "start": 41.962,
+      "end": 42.288
+    },
+    {
+      "text": "mentira",
+      "start": 42.298,
+      "end": 42.663
+    },
+    {
+      "text": "mas",
+      "start": 42.875,
+      "end": 42.962
+    },
+    {
+      "text": "uma",
+      "start": 42.971,
+      "end": 43.154
+    },
+    {
+      "text": "cidade",
+      "start": 43.163,
+      "end": 43.5
+    },
+    {
+      "text": "de",
+      "start": 43.51,
+      "end": 43.567
+    },
+    {
+      "text": "verdade",
+      "start": 43.577,
+      "end": 43.933
+    },
+    {
+      "text": "chegou",
+      "start": 43.942,
+      "end": 44.212
+    },
+    {
+      "text": "perto",
+      "start": 44.221,
+      "end": 44.538
+    },
+    {
+      "text": "Em 2010",
+      "start": 45.202,
+      "end": 45.962
+    },
+    {
+      "text": "na",
+      "start": 46.106,
+      "end": 46.25
+    },
+    {
+      "text": "final",
+      "start": 46.26,
+      "end": 46.481
+    },
+    {
+      "text": "olímpica",
+      "start": 46.49,
+      "end": 46.817
+    },
+    {
+      "text": "de",
+      "start": 46.827,
+      "end": 46.894
+    },
+    {
+      "text": "hóquei",
+      "start": 46.904,
+      "end": 47.24
+    },
+    {
+      "text": "Edmonton",
+      "start": 47.394,
+      "end": 47.904
+    },
+    {
+      "text": "no",
+      "start": 48.125,
+      "end": 48.202
+    },
+    {
+      "text": "Canadá",
+      "start": 48.212,
+      "end": 48.596
+    },
+    {
+      "text": "grudou",
+      "start": 48.837,
+      "end": 49.135
+    },
+    {
+      "text": "na",
+      "start": 49.144,
+      "end": 49.24
+    },
+    {
+      "text": "televisão",
+      "start": 49.25,
+      "end": 49.702
+    },
+    {
+      "text": "A",
+      "start": 50.365,
+      "end": 50.462
+    },
+    {
+      "text": "companhia",
+      "start": 50.471,
+      "end": 50.865
+    },
+    {
+      "text": "de",
+      "start": 50.875,
+      "end": 50.981
+    },
+    {
+      "text": "água",
+      "start": 50.99,
+      "end": 51.212
+    },
+    {
+      "text": "mediu",
+      "start": 51.221,
+      "end": 51.462
+    },
+    {
+      "text": "tudo",
+      "start": 51.471,
+      "end": 51.74
+    },
+    {
+      "text": "minuto",
+      "start": 51.913,
+      "end": 52.221
+    },
+    {
+      "text": "a",
+      "start": 52.231,
+      "end": 52.26
+    },
+    {
+      "text": "minuto",
+      "start": 52.269,
+      "end": 52.577
+    },
+    {
+      "text": "Com",
+      "start": 53.24,
+      "end": 53.413
+    },
+    {
+      "text": "o",
+      "start": 53.423,
+      "end": 53.452
+    },
+    {
+      "text": "jogo",
+      "start": 53.462,
+      "end": 53.692
+    },
+    {
+      "text": "rolando",
+      "start": 53.702,
+      "end": 54.087
+    },
+    {
+      "text": "o",
+      "start": 54.269,
+      "end": 54.327
+    },
+    {
+      "text": "consumo",
+      "start": 54.337,
+      "end": 54.76
+    },
+    {
+      "text": "caía",
+      "start": 54.769,
+      "end": 55.125
+    },
+    {
+      "text": "No",
+      "start": 55.788,
+      "end": 55.894
+    },
+    {
+      "text": "intervalo",
+      "start": 55.904,
+      "end": 56.442
+    },
+    {
+      "text": "disparava",
+      "start": 56.635,
+      "end": 57.221
+    },
+    {
+      "text": "Dá",
+      "start": 57.885,
+      "end": 58.029
+    },
+    {
+      "text": "para",
+      "start": 58.038,
+      "end": 58.202
+    },
+    {
+      "text": "ver",
+      "start": 58.212,
+      "end": 58.356
+    },
+    {
+      "text": "no",
+      "start": 58.365,
+      "end": 58.433
+    },
+    {
+      "text": "gráfico",
+      "start": 58.442,
+      "end": 58.837
+    },
+    {
+      "text": "a",
+      "start": 58.846,
+      "end": 58.894
+    },
+    {
+      "text": "hora",
+      "start": 58.904,
+      "end": 59.077
+    },
+    {
+      "text": "em",
+      "start": 59.087,
+      "end": 59.135
+    },
+    {
+      "text": "que",
+      "start": 59.144,
+      "end": 59.192
+    },
+    {
+      "text": "a",
+      "start": 59.202,
+      "end": 59.231
+    },
+    {
+      "text": "cidade",
+      "start": 59.24,
+      "end": 59.615
+    },
+    {
+      "text": "foi",
+      "start": 59.625,
+      "end": 59.779
+    },
+    {
+      "text": "ao",
+      "start": 59.788,
+      "end": 59.856
+    },
+    {
+      "text": "banheiro",
+      "start": 59.865,
+      "end": 60.221
+    },
+    {
+      "text": "E",
+      "start": 60.885,
+      "end": 60.981
+    },
+    {
+      "text": "por",
+      "start": 60.99,
+      "end": 61.144
+    },
+    {
+      "text": "que",
+      "start": 61.154,
+      "end": 61.288
+    },
+    {
+      "text": "lá",
+      "start": 61.298,
+      "end": 61.404
+    },
+    {
+      "text": "não",
+      "start": 61.413,
+      "end": 61.577
+    },
+    {
+      "text": "explodiu",
+      "start": 61.587,
+      "end": 62.029
+    },
+    {
+      "text": "Porque",
+      "start": 62.692,
+      "end": 62.952
+    },
+    {
+      "text": "reservatório",
+      "start": 62.962,
+      "end": 63.51
+    },
+    {
+      "text": "existe",
+      "start": 63.519,
+      "end": 63.837
+    },
+    {
+      "text": "para",
+      "start": 63.846,
+      "end": 64.019
+    },
+    {
+      "text": "isso",
+      "start": 64.029,
+      "end": 64.279
+    },
+    {
+      "text": "e",
+      "start": 64.49,
+      "end": 64.558
+    },
+    {
+      "text": "porque",
+      "start": 64.567,
+      "end": 64.798
+    },
+    {
+      "text": "gente",
+      "start": 64.808,
+      "end": 65.038
+    },
+    {
+      "text": "de",
+      "start": 65.048,
+      "end": 65.106
+    },
+    {
+      "text": "verdade",
+      "start": 65.115,
+      "end": 65.538
+    },
+    {
+      "text": "nunca",
+      "start": 65.548,
+      "end": 65.817
+    },
+    {
+      "text": "é",
+      "start": 65.827,
+      "end": 65.856
+    },
+    {
+      "text": "tão",
+      "start": 65.865,
+      "end": 66.048
+    },
+    {
+      "text": "pontual",
+      "start": 66.058,
+      "end": 66.452
+    },
+    {
+      "text": "Já",
+      "start": 67.115,
+      "end": 67.308
+    },
+    {
+      "text": "o",
+      "start": 67.317,
+      "end": 67.365
+    },
+    {
+      "text": "Tampinha",
+      "start": 67.375,
+      "end": 67.75
+    },
+    {
+      "text": "resolveu",
+      "start": 67.76,
+      "end": 68.125
+    },
+    {
+      "text": "do",
+      "start": 68.135,
+      "end": 68.231
+    },
+    {
+      "text": "jeito",
+      "start": 68.24,
+      "end": 68.49
+    },
+    {
+      "text": "dele",
+      "start": 68.5,
+      "end": 68.779
+    },
+    {
+      "text": "Decretou",
+      "start": 69.442,
+      "end": 69.913
+    },
+    {
+      "text": "fila",
+      "start": 69.923,
+      "end": 70.25
+    },
+    {
+      "text": "Um",
+      "start": 70.913,
+      "end": 71.01
+    },
+    {
+      "text": "banheiro",
+      "start": 71.019,
+      "end": 71.404
+    },
+    {
+      "text": "um",
+      "start": 71.587,
+      "end": 71.673
+    },
+    {
+      "text": "minuto",
+      "start": 71.683,
+      "end": 72.01
+    },
+    {
+      "text": "para",
+      "start": 72.019,
+      "end": 72.183
+    },
+    {
+      "text": "cada",
+      "start": 72.192,
+      "end": 72.385
+    },
+    {
+      "text": "um",
+      "start": 72.394,
+      "end": 72.577
+    },
+    {
+      "text": "O",
+      "start": 73.24,
+      "end": 73.385
+    },
+    {
+      "text": "último",
+      "start": 73.394,
+      "end": 73.74
+    },
+    {
+      "text": "entra",
+      "start": 73.75,
+      "end": 73.904
+    },
+    {
+      "text": "daqui",
+      "start": 73.913,
+      "end": 74.115
+    },
+    {
+      "text": "a",
+      "start": 74.125,
+      "end": 74.192
+    },
+    {
+      "text": "quase",
+      "start": 74.202,
+      "end": 74.5
+    },
+    {
+      "text": "dois",
+      "start": 74.51,
+      "end": 74.702
+    },
+    {
+      "text": "anos",
+      "start": 74.712,
+      "end": 75.087
+    },
+    {
+      "text": "Enquanto",
+      "start": 75.75,
+      "end": 76.183
+    },
+    {
+      "text": "isso",
+      "start": 76.192,
+      "end": 76.442
+    },
+    {
+      "text": "a",
+      "start": 76.606,
+      "end": 76.673
+    },
+    {
+      "text": "votação",
+      "start": 76.683,
+      "end": 77.077
+    },
+    {
+      "text": "continua",
+      "start": 77.087,
+      "end": 77.567
+    },
+    {
+      "text": "Letra",
+      "start": 78.231,
+      "end": 78.5
+    },
+    {
+      "text": "A",
+      "start": 78.51,
+      "end": 78.615
+    },
+    {
+      "text": "cavar",
+      "start": 78.788,
+      "end": 79.038
+    },
+    {
+      "text": "um",
+      "start": 79.048,
+      "end": 79.106
+    },
+    {
+      "text": "buraco",
+      "start": 79.115,
+      "end": 79.51
+    },
+    {
+      "text": "até",
+      "start": 79.519,
+      "end": 79.683
+    },
+    {
+      "text": "o",
+      "start": 79.692,
+      "end": 79.769
+    },
+    {
+      "text": "outro",
+      "start": 79.779,
+      "end": 80.01
+    },
+    {
+      "text": "lado",
+      "start": 80.019,
+      "end": 80.221
+    },
+    {
+      "text": "do",
+      "start": 80.231,
+      "end": 80.308
+    },
+    {
+      "text": "mundo",
+      "start": 80.317,
+      "end": 80.596
+    },
+    {
+      "text": "Letra",
+      "start": 81.26,
+      "end": 81.558
+    },
+    {
+      "text": "B",
+      "start": 81.567,
+      "end": 81.798
+    },
+    {
+      "text": "passar",
+      "start": 82.029,
+      "end": 82.327
+    },
+    {
+      "text": "um",
+      "start": 82.337,
+      "end": 82.433
+    },
+    {
+      "text": "ano",
+      "start": 82.442,
+      "end": 82.615
+    },
+    {
+      "text": "sem",
+      "start": 82.625,
+      "end": 82.769
+    },
+    {
+      "text": "recolher",
+      "start": 82.779,
+      "end": 83.125
+    },
+    {
+      "text": "o",
+      "start": 83.135,
+      "end": 83.154
+    },
+    {
+      "text": "lixo",
+      "start": 83.163,
+      "end": 83.481
+    },
+    {
+      "text": "Comenta",
+      "start": 84.144,
+      "end": 84.519
+    },
+    {
+      "text": "a",
+      "start": 84.529,
+      "end": 84.538
+    },
+    {
+      "text": "letra",
+      "start": 84.548,
+      "end": 84.894
+    },
+    {
+      "text": "E",
+      "start": 85.558,
+      "end": 85.644
+    },
+    {
+      "text": "vai",
+      "start": 85.654,
+      "end": 85.788
+    },
+    {
+      "text": "ao",
+      "start": 85.798,
+      "end": 85.865
+    },
+    {
+      "text": "banheiro",
+      "start": 85.875,
+      "end": 86.231
+    },
+    {
+      "text": "antes",
+      "start": 86.24,
+      "end": 86.587
+    }
+  ]
+}

@@ -316,3 +316,94 @@ def world_sfx(kind, seed=42, pan_=0.0):
     y = WORLD_SFX[kind](seed); y = _edge(y, 0.002, min(0.25, len(y) / SR * 0.2)); y = y / (np.max(np.abs(y)) + 1e-9) * 0.42
     a = (np.clip(pan_, -1, 1) + 1) * math.pi / 4
     return np.stack([y * math.cos(a), y * math.sin(a)], axis=-1)
+
+
+# ---------- canais Exagerópolis e A Casa do Troco ----------
+def sinte(f, d): return _edge(np.tanh(_low(signal.square(TAU * f * _t(d), 0.32) + 0.5 * signal.square(TAU * f * 1.005 * _t(d), 0.5), 4200)) * np.exp(-_t(d) * 1.6) * 0.5, 0.004, 0.04)
+def assobio(f, d): return _edge(_harm(f, d, [1, .05], 0.011, 5.6) * 0.7 + _band(_noise(len(_t(d)), 9), f * 0.95, min(f * 1.6, 14000)) * 0.05, 0.03, 0.06)
+def clarinete(f, d): return _edge(_low(_harm(f, d, [1, .04, .55, .03, .32, .02, .16], 0.003), 3600) * 0.6, 0.02, 0.05)
+def vibrafone(f, d):
+    t = _t(max(d, 1.3)); return _edge((np.sin(TAU * f * t) + 0.22 * np.sin(TAU * 4 * f * t) * np.exp(-t * 9)) * np.exp(-t * 2.4) * (0.75 + 0.25 * np.sin(TAU * 5.2 * t)), 0.002, 0.15) * 0.8
+def piano_ele(f, d):
+    t = _t(max(d, .7)); return _edge(np.sin(TAU * f * t + 1.3 * np.exp(-t * 7) * np.sin(TAU * f * 2 * t)) * np.exp(-t * 2.6), 0.003, 0.08) * 0.75
+def fagote(f, d): return _edge(np.tanh(_low(_harm(f, d, [.6, 1, .7, .4, .25, .12], 0.003), 1500) * 0.7) * 0.7, 0.015, 0.05)
+
+
+# mesma notação de WORLD_BGM; "baixos" troca o baixo elétrico por outro instrumento
+WORLD_BGM.update({
+    "exagero_fanfarra": dict(bpm=132, bar=4, lead=metal, comp=sinte, g=(.3, .2), chords=["C3 E4 G4 C5", "A2 C4 E4 A4", "F2 A3 C4 F4", "G2 B3 D4 G4"],
+        mel="C5:.5 C5:.5 R:.5 G4:.5 C5:.5 E5:.5 G5:1 E5:.5 E5:.5 R:.5 C5:.5 A4:1 R:1 F5:.5 F5:.5 R:.5 C5:.5 A5:.5 G5:.5 F5:1 D5:.5 G5:.5 B5:.5 G5:.5 D5:1 R:1", acc="0 x 0 x", perc="B.p.S.pB"),
+    "exagero_correria": dict(bpm=160, bar=4, lead=marimba, comp=sinte, g=(.44, .16), second=(clarinete, .15, "R:4 E5:.5 D5:.5 C5:1 R:2 R:4 B4:.5 C5:.5 D5:1 R:2"), chords=["A2 C4 E4 A4", "D3 D4 F4 A4", "E3 G#3 B3 E4", "A2 C4 E4 A4"],
+        mel="A4:.5 C5:.5 E5:.5 C5:.5 A5:.5 E5:.5 C5:.5 E5:.5 D5:.5 F5:.5 A5:.5 F5:.5 D5:.5 A4:.5 D5:1 E5:.5 G#5:.5 B5:.5 G#5:.5 E5:.5 D5:.5 B4:.5 G#4:.5 A4:.5 B4:.5 C5:.5 E5:.5 A5:1 R:1", acc="0 x 0 x", perc="B.hkS.hk"),
+    "exagero_gelado": dict(bpm=100, bar=4, lead=vibrafone, comp=piano_ele, g=(.38, .24), chords=["D3 F4 A4 C5", "G2 F4 A4 B4", "C3 E4 G4 B4", "A2 E4 G4 C#5"],
+        mel="A5:1 F5:.5 D5:.5 E5:1 F5:1 B5:1 A5:.5 F5:.5 D5:2 G5:1 E5:.5 C5:.5 B4:1 E5:1 G5:.5 E5:.5 C#5:.5 E5:.5 A4:2", acc="0 x . x", perc="B.h.s.hh"),
+    "exagero_fundura": dict(bpm=112, bar=4, lead=fagote, comp=marimba, g=(.42, .3), second=(sinte, .08, "R:6 E5:.5 D#5:.5 E5:1 R:6 D5:.5 C#5:.5 D5:1"), chords=["E2 G3 B3 E4", "E2 G3 B3 E4", "C3 G3 C4 E4", "B2 F#3 B3 D#4"],
+        mel="E3:.5 R:.5 E3:.5 G3:.5 B3:.5 G3:.5 E3:1 E4:.5 D4:.5 B3:.5 G3:.5 A3:.5 F#3:.5 E3:1 C4:.5 R:.5 C4:.5 E4:.5 G4:.5 E4:.5 C4:1 B3:.5 D#4:.5 F#4:.5 D#4:.5 B3:1 R:1", acc="0 x 2 x", perc="B..kb.k."),
+    "exagero_samba": dict(bpm=104, bar=4, lead=assobio, comp=guitar, g=(.26, .3), chords=["C3 E4 G4 B4", "A2 G4 C5 E5", "D3 F4 A4 C5", "G2 F4 B4 D5"],
+        mel="G5:.75 E5:.25 G5:.5 A5:.5 G5:1 E5:1 C5:.75 E5:.25 G5:.5 E5:.5 C#5:1 R:1 F5:.75 D5:.25 F5:.5 A5:.5 C6:1 A5:1 B5:.5 A5:.5 G5:.5 F5:.5 D5:1 R:1", acc="0 x x x", perc="b.hsb.hhs.hsb.hh"),
+    "exagero_lunar": dict(bpm=88, bar=4, lead=teremim, comp=vibrafone, g=(.2, .28), second=(sinte, .07, "A5:.5 E5:.5 C5:.5 E5:.5 A5:.5 E5:.5 C5:.5 E5:.5"), chords=["A2 C4 E4 G4", "F2 C4 E4 A4", "C3 E4 G4 B4", "G2 D4 G4 B4"],
+        mel="E5:2 A5:1.5 G5:.5 F5:2 C5:2 E5:1.5 G5:.5 B5:2 A5:1 G5:1 D5:2", acc="0 1 2 3", perc="B...S...B.h.S.h."),
+    "troco_bossa": dict(bpm=126, bar=4, lead=clarinete, comp=guitar, g=(.3, .32), chords=["F2 A3 C4 E4", "D3 C4 F4 A4", "G2 Bb3 D4 F4", "C3 Bb3 E4 G4"],
+        mel="A4:1 C5:.5 E5:1 D5:.5 C5:1 A4:.5 F4:1 A4:.5 D5:1 R:1 Bb4:1 D5:.5 F5:1 D5:.5 Bb4:1 G4:.5 Bb4:.5 E5:1 D5:.5 C5:.5 R:1", acc="0 x 2 x", perc="b.khb.kh"),
+    "troco_detetive": dict(bpm=116, bar=4, lead=vibrafone, comp=piano_ele, g=(.36, .22), second=(fagote, .2, "D3:1 F3:.5 G3:.5 Ab3:.5 G3:.5 F3:1"), chords=["D3 F4 A4 C5", "D3 F4 Ab4 B4", "G2 F4 Bb4 D5", "A2 G4 C#5 E5"],
+        mel="D5:.5 R:.5 F5:.5 R:.5 A5:1 Ab5:1 F5:.5 D5:.5 R:1 B4:1 R:1 D5:.5 Bb4:.5 G5:1 F5:.5 D5:.5 R:1 E5:.5 C#5:.5 A4:1 R:2", acc="0 . x .", perc="h.kh..kh"),
+    "troco_vulcao": dict(bpm=144, bar=4, lead=acordeon, comp=marimba, g=(.26, .3), chords=["G2 B3 D4 G4", "E3 B3 E4 G4", "A2 C4 E4 A4", "D3 A3 C4 F#4"],
+        mel="D5:.5 G5:.5 B5:.5 G5:.5 D5:.5 B4:.5 G4:1 E5:.5 G5:.5 B5:1 G5:.5 E5:.5 B4:1 C5:.5 E5:.5 A5:.5 E5:.5 C5:1 A4:1 F#5:.5 A5:.5 C6:.5 A5:.5 F#5:.5 D5:.5 R:1", acc="0 x 2 x", perc="B.S.BBS."),
+    "troco_gato": dict(bpm=96, bar=4, lead=piano_ele, comp=vibrafone, g=(.42, .2), second=(clarinete, .16, "R:4 G5:1.5 F5:.5 D5:2 R:4 E5:1 D5:1 C5:2"), chords=["C3 E4 G4 Bb4", "F2 Eb4 A4 C5", "C3 E4 G4 Bb4", "G2 F4 B4 D5"],
+        mel="E4:.67 G4:.33 Bb4:.67 G4:.33 C5:1 R:1 A4:.67 C5:.33 Eb5:.67 C5:.33 A4:1 R:1 G4:.67 Bb4:.33 C5:.67 E5:.33 G5:1 E5:1 F5:.67 D5:.33 B4:.67 G4:.33 D5:1 R:1", acc="0 2 0 2", perc="b..h.hs..h.h"),
+    "troco_giro": dict(bpm=150, bar=3, lead=caixinha, comp=piano_ele, g=(.4, .26), second=(fagote, .16, "C3:1 R:2 G3:1 R:2"), chords=["C3 E4 G4", "A2 C4 E4", "F2 A3 C4", "G2 B3 F4"],
+        mel="G5:1 E5:.5 C5:.5 E5:1 A5:1 E5:.5 C5:.5 E5:1 F5:.5 A5:.5 C6:1 A5:1 B5:1 G5:.5 F5:.5 D5:1", acc="0 x x", perc="b.h.h."),
+    "troco_porta": dict(bpm=84, bar=4, lead=harp, comp=pad, g=(.4, .22), second=(clarinete, .15, "R:2 A4:1 C5:1 E5:2 D5:2 R:2 F4:1 A4:1 C5:2 B4:2"), chords=["A2 C4 E4 G4", "F2 C4 E4 A4", "D3 F4 A4 C5", "E3 G#3 B3 D4"],
+        mel="A4:.5 E5:.5 G5:.5 E5:.5 C5:.5 E5:.5 G5:.5 E5:.5 F4:.5 C5:.5 E5:.5 C5:.5 A4:.5 C5:.5 E5:1 D5:.5 F5:.5 A5:.5 F5:.5 C5:.5 F5:.5 A5:1 E5:.5 B4:.5 G#4:.5 B4:.5 E5:1 D5:1", acc="0 . X .", perc="b...k...b..hk..."),
+})
+
+
+def _gliss(f0, f1, d, vib=0.0): t = _t(d); return _edge(np.sin(TAU * np.cumsum((f0 * (f1 / f0) ** (t / d)) * (1 + vib * np.sin(TAU * 11 * t))) / SR), 0.01, 0.04)
+def _ruido(d, lo, hi, dec, s): return _band(_noise(int(d * SR), s), lo, hi) * np.exp(-_t(d) * dec)
+def _boing(d=0.7, f=170): t = _t(d); return _edge(np.sin(TAU * np.cumsum(f * (1 + 0.55 * np.sin(TAU * 13 * t) * np.exp(-t * 4)) * (1 + 0.8 * t)) / SR) * np.exp(-t * 4.5) + 0.3 * np.sin(TAU * f * 2.7 * t) * np.exp(-t * 9), 0.002, 0.05)
+
+
+WORLD_SFX.update({
+    "pulo_geral": lambda s: np.tanh(_seq(1.8, [(0.0, _drum(90, 30, 9, 3.2, 1.6, 40, 400, 1.6))] + [(abs(float(x)), _drum(170, 80, 25, 18, 0.5, 200, 1500, .25) * .22) for x in np.random.default_rng(s).normal(0, 0.09, 70)]) * 1.3),
+    "boing": lambda s: _boing(),
+    "sobe": lambda s: _gliss(420, 1900, 0.75, 0.01),
+    "desce": lambda s: _gliss(1700, 260, 0.95, 0.015),
+    "queda": lambda s: _seq(2.3, [(0, _gliss(2100, 180, 1.9, 0.012)), (1.9, _drum(130, 45, 16, 7, 1.2, 100, 1500, .4) * 1.3)]),
+    "latido": lambda s: _seq(0.75, [(t0, _band(signal.sawtooth(TAU * np.cumsum(np.linspace(520, 260, int(.13 * SR))) / SR), 350, 2400) * np.sin(math.pi * np.linspace(0, 1, int(.13 * SR))) * 2) for t0 in (0, .3)]),
+    "xicara": lambda s: _seq(0.9, [(i * 0.055, _hit(2600, 7500, 60, .07, i) * (0.4 + .6 * (i % 2)) + 0.5 * np.sin(TAU * 3300 * _t(.07)) * np.exp(-_t(.07) * 40)) for i in range(14)]),
+    "descarga": lambda s: _seq(2.8, [(0, _hit(700, 2600, 40, .1)), (.1, _ruido(2.6, 300, 2600, 1.1, s) * (0.7 + .3 * np.sin(TAU * 7 * _t(2.6)))), (1.7, _gliss(300, 90, .9, .12) * .8)]),
+    "geiser": lambda s: _seq(1.8, [(0, _drum(200, 60, 12, 8, .5, 100, 900)), (0, _ruido(1.7, 500, 7000, 1.6, s) * 1.4)]),
+    "portas": lambda s: _seq(1.1, [(float(x), _drum(210, 95, 30, 22, 1.2, 200, 2500, .22) * .5) for x in np.random.default_rng(s).uniform(0, .7, 16)]),
+    "brasa": lambda s: _edge(np.tanh(signal.sawtooth(TAU * 120 * _t(1.6)) + .5 * _noise(int(1.6 * SR), s) * (np.sin(TAU * 31 * _t(1.6)) > .3)) * np.linspace(.2, 1, int(1.6 * SR)), .1, .1),
+    "apagao": lambda s: _seq(1.7, [(0, _hit(300, 5000, 30, .16)), (.05, signal.sawtooth(TAU * np.cumsum(240 * np.exp(-_t(1.5) * 2.2)) / SR) * np.exp(-_t(1.5) * 1.6) * .7)]),
+    "liga": lambda s: _seq(1.0, [(0, _hit(900, 4000, 50, .08)), (.08, _gliss(180, 720, .5) * .6), (.5, vibrafone(1046, .5)[: int(.5 * SR)] * .6)]),
+    "gritos": lambda s: _voices(1.8, s, 40, (320, 760), .25),
+    "raiox": lambda s: _edge(np.sin(TAU * np.cumsum(500 + 380 * np.sin(TAU * 1.1 * _t(1.2))) / SR) * .4 + np.sin(TAU * 1980 * _t(1.2)) * (np.sin(TAU * 9 * _t(1.2)) > 0) * .22, .05, .15),
+    "pa": lambda s: _seq(1.3, [(t0, _ruido(.32, 900, 6000, 12, s + i) + np.pad(_drum(260, 120, 30, 25, dur=.15), (0, int(.32 * SR) - int(.15 * SR))) * .5) for i, t0 in enumerate((0, .42, .84))]),
+    "broca": lambda s: _edge(np.tanh(signal.sawtooth(TAU * np.cumsum(90 + 25 * np.sin(TAU * 2.2 * _t(1.6))) / SR) * 1.6 + _band(_noise(int(1.6 * SR), s), 800, 5000) * .5), .08, .12),
+    "mosca": lambda s: _edge(signal.sawtooth(TAU * np.cumsum(205 + 28 * np.sin(TAU * 1.7 * _t(1.9)) + 9 * np.sin(TAU * 6.1 * _t(1.9))) / SR) * (0.55 + .45 * np.sin(TAU * .9 * _t(1.9))), .1, .2),
+    "caminhao": lambda s: _seq(2.0, [(0, _low(signal.sawtooth(TAU * 58 * _t(2)) + .6 * _noise(2 * SR, s), 380)), (.3, np.sin(TAU * 1050 * _t(.25)) * .35), (.85, np.sin(TAU * 1050 * _t(.25)) * .35), (1.4, np.sin(TAU * 1050 * _t(.25)) * .35)]),
+    "buzinas": lambda s: _seq(1.7, [(t0, np.tanh(_harm(f, d, [1, .7, .5, .3])) + np.tanh(_harm(f * 1.26, d, [1, .7, .5]))) for t0, f, d in ((0, 370, .28), (.35, 440, .16), (.55, 440, .5), (1.12, 330, .45))]),
+    "gole": lambda s: _seq(0.9, [(i * .27, _gliss(210, 420, .14) * (1 - i * .2)) for i in range(3)]),
+    "arroto": lambda s: _edge(_band(signal.sawtooth(TAU * np.cumsum(82 + 22 * np.sin(TAU * 17 * _t(.7)) - 25 * _t(.7)) / SR), 150, 1100), .03, .12),
+    "choro": lambda s: _seq(1.5, [(i * .36, _edge(_harm(1, .3, [0]) + np.sin(TAU * np.cumsum(780 - 260 * _t(.3) / .3 + 30 * np.sin(TAU * 9 * _t(.3))) / SR), .03, .06) * (1 - .15 * i)) for i in range(4)]),
+    "moeda": lambda s: _seq(1.3, [(t0, (np.sin(TAU * 2637 * _t(.3)) + .6 * np.sin(TAU * 4186 * _t(.3))) * np.exp(-_t(.3) * 13) * g) for t0, g in ((0, 1), (.21, .7), (.37, .5), (.49, .4), (.58, .3), (.65, .22), (.71, .16))]),
+    "caixa": lambda s: _seq(1.1, [(0, _hit(900, 5000, 45, .09)), (.1, _hit(900, 5000, 45, .09)), (.22, (np.sin(TAU * 2093 * _t(.8)) + .7 * np.sin(TAU * 3136 * _t(.8))) * np.exp(-_t(.8) * 5))]),
+    "fatura": lambda s: _seq(2.3, [(0, _low(_drone_g(2.2), 500) * .8)] + [(.2 + i * .13, _ruido(.12, 1800, 8000, 25, s + i) * (.4 + i * .06)) for i in range(14)]),
+    "murcha": lambda s: _seq(1.6, [(0, _edge(_band(signal.sawtooth(TAU * np.cumsum(620 * np.exp(-_t(1.4) * 1.3) * (1 + .06 * np.sin(TAU * 24 * _t(1.4)))) / SR), 300, 3000), .02, .2))]),
+    "ventosa": lambda s: _seq(.5, [(0, _gliss(900, 260, .08)), (.12, _drum(700, 240, 40, 26, dur=.25))]),
+    "clipe": lambda s: _seq(.5, [(0, _hit(1500, 7000, 70, .06)), (.07, _drum(1500, 1100, 40, 55, dur=.1))]),
+    "miado": lambda s: _edge(_low(sum(a * np.sin(k * TAU * np.cumsum(520 + 330 * np.sin(math.pi * (_t(.85) / .85) ** .7)) / SR) for k, a in ((1, 1), (2, .6), (3, .4), (4, .2))), 3200), .06, .2),
+    "ronrono": lambda s: _low(_noise(int(2.2 * SR), s), 420) * (np.sin(TAU * 25 * _t(2.2)) ** 2) * (0.6 + .4 * np.sin(TAU * .6 * _t(2.2))),
+    "maquina": lambda s: _low(_noise(int(2.6 * SR), s), 700) * (0.4 + .6 * np.sin(TAU * 2.4 * _t(2.6)) ** 2) + .5 * np.sin(TAU * 74 * _t(2.6)),
+    "rasga": lambda s: _ruido(.5, 1500, 9000, 3, s) * (np.sin(TAU * 60 * _t(.5)) > -.2),
+    "batida": lambda s: _seq(1.3, [(t0, _drum(190, 110, 40, 20, .3, 200, 1200, .25)) for t0 in (0, .28, .9)]),
+    "erupcao": lambda s: _seq(2.3, [(0, _low(_noise(int(2.2 * SR), s), 180) * np.minimum(1, _t(2.2) * 1.4)), (.9, _boing(.8, 120)), (.8, _drum(140, 36, 10, 3, 1, 60, 900, 1.4) * 1.2)]),
+    "passinhos": lambda s: _seq(1.2, [(i * .15, _drum(620 + 120 * (i % 2), 420, 40, 45, dur=.1)) for i in range(8)]),
+    "voto": lambda s: _seq(1.1, [(0, vibrafone(784, .4)), (.16, vibrafone(1046, .4)), (.32, vibrafone(1318, .6))]),
+    "porta2": lambda s: _seq(.7, [(0, _ruido(.2, 300, 1800, 6, s) * .4), (.2, _drum(160, 70, 26, 14, .8, 150, 1800, .4)), (.24, _hit(1800, 6000, 60, .06) * .4)]),
+    "coral": lambda s: _edge(sum(_low(_harm(hz(n), 2.0, [1, .5, .35, .2], .008, 5.2 + i * .2), 2200) for i, n in enumerate(("C4", "E4", "G4", "C5"))), .15, .5),
+})
+
+
+def _drone_g(d): return np.tanh(signal.sawtooth(TAU * np.cumsum(np.linspace(48, 92, int(d * SR))) / SR)) * np.linspace(.3, 1, int(d * SR))

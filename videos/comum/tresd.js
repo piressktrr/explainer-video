@@ -10,7 +10,8 @@ import { createRng, TAU } from "/core/runtime/motion.js";
 export { THREE };
 const INK = "#1B1418", PX = 1000;
 
-export function criar3D(ctx) {
+/** traco multiplica a espessura de todos os contornos (1 = padrão do Por Trás da Data). */
+export function criar3D(ctx, { traco = 1 } = {}) {
   const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
   renderer.setPixelRatio(1); renderer.setSize(PX, PX, false); renderer.setClearColor(0, 0);
   const cam = new THREE.PerspectiveCamera(28, 1, 0.1, 60); cam.position.set(0, 0, 8.1);
@@ -18,7 +19,7 @@ export function criar3D(ctx) {
   const amb = new THREE.AmbientLight(0xffffff, 1.35), uSeed = { value: 0 };
   const ramp = new THREE.DataTexture(new Uint8Array([120, 120, 120, 255, 200, 200, 200, 255, 255, 255, 255, 255]), 3, 1); ramp.minFilter = ramp.magFilter = THREE.NearestFilter; ramp.needsUpdate = true;
   const toon = (color, map) => new THREE.MeshToonMaterial({ color: map ? "#ffffff" : color, map: map || null, gradientMap: ramp });
-  const contorno = (w) => { const m = new THREE.MeshBasicMaterial({ color: INK, side: THREE.BackSide });
+  const contorno = (w0) => { const w = w0 * traco, m = new THREE.MeshBasicMaterial({ color: INK, side: THREE.BackSide });
     m.onBeforeCompile = (s) => { s.uniforms.uSeed = uSeed; s.vertexShader = "uniform float uSeed;\n" + s.vertexShader.replace("#include <begin_vertex>", `vec3 transformed = position + normal * ${w.toFixed(4)} * (1.0 + 0.32 * sin(dot(position, vec3(5.1, 7.3, 4.7)) + uSeed * 2.4));`); }; m.customProgramCacheKey = () => "ink" + w; return m; };
   /** Malha com contorno. Aceita cor ou textura de canvas. */
   function malha(geo, cor, o = {}) {

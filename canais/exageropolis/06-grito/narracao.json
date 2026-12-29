@@ -1,0 +1,2761 @@
+{
+  "engine": "edge-tts",
+  "voice": "pt-BR-AntonioNeural",
+  "duration": 90.744,
+  "cues": [
+    {
+      "start": 0.088,
+      "end": 2.165,
+      "text": "Se uma pessoa grita noventa decibéis duas",
+      "words": [
+        {
+          "text": "Se",
+          "start": 0.088,
+          "end": 0.252
+        },
+        {
+          "text": "uma",
+          "start": 0.262,
+          "end": 0.387
+        },
+        {
+          "text": "pessoa",
+          "start": 0.396,
+          "end": 0.704
+        },
+        {
+          "text": "grita",
+          "start": 0.713,
+          "end": 0.944
+        },
+        {
+          "text": "noventa",
+          "start": 0.954,
+          "end": 1.262
+        },
+        {
+          "text": "decibéis",
+          "start": 1.271,
+          "end": 1.723
+        },
+        {
+          "text": "duas",
+          "start": 1.906,
+          "end": 2.165
+        }
+      ]
+    },
+    {
+      "start": 2.175,
+      "end": 5.212,
+      "text": "gritam cento e oitenta Exagerópolis resolveu testar",
+      "words": [
+        {
+          "text": "gritam",
+          "start": 2.175,
+          "end": 2.492
+        },
+        {
+          "text": "cento",
+          "start": 2.502,
+          "end": 2.79
+        },
+        {
+          "text": "e",
+          "start": 2.8,
+          "end": 2.819
+        },
+        {
+          "text": "oitenta",
+          "start": 2.829,
+          "end": 3.204
+        },
+        {
+          "text": "Exagerópolis",
+          "start": 3.856,
+          "end": 4.529
+        },
+        {
+          "text": "resolveu",
+          "start": 4.538,
+          "end": 4.885
+        },
+        {
+          "text": "testar",
+          "start": 4.894,
+          "end": 5.212
+        }
+      ]
+    },
+    {
+      "start": 5.221,
+      "end": 7.327,
+      "text": "com um milhão O motivo é nobre",
+      "words": [
+        {
+          "text": "com",
+          "start": 5.221,
+          "end": 5.385
+        },
+        {
+          "text": "um",
+          "start": 5.394,
+          "end": 5.481
+        },
+        {
+          "text": "milhão",
+          "start": 5.49,
+          "end": 5.808
+        },
+        {
+          "text": "O",
+          "start": 6.471,
+          "end": 6.538
+        },
+        {
+          "text": "motivo",
+          "start": 6.548,
+          "end": 6.952
+        },
+        {
+          "text": "é",
+          "start": 6.962,
+          "end": 7.0
+        },
+        {
+          "text": "nobre",
+          "start": 7.01,
+          "end": 7.327
+        }
+      ]
+    },
+    {
+      "start": 7.99,
+      "end": 9.635,
+      "text": "O prefeito Tampinha brigou com a Lua",
+      "words": [
+        {
+          "text": "O",
+          "start": 7.99,
+          "end": 8.087
+        },
+        {
+          "text": "prefeito",
+          "start": 8.096,
+          "end": 8.49
+        },
+        {
+          "text": "Tampinha",
+          "start": 8.5,
+          "end": 8.865
+        },
+        {
+          "text": "brigou",
+          "start": 8.875,
+          "end": 9.154
+        },
+        {
+          "text": "com",
+          "start": 9.163,
+          "end": 9.308
+        },
+        {
+          "text": "a",
+          "start": 9.317,
+          "end": 9.337
+        },
+        {
+          "text": "Lua",
+          "start": 9.346,
+          "end": 9.635
+        }
+      ]
+    },
+    {
+      "start": 10.298,
+      "end": 11.788,
+      "text": "Disse que ela olhava torto para ele",
+      "words": [
+        {
+          "text": "Disse",
+          "start": 10.298,
+          "end": 10.644
+        },
+        {
+          "text": "que",
+          "start": 10.654,
+          "end": 10.712
+        },
+        {
+          "text": "ela",
+          "start": 10.721,
+          "end": 10.808
+        },
+        {
+          "text": "olhava",
+          "start": 10.817,
+          "end": 11.087
+        },
+        {
+          "text": "torto",
+          "start": 11.096,
+          "end": 11.385
+        },
+        {
+          "text": "para",
+          "start": 11.394,
+          "end": 11.577
+        },
+        {
+          "text": "ele",
+          "start": 11.587,
+          "end": 11.788
+        }
+      ]
+    },
+    {
+      "start": 12.452,
+      "end": 14.808,
+      "text": "E quer que ela escute Primeiro teste",
+      "words": [
+        {
+          "text": "E",
+          "start": 12.452,
+          "end": 12.558
+        },
+        {
+          "text": "quer",
+          "start": 12.567,
+          "end": 12.769
+        },
+        {
+          "text": "que",
+          "start": 12.779,
+          "end": 12.865
+        },
+        {
+          "text": "ela",
+          "start": 12.875,
+          "end": 12.971
+        },
+        {
+          "text": "escute",
+          "start": 12.981,
+          "end": 13.394
+        },
+        {
+          "text": "Primeiro",
+          "start": 14.058,
+          "end": 14.423
+        },
+        {
+          "text": "teste",
+          "start": 14.433,
+          "end": 14.808
+        }
+      ]
+    },
+    {
+      "start": 15.471,
+      "end": 18.817,
+      "text": "Uma pessoa noventa Duas pessoas noventa e",
+      "words": [
+        {
+          "text": "Uma",
+          "start": 15.471,
+          "end": 15.663
+        },
+        {
+          "text": "pessoa",
+          "start": 15.673,
+          "end": 16.106
+        },
+        {
+          "text": "noventa",
+          "start": 16.298,
+          "end": 16.788
+        },
+        {
+          "text": "Duas",
+          "start": 17.452,
+          "end": 17.769
+        },
+        {
+          "text": "pessoas",
+          "start": 17.779,
+          "end": 18.269
+        },
+        {
+          "text": "noventa",
+          "start": 18.404,
+          "end": 18.76
+        },
+        {
+          "text": "e",
+          "start": 18.769,
+          "end": 18.817
+        }
+      ]
+    },
+    {
+      "start": 18.827,
+      "end": 22.048,
+      "text": "três Só três a mais Decibel não",
+      "words": [
+        {
+          "text": "três",
+          "start": 18.827,
+          "end": 19.144
+        },
+        {
+          "text": "Só",
+          "start": 19.808,
+          "end": 20.029
+        },
+        {
+          "text": "três",
+          "start": 20.038,
+          "end": 20.24
+        },
+        {
+          "text": "a",
+          "start": 20.25,
+          "end": 20.356
+        },
+        {
+          "text": "mais",
+          "start": 20.365,
+          "end": 20.76
+        },
+        {
+          "text": "Decibel",
+          "start": 21.423,
+          "end": 21.894
+        },
+        {
+          "text": "não",
+          "start": 21.904,
+          "end": 22.048
+        }
+      ]
+    },
+    {
+      "start": 22.058,
+      "end": 24.327,
+      "text": "soma igual laranja Cada vez que dobra",
+      "words": [
+        {
+          "text": "soma",
+          "start": 22.058,
+          "end": 22.288
+        },
+        {
+          "text": "igual",
+          "start": 22.298,
+          "end": 22.49
+        },
+        {
+          "text": "laranja",
+          "start": 22.5,
+          "end": 22.942
+        },
+        {
+          "text": "Cada",
+          "start": 23.606,
+          "end": 23.808
+        },
+        {
+          "text": "vez",
+          "start": 23.817,
+          "end": 24.038
+        },
+        {
+          "text": "que",
+          "start": 24.048,
+          "end": 24.115
+        },
+        {
+          "text": "dobra",
+          "start": 24.125,
+          "end": 24.327
+        }
+      ]
+    },
+    {
+      "start": 24.337,
+      "end": 27.106,
+      "text": "a gente sobe só três Dez pessoas",
+      "words": [
+        {
+          "text": "a",
+          "start": 24.337,
+          "end": 24.356
+        },
+        {
+          "text": "gente",
+          "start": 24.365,
+          "end": 24.663
+        },
+        {
+          "text": "sobe",
+          "start": 24.856,
+          "end": 25.115
+        },
+        {
+          "text": "só",
+          "start": 25.125,
+          "end": 25.269
+        },
+        {
+          "text": "três",
+          "start": 25.279,
+          "end": 25.663
+        },
+        {
+          "text": "Dez",
+          "start": 26.327,
+          "end": 26.567
+        },
+        {
+          "text": "pessoas",
+          "start": 26.577,
+          "end": 27.106
+        }
+      ]
+    },
+    {
+      "start": 27.269,
+      "end": 30.567,
+      "text": "cem Mil pessoas cento e vinte Com",
+      "words": [
+        {
+          "text": "cem",
+          "start": 27.269,
+          "end": 27.548
+        },
+        {
+          "text": "Mil",
+          "start": 28.212,
+          "end": 28.404
+        },
+        {
+          "text": "pessoas",
+          "start": 28.413,
+          "end": 28.913
+        },
+        {
+          "text": "cento",
+          "start": 29.115,
+          "end": 29.394
+        },
+        {
+          "text": "e",
+          "start": 29.404,
+          "end": 29.452
+        },
+        {
+          "text": "vinte",
+          "start": 29.462,
+          "end": 29.76
+        },
+        {
+          "text": "Com",
+          "start": 30.423,
+          "end": 30.567
+        }
+      ]
+    },
+    {
+      "start": 30.577,
+      "end": 32.356,
+      "text": "um milhão daria cento e cinquenta se",
+      "words": [
+        {
+          "text": "um",
+          "start": 30.577,
+          "end": 30.625
+        },
+        {
+          "text": "milhão",
+          "start": 30.635,
+          "end": 30.923
+        },
+        {
+          "text": "daria",
+          "start": 31.087,
+          "end": 31.317
+        },
+        {
+          "text": "cento",
+          "start": 31.327,
+          "end": 31.587
+        },
+        {
+          "text": "e",
+          "start": 31.596,
+          "end": 31.625
+        },
+        {
+          "text": "cinquenta",
+          "start": 31.635,
+          "end": 32.038
+        },
+        {
+          "text": "se",
+          "start": 32.269,
+          "end": 32.356
+        }
+      ]
+    },
+    {
+      "start": 32.365,
+      "end": 34.779,
+      "text": "coubesse todo mundo no mesmo lugar Não",
+      "words": [
+        {
+          "text": "coubesse",
+          "start": 32.365,
+          "end": 32.76
+        },
+        {
+          "text": "todo",
+          "start": 32.769,
+          "end": 33.01
+        },
+        {
+          "text": "mundo",
+          "start": 33.019,
+          "end": 33.26
+        },
+        {
+          "text": "no",
+          "start": 33.269,
+          "end": 33.346
+        },
+        {
+          "text": "mesmo",
+          "start": 33.356,
+          "end": 33.596
+        },
+        {
+          "text": "lugar",
+          "start": 33.606,
+          "end": 33.875
+        },
+        {
+          "text": "Não",
+          "start": 34.538,
+          "end": 34.779
+        }
+      ]
+    },
+    {
+      "start": 34.788,
+      "end": 38.173,
+      "text": "cabe Mesmo assim foi barulho O recorde",
+      "words": [
+        {
+          "text": "cabe",
+          "start": 34.788,
+          "end": 35.106
+        },
+        {
+          "text": "Mesmo",
+          "start": 35.769,
+          "end": 36.058
+        },
+        {
+          "text": "assim",
+          "start": 36.067,
+          "end": 36.337
+        },
+        {
+          "text": "foi",
+          "start": 36.529,
+          "end": 36.635
+        },
+        {
+          "text": "barulho",
+          "start": 36.644,
+          "end": 37.01
+        },
+        {
+          "text": "O",
+          "start": 37.673,
+          "end": 37.76
+        },
+        {
+          "text": "recorde",
+          "start": 37.769,
+          "end": 38.173
+        }
+      ]
+    },
+    {
+      "start": 38.183,
+      "end": 39.49,
+      "text": "de uma torcida em estádio passa de",
+      "words": [
+        {
+          "text": "de",
+          "start": 38.183,
+          "end": 38.24
+        },
+        {
+          "text": "uma",
+          "start": 38.25,
+          "end": 38.375
+        },
+        {
+          "text": "torcida",
+          "start": 38.385,
+          "end": 38.712
+        },
+        {
+          "text": "em",
+          "start": 38.721,
+          "end": 38.779
+        },
+        {
+          "text": "estádio",
+          "start": 38.788,
+          "end": 39.115
+        },
+        {
+          "text": "passa",
+          "start": 39.125,
+          "end": 39.394
+        },
+        {
+          "text": "de",
+          "start": 39.404,
+          "end": 39.49
+        }
+      ]
+    },
+    {
+      "start": 39.5,
+      "end": 40.952,
+      "text": "cento e quarenta e dois decibéis nos",
+      "words": [
+        {
+          "text": "cento",
+          "start": 39.5,
+          "end": 39.779
+        },
+        {
+          "text": "e",
+          "start": 39.788,
+          "end": 39.798
+        },
+        {
+          "text": "quarenta",
+          "start": 39.808,
+          "end": 40.038
+        },
+        {
+          "text": "e",
+          "start": 40.048,
+          "end": 40.077
+        },
+        {
+          "text": "dois",
+          "start": 40.087,
+          "end": 40.212
+        },
+        {
+          "text": "decibéis",
+          "start": 40.221,
+          "end": 40.712
+        },
+        {
+          "text": "nos",
+          "start": 40.856,
+          "end": 40.952
+        }
+      ]
+    },
+    {
+      "start": 40.962,
+      "end": 43.308,
+      "text": "Estados Unidos E o som mais longe",
+      "words": [
+        {
+          "text": "Estados",
+          "start": 40.962,
+          "end": 41.346
+        },
+        {
+          "text": "Unidos",
+          "start": 41.356,
+          "end": 41.817
+        },
+        {
+          "text": "E",
+          "start": 42.481,
+          "end": 42.567
+        },
+        {
+          "text": "o",
+          "start": 42.577,
+          "end": 42.635
+        },
+        {
+          "text": "som",
+          "start": 42.644,
+          "end": 42.817
+        },
+        {
+          "text": "mais",
+          "start": 42.827,
+          "end": 43.01
+        },
+        {
+          "text": "longe",
+          "start": 43.019,
+          "end": 43.308
+        }
+      ]
+    },
+    {
+      "start": 43.317,
+      "end": 44.25,
+      "text": "que alguém já ouviu foi de um",
+      "words": [
+        {
+          "text": "que",
+          "start": 43.317,
+          "end": 43.365
+        },
+        {
+          "text": "alguém",
+          "start": 43.375,
+          "end": 43.577
+        },
+        {
+          "text": "já",
+          "start": 43.587,
+          "end": 43.702
+        },
+        {
+          "text": "ouviu",
+          "start": 43.712,
+          "end": 43.962
+        },
+        {
+          "text": "foi",
+          "start": 43.971,
+          "end": 44.106
+        },
+        {
+          "text": "de",
+          "start": 44.115,
+          "end": 44.183
+        },
+        {
+          "text": "um",
+          "start": 44.192,
+          "end": 44.25
+        }
+      ]
+    },
+    {
+      "start": 44.26,
+      "end": 48.519,
+      "text": "vulcão o Krakatoa em 1883 Escutaram a quase",
+      "words": [
+        {
+          "text": "vulcão",
+          "start": 44.26,
+          "end": 44.587
+        },
+        {
+          "text": "o",
+          "start": 44.827,
+          "end": 44.875
+        },
+        {
+          "text": "Krakatoa",
+          "start": 44.885,
+          "end": 45.375
+        },
+        {
+          "text": "em 1883",
+          "start": 45.606,
+          "end": 47.01
+        },
+        {
+          "text": "Escutaram",
+          "start": 47.673,
+          "end": 48.183
+        },
+        {
+          "text": "a",
+          "start": 48.192,
+          "end": 48.231
+        },
+        {
+          "text": "quase",
+          "start": 48.24,
+          "end": 48.519
+        }
+      ]
+    },
+    {
+      "start": 48.529,
+      "end": 51.01,
+      "text": "cinco mil quilômetros É tipo explodir no",
+      "words": [
+        {
+          "text": "cinco",
+          "start": 48.529,
+          "end": 48.837
+        },
+        {
+          "text": "mil",
+          "start": 48.846,
+          "end": 49.0
+        },
+        {
+          "text": "quilômetros",
+          "start": 49.01,
+          "end": 49.548
+        },
+        {
+          "text": "É",
+          "start": 50.212,
+          "end": 50.308
+        },
+        {
+          "text": "tipo",
+          "start": 50.317,
+          "end": 50.548
+        },
+        {
+          "text": "explodir",
+          "start": 50.558,
+          "end": 50.913
+        },
+        {
+          "text": "no",
+          "start": 50.923,
+          "end": 51.01
+        }
+      ]
+    },
+    {
+      "start": 51.019,
+      "end": 53.019,
+      "text": "Rio e alguém ouvir na Colômbia E",
+      "words": [
+        {
+          "text": "Rio",
+          "start": 51.019,
+          "end": 51.221
+        },
+        {
+          "text": "e",
+          "start": 51.231,
+          "end": 51.25
+        },
+        {
+          "text": "alguém",
+          "start": 51.26,
+          "end": 51.471
+        },
+        {
+          "text": "ouvir",
+          "start": 51.481,
+          "end": 51.731
+        },
+        {
+          "text": "na",
+          "start": 51.74,
+          "end": 51.827
+        },
+        {
+          "text": "Colômbia",
+          "start": 51.837,
+          "end": 52.26
+        },
+        {
+          "text": "E",
+          "start": 52.923,
+          "end": 53.019
+        }
+      ]
+    },
+    {
+      "start": 53.029,
+      "end": 55.942,
+      "text": "a Lua Olha o grito subindo Som",
+      "words": [
+        {
+          "text": "a",
+          "start": 53.029,
+          "end": 53.096
+        },
+        {
+          "text": "Lua",
+          "start": 53.106,
+          "end": 53.413
+        },
+        {
+          "text": "Olha",
+          "start": 54.077,
+          "end": 54.288
+        },
+        {
+          "text": "o",
+          "start": 54.298,
+          "end": 54.327
+        },
+        {
+          "text": "grito",
+          "start": 54.337,
+          "end": 54.606
+        },
+        {
+          "text": "subindo",
+          "start": 54.615,
+          "end": 55.048
+        },
+        {
+          "text": "Som",
+          "start": 55.712,
+          "end": 55.942
+        }
+      ]
+    },
+    {
+      "start": 55.952,
+      "end": 57.942,
+      "text": "precisa de ar para andar Lá em",
+      "words": [
+        {
+          "text": "precisa",
+          "start": 55.952,
+          "end": 56.308
+        },
+        {
+          "text": "de",
+          "start": 56.317,
+          "end": 56.433
+        },
+        {
+          "text": "ar",
+          "start": 56.442,
+          "end": 56.577
+        },
+        {
+          "text": "para",
+          "start": 56.587,
+          "end": 56.721
+        },
+        {
+          "text": "andar",
+          "start": 56.731,
+          "end": 56.99
+        },
+        {
+          "text": "Lá",
+          "start": 57.654,
+          "end": 57.837
+        },
+        {
+          "text": "em",
+          "start": 57.846,
+          "end": 57.942
+        }
+      ]
+    },
+    {
+      "start": 57.952,
+      "end": 59.327,
+      "text": "cima o ar vai acabando e o",
+      "words": [
+        {
+          "text": "cima",
+          "start": 57.952,
+          "end": 58.202
+        },
+        {
+          "text": "o",
+          "start": 58.212,
+          "end": 58.26
+        },
+        {
+          "text": "ar",
+          "start": 58.269,
+          "end": 58.413
+        },
+        {
+          "text": "vai",
+          "start": 58.423,
+          "end": 58.529
+        },
+        {
+          "text": "acabando",
+          "start": 58.538,
+          "end": 58.981
+        },
+        {
+          "text": "e",
+          "start": 59.192,
+          "end": 59.279
+        },
+        {
+          "text": "o",
+          "start": 59.288,
+          "end": 59.327
+        }
+      ]
+    },
+    {
+      "start": 59.337,
+      "end": 62.365,
+      "text": "grito acaba junto No espaço silêncio total",
+      "words": [
+        {
+          "text": "grito",
+          "start": 59.337,
+          "end": 59.587
+        },
+        {
+          "text": "acaba",
+          "start": 59.596,
+          "end": 59.875
+        },
+        {
+          "text": "junto",
+          "start": 59.885,
+          "end": 60.192
+        },
+        {
+          "text": "No",
+          "start": 60.856,
+          "end": 60.99
+        },
+        {
+          "text": "espaço",
+          "start": 61.0,
+          "end": 61.394
+        },
+        {
+          "text": "silêncio",
+          "start": 61.577,
+          "end": 61.99
+        },
+        {
+          "text": "total",
+          "start": 62.0,
+          "end": 62.365
+        }
+      ]
+    },
+    {
+      "start": 63.029,
+      "end": 65.788,
+      "text": "Sobrou uma cidade rouca E sem voz",
+      "words": [
+        {
+          "text": "Sobrou",
+          "start": 63.029,
+          "end": 63.394
+        },
+        {
+          "text": "uma",
+          "start": 63.404,
+          "end": 63.51
+        },
+        {
+          "text": "cidade",
+          "start": 63.519,
+          "end": 63.885
+        },
+        {
+          "text": "rouca",
+          "start": 63.894,
+          "end": 64.192
+        },
+        {
+          "text": "E",
+          "start": 64.856,
+          "end": 65.029
+        },
+        {
+          "text": "sem",
+          "start": 65.25,
+          "end": 65.462
+        },
+        {
+          "text": "voz",
+          "start": 65.471,
+          "end": 65.788
+        }
+      ]
+    },
+    {
+      "start": 65.923,
+      "end": 68.788,
+      "text": "ninguém buzinou ninguém reclamou Foi a primeira",
+      "words": [
+        {
+          "text": "ninguém",
+          "start": 65.923,
+          "end": 66.25
+        },
+        {
+          "text": "buzinou",
+          "start": 66.26,
+          "end": 66.663
+        },
+        {
+          "text": "ninguém",
+          "start": 66.856,
+          "end": 67.173
+        },
+        {
+          "text": "reclamou",
+          "start": 67.183,
+          "end": 67.644
+        },
+        {
+          "text": "Foi",
+          "start": 68.308,
+          "end": 68.462
+        },
+        {
+          "text": "a",
+          "start": 68.471,
+          "end": 68.519
+        },
+        {
+          "text": "primeira",
+          "start": 68.529,
+          "end": 68.788
+        }
+      ]
+    },
+    {
+      "start": 68.798,
+      "end": 71.058,
+      "text": "noite quieta em cem anos Deu para",
+      "words": [
+        {
+          "text": "noite",
+          "start": 68.798,
+          "end": 69.048
+        },
+        {
+          "text": "quieta",
+          "start": 69.058,
+          "end": 69.365
+        },
+        {
+          "text": "em",
+          "start": 69.375,
+          "end": 69.452
+        },
+        {
+          "text": "cem",
+          "start": 69.462,
+          "end": 69.712
+        },
+        {
+          "text": "anos",
+          "start": 69.721,
+          "end": 70.038
+        },
+        {
+          "text": "Deu",
+          "start": 70.702,
+          "end": 70.913
+        },
+        {
+          "text": "para",
+          "start": 70.923,
+          "end": 71.058
+        }
+      ]
+    },
+    {
+      "start": 71.067,
+      "end": 73.221,
+      "text": "ouvir um grilo O Tampinha olhou para",
+      "words": [
+        {
+          "text": "ouvir",
+          "start": 71.067,
+          "end": 71.269
+        },
+        {
+          "text": "um",
+          "start": 71.279,
+          "end": 71.356
+        },
+        {
+          "text": "grilo",
+          "start": 71.365,
+          "end": 71.663
+        },
+        {
+          "text": "O",
+          "start": 72.327,
+          "end": 72.433
+        },
+        {
+          "text": "Tampinha",
+          "start": 72.442,
+          "end": 72.846
+        },
+        {
+          "text": "olhou",
+          "start": 72.856,
+          "end": 73.048
+        },
+        {
+          "text": "para",
+          "start": 73.058,
+          "end": 73.221
+        }
+      ]
+    },
+    {
+      "start": 73.231,
+      "end": 75.644,
+      "text": "cima E achou a Lua até simpática",
+      "words": [
+        {
+          "text": "cima",
+          "start": 73.231,
+          "end": 73.548
+        },
+        {
+          "text": "E",
+          "start": 74.212,
+          "end": 74.308
+        },
+        {
+          "text": "achou",
+          "start": 74.317,
+          "end": 74.644
+        },
+        {
+          "text": "a",
+          "start": 74.654,
+          "end": 74.683
+        },
+        {
+          "text": "Lua",
+          "start": 74.692,
+          "end": 74.904
+        },
+        {
+          "text": "até",
+          "start": 74.913,
+          "end": 75.067
+        },
+        {
+          "text": "simpática",
+          "start": 75.077,
+          "end": 75.644
+        }
+      ]
+    },
+    {
+      "start": 76.308,
+      "end": 78.942,
+      "text": "Acabaram os decretos dele Agora a cidade",
+      "words": [
+        {
+          "text": "Acabaram",
+          "start": 76.308,
+          "end": 76.779
+        },
+        {
+          "text": "os",
+          "start": 76.788,
+          "end": 76.846
+        },
+        {
+          "text": "decretos",
+          "start": 76.856,
+          "end": 77.269
+        },
+        {
+          "text": "dele",
+          "start": 77.279,
+          "end": 77.558
+        },
+        {
+          "text": "Agora",
+          "start": 78.221,
+          "end": 78.529
+        },
+        {
+          "text": "a",
+          "start": 78.538,
+          "end": 78.558
+        },
+        {
+          "text": "cidade",
+          "start": 78.567,
+          "end": 78.942
+        }
+      ]
+    },
+    {
+      "start": 78.952,
+      "end": 81.452,
+      "text": "é sua Completa a frase nos comentários",
+      "words": [
+        {
+          "text": "é",
+          "start": 78.952,
+          "end": 78.971
+        },
+        {
+          "text": "sua",
+          "start": 78.981,
+          "end": 79.298
+        },
+        {
+          "text": "Completa",
+          "start": 79.962,
+          "end": 80.404
+        },
+        {
+          "text": "a",
+          "start": 80.413,
+          "end": 80.433
+        },
+        {
+          "text": "frase",
+          "start": 80.442,
+          "end": 80.74
+        },
+        {
+          "text": "nos",
+          "start": 80.75,
+          "end": 80.875
+        },
+        {
+          "text": "comentários",
+          "start": 80.885,
+          "end": 81.452
+        }
+      ]
+    },
+    {
+      "start": 81.625,
+      "end": 83.769,
+      "text": "e se um milhão de pessoas Letra",
+      "words": [
+        {
+          "text": "e",
+          "start": 81.625,
+          "end": 81.683
+        },
+        {
+          "text": "se",
+          "start": 81.692,
+          "end": 81.817
+        },
+        {
+          "text": "um",
+          "start": 81.827,
+          "end": 81.923
+        },
+        {
+          "text": "milhão",
+          "start": 81.933,
+          "end": 82.192
+        },
+        {
+          "text": "de",
+          "start": 82.202,
+          "end": 82.269
+        },
+        {
+          "text": "pessoas",
+          "start": 82.279,
+          "end": 82.798
+        },
+        {
+          "text": "Letra",
+          "start": 83.462,
+          "end": 83.769
+        }
+      ]
+    },
+    {
+      "start": 83.779,
+      "end": 86.519,
+      "text": "A escreve a ideia mais absurda Letra",
+      "words": [
+        {
+          "text": "A",
+          "start": 83.779,
+          "end": 83.952
+        },
+        {
+          "text": "escreve",
+          "start": 84.183,
+          "end": 84.481
+        },
+        {
+          "text": "a",
+          "start": 84.49,
+          "end": 84.519
+        },
+        {
+          "text": "ideia",
+          "start": 84.529,
+          "end": 84.798
+        },
+        {
+          "text": "mais",
+          "start": 84.808,
+          "end": 85.01
+        },
+        {
+          "text": "absurda",
+          "start": 85.019,
+          "end": 85.558
+        },
+        {
+          "text": "Letra",
+          "start": 86.221,
+          "end": 86.519
+        }
+      ]
+    },
+    {
+      "start": 86.529,
+      "end": 87.923,
+      "text": "B dá força para a ideia de",
+      "words": [
+        {
+          "text": "B",
+          "start": 86.529,
+          "end": 86.76
+        },
+        {
+          "text": "dá",
+          "start": 86.971,
+          "end": 87.087
+        },
+        {
+          "text": "força",
+          "start": 87.096,
+          "end": 87.433
+        },
+        {
+          "text": "para",
+          "start": 87.442,
+          "end": 87.558
+        },
+        {
+          "text": "a",
+          "start": 87.567,
+          "end": 87.587
+        },
+        {
+          "text": "ideia",
+          "start": 87.596,
+          "end": 87.856
+        },
+        {
+          "text": "de",
+          "start": 87.865,
+          "end": 87.923
+        }
+      ]
+    },
+    {
+      "start": 87.933,
+      "end": 90.106,
+      "text": "alguém A vencedora vira episódio",
+      "words": [
+        {
+          "text": "alguém",
+          "start": 87.933,
+          "end": 88.202
+        },
+        {
+          "text": "A",
+          "start": 88.865,
+          "end": 88.942
+        },
+        {
+          "text": "vencedora",
+          "start": 88.952,
+          "end": 89.462
+        },
+        {
+          "text": "vira",
+          "start": 89.471,
+          "end": 89.635
+        },
+        {
+          "text": "episódio",
+          "start": 89.644,
+          "end": 90.106
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Se",
+      "start": 0.088,
+      "end": 0.252
+    },
+    {
+      "text": "uma",
+      "start": 0.262,
+      "end": 0.387
+    },
+    {
+      "text": "pessoa",
+      "start": 0.396,
+      "end": 0.704
+    },
+    {
+      "text": "grita",
+      "start": 0.713,
+      "end": 0.944
+    },
+    {
+      "text": "noventa",
+      "start": 0.954,
+      "end": 1.262
+    },
+    {
+      "text": "decibéis",
+      "start": 1.271,
+      "end": 1.723
+    },
+    {
+      "text": "duas",
+      "start": 1.906,
+      "end": 2.165
+    },
+    {
+      "text": "gritam",
+      "start": 2.175,
+      "end": 2.492
+    },
+    {
+      "text": "cento",
+      "start": 2.502,
+      "end": 2.79
+    },
+    {
+      "text": "e",
+      "start": 2.8,
+      "end": 2.819
+    },
+    {
+      "text": "oitenta",
+      "start": 2.829,
+      "end": 3.204
+    },
+    {
+      "text": "Exagerópolis",
+      "start": 3.856,
+      "end": 4.529
+    },
+    {
+      "text": "resolveu",
+      "start": 4.538,
+      "end": 4.885
+    },
+    {
+      "text": "testar",
+      "start": 4.894,
+      "end": 5.212
+    },
+    {
+      "text": "com",
+      "start": 5.221,
+      "end": 5.385
+    },
+    {
+      "text": "um",
+      "start": 5.394,
+      "end": 5.481
+    },
+    {
+      "text": "milhão",
+      "start": 5.49,
+      "end": 5.808
+    },
+    {
+      "text": "O",
+      "start": 6.471,
+      "end": 6.538
+    },
+    {
+      "text": "motivo",
+      "start": 6.548,
+      "end": 6.952
+    },
+    {
+      "text": "é",
+      "start": 6.962,
+      "end": 7.0
+    },
+    {
+      "text": "nobre",
+      "start": 7.01,
+      "end": 7.327
+    },
+    {
+      "text": "O",
+      "start": 7.99,
+      "end": 8.087
+    },
+    {
+      "text": "prefeito",
+      "start": 8.096,
+      "end": 8.49
+    },
+    {
+      "text": "Tampinha",
+      "start": 8.5,
+      "end": 8.865
+    },
+    {
+      "text": "brigou",
+      "start": 8.875,
+      "end": 9.154
+    },
+    {
+      "text": "com",
+      "start": 9.163,
+      "end": 9.308
+    },
+    {
+      "text": "a",
+      "start": 9.317,
+      "end": 9.337
+    },
+    {
+      "text": "Lua",
+      "start": 9.346,
+      "end": 9.635
+    },
+    {
+      "text": "Disse",
+      "start": 10.298,
+      "end": 10.644
+    },
+    {
+      "text": "que",
+      "start": 10.654,
+      "end": 10.712
+    },
+    {
+      "text": "ela",
+      "start": 10.721,
+      "end": 10.808
+    },
+    {
+      "text": "olhava",
+      "start": 10.817,
+      "end": 11.087
+    },
+    {
+      "text": "torto",
+      "start": 11.096,
+      "end": 11.385
+    },
+    {
+      "text": "para",
+      "start": 11.394,
+      "end": 11.577
+    },
+    {
+      "text": "ele",
+      "start": 11.587,
+      "end": 11.788
+    },
+    {
+      "text": "E",
+      "start": 12.452,
+      "end": 12.558
+    },
+    {
+      "text": "quer",
+      "start": 12.567,
+      "end": 12.769
+    },
+    {
+      "text": "que",
+      "start": 12.779,
+      "end": 12.865
+    },
+    {
+      "text": "ela",
+      "start": 12.875,
+      "end": 12.971
+    },
+    {
+      "text": "escute",
+      "start": 12.981,
+      "end": 13.394
+    },
+    {
+      "text": "Primeiro",
+      "start": 14.058,
+      "end": 14.423
+    },
+    {
+      "text": "teste",
+      "start": 14.433,
+      "end": 14.808
+    },
+    {
+      "text": "Uma",
+      "start": 15.471,
+      "end": 15.663
+    },
+    {
+      "text": "pessoa",
+      "start": 15.673,
+      "end": 16.106
+    },
+    {
+      "text": "noventa",
+      "start": 16.298,
+      "end": 16.788
+    },
+    {
+      "text": "Duas",
+      "start": 17.452,
+      "end": 17.769
+    },
+    {
+      "text": "pessoas",
+      "start": 17.779,
+      "end": 18.269
+    },
+    {
+      "text": "noventa",
+      "start": 18.404,
+      "end": 18.76
+    },
+    {
+      "text": "e",
+      "start": 18.769,
+      "end": 18.817
+    },
+    {
+      "text": "três",
+      "start": 18.827,
+      "end": 19.144
+    },
+    {
+      "text": "Só",
+      "start": 19.808,
+      "end": 20.029
+    },
+    {
+      "text": "três",
+      "start": 20.038,
+      "end": 20.24
+    },
+    {
+      "text": "a",
+      "start": 20.25,
+      "end": 20.356
+    },
+    {
+      "text": "mais",
+      "start": 20.365,
+      "end": 20.76
+    },
+    {
+      "text": "Decibel",
+      "start": 21.423,
+      "end": 21.894
+    },
+    {
+      "text": "não",
+      "start": 21.904,
+      "end": 22.048
+    },
+    {
+      "text": "soma",
+      "start": 22.058,
+      "end": 22.288
+    },
+    {
+      "text": "igual",
+      "start": 22.298,
+      "end": 22.49
+    },
+    {
+      "text": "laranja",
+      "start": 22.5,
+      "end": 22.942
+    },
+    {
+      "text": "Cada",
+      "start": 23.606,
+      "end": 23.808
+    },
+    {
+      "text": "vez",
+      "start": 23.817,
+      "end": 24.038
+    },
+    {
+      "text": "que",
+      "start": 24.048,
+      "end": 24.115
+    },
+    {
+      "text": "dobra",
+      "start": 24.125,
+      "end": 24.327
+    },
+    {
+      "text": "a",
+      "start": 24.337,
+      "end": 24.356
+    },
+    {
+      "text": "gente",
+      "start": 24.365,
+      "end": 24.663
+    },
+    {
+      "text": "sobe",
+      "start": 24.856,
+      "end": 25.115
+    },
+    {
+      "text": "só",
+      "start": 25.125,
+      "end": 25.269
+    },
+    {
+      "text": "três",
+      "start": 25.279,
+      "end": 25.663
+    },
+    {
+      "text": "Dez",
+      "start": 26.327,
+      "end": 26.567
+    },
+    {
+      "text": "pessoas",
+      "start": 26.577,
+      "end": 27.106
+    },
+    {
+      "text": "cem",
+      "start": 27.269,
+      "end": 27.548
+    },
+    {
+      "text": "Mil",
+      "start": 28.212,
+      "end": 28.404
+    },
+    {
+      "text": "pessoas",
+      "start": 28.413,
+      "end": 28.913
+    },
+    {
+      "text": "cento",
+      "start": 29.115,
+      "end": 29.394
+    },
+    {
+      "text": "e",
+      "start": 29.404,
+      "end": 29.452
+    },
+    {
+      "text": "vinte",
+      "start": 29.462,
+      "end": 29.76
+    },
+    {
+      "text": "Com",
+      "start": 30.423,
+      "end": 30.567
+    },
+    {
+      "text": "um",
+      "start": 30.577,
+      "end": 30.625
+    },
+    {
+      "text": "milhão",
+      "start": 30.635,
+      "end": 30.923
+    },
+    {
+      "text": "daria",
+      "start": 31.087,
+      "end": 31.317
+    },
+    {
+      "text": "cento",
+      "start": 31.327,
+      "end": 31.587
+    },
+    {
+      "text": "e",
+      "start": 31.596,
+      "end": 31.625
+    },
+    {
+      "text": "cinquenta",
+      "start": 31.635,
+      "end": 32.038
+    },
+    {
+      "text": "se",
+      "start": 32.269,
+      "end": 32.356
+    },
+    {
+      "text": "coubesse",
+      "start": 32.365,
+      "end": 32.76
+    },
+    {
+      "text": "todo",
+      "start": 32.769,
+      "end": 33.01
+    },
+    {
+      "text": "mundo",
+      "start": 33.019,
+      "end": 33.26
+    },
+    {
+      "text": "no",
+      "start": 33.269,
+      "end": 33.346
+    },
+    {
+      "text": "mesmo",
+      "start": 33.356,
+      "end": 33.596
+    },
+    {
+      "text": "lugar",
+      "start": 33.606,
+      "end": 33.875
+    },
+    {
+      "text": "Não",
+      "start": 34.538,
+      "end": 34.779
+    },
+    {
+      "text": "cabe",
+      "start": 34.788,
+      "end": 35.106
+    },
+    {
+      "text": "Mesmo",
+      "start": 35.769,
+      "end": 36.058
+    },
+    {
+      "text": "assim",
+      "start": 36.067,
+      "end": 36.337
+    },
+    {
+      "text": "foi",
+      "start": 36.529,
+      "end": 36.635
+    },
+    {
+      "text": "barulho",
+      "start": 36.644,
+      "end": 37.01
+    },
+    {
+      "text": "O",
+      "start": 37.673,
+      "end": 37.76
+    },
+    {
+      "text": "recorde",
+      "start": 37.769,
+      "end": 38.173
+    },
+    {
+      "text": "de",
+      "start": 38.183,
+      "end": 38.24
+    },
+    {
+      "text": "uma",
+      "start": 38.25,
+      "end": 38.375
+    },
+    {
+      "text": "torcida",
+      "start": 38.385,
+      "end": 38.712
+    },
+    {
+      "text": "em",
+      "start": 38.721,
+      "end": 38.779
+    },
+    {
+      "text": "estádio",
+      "start": 38.788,
+      "end": 39.115
+    },
+    {
+      "text": "passa",
+      "start": 39.125,
+      "end": 39.394
+    },
+    {
+      "text": "de",
+      "start": 39.404,
+      "end": 39.49
+    },
+    {
+      "text": "cento",
+      "start": 39.5,
+      "end": 39.779
+    },
+    {
+      "text": "e",
+      "start": 39.788,
+      "end": 39.798
+    },
+    {
+      "text": "quarenta",
+      "start": 39.808,
+      "end": 40.038
+    },
+    {
+      "text": "e",
+      "start": 40.048,
+      "end": 40.077
+    },
+    {
+      "text": "dois",
+      "start": 40.087,
+      "end": 40.212
+    },
+    {
+      "text": "decibéis",
+      "start": 40.221,
+      "end": 40.712
+    },
+    {
+      "text": "nos",
+      "start": 40.856,
+      "end": 40.952
+    },
+    {
+      "text": "Estados",
+      "start": 40.962,
+      "end": 41.346
+    },
+    {
+      "text": "Unidos",
+      "start": 41.356,
+      "end": 41.817
+    },
+    {
+      "text": "E",
+      "start": 42.481,
+      "end": 42.567
+    },
+    {
+      "text": "o",
+      "start": 42.577,
+      "end": 42.635
+    },
+    {
+      "text": "som",
+      "start": 42.644,
+      "end": 42.817
+    },
+    {
+      "text": "mais",
+      "start": 42.827,
+      "end": 43.01
+    },
+    {
+      "text": "longe",
+      "start": 43.019,
+      "end": 43.308
+    },
+    {
+      "text": "que",
+      "start": 43.317,
+      "end": 43.365
+    },
+    {
+      "text": "alguém",
+      "start": 43.375,
+      "end": 43.577
+    },
+    {
+      "text": "já",
+      "start": 43.587,
+      "end": 43.702
+    },
+    {
+      "text": "ouviu",
+      "start": 43.712,
+      "end": 43.962
+    },
+    {
+      "text": "foi",
+      "start": 43.971,
+      "end": 44.106
+    },
+    {
+      "text": "de",
+      "start": 44.115,
+      "end": 44.183
+    },
+    {
+      "text": "um",
+      "start": 44.192,
+      "end": 44.25
+    },
+    {
+      "text": "vulcão",
+      "start": 44.26,
+      "end": 44.587
+    },
+    {
+      "text": "o",
+      "start": 44.827,
+      "end": 44.875
+    },
+    {
+      "text": "Krakatoa",
+      "start": 44.885,
+      "end": 45.375
+    },
+    {
+      "text": "em 1883",
+      "start": 45.606,
+      "end": 47.01
+    },
+    {
+      "text": "Escutaram",
+      "start": 47.673,
+      "end": 48.183
+    },
+    {
+      "text": "a",
+      "start": 48.192,
+      "end": 48.231
+    },
+    {
+      "text": "quase",
+      "start": 48.24,
+      "end": 48.519
+    },
+    {
+      "text": "cinco",
+      "start": 48.529,
+      "end": 48.837
+    },
+    {
+      "text": "mil",
+      "start": 48.846,
+      "end": 49.0
+    },
+    {
+      "text": "quilômetros",
+      "start": 49.01,
+      "end": 49.548
+    },
+    {
+      "text": "É",
+      "start": 50.212,
+      "end": 50.308
+    },
+    {
+      "text": "tipo",
+      "start": 50.317,
+      "end": 50.548
+    },
+    {
+      "text": "explodir",
+      "start": 50.558,
+      "end": 50.913
+    },
+    {
+      "text": "no",
+      "start": 50.923,
+      "end": 51.01
+    },
+    {
+      "text": "Rio",
+      "start": 51.019,
+      "end": 51.221
+    },
+    {
+      "text": "e",
+      "start": 51.231,
+      "end": 51.25
+    },
+    {
+      "text": "alguém",
+      "start": 51.26,
+      "end": 51.471
+    },
+    {
+      "text": "ouvir",
+      "start": 51.481,
+      "end": 51.731
+    },
+    {
+      "text": "na",
+      "start": 51.74,
+      "end": 51.827
+    },
+    {
+      "text": "Colômbia",
+      "start": 51.837,
+      "end": 52.26
+    },
+    {
+      "text": "E",
+      "start": 52.923,
+      "end": 53.019
+    },
+    {
+      "text": "a",
+      "start": 53.029,
+      "end": 53.096
+    },
+    {
+      "text": "Lua",
+      "start": 53.106,
+      "end": 53.413
+    },
+    {
+      "text": "Olha",
+      "start": 54.077,
+      "end": 54.288
+    },
+    {
+      "text": "o",
+      "start": 54.298,
+      "end": 54.327
+    },
+    {
+      "text": "grito",
+      "start": 54.337,
+      "end": 54.606
+    },
+    {
+      "text": "subindo",
+      "start": 54.615,
+      "end": 55.048
+    },
+    {
+      "text": "Som",
+      "start": 55.712,
+      "end": 55.942
+    },
+    {
+      "text": "precisa",
+      "start": 55.952,
+      "end": 56.308
+    },
+    {
+      "text": "de",
+      "start": 56.317,
+      "end": 56.433
+    },
+    {
+      "text": "ar",
+      "start": 56.442,
+      "end": 56.577
+    },
+    {
+      "text": "para",
+      "start": 56.587,
+      "end": 56.721
+    },
+    {
+      "text": "andar",
+      "start": 56.731,
+      "end": 56.99
+    },
+    {
+      "text": "Lá",
+      "start": 57.654,
+      "end": 57.837
+    },
+    {
+      "text": "em",
+      "start": 57.846,
+      "end": 57.942
+    },
+    {
+      "text": "cima",
+      "start": 57.952,
+      "end": 58.202
+    },
+    {
+      "text": "o",
+      "start": 58.212,
+      "end": 58.26
+    },
+    {
+      "text": "ar",
+      "start": 58.269,
+      "end": 58.413
+    },
+    {
+      "text": "vai",
+      "start": 58.423,
+      "end": 58.529
+    },
+    {
+      "text": "acabando",
+      "start": 58.538,
+      "end": 58.981
+    },
+    {
+      "text": "e",
+      "start": 59.192,
+      "end": 59.279
+    },
+    {
+      "text": "o",
+      "start": 59.288,
+      "end": 59.327
+    },
+    {
+      "text": "grito",
+      "start": 59.337,
+      "end": 59.587
+    },
+    {
+      "text": "acaba",
+      "start": 59.596,
+      "end": 59.875
+    },
+    {
+      "text": "junto",
+      "start": 59.885,
+      "end": 60.192
+    },
+    {
+      "text": "No",
+      "start": 60.856,
+      "end": 60.99
+    },
+    {
+      "text": "espaço",
+      "start": 61.0,
+      "end": 61.394
+    },
+    {
+      "text": "silêncio",
+      "start": 61.577,
+      "end": 61.99
+    },
+    {
+      "text": "total",
+      "start": 62.0,
+      "end": 62.365
+    },
+    {
+      "text": "Sobrou",
+      "start": 63.029,
+      "end": 63.394
+    },
+    {
+      "text": "uma",
+      "start": 63.404,
+      "end": 63.51
+    },
+    {
+      "text": "cidade",
+      "start": 63.519,
+      "end": 63.885
+    },
+    {
+      "text": "rouca",
+      "start": 63.894,
+      "end": 64.192
+    },
+    {
+      "text": "E",
+      "start": 64.856,
+      "end": 65.029
+    },
+    {
+      "text": "sem",
+      "start": 65.25,
+      "end": 65.462
+    },
+    {
+      "text": "voz",
+      "start": 65.471,
+      "end": 65.788
+    },
+    {
+      "text": "ninguém",
+      "start": 65.923,
+      "end": 66.25
+    },
+    {
+      "text": "buzinou",
+      "start": 66.26,
+      "end": 66.663
+    },
+    {
+      "text": "ninguém",
+      "start": 66.856,
+      "end": 67.173
+    },
+    {
+      "text": "reclamou",
+      "start": 67.183,
+      "end": 67.644
+    },
+    {
+      "text": "Foi",
+      "start": 68.308,
+      "end": 68.462
+    },
+    {
+      "text": "a",
+      "start": 68.471,
+      "end": 68.519
+    },
+    {
+      "text": "primeira",
+      "start": 68.529,
+      "end": 68.788
+    },
+    {
+      "text": "noite",
+      "start": 68.798,
+      "end": 69.048
+    },
+    {
+      "text": "quieta",
+      "start": 69.058,
+      "end": 69.365
+    },
+    {
+      "text": "em",
+      "start": 69.375,
+      "end": 69.452
+    },
+    {
+      "text": "cem",
+      "start": 69.462,
+      "end": 69.712
+    },
+    {
+      "text": "anos",
+      "start": 69.721,
+      "end": 70.038
+    },
+    {
+      "text": "Deu",
+      "start": 70.702,
+      "end": 70.913
+    },
+    {
+      "text": "para",
+      "start": 70.923,
+      "end": 71.058
+    },
+    {
+      "text": "ouvir",
+      "start": 71.067,
+      "end": 71.269
+    },
+    {
+      "text": "um",
+      "start": 71.279,
+      "end": 71.356
+    },
+    {
+      "text": "grilo",
+      "start": 71.365,
+      "end": 71.663
+    },
+    {
+      "text": "O",
+      "start": 72.327,
+      "end": 72.433
+    },
+    {
+      "text": "Tampinha",
+      "start": 72.442,
+      "end": 72.846
+    },
+    {
+      "text": "olhou",
+      "start": 72.856,
+      "end": 73.048
+    },
+    {
+      "text": "para",
+      "start": 73.058,
+      "end": 73.221
+    },
+    {
+      "text": "cima",
+      "start": 73.231,
+      "end": 73.548
+    },
+    {
+      "text": "E",
+      "start": 74.212,
+      "end": 74.308
+    },
+    {
+      "text": "achou",
+      "start": 74.317,
+      "end": 74.644
+    },
+    {
+      "text": "a",
+      "start": 74.654,
+      "end": 74.683
+    },
+    {
+      "text": "Lua",
+      "start": 74.692,
+      "end": 74.904
+    },
+    {
+      "text": "até",
+      "start": 74.913,
+      "end": 75.067
+    },
+    {
+      "text": "simpática",
+      "start": 75.077,
+      "end": 75.644
+    },
+    {
+      "text": "Acabaram",
+      "start": 76.308,
+      "end": 76.779
+    },
+    {
+      "text": "os",
+      "start": 76.788,
+      "end": 76.846
+    },
+    {
+      "text": "decretos",
+      "start": 76.856,
+      "end": 77.269
+    },
+    {
+      "text": "dele",
+      "start": 77.279,
+      "end": 77.558
+    },
+    {
+      "text": "Agora",
+      "start": 78.221,
+      "end": 78.529
+    },
+    {
+      "text": "a",
+      "start": 78.538,
+      "end": 78.558
+    },
+    {
+      "text": "cidade",
+      "start": 78.567,
+      "end": 78.942
+    },
+    {
+      "text": "é",
+      "start": 78.952,
+      "end": 78.971
+    },
+    {
+      "text": "sua",
+      "start": 78.981,
+      "end": 79.298
+    },
+    {
+      "text": "Completa",
+      "start": 79.962,
+      "end": 80.404
+    },
+    {
+      "text": "a",
+      "start": 80.413,
+      "end": 80.433
+    },
+    {
+      "text": "frase",
+      "start": 80.442,
+      "end": 80.74
+    },
+    {
+      "text": "nos",
+      "start": 80.75,
+      "end": 80.875
+    },
+    {
+      "text": "comentários",
+      "start": 80.885,
+      "end": 81.452
+    },
+    {
+      "text": "e",
+      "start": 81.625,
+      "end": 81.683
+    },
+    {
+      "text": "se",
+      "start": 81.692,
+      "end": 81.817
+    },
+    {
+      "text": "um",
+      "start": 81.827,
+      "end": 81.923
+    },
+    {
+      "text": "milhão",
+      "start": 81.933,
+      "end": 82.192
+    },
+    {
+      "text": "de",
+      "start": 82.202,
+      "end": 82.269
+    },
+    {
+      "text": "pessoas",
+      "start": 82.279,
+      "end": 82.798
+    },
+    {
+      "text": "Letra",
+      "start": 83.462,
+      "end": 83.769
+    },
+    {
+      "text": "A",
+      "start": 83.779,
+      "end": 83.952
+    },
+    {
+      "text": "escreve",
+      "start": 84.183,
+      "end": 84.481
+    },
+    {
+      "text": "a",
+      "start": 84.49,
+      "end": 84.519
+    },
+    {
+      "text": "ideia",
+      "start": 84.529,
+      "end": 84.798
+    },
+    {
+      "text": "mais",
+      "start": 84.808,
+      "end": 85.01
+    },
+    {
+      "text": "absurda",
+      "start": 85.019,
+      "end": 85.558
+    },
+    {
+      "text": "Letra",
+      "start": 86.221,
+      "end": 86.519
+    },
+    {
+      "text": "B",
+      "start": 86.529,
+      "end": 86.76
+    },
+    {
+      "text": "dá",
+      "start": 86.971,
+      "end": 87.087
+    },
+    {
+      "text": "força",
+      "start": 87.096,
+      "end": 87.433
+    },
+    {
+      "text": "para",
+      "start": 87.442,
+      "end": 87.558
+    },
+    {
+      "text": "a",
+      "start": 87.567,
+      "end": 87.587
+    },
+    {
+      "text": "ideia",
+      "start": 87.596,
+      "end": 87.856
+    },
+    {
+      "text": "de",
+      "start": 87.865,
+      "end": 87.923
+    },
+    {
+      "text": "alguém",
+      "start": 87.933,
+      "end": 88.202
+    },
+    {
+      "text": "A",
+      "start": 88.865,
+      "end": 88.942
+    },
+    {
+      "text": "vencedora",
+      "start": 88.952,
+      "end": 89.462
+    },
+    {
+      "text": "vira",
+      "start": 89.471,
+      "end": 89.635
+    },
+    {
+      "text": "episódio",
+      "start": 89.644,
+      "end": 90.106
+    }
+  ]
+}
