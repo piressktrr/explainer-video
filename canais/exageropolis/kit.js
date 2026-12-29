@@ -5,7 +5,7 @@ export const canal = {
   somCorte: ["boing", "whoosh", "sobe", "pop"], ganhoCorte: 0.26, fraseVoto: "QUAL VIRA DECRETO?", mascoteObj: "tampinha",
   /** Anéis coloridos que engolem a cena e abrem na próxima. */
   corte(k, p, i) { const { ctx, st } = k, R = Math.hypot(st.W, st.H) * 0.56, cs = [["#FFC629", "#FF3D71", "#7B3FE4"], ["#6CF5D8", "#2F7BFF", "#FFC629"], ["#FF8FC7", "#FF9234", "#FF3D71"]][i % 3], cx = st.W * [0.5, 0.2, 0.8, 0.5][i % 4], cy = st.H * [0.5, 0.75, 0.3, 0.2][i % 4];
-    [0, 0.13, 0.26].forEach((d, j) => { const a = Math.min(1, Math.max(0, (p - d) / 0.42)) ** 0.8 * R * 1.7, b = Math.min(1, Math.max(0, (p - 0.42 - (0.26 - d) * 0.5) / 0.5)) ** 1.4 * R * 1.75; if (a <= 0 || b >= a) return; ctx.beginPath(); ctx.arc(cx, cy, a, 0, 7); if (b > 0) ctx.arc(cx, cy, b, 0, 7, true); ctx.fillStyle = cs[j]; ctx.fill("evenodd"); ctx.lineWidth = 26; ctx.strokeStyle = INK; ctx.stroke(); }); },
+    [0, 0.13, 0.26].forEach((d, j) => { const a = Math.min(1, Math.max(0, (p - d) / 0.42)) ** 0.8 * R * 1.7, b = Math.min(1, Math.max(0, (p - 0.42 - (0.26 - d) * 0.5) / 0.5)) ** 1.4 * R * 1.75; if (a <= 0 || b >= a) return; ctx.beginPath(); ctx.arc(cx, cy, a, 0, 7); if (b > 0) ctx.moveTo(cx + b, cy), ctx.arc(cx, cy, b, 0, 7, true); ctx.fillStyle = cs[j]; ctx.fill("evenodd"); ctx.lineWidth = 26; ctx.strokeStyle = INK; ctx.stroke(); }); },
   montar(k) {
     const { G, bola, cx, cil, cone, anel, rolo, extr, muitos, d3, THREE, rig, tex, plano, lerp, TAU, createRng, seg } = k;
     // ---------- moradores ----------
