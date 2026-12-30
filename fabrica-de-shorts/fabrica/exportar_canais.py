@@ -1,4 +1,4 @@
-"""Copia os videos do Tico e da Casa Achada para ../canais/<canal>/prontos/NN-nome/ (video, capa.jpg, legenda.txt, POSTAR.md).
+"""Copia os videos da Casa Achada para ../canais/<canal>/prontos/NN-nome/ (video, capa.jpg, legenda.txt, POSTAR.md).
 Rode na pasta fabrica-de-shorts:  python -m fabrica.exportar_canais"""
 from __future__ import annotations
 import json
@@ -8,7 +8,7 @@ from pathlib import Path
 from PIL import Image
 
 RAIZ = Path(__file__).resolve().parents[1]
-CANAIS = {"historinhas-br": "historinhas-do-tico", "achados-br": "casa-achada"}
+CANAIS = {"achados-br": "casa-achada"}
 
 
 def main():

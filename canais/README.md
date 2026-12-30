@@ -7,10 +7,9 @@ Uma pasta por canal. Em cada uma: `prontos/` (vídeo, capa e legenda), `marca/` 
 | **Por Trás da Data** | [30 vídeos + 2 extras](por-tras-da-data/prontos/) | [logo, banner, mascote](por-tras-da-data/marca/) | [CANAL.md](por-tras-da-data/CANAL.md) |
 | **Exagerópolis** | [6 vídeos](exageropolis/prontos/) | [logo, banner, mascote](exageropolis/marca/) | [CANAL.md](exageropolis/CANAL.md) |
 | **A Casa do Troco** | [6 vídeos](casa-do-troco/prontos/) | [logo, banner, mascote](casa-do-troco/marca/) | [CANAL.md](casa-do-troco/CANAL.md) |
-| **Historinhas do Tico** | [30 vídeos](historinhas-do-tico/prontos/) | [logo e capas](historinhas-do-tico/marca/) | [CANAL.md](historinhas-do-tico/CANAL.md) |
 | **Casa Achada** | [30 vídeos](casa-achada/prontos/), cada um precisa de produto e link antes de postar | [logo e capas](casa-achada/marca/) | [CANAL.md](casa-achada/CANAL.md) |
 
-Historinhas do Tico (12h) e Casa Achada (18h) postam um vídeo por dia a partir de ter 29/12; o calendário de cada um está no CANAL.md.
+A Casa Achada (18h) posta um vídeo por dia a partir de ter 29/12; o calendário está no [CANAL.md](casa-achada/CANAL.md).
 
 ## Primeiras semanas
 

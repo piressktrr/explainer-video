@@ -73,30 +73,6 @@ marca = "@seucanal"
 efeitos = true
 plataformas = ["youtube"]
 
-[canais.historinhas-br]
-nome = "Historinhas do Tico (BR)"
-prompt_extra = "historinhas"
-cor_mascote = "#5b4bff"   # o Tico tem sempre esta cor neste canal
-idioma = "pt-br"
-nicho = "historinhas curtas animadas do dia a dia com o personagem original Tico"
-publico = "brasileiros de 10 a 30 anos que gostam de histórias engraçadas e identificáveis"
-tom = "narrador contando causo, humor leve, final com virada"
-regras = """
-- Personagem original 'Tico' (icone personagem:EXPRESSAO:COR). Nunca use personagens de outros canais, desenhos ou marcas.
-- Situações do dia a dia (escola, trabalho, família, internet) com virada no final.
-- Histórias em partes (Parte 1, Parte 2) para puxar o próximo vídeo.
-"""
-paleta = "menta"
-voz = "pm_santa"                     # voz do Kokoro (reserva)
-tts_motor = "voxcpm"
-voz_referencia = "assets/vozes/tico.wav"          # voz 12, escolhida pelo Pedrao (sintetica, criada no VoxCPM)
-chatterbox_exagero = 0.6
-voz_elevenlabs = "nPczCjzI2devNBz1zQrb"   # Brian: masculina, grave, de narracao
-velocidade = 1.06
-marca = "@historinhasdotico"
-efeitos = true
-plataformas = ["tiktok", "youtube", "instagram"]
-
 [canais.historias-dormir-en]
 nome = "Sleepy History in Bold Lines (EN, vídeo longo)"
 idioma = "en-gb"

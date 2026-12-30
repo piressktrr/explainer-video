@@ -20,7 +20,7 @@ Voz, animação, legenda, fila e painel rodam no seu PC, sem IA nenhuma.
 1. Abra `config/config.toml` e mude só `provedor = "..."`.
 2. Se a opção pedir chave, crie a chave no site do provedor e coloque no `.env` (ex.: `GEMINI_API_KEY=...`).
 3. Confira o nome do modelo atual no site do provedor e ajuste `modelo` (os nomes mudam com frequência).
-4. Teste: `python -m fabrica roteiro --canal historinhas-br --tema "Tico tenta cozinhar"`.
+4. Teste: `python -m fabrica roteiro --canal curiosidades-br --tema "polvo"`.
 
 ## Agentes: o que eles precisam saber
 

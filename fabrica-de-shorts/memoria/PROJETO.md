@@ -12,10 +12,9 @@ e deixar um fluxo que continue funcionando depois que a assinatura do Claude aca
 - Nada é postado sem aprovação dele. Ele cria as contas e aceita os termos.
 
 ## Linhas de conteúdo (ele escolhe de manhã em 24/12)
-1. **Historinhas do Tico** (mascote original, histórias curtas e absurdas): TikTok, Shorts, Reels. Alcance e seguidores.
-2. **Achados de casa e setup**: vídeos e pins com link de afiliado (Shopee/Mercado Livre). Pinterest e X. Venda.
-3. **Curiosidades** em Traço Forte: totalmente automático, bom para testar a fábrica e ganhar alcance.
-4. Espanhol (curiosidades-es) só na fase 2, para medir views.
+1. **Achados de casa e setup**: vídeos e pins com link de afiliado (Shopee/Mercado Livre). Pinterest e X. Venda.
+2. **Curiosidades** em Traço Forte: totalmente automático, bom para testar a fábrica e ganhar alcance.
+3. Espanhol (curiosidades-es) só na fase 2, para medir views.
 
 ## Plano de 31 dias (da pesquisa de nichos, 24/12)
 - Fase 1 (24/12–07/01): contas criadas, fluxo pronto, 3 vídeos/dia + pins/posts de afiliado. Fila de ~45 roteiros antes de 07/01.

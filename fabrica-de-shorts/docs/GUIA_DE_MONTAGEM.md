@@ -65,9 +65,9 @@ Abra `teste_voz.wav`. Se ouvir a voz, está tudo certo.
 Três jeitos, do mais automático ao mais manual:
 
 1. **Com um agente** (Claude Code agora; Gemini CLI/Antigravity, Codex ou OpenCode depois): abra o agente na pasta e peça
-   "gere 3 roteiros para o canal historinhas-br e renderize". Ele lê `AGENTS.md` e faz tudo.
+   "gere 3 roteiros para o canal curiosidades-br e renderize". Ele lê `AGENTS.md` e faz tudo.
 2. **Com uma API grátis** (Gemini, Groq, OpenRouter) ou modelo local (Ollama): ponha a chave no `.env`,
-   escolha o `provedor` em `config\config.toml` e rode `python -m fabrica roteiro --canal historinhas-br --tema "Tico vira chef"`.
+   escolha o `provedor` em `config\config.toml` e rode `python -m fabrica roteiro --canal curiosidades-br --tema "polvo"`.
 3. **Manual, com qualquer chat**: deixe `provedor = "manual"`. O comando salva o prompt em `fila\_prompts\`.
    Cole num chat de IA, salve a resposta (o JSON) num arquivo e rode `python -m fabrica novo arquivo.json`.
 

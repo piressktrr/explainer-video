@@ -18,7 +18,7 @@ ideia → roteiro (IA) → voz (Kokoro, local) → animação Traço Forte → l
 
 ## O que tem na fila agora (24/12)
 
-Veja [fila/CALENDARIO.md](fila/CALENDARIO.md) e a prévia [fila/PREVIA.png](fila/PREVIA.png): historinhas do Tico, achados (provisórios),
+Veja [fila/CALENDARIO.md](fila/CALENDARIO.md) e a prévia [fila/PREVIA.png](fila/PREVIA.png): achados (provisórios),
 curiosidades (pt e es), reflexões de fé, tutorial de IA (provisório), amostra de história para dormir em inglês (vídeo longo),
 2 compilados de música (lo-fi na chuva e taverna medieval) e 14 posts do X.
 
@@ -42,7 +42,7 @@ python -m fabrica render            python -m fabrica render ID --refazer
 python -m fabrica novo roteiro.json python -m fabrica validar
 python -m fabrica aprovar ID        python -m fabrica recusar ID --motivo "..."
 python -m fabrica regras todos      # confere as 5 regras de criação (memoria/REGRAS_DE_CRIACAO.md)
-python -m fabrica roteiro --canal historinhas-br --tema "Tico vira chef"
+python -m fabrica roteiro --canal curiosidades-br --tema "polvo"
 python -m fabrica compilado --canal taverna-en --faixas 45 --minutos 4 --clima medieval --nome "Rainy Night at Tico's Tavern"
 python -m fabrica novo-canal ID --idioma es --nicho "..."      # nova linha de conteúdo
 ```
