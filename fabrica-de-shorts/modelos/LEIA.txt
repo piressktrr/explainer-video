@@ -1,1 +1,0 @@
-Modelo de voz Kokoro (kokoro-v1.0.onnx e voices-v1.0.bin). Baixe com: python -m fabrica baixar-modelos

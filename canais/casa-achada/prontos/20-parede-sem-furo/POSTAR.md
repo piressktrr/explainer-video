@@ -80,4 +80,3 @@ Parede vazia e aluguel que não deixa furar?: ganchos adesivos para quadro, fita
 - [ ] Links de afiliado colocados (se for achadinho)
 - [ ] Usou alguma cena realista de IA (foto ou vídeo que parece real)? Se sim, marque 'Conteúdo alterado ou sintético' no YouTube Studio e o rótulo de IA no TikTok (regra R5)
 - [ ] Capa e estrutura do título diferentes dos últimos vídeos do canal (regra R1)
-- [ ] Depois de postar: `python -m fabrica publicado 2027-01-11_achados-br_parede-sem-furo --plataforma tiktok --url ...`

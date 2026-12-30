@@ -1,2 +1,0 @@
-# voz local Chatterbox (MIT). Com placa NVIDIA, instale antes o torch com CUDA (pytorch.org).
-chatterbox-tts>=0.1.7

@@ -1,1 +1,0 @@
-Coloque aqui musicas livres de direitos (ex.: Biblioteca de audio do YouTube) e configure musica = "arquivo.mp3" no canal.

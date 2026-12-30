@@ -1,5 +1,0 @@
-# voz local VoxCPM2 (Apache 2.0). Com placa NVIDIA, instale antes o torch com CUDA (pytorch.org).
-voxcpm
-torch==2.8.*
-torchaudio==2.8.*
-torchcodec==0.7

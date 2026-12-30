@@ -1,13 +1,12 @@
 # Casa Achada: guia do canal
 
 Cada vídeo está em `prontos/NN-nome/`: o vídeo, `capa.jpg`, `legenda.txt` (texto do TikTok) e `POSTAR.md` (textos de YouTube, TikTok,
-Instagram, Facebook, Pinterest e X). Imagens do perfil em `marca/`. Os vídeos foram feitos na Fábrica de Shorts (pasta do projeto),
-com uma voz criada no VoxCPM, que é grátis e permite uso comercial.
+Instagram, Facebook, Pinterest e X). Imagens do perfil em `marca/`. O roteiro de cada vídeo está em `roteiro.json`.
 
 Um vídeo por dia a partir de ter 29/12. Mesmo vídeo nas 5 redes (TikTok, YouTube Shorts, Instagram Reels, Facebook Reels e Pinterest), no mesmo dia, às 18h.
 
 - **Nome:** Casa Achada
-- **Usuário:** `@casaachada` (não conferi se está livre; já está gravado no canto dos vídeos. Se estiver ocupado, use `@casaachada.br` ou `@acasaachada`, troque `marca` em `config/canais.toml` e rode `python -m fabrica render --canal achados-br --refazer`)
+- **Usuário:** `@casaachada` (não conferi se está livre; já está gravado no canto dos vídeos. Se estiver ocupado, use `@casaachada.br` ou `@acasaachada`; aí o vídeo precisa ser refeito)
 - **Logo:** `marca/logo.png` · **Capa do YouTube:** `marca/banner-youtube.png` · **Capa do Pinterest:** `marca/capa-pinterest.png` · **Capa do Facebook:** `marca/capa-facebook.png`
 
 **Bio do TikTok** (até 80)
@@ -35,9 +34,9 @@ Um problema da casa por vídeo e o achado que resolve. Contém links de afiliado
 Ideias para organizar casa, quarto e setup gastando pouco. Cada pin mostra um problema comum (gaveta lotada, cabo embolado, banheiro pequeno) e os achados que ajudam a resolver. Contém links de afiliado.
 ```
 
-**Antes de postar cada achado (vale para os 30):** escolha 3 produtos reais (o campo `busca` do `roteiro.json` traz o termo para procurar),
-salve a foto do anúncio em `produtos/1.jpg`, `2.jpg` e `3.jpg` dentro da pasta do vídeo na Fábrica de Shorts (`fila/pendentes/`), ponha preço e seu link de afiliado no
-`roteiro.json` e rode `python -m fabrica render ID --refazer`. Sem isso o vídeo sai com desenho no lugar da foto, e a Shopee corta comissão de produto gerado por IA.
+**Antes de postar cada achado (vale para os 27):** escolha 3 produtos reais (o campo `busca` do `roteiro.json` traz o termo para procurar),
+e ponha seu link de afiliado no texto do `POSTAR.md`. Hoje os vídeos mostram desenho no lugar da foto do produto, e a Shopee corta comissão de produto gerado por IA:
+para trocar pela foto real do anúncio, o vídeo precisa ser refeito.
 Nenhum vídeo fala preço, porque nada foi confirmado.
 
 ## Calendário
@@ -67,10 +66,7 @@ Nenhum vídeo fala preço, porque nada foi confirmado.
 | 21 | seg 18/01 | Gaveta de talher bagunçada x gaveta que fecha (falta produto e link) | [pasta](prontos/21-gaveta-de-talher/) |
 | 22 | ter 19/01 | Fone e controle merecem um lugar só deles (falta produto e link) | [pasta](prontos/22-fone-e-controle/) |
 | 23 | qua 20/01 | 1 bandeja e o criado-mudo para de virar depósito (falta produto e link) | [pasta](prontos/23-criado-mudo/) |
-| 24 | qui 21/01 | Como fazer a mala caber tudo sem sentar em cima (falta produto e link) | [pasta](prontos/24-mala-de-viagem/) |
 | 25 | sex 22/01 | Planta morrendo no apartamento? (falta produto e link) | [pasta](prontos/25-planta-no-ape/) |
-| 26 | sáb 23/01 | Canto vazio x home office: o que muda com pouco (falta produto e link) | [pasta](prontos/26-canto-home-office/) |
 | 27 | dom 24/01 | Por que limpar a casa parece não ter fim (falta produto e link) | [pasta](prontos/27-limpeza-sem-fim/) |
 | 28 | seg 25/01 | A pia do banheiro pode ficar seca o dia todo (falta produto e link) | [pasta](prontos/28-pia-do-banheiro/) |
-| 29 | ter 26/01 | 2 irmãos, 1 quarto e mais espaço para os dois (falta produto e link) | [pasta](prontos/29-quarto-dividido/) |
 | 30 | qua 27/01 | Como montar o primeiro apartamento só com o básico (falta produto e link) | [pasta](prontos/30-primeiro-apartamento/) |

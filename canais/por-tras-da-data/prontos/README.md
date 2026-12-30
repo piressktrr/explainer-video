@@ -53,4 +53,4 @@ Uma pasta por vídeo. Dentro de cada uma:
 | [Natal: por que dia 25?](natal-25-dezembro/) | seg 20/12/2027, depois do 30 | [baixar](natal-25-dezembro/natal-25-dezembro.mp4?raw=true) |
 | [Ano novo e o calendário](ano-novo-calendario/) | Primeira versão do vídeo 01, em outro estilo. Escolha um dos dois. | [baixar](ano-novo-calendario/ano-novo-calendario.mp4?raw=true) |
 
-São cópias mais leves, em 1080×1920. Para gerar o arquivo em qualidade máxima ou mudar uma cena, use a pasta de mesmo nome em `videos/` (veja `videos/README.md`). A exceção é "Ano novo e o calendário", que foi substituído pelo 01 e não tem mais essa pasta.
+São cópias mais leves, em 1080×1920.

@@ -1,13 +1,13 @@
 # Canais: tudo pronto para postar
 
-Uma pasta por canal. Em cada uma: `prontos/` (vídeo, capa e legenda), `marca/` (logo, banner e mascote), `CANAL.md` (nome, bios e calendário) e `FONTES.md`.
+Uma pasta por canal. Em cada uma: `prontos/` (vídeo, capa, legenda e roteiro), `marca/` (logo, banner e mascote), `CANAL.md` (nome, bios e calendário) e `FONTES.md`.
 
 | Canal | Vídeos | Marca | Guia |
 |---|---|---|---|
 | **Por Trás da Data** | [30 vídeos + 2 extras](por-tras-da-data/prontos/) | [logo, banner, mascote](por-tras-da-data/marca/) | [CANAL.md](por-tras-da-data/CANAL.md) |
 | **Exagerópolis** | [6 vídeos](exageropolis/prontos/) | [logo, banner, mascote](exageropolis/marca/) | [CANAL.md](exageropolis/CANAL.md) |
 | **A Casa do Troco** | [6 vídeos](casa-do-troco/prontos/) | [logo, banner, mascote](casa-do-troco/marca/) | [CANAL.md](casa-do-troco/CANAL.md) |
-| **Casa Achada** | [30 vídeos](casa-achada/prontos/), cada um precisa de produto e link antes de postar | [logo e capas](casa-achada/marca/) | [CANAL.md](casa-achada/CANAL.md) |
+| **Casa Achada** | [27 vídeos](casa-achada/prontos/), cada um precisa de produto e link antes de postar | [logo e capas](casa-achada/marca/) | [CANAL.md](casa-achada/CANAL.md) |
 
 A Casa Achada (18h) posta um vídeo por dia a partir de ter 29/12; o calendário está no [CANAL.md](casa-achada/CANAL.md).
 
@@ -35,9 +35,3 @@ A Casa Achada (18h) posta um vídeo por dia a partir de ter 29/12; o calendário
 | sex 22/01 | | | 06 |
 
 Sem horário marcado, poste às 19h. Os vídeos 01 a 05 do Por Trás da Data precisam sair até 31/12. Os textos prontos para o YouTube estão em [YOUTUBE-SEMANA-1.md](por-tras-da-data/YOUTUBE-SEMANA-1.md).
-
-## Para refazer
-
-- `node canais/comum/gerar-marca.mjs`: imagens de Exagerópolis e da Casa do Troco
-- `node core/build-film.mjs canais/<canal>/<vídeo>/index.html --aspect 9:16 --voice-file canais/<canal>/<vídeo>/voz.mp3 --out out/<vídeo>.mp4`: um vídeo
-- As pastas numeradas fora de `prontos/` são o código de cada episódio. O código do Por Trás da Data fica em `videos/`.

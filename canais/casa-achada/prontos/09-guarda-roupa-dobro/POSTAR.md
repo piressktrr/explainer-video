@@ -80,4 +80,3 @@ Como caber o dobro de roupa no mesmo guarda-roupa: cabide de veludo fino antides
 - [ ] Links de afiliado colocados (se for achadinho)
 - [ ] Usou alguma cena realista de IA (foto ou vídeo que parece real)? Se sim, marque 'Conteúdo alterado ou sintético' no YouTube Studio e o rótulo de IA no TikTok (regra R5)
 - [ ] Capa e estrutura do título diferentes dos últimos vídeos do canal (regra R1)
-- [ ] Depois de postar: `python -m fabrica publicado 2026-12-31_achados-br_guarda-roupa-dobro --plataforma tiktok --url ...`
