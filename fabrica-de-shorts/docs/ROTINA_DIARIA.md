@@ -15,7 +15,7 @@ Depois de postar: `python -m fabrica publicado ID --plataforma tiktok --url LINK
 
 ## Volume sugerido
 
-- 3 vídeos por dia (ex.: 2 historinhas + 1 achado, ou o que você escolher), o mesmo vídeo em TikTok, Shorts e Reels.
+- 3 vídeos por dia (os que você escolher), o mesmo vídeo em TikTok, Shorts e Reels.
 - 5 pins por dia no Pinterest (achados) e 2 posts por dia no X.
 - Horários para testar: 12h e 19h (Brasília). Mude depois de 1 semana de números.
 

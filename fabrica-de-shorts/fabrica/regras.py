@@ -31,7 +31,7 @@ ESTRUTURAS = {
     "por_que": "explicação (\"Por que o mel não estraga\")",
     "como": "como fazer (\"Como estudar um PDF...\")",
     "comparacao": "comparação ou contraste (\"Cleópatra x iPhone\", \"mais velhos que\")",
-    "historia": "começo de história (\"O dia em que...\", \"O Tico tentou...\")",
+    "historia": "começo de história (\"O dia em que...\")",
     "afirmacao": "afirmação surpreendente (\"O polvo tem três corações\")",
 }
 

@@ -19,7 +19,7 @@ Checagem automática: `python -m fabrica regras todos` (código em `fabrica/regr
   - pergunta: "Seu quarto parece menor do que é?"
   - como: "Como ganhei espaço sem reformar"
   - por que: "Por que o polvo tem três corações"
-  - história: "O dia em que o Tico perdeu o Wi-Fi"
+  - história: "O dia em que a cama deixou de ser mesa de estudo"
   - comparação: "R$20 contra R$200: qual organiza melhor"
   - afirmação: "Esse truque dobra o espaço da gaveta"
 - Nunca 3 vídeos seguidos com a mesma estrutura no mesmo canal; nunca as mesmas 2 primeiras palavras.
@@ -29,7 +29,6 @@ Checagem automática: `python -m fabrica regras todos` (código em `fabrica/regr
   `"arco": {"gancho": "o que prende", "virada": "o que muda ou surpreende", "fecho": "como termina", "virada_cena": 3}`
 - Achadinhos: conte um problema real (gaveta bagunçada, mesa sem espaço) e mostre como cada item resolve um pedaço dele; nada de "item 1, item 2, item 3, link".
 - Curiosidades: uma pergunta, uma descoberta no meio, uma conclusão que amarra.
-- Historinhas: personagem quer algo, algo dá errado, desfecho com graça.
 
 ## R3 · Sem blocos reciclados
 - Nenhum par (texto na tela + ícone) igual ao de outro vídeo da fila ou já publicado.
