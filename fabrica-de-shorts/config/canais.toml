@@ -132,36 +132,3 @@ velocidade = 0.98
 marca = "@umapalavra"
 efeitos = false
 plataformas = ["youtube", "tiktok", "instagram"]
-
-[canais.lofi-br]
-nome = "Lofi do Tico (compilados de música)"
-idioma = "pt-br"
-formato = "longo"
-nicho = "compilados longos de lo-fi e jazz chill para estudar, trabalhar e dormir, com música original"
-publico = "estudantes e quem trabalha ouvindo música"
-paleta = "noite"
-cor_mascote = "#5b4bff"
-marca = "lofi do tico"
-texto_miniatura = ""
-plataformas = ["youtube"]
-
-[canais.lofi-en]
-nome = "Tico Lofi (EN compilations)"
-idioma = "en"
-formato = "longo"
-nicho = "long lofi and chill jazz compilations with original music"
-publico = "students and remote workers worldwide"
-paleta = "noite"
-cor_mascote = "#5b4bff"
-marca = "tico lofi"
-plataformas = ["youtube"]
-
-[canais.taverna-en]
-nome = "Tico's Tavern (EN, medieval ambience)"
-idioma = "en"
-formato = "longo"
-nicho = "long medieval tavern music with rain and fireplace ambience (fantasy, D&D, reading, sleep)"
-publico = "fantasy fans, tabletop RPG players, readers and students worldwide"
-cor_mascote = "#5b4bff"
-marca = "tico's tavern"
-plataformas = ["youtube"]

@@ -254,11 +254,6 @@ def renderizar(pasta: Path, verbose=True) -> Path:
     produtos = roteiro.get("produtos", [])
     for i, c in enumerate(roteiro["cenas"]):
         c = _resolver_produto(dict(c), produtos)
-        ic = str(c.get("icone", ""))
-        if ic.startswith("personagem") and canal.get("cor_mascote"):
-            partes = (ic.split(":") + ["feliz", "", "frente"])[:4]
-            partes[2] = canal["cor_mascote"]  # mascote com a mesma cor em todas as cenas
-            c["icone"] = ":".join(partes)
         c_pal = visual.PALETAS.get(c.get("paleta"), pal)
         assets.append(_cena_assets(c, i, c_pal, base_seed, pasta, lay))
     marca = visual.marca(canal.get("marca", "")) if canal.get("marca") else None
@@ -372,10 +367,6 @@ def gerar_capa(roteiro: dict, canal: dict, pal: dict, pasta: Path, seed: int = 0
     m = roteiro.get("miniatura", {})
     texto = m.get("texto") or roteiro["cenas"][0].get("texto_tela") or roteiro.get("titulo", "")
     icone = m.get("icone") or roteiro["cenas"][0].get("icone", "interrogacao")
-    if str(icone).startswith("personagem") and canal.get("cor_mascote"):
-        partes = (str(icone).split(":") + ["feliz", "", "frente"])[:4]
-        partes[2] = canal["cor_mascote"]
-        icone = ":".join(partes)
     rng = random.Random(seed)
     layout = _layout_capa(roteiro, seed)
     estilo = rng.choice(["raios", "pontos", "listras", "raios"])

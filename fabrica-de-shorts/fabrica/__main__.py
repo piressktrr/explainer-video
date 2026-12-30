@@ -261,11 +261,6 @@ def cmd_baixar(a):
     print("ok")
 
 
-def cmd_compilado(a):
-    from .compilado import criar
-    criar(a.canal, a.faixas, a.minutos, a.clima, a.nome, a.seed, a.ambiente)
-
-
 def cmd_youtube(a):
     from .publicar_youtube import enviar
     _, p = fila.achar(a.id)
@@ -311,13 +306,6 @@ def main():
     s.add_argument("--publico", default=""); s.add_argument("--paleta", default="noite")
     s.add_argument("--plataformas", default="tiktok,youtube,instagram"); s.set_defaults(f=cmd_novo_canal)
     sub.add_parser("baixar-modelos", help="baixa o modelo de voz Kokoro").set_defaults(f=cmd_baixar)
-    s = sub.add_parser("compilado", help="compilado longo de musica lo-fi (faixas por codigo + cena em loop)")
-    s.add_argument("--canal", required=True); s.add_argument("--faixas", type=int, default=20)
-    s.add_argument("--minutos", type=float, default=3.0, help="duracao de cada faixa")
-    s.add_argument("--clima", default="chuva", help="chuva, estudo, jazz, dormir ou medieval")
-    s.add_argument("--ambiente", default="", help="som ambiente: chuva, lareira ou chuva+lareira")
-    s.add_argument("--nome", required=True, help="titulo do compilado"); s.add_argument("--seed", type=int)
-    s.set_defaults(f=cmd_compilado)
     s = sub.add_parser("youtube", help="(opcional) envia ao YouTube como privado/agendado"); s.add_argument("id")
     s.add_argument("--quando", help="ISO UTC, ex 2026-12-26T14:00:00Z"); s.set_defaults(f=cmd_youtube)
     s = sub.add_parser("teste-voz"); s.add_argument("--canal", required=True); s.add_argument("texto"); s.set_defaults(f=cmd_teste_voz)

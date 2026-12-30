@@ -28,6 +28,5 @@ e deixar um fluxo que continue funcionando depois que a assinatura do Claude aca
 - Shopee corta comissão de vídeo com produto gerado por IA: usar foto real do anúncio.
 
 ## Linhas extras (24/12, madrugada)
-- Compilados de música no YouTube (lo-fi, jazz, taverna medieval com chuva e lareira): foco pedido pelo Pedrao. Sem personagens ou músicas de terceiros.
 - Tutoriais de ferramentas de IA (pt-BR) com prints reais; reflexão curta de fé (risco: canais religiosos de IA em massa foram derrubados em 2026).
 - História para dormir em inglês (vídeo longo): ideia salva.

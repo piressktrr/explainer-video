@@ -39,7 +39,6 @@ Checagem automática: `python -m fabrica regras todos` (código em `fabrica/regr
 ## R4 · Trilhas e efeitos
 - Cada short tem trilha de fundo gerada por código com semente única (registrada em `memoria/sementes_usadas.json`) e clima sorteado por vídeo (estudo, jazz ou chuva; dormir ou chuva no ritmo calmo). Para fixar, use `trilha_clima` ou `trilha_climas` em `config/canais.toml`; volume em `trilha_db`.
 - Efeitos sonoros variados por cena (whoosh, swoosh, pop, impacto, subida na virada, sino no fim, clique, boing). Mínimo 2 tipos por vídeo.
-- Compilados: cada faixa com semente nova, nunca repetida entre compilados.
 
 ## R5 · Cena realista de IA
 - Se usar foto ou vídeo realista gerado por IA (pessoa, lugar ou evento que parece real), coloque `"cena_realista_ia": true` no roteiro.

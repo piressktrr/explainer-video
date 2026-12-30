@@ -797,96 +797,6 @@ def _robo(p):
     p.forma(retangulo(200, 280, 250, 480, 20), "b", sombra=False)
     p.forma(retangulo(750, 280, 800, 480, 20), "b", sombra=False)
 
-# ---------------------------------------------------------------- personagem original
-EXPRESSOES = ["feliz", "triste", "assustado", "pensando", "bravo", "apaixonado", "dormindo", "falando", "surpreso", "rindo"]
-
-
-def personagem(p: Pincel, expressao: str = "feliz", cor: str = "c", olhar: str = "frente"):
-    """'Tico': personagem original do estilo Traco Forte (corpo de feijao, olhos grandes,
-    bracos de traco). Expressoes: feliz, triste, assustado, pensando, bravo, apaixonado,
-    dormindo, falando, surpreso, rindo. Use em historias: icone 'personagem:assustado:b'."""
-    e = expressao if expressao in EXPRESSOES else "feliz"
-    # pernas
-    for x in (420, 580):
-        p.traco_linha([(x, 760), (x + (10 if x > 500 else -10), 880)], cor="tinta", largura=26)
-        p.forma(elipse(x + (30 if x > 500 else -30), 892, 55, 24), "tinta", sombra=False, meio_tom=False, traco=6)
-    # bracos (variam com a emocao)
-    bracos = {
-        "feliz": ([(270, 560), (170, 430)], [(730, 560), (830, 430)]),
-        "rindo": ([(270, 560), (160, 450)], [(730, 560), (840, 450)]),
-        "assustado": ([(270, 540), (150, 380)], [(730, 540), (850, 380)]),
-        "surpreso": ([(270, 540), (190, 360)], [(730, 540), (810, 360)]),
-        "pensando": ([(270, 600), (200, 700)], [(700, 560), (600, 470), (560, 520)]),
-        "bravo": ([(270, 600), (330, 690)], [(730, 600), (670, 690)]),
-        "triste": ([(270, 600), (220, 740)], [(730, 600), (780, 740)]),
-        "apaixonado": ([(270, 580), (380, 650)], [(730, 580), (620, 650)]),
-        "dormindo": ([(270, 600), (230, 720)], [(730, 600), (770, 720)]),
-        "falando": ([(270, 580), (180, 520)], [(730, 600), (780, 730)]),
-    }[e]
-    for b in bracos:
-        p.traco_linha(b, cor=cor, largura=36)
-    # corpo
-    corpo = []
-    for i in range(64):
-        t = 2 * math.pi * i / 64
-        rx = 250 + 18 * math.sin(2 * t)
-        ry = 330
-        corpo.append((500 + rx * math.cos(t), 470 + ry * math.sin(t) * (0.95 if math.sin(t) < 0 else 1.0)))
-    p.forma(corpo, cor, brilho=True)
-    # bochechas
-    for x in (360, 640):
-        p.forma(elipse(x, 560, 40, 24), "#ff8fa3", sombra=False, meio_tom=False, traco=0.01)
-    # olhos
-    dx = {"frente": 0, "esquerda": -22, "direita": 22}.get(olhar, 0)
-    if e == "dormindo":
-        for x in (420, 580):
-            p.traco_linha(arco(x, 450, 50, 20, 160), largura=16)
-        p.texto("z", 760, 230, 120, cor="claro", contorno=10)
-        p.texto("z", 840, 140, 80, cor="claro", contorno=8)
-    elif e == "apaixonado":
-        for x in (410, 590):
-            p.forma(coracao_mini(x, 445, 4.6), "b", sombra=False, meio_tom=False, traco=10)
-    elif e == "rindo":
-        for x in (420, 580):
-            p.traco_linha(arco(x, 470, 50, 200, 340), largura=16)
-    else:
-        tam = {"assustado": 82, "surpreso": 86}.get(e, 70)
-        for x in (420, 580):
-            p.forma(elipse(x, 440, tam * 0.85, tam), "claro", sombra=False, meio_tom=False, traco=12)
-            pup = 26 if e in ("assustado",) else 34
-            p.forma(circulo(x + dx, 452, pup), "tinta", sombra=False, meio_tom=False, traco=3)
-            p.forma(circulo(x + dx - 10, 440, 9), "claro", sombra=False, meio_tom=False, traco=2)
-        if e == "bravo":
-            p.traco_linha([(340, 340), (470, 390)], largura=22)
-            p.traco_linha([(660, 340), (530, 390)], largura=22)
-        if e == "triste":
-            p.traco_linha([(350, 380), (470, 350)], largura=16)
-            p.traco_linha([(650, 380), (530, 350)], largura=16)
-            p.forma([(340, 500), (325, 560), (355, 560)], "#4cc9f0", sombra=False, meio_tom=False, traco=8)
-        if e == "pensando":
-            for k, (x, y, r) in enumerate(((770, 280, 22), (830, 200, 32), (870, 100, 46))):
-                p.forma(circulo(x, y, r), "claro", sombra=False, meio_tom=False, traco=9)
-    # boca
-    if e in ("feliz", "apaixonado"):
-        p.forma(arco(500, 560, 80, 10, 170) + [(500, 590)], "#7a1f2b", sombra=False, meio_tom=False, traco=13)
-    elif e == "rindo":
-        p.forma(arco(500, 545, 110, 0, 180), "#7a1f2b", sombra=False, meio_tom=False, traco=14)
-        p.forma(elipse(500, 625, 40, 18), "b", sombra=False, meio_tom=False, traco=0.01)
-    elif e in ("assustado", "surpreso"):
-        p.forma(elipse(500, 600, 46 if e == "surpreso" else 60, 60 if e == "surpreso" else 44), "#7a1f2b", sombra=False, meio_tom=False, traco=13)
-    elif e == "triste":
-        p.traco_linha(arco(500, 650, 70, 200, 340), largura=16)
-    elif e == "bravo":
-        p.traco_linha([(430, 610), (470, 590), (530, 590), (570, 610)], largura=16)
-    elif e == "pensando":
-        p.traco_linha([(450, 600), (560, 585)], largura=15)
-    elif e == "falando":
-        p.forma(elipse(500, 595, 55, 38), "#7a1f2b", sombra=False, meio_tom=False, traco=13)
-    elif e == "dormindo":
-        p.forma(circulo(500, 600, 22), "#7a1f2b", sombra=False, meio_tom=False, traco=10)
-    if e == "assustado":
-        p.forma([(760, 300), (740, 380), (780, 380)], "#4cc9f0", sombra=False, meio_tom=False, traco=8)
-
 # ------------------------------------------------------------ camadas
 def desenhar_icone(nome: str, pal: dict, seed: int, lado: int = ART) -> Image.Image:
     """Retorna o icone como RGBA (lado x lado). Nome pode ser 'numero:7'."""
@@ -894,11 +804,7 @@ def desenhar_icone(nome: str, pal: dict, seed: int, lado: int = ART) -> Image.Im
     img = Image.new("RGBA", (big, big), (0, 0, 0, 0))
     p = Pincel(img, pal, seed, escala=big / 1000)
     nome = (nome or "interrogacao").strip().lower()
-    if nome.startswith("personagem"):
-        partes = nome.split(":")
-        personagem(p, partes[1] if len(partes) > 1 else "feliz", partes[2] if len(partes) > 2 else "c",
-                   partes[3] if len(partes) > 3 else "frente")
-    elif nome.startswith("numero:") or nome.startswith("texto:"):
+    if nome.startswith("numero:") or nome.startswith("texto:"):
         txt = nome.split(":", 1)[1].upper()[:4]
         p.forma(estrela_pts(500, 500, 440, 360, pontas=18), "b", meio_tom=False)
         p.texto(txt, 500, 520, 520 if len(txt) <= 2 else 300, cor="a", contorno=20)

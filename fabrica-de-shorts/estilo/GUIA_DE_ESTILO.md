@@ -32,16 +32,6 @@ e exagera o acabamento, como o Pedrao pediu:
 6. **Preço** sempre no selo estourado (`preco`), nunca na fala, e só o preço real do anúncio.
 7. Áreas seguras (1080 × 1920): nada importante acima de y=180 nem abaixo de y=1500, nem nos 140 px da direita (botões do TikTok).
 
-## O mascote: Tico
-
-Personagem original, corpo de feijão, olhos grandes, braços de traço, bochechas rosadas. Use `"icone": "personagem:EXPRESSAO:COR"`.
-
-- Expressões: `feliz`, `triste`, `assustado`, `pensando`, `bravo`, `apaixonado`, `dormindo`, `falando`, `surpreso`, `rindo`.
-- Cor: `c` (cor 3 da paleta), `b` (cor 2) ou um hex (`#ff8a2b`). Mantenha a mesma cor do Tico no canal inteiro (identidade): o campo `cor_mascote` do canal em `config/canais.toml` força essa cor em todas as cenas, mesmo quando a paleta da cena muda.
-- Olhar opcional: `personagem:pensando:c:esquerda`.
-- Tom das histórias: humor leve, absurdo, dia a dia. Nunca humilhar pessoas reais. Pedidos de seguidores entram só com o
-  primeiro nome **de um comentário real** (não invente pedidos de seguidores).
-
 ## Como criar um ícone novo
 
 Em `fabrica/visual.py`, copie um ícone parecido e use as ferramentas do `Pincel`:
@@ -49,10 +39,3 @@ Em `fabrica/visual.py`, copie um ícone parecido e use as ferramentas do `Pincel
 `p.bolhas([(x, y, raio), ...])` (nuvens e formas arredondadas com contorno único) e `p.texto(...)`.
 Coordenadas numa caixa de 1000 × 1000. Registre com `@icone("nome", "apelido1", ...)`.
 Teste com `python -m fabrica icones` e um render curto.
-
-## Cenas em loop (compilados de música)
-
-`fabrica/loop_lofi.py` desenha cenas 1920×1080 que se repetem a cada 4 s sem emenda visível (chuva, vapor, fogo e o balanço
-do Tico fecham o ciclo). Cenas prontas: quarto lo-fi (climas chuva, estudo, jazz, dormir) e taverna medieval (lareira, vela,
-chuva na janela, Tico com alaúde). Para uma cena nova, copie `_taverna_estatica` (parte parada, com fundo e frente separados
-para a chuva ficar atrás da moldura) e o laço de `renderizar_loop_taverna` (partes que se mexem).

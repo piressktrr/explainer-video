@@ -32,7 +32,7 @@
     {
       "fala": "Mala de viagem que só fecha com alguém sentado em cima.",
       "texto_tela": "sentado na mala",
-      "icone": "personagem:assustado:c",
+      "icone": "exclamacao",
       "fundo": "raios",
       "movimento": "pop"
     },

@@ -5,7 +5,7 @@ Como a composicao e feita por regras escritas por voce (e nao por um modelo trei
 musica alheia), a faixa e sua: pode usar comercialmente. Cada 'seed' gera uma faixa diferente.
 
 Qualidade: boa para fundo de estudo/relaxar. Para faixas mais ricas, veja
-docs/MUSICA.md (ACE-Step, open source, Apache 2.0, roda no seu PC com placa de video).
+ACE-Step (open source, Apache 2.0, roda no seu PC com placa de video).
 """
 from __future__ import annotations
 

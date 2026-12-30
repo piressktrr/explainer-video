@@ -35,13 +35,11 @@ python -m fabrica painel                # painel de aprovacao em http://localhos
 python -m fabrica aprovar ID / recusar ID --motivo "..." / publicado ID --plataforma tiktok --url ...
 python -m fabrica roteiro --canal X --tema "..."   # pede roteiro a IA configurada (config/config.toml)
 python -m fabrica ideias --canal X --n 15          # pede ideias a IA configurada
-python -m fabrica compilado --canal lofi-br --faixas 30 --minutos 3 --clima chuva --nome "..."  # compilado de musica (docs/MUSICA.md)
 python -m fabrica novo-canal ID --idioma pt-br --nicho "..."                                   # nova linha
 ```
 
 Formatos: `short` (vertical, padrao) e `longo` (horizontal 1920x1080; campo `formato` no canal ou no roteiro).
 Ritmo `calmo` no canal: sem whoosh/flash, transicoes lentas e pausas maiores (historias para dormir, fe).
-Compilados de musica nao usam roteiro de cenas: o comando `compilado` gera faixas, loop animado e lista de faixas.
 
 ## Como um agente gera conteúdo (o jeito principal)
 
@@ -65,8 +63,7 @@ O agente **é** a IA roteirista. Não precisa de API:
  "provisorio": true, "fontes": ["..."]}
 ```
 
-- `icone`: nome da lista (`python -m fabrica icones`), `numero:7`, `texto:TOP` ou `personagem:EXPRESSAO:COR`
-  (personagem original "Tico"; expressões: feliz, triste, assustado, pensando, bravo, apaixonado, dormindo, falando, surpreso, rindo).
+- `icone`: nome da lista (`python -m fabrica icones`), `numero:7` ou `texto:TOP`
 - `imagem` + `estilo_imagem: "moldura"`: foto real (produto) com moldura de adesivo. `"tinta"`: qualquer imagem vira traço forte.
 - `imagem: "produto:2"` e `preco: "produto:2"` puxam da lista `produtos`.
 
@@ -90,7 +87,7 @@ Confira sempre com `python -m fabrica regras <ID>` (ou `todos`). O `render` avis
 - **R1 · Varie bem as capas e estruturas de título.** A capa sorteia 1 de 5 layouts e não repete os 2 últimos do canal. O título não pode ter a mesma estrutura (número, pergunta, "como", "por que", história, comparação, afirmação) dos 2 vídeos anteriores do canal, nem começar com as mesmas 2 palavras de outro título do canal.
 - **R2 · Roteiro próprio com narrativa real.** Todo roteiro tem o campo `arco` (`gancho`, `virada`, `fecho`): um começo, uma virada e um fim de verdade. Lista solta de produtos ou fatos não serve. Nada de traduzir ou parafrasear roteiro de outro canal.
 - **R3 · Cenas novas sem reciclar blocos de vídeos antigos.** Nenhuma cena (texto na tela + desenho, ou fala parecida) igual à de outro vídeo. Isso inclui o fechamento ("segue aí", "link no perfil", "comenta aí"): escreva um fechamento novo a cada vídeo. Versão em outro idioma também precisa de cenas e fechamento próprios.
-- **R4 · Troque trilhas e use efeitos sonoros.** Cada vídeo ganha trilha de fundo própria (semente única em `memoria/sementes_usadas.json`) e pelo menos 2 tipos de efeito sonoro. Compilado de música nunca reaproveita faixa de outro compilado. O `render` faz isso sozinho e grava `audio_info.json`.
+- **R4 · Troque trilhas e use efeitos sonoros.** Cada vídeo ganha trilha de fundo própria (semente única em `memoria/sementes_usadas.json`) e pelo menos 2 tipos de efeito sonoro. O `render` faz isso sozinho e grava `audio_info.json`.
 - **R5 · Usou cena realista de IA? Marque no Studio para evitar punição.** Se o vídeo tiver imagem ou vídeo realista feito por IA, coloque `"cena_realista_ia": true` no roteiro. O POSTAR.md lembra de marcar "Conteúdo alterado ou sintético" no YouTube Studio e o rótulo de IA no TikTok. Desenho Traço Forte não precisa marcar.
 
 ## Regras que não mudam

@@ -32,7 +32,7 @@
     {
       "fala": "Estudar ou trabalhar no sofá parece ótimo até a terceira hora.",
       "texto_tela": "sofá na terceira hora",
-      "icone": "personagem:triste:c",
+      "icone": "relogio",
       "fundo": "raios",
       "movimento": "pop"
     },

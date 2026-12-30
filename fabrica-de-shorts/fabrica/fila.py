@@ -99,7 +99,7 @@ def validar(roteiro: dict) -> list[str]:
             except (ValueError, IndexError):
                 erros.append(f"cena {i}: aponta para um produto que nao existe em 'produtos'")
         ic = str(c.get("icone", "")).lower()
-        if ic and not (ic in ICONES or ic.startswith("numero:") or ic.startswith("texto:") or ic.startswith("personagem")):
+        if ic and not (ic in ICONES or ic.startswith("numero:") or ic.startswith("texto:")):
             erros.append(f"cena {i}: icone '{ic}' nao existe (veja python -m fabrica icones)")
         if c.get("paleta") and c["paleta"] not in PALETAS:
             erros.append(f"cena {i}: paleta '{c['paleta']}' nao existe")

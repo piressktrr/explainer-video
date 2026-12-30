@@ -32,7 +32,7 @@
     {
       "fala": "Dois irmãos, um quarto pequeno e uma briga por cada gaveta.",
       "texto_tela": "briga por gaveta",
-      "icone": "personagem:bravo:c",
+      "icone": "bomba",
       "fundo": "raios",
       "movimento": "pop"
     },
